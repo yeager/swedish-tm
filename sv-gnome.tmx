@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tmx version="1.4">
-  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261128T230749Z">
+  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261128T231014Z">
     <note>Swedish GNOME Translation Memory</note>
   </header>
   <body>
@@ -437070,7 +437070,7 @@ att deformera bilden</seg></tuv>
     <tu>
       <prop type="project">gnome:reviewed/gimp-help — GIMP User Manual/master</prop>
       <tuv xml:lang="en"><seg>The name of the path, which must be unique within the image. Double-clicking on the name will allow you to edit it. If the name you create already exists, a number will be appended (e.g., &lt;quote&gt;#1&lt;/quote&gt;) to make it unique.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Banans namn, som måste vara unikt i bilden. Du kan redigera det genom att dubbelklicka på namnet. Om namnet du skapar redan finns läggs ett nummer till, till exempel &lt;quote&gt;#1&lt;/quote&gt;, så att det blir unikt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Banans namn måste vara unikt i bilden. Dubbelklicka på namnet för att ändra det. Om namnet redan används läggs ett nummer till, till exempel &lt;quote&gt;#1&lt;/quote&gt;, så att det blir unikt.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/gimp-help — GIMP User Manual/master</prop>
@@ -730468,6 +730468,47 @@ Skicka synpunkter på översättningen till
       <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
       <tuv xml:lang="en"><seg>Every path is shown in the list with its own attributes, which are very similar to the &lt;link linkend="gimp-layer-attributes"&gt;layer attributes&lt;/link&gt;:</seg></tuv>
       <tuv xml:lang="sv"><seg>Varje bana visas i listan med sina attribut, som liknar &lt;link linkend="gimp-layer-attributes"&gt;lagerattributen&lt;/link&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>By default, paths are not visible. This icon is shown when the path is visible. Clicking this toggles between visible and invisible. When a path is &lt;quote&gt;visible&lt;/quote&gt;, a border is drawn over each path segment on the image display. This does not change the actual pixel data of the image. &lt;keycap&gt;Shift&lt;/keycap&gt;-clicking on the icon causes all &lt;emphasis&gt;other&lt;/emphasis&gt; paths to be hidden.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Banor är dolda som standard. Ikonen visas när banan är synlig. Klicka på den för att växla mellan synligt och dolt. När en bana är &lt;quote&gt;synlig&lt;/quote&gt; ritas en kontur över varje bansegment i bildvisningen. Bildens faktiska bildpunkter ändras inte. Om du klickar på ikonen medan du håller ned &lt;keycap&gt;Skift&lt;/keycap&gt; döljs alla &lt;emphasis&gt;andra&lt;/emphasis&gt; banor.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>Each path has lock attributes. If one of its attributes is set, the respective lock icon will show up in front of the thumbnail.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Varje bana har attribut som kan låsas. Om ett attribut är låst visas motsvarande låsikon framför miniatyren.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>When multiple attributes are set, a double lock icon will show here. Clicking in this column allows you to change these attributes.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om flera attribut är låsta visas en ikon med dubbla lås här. Klicka i den här kolumnen för att ändra attributen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This icon shows when &lt;quote&gt;lock path&lt;/quote&gt; is enabled for the current path. When this is enabled, the path is locked for any action that changes it, meaning there will be no changes done to this path. Clicking the icon toggles between enabled and disabled.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ikonen visas när &lt;quote&gt;Lås bana&lt;/quote&gt; är aktiverat för den aktuella banan. Då låses banan mot alla åtgärder som skulle ändra den. Klicka på ikonen för att aktivera eller inaktivera låset.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This icon shows when &lt;quote&gt;lock path position&lt;/quote&gt; is enabled for the current path. When this is enabled, the path is locked for any action that changes its position. Clicking the icon toggles between enabled and disabled.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ikonen visas när &lt;quote&gt;Lås banposition&lt;/quote&gt; är aktiverat för den aktuella banan. Då kan inga åtgärder ändra banans position. Klicka på ikonen för att aktivera eller inaktivera låset.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This toggle button controls the &lt;quote&gt;Lock&lt;/quote&gt; setting for the visibility of the path. If this is enabled, the path visibility cannot be changed until you disable the lock.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den här växlingsknappen styr inställningen &lt;quote&gt;Lås&lt;/quote&gt; för banans synlighet. När låset är aktiverat kan du inte ändra synligheten förrän du inaktiverar det.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <prop type="context">GNOME catalog: gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>Thumbnail</seg></tuv>
+      <tuv xml:lang="sv"><seg>Miniatyr</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>A small preview icon represents the effect of the path. This preview can be enlarged by holding down the left mouse button on it. If you drag the thumbnail into the Layers dialog, it will create a new layer with a rasterized copy of the path.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En liten förhandsvisningsikon visar hur banan ser ut. Håll ned vänster musknapp på ikonen för att förstora förhandsvisningen. Om du drar miniatyren till dialogrutan Lager skapas ett nytt lager med en rastrerad kopia av banan.</seg></tuv>
     </tu>
   </body>
 </tmx>
