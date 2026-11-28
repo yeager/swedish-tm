@@ -4,11 +4,14 @@ Kontrollerad mot Weblate-projektet den 28 november 2026. Källfilerna hämtades 
 
 | Komponent | Katalogstatus i Weblate | Lokal PO | Faktiskt översatta texter | Kvar |
 |---|---|---:|---:|---:|
-| [libosinfo](https://translate.fedoraproject.org/projects/libosinfo/libosinfo/sv/) | Inskickad via API; 100 % | 171/171 | 171 nya måltexter (168 översatta, 3 etablerade egennamn/etiketter oförändrade) | 0 oöversatta; 2 relevanta återanvändningskontroller |
+| [libosinfo](https://translate.fedoraproject.org/projects/libosinfo/libosinfo/sv/) | 100 %; redan inskickad via API | 171/171 | 168 översatta, 3 etablerade etiketter oförändrade | 0 oöversatta; 2 dokumenterade återanvändningskontroller |
 | [osinfo-db](https://translate.fedoraproject.org/projects/libosinfo/osinfo-db/sv/) | Svensk katalog saknas; API svarar 404 | 1 359/1 359 lokalt | 109 namn/etiketter översatta; 1 250 produkt-, utgåve- och tekniknamn bevarade | 0 lokalt; publicering blockerad av licensavtal |
 | [osinfo-db-tools](https://translate.fedoraproject.org/projects/libosinfo/osinfo-db-tools/sv/) | Svensk katalog saknas; API svarar 404 | 43/43 lokalt | 43 översatta | 0 lokalt; publicering blockerad av licensavtal |
+| [libosinfo Glossary](https://translate.fedoraproject.org/projects/libosinfo/glossary/sv/) | Inskickad via API; 100 % | 1/1 | 1 term kompletterad: `directory` → `katalog` | 0 |
 
 ## Upstream-status
+
+Den 29 november 2026 kompletterades glossary-komponenten via Weblate API. Den enda termen `directory` är nu `katalog`; uppladdningen svarade HTTP 200 och efterkontrollen visar 1/1, 100 %, 0 fuzzy och 0 kontroller. `libosinfo` är fortfarande 171/171.
 
 `libosinfo` hade 0/171 översatta strängar när arbetet började. API-uppladdningen accepterade alla 171 poster. Efterkontrollen visar 171/171 översatta, 0 fuzzy och 2 fallerande kontroller. Weblates gränssnitt visar att de två kontrollerna gäller att `Codename` och `Code name` båda korrekt översätts med `Kodnamn`; samma svenska term behövs i båda sammanhangen. De är dokumenterade som giltiga återanvändningar, inte som olika översättningsfel.
 
