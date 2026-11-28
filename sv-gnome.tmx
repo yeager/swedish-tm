@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tmx version="1.4">
-  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261128T231558Z">
+  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261128T231845Z">
     <note>Swedish GNOME Translation Memory</note>
   </header>
   <body>
@@ -437235,7 +437235,7 @@ att deformera bilden</seg></tuv>
     <tu>
       <prop type="project">gnome:reviewed/gimp-help — GIMP User Manual/master</prop>
       <tuv xml:lang="en"><seg>From the Paths dialog menu, as &lt;guimenuitem&gt;Selection to Path&lt;/guimenuitem&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Från menyn i dialogrutan Banor, som &lt;guimenuitem&gt;Markering till bana&lt;/guimenuitem&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Via dialogrutan Banor, som &lt;guimenuitem&gt;Markering till bana&lt;/guimenuitem&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/gimp-help — GIMP User Manual/master</prop>
@@ -730579,6 +730579,61 @@ Skicka synpunkter på översättningen till
       <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
       <tuv xml:lang="en"><seg>&lt;guilabel&gt;Path to Vector Layer&lt;/guilabel&gt; creates a &lt;link linkend="gimp-layer-type-vector-layer"&gt;vector layer&lt;/link&gt; from the current path. The path itself will not be removed.</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Bana till vektorlager&lt;/guilabel&gt; skapar ett &lt;link linkend="gimp-layer-type-vector-layer"&gt;vektorlager&lt;/link&gt; från den aktuella banan. Själva banan tas inte bort.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>Each vector layer can have their own stroke and fill settings and can have layer effects applied to it.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Varje vektorlager kan ha egna inställningar för penseldrag och fyllning samt egna lagereffekter.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>These commands all convert the active paths into a selection, and then combine it with the existing selection in the specified ways. (&lt;guilabel&gt;Paths to Selection&lt;/guilabel&gt; discards the existing selection and replaces it with one formed from the path.) If necessary, any unclosed components of the path are closed by connecting the last anchor point to the first anchor point with a straight line. The &lt;link linkend="glossary-marching-ants"&gt;&lt;quote&gt;marching ants&lt;/quote&gt;&lt;/link&gt; for the resulting selection should closely follow the path, but don't expect the correspondence to be perfect.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alla de här kommandona konverterar de aktiva banorna till en markering och kombinerar den sedan med den befintliga markeringen på angivet sätt. (&lt;guilabel&gt;Banor till markering&lt;/guilabel&gt; tar bort den befintliga markeringen och ersätter den med en som skapas från banan.) Om en banas delar inte är slutna sluts de vid behov genom att den sista fästpunkten förbinds med den första med en rak linje. De &lt;link linkend="glossary-marching-ants"&gt;&lt;quote&gt;vandrande myrorna&lt;/quote&gt;&lt;/link&gt; runt den nya markeringen bör följa banan nära, men överensstämmelsen blir inte helt exakt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>From the &lt;guilabel&gt;Selection to Path&lt;/guilabel&gt; button &lt;placeholder-1/&gt; at the bottom of the Paths dialog.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Med knappen &lt;guilabel&gt;Markering till bana&lt;/guilabel&gt; &lt;placeholder-1/&gt; längst ned i dialogrutan Banor.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>&lt;guilabel&gt;Selection to Path&lt;/guilabel&gt; creates a new path from the image's selection. In most cases the resulting path will closely follow the &lt;link linkend="glossary-marching-ants"&gt;&lt;quote&gt;marching ants&lt;/quote&gt;&lt;/link&gt; of the selection, but the correspondence will not usually be perfect.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Markering till bana&lt;/guilabel&gt; skapar en ny bana från bildens markering. Den nya banan följer i de flesta fall markeringens &lt;link linkend="glossary-marching-ants"&gt;&lt;quote&gt;vandrande myror&lt;/quote&gt;&lt;/link&gt; nära, men överensstämmelsen blir vanligtvis inte helt exakt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>Converting a two-dimensional selection mask into a one-dimensional path involves some rather tricky algorithms: you can alter the way it is done using the &lt;guilabel&gt;Advanced Options&lt;/guilabel&gt;, which are accessed by holding down the &lt;keycap&gt;Shift&lt;/keycap&gt; key while pressing the &lt;guilabel&gt;Selection to Path&lt;/guilabel&gt; button &lt;placeholder-1/&gt; at the bottom of the Paths dialog. This brings up the &lt;link linkend="advanced-settings-for-selection-to-path"&gt;Advanced Settings&lt;/link&gt; dialog, which allows you to set a lot of different options. In general, &lt;guilabel&gt;Selection to Path&lt;/guilabel&gt; will do what you expect it to, without the need to adjust the advanced settings.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Att konvertera en tvådimensionell markeringsmask till en endimensionell bana kräver avancerade algoritmer. Du kan påverka konverteringen med &lt;guilabel&gt;Avancerade alternativ&lt;/guilabel&gt;: håll ned &lt;keycap&gt;Skift&lt;/keycap&gt; medan du klickar på knappen &lt;guilabel&gt;Markering till bana&lt;/guilabel&gt; &lt;placeholder-1/&gt; längst ned i dialogrutan Banor. Då öppnas dialogrutan &lt;link linkend="advanced-settings-for-selection-to-path"&gt;Avancerade inställningar&lt;/link&gt;, där du kan ange flera alternativ. Vanligtvis ger &lt;guilabel&gt;Markering till bana&lt;/guilabel&gt; det resultat du förväntar dig utan att du behöver ändra de avancerade inställningarna.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>From the &lt;guilabel&gt;Fill Paths&lt;/guilabel&gt; button in the Tool Options for the Paths tool.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Med knappen &lt;guilabel&gt;Fyll banor&lt;/guilabel&gt; i verktygsalternativen för banverktyget.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>&lt;guilabel&gt;Fill Paths&lt;/guilabel&gt; fills all areas delimited by the selected paths with the current foreground color or currently selected pattern. See the section about &lt;link linkend="gimp-path-fill"&gt;Fill Paths&lt;/link&gt; for more information.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Fyll banor&lt;/guilabel&gt; fyller alla områden som avgränsas av de markerade banorna med den aktuella förgrundsfärgen eller det valda mönstret. Mer information finns i avsnittet om &lt;link linkend="gimp-path-fill"&gt;Fyll banor&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>From the Paths dialog menu, as &lt;guimenuitem&gt;Stroke Paths…&lt;/guimenuitem&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Via dialogrutan Banor, som &lt;guimenuitem&gt;Stryk längs banor…&lt;/guimenuitem&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>From the &lt;guilabel&gt;Paint along the path&lt;/guilabel&gt; button &lt;placeholder-1/&gt; at the bottom of the Paths dialog.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Med knappen &lt;guilabel&gt;Måla längs banan&lt;/guilabel&gt; &lt;placeholder-1/&gt; längst ned i dialogrutan Banor.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>From the &lt;guilabel&gt;Stroke Paths&lt;/guilabel&gt; button in the Tool Options for the Paths tool.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Med knappen &lt;guilabel&gt;Stryk längs banor&lt;/guilabel&gt; i verktygsalternativen för banverktyget.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>&lt;guilabel&gt;Stroke Paths&lt;/guilabel&gt; renders the selected paths on the active layer of the image, permitting a wide variety of line styles and stroking options. See the sections about &lt;link linkend="gimp-path-stroke"&gt;Stroke Paths&lt;/link&gt; and &lt;link linkend="gimp-selection-stroke"&gt;Stroking&lt;/link&gt; for more information.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Stryk längs banor&lt;/guilabel&gt; ritar de markerade banorna på bildens aktiva lager och erbjuder många linjestilar och alternativ för penseldrag. Mer information finns i avsnitten om &lt;link linkend="gimp-path-stroke"&gt;Stryk längs banor&lt;/link&gt; och &lt;link linkend="gimp-selection-stroke"&gt;Stryk längs markering&lt;/link&gt;.</seg></tuv>
     </tu>
   </body>
 </tmx>
