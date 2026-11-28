@@ -147,12 +147,35 @@ def main() -> None:
     for review in review_index:
         if not review.get("reviewed"):
             raise ValueError(f"completed review has no reviewed catalog: {review.get('module')}/{review.get('branch')}")
+    # Detect genuinely context-free source strings whose reviewed translations
+    # differ across GNOME modules. Keep such variants scoped to their catalog
+    # instead of letting whichever review happens to be processed last replace
+    # the generic TM entry.
+    context_free_variants: dict[str, set[str]] = {}
+    progress_review_data = progress_reviews()
+    for review in review_index:
+        path = ARCHIVE / review["path"] / review["reviewed"]
+        po = polib.pofile(str(path), encoding="utf-8")
+        for entry in po:
+            if entry.obsolete or entry.fuzzy or not entry.msgid or entry.msgid_plural or not entry.msgstr or entry.msgid.startswith("@@image:"):
+                continue
+            msgctxt = context_overrides.get(
+                (review["module"], review["branch"], entry.msgid), entry.msgctxt
+            )
+            if msgctxt is None:
+                context_free_variants.setdefault(entry.msgid, set()).add(entry.msgstr)
+    for audit, batch_path, batch in progress_review_data:
+        for entry in batch:
+            if (entry.obsolete or entry.fuzzy or not entry.msgid or entry.msgid_plural
+                    or not entry.msgstr or entry.msgid.startswith("@@image:") or entry.msgctxt is not None):
+                continue
+            context_free_variants.setdefault(entry.msgid, set()).add(entry.msgstr)
     baseline = git_baseline()
     tm = polib.pofile(baseline, encoding="utf-8")
     existing = {(entry.msgctxt, entry.msgid): entry for entry in tm if not entry.msgid_plural}
     appended: list[polib.POEntry] = []
     updated_entries: dict[int, polib.POEntry] = {}
-    added = updated = skipped_plural = 0
+    added = updated = skipped_plural = contextual_variants_added = 0
     progress_added = progress_updated = 0
     progress_results = []
     sources: list[dict[str, object]] = []
@@ -173,6 +196,10 @@ def main() -> None:
             msgctxt = context_overrides.get(
                 (review["module"], review["branch"], entry.msgid), entry.msgctxt
             )
+            generic = existing.get((None, entry.msgid)) if msgctxt is None else None
+            if (msgctxt is None and len(context_free_variants.get(entry.msgid, ())) > 1
+                    and (generic is None or generic.msgstr != entry.msgstr)):
+                msgctxt = f"GNOME catalog: {review['path']}"
             key = (msgctxt, entry.msgid)
             target = existing.get(key)
             if target is None:
@@ -182,6 +209,8 @@ def main() -> None:
                 existing[key] = target
                 appended.append(target)
                 added += 1
+                if msgctxt and msgctxt.startswith("GNOME catalog: "):
+                    contextual_variants_added += 1
             elif target.msgstr != entry.msgstr:
                 # A completed line review is authoritative. Keep an audit
                 # trail when replacing an older context-free TM suggestion.
@@ -195,21 +224,28 @@ def main() -> None:
         sources.append({"module": review["module"], "branch": review["branch"], "kind": review["kind"],
                         "path": str(path.relative_to(WORKSPACE)), "sha256": digest(path),
                         "singular_pairs": singular, "plural_pairs_not_in_compendium": plural})
-    for audit, batch_path, batch in progress_reviews():
+    for audit, batch_path, batch in progress_review_data:
         origin = f"from gnome:reviewed/{audit['module']}/{audit['branch']}/{audit['component']}"
         batch_added = batch_updated = batch_matched = 0
         for entry in batch:
             if entry.obsolete or entry.fuzzy or not entry.msgid or entry.msgid_plural or not entry.msgstr or entry.msgid.startswith("@@image:"):
                 continue
-            key = (entry.msgctxt, entry.msgid)
+            msgctxt = entry.msgctxt
+            generic = existing.get((None, entry.msgid)) if msgctxt is None else None
+            if (msgctxt is None and len(context_free_variants.get(entry.msgid, ())) > 1
+                    and (generic is None or generic.msgstr != entry.msgstr)):
+                msgctxt = f"GNOME catalog: {audit['module']}/{audit['branch']}/{audit['component']}"
+            key = (msgctxt, entry.msgid)
             target = existing.get(key)
             if target is None:
-                target = polib.POEntry(msgid=entry.msgid, msgstr=entry.msgstr, msgctxt=entry.msgctxt,
+                target = polib.POEntry(msgid=entry.msgid, msgstr=entry.msgstr, msgctxt=msgctxt,
                                        comment=origin)
                 tm.append(target)
                 existing[key] = target
                 appended.append(target)
                 added += 1
+                if msgctxt and msgctxt.startswith("GNOME catalog: "):
+                    contextual_variants_added += 1
                 progress_added += 1
                 batch_added += 1
             elif target.msgstr != entry.msgstr:
@@ -256,8 +292,9 @@ def main() -> None:
         "incremental_sources": progress_sources(),
         "progress_import_results": progress_results,
         "added_singular_pairs": added, "updated_reviewed_pairs": updated,
+        "contextual_variants_added": contextual_variants_added,
         "plural_pairs_not_in_context_free_compendium": skipped_plural,
-        "note": "Plural pairs remain in their reviewed PO archives. Context overrides keep ambiguous project-specific terms separate in sv-gnome.po; TMX stores project provenance and gettext context metadata.",
+        "note": "Plural pairs remain in their reviewed PO archives. Explicit context overrides and automatically scoped conflicting module translations keep ambiguous variants separate in sv-gnome.po; TMX stores project provenance and gettext context metadata.",
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"added={added} updated={updated} plural_skipped={skipped_plural} sources={len(sources)} "
           f"progress_added={progress_added} progress_updated={progress_updated}")

@@ -22,8 +22,8 @@ för rad.
 
 ## English reference
 
-**762 750 unique English–Swedish translation pairs** in 16 ecosystem exports
-(881 736 entries before deduplicating across ecosystems). These counts describe
+**764 066 unique English–Swedish translation pairs** in 16 ecosystem exports
+(884 487 entries before deduplicating across ecosystems). These counts describe
 the files currently shipped in this repository, including the latest reviewed
 GNOME and Translation Project updates.
 
@@ -236,3 +236,6 @@ GNOME Help dialogs batch 14 (2026-11-28) translated seven empty strings about ne
 GNOME Help dialogs batch 15 (2026-11-28) added two reviewed translations about channel values and HTML color notation. The first follows the existing reviewed GNOME TM suggestion; the second preserves the `Hex` UI label and DocBook link. `l10n-lint` reported 0 errors/warnings, DocBook/placeholder comparison found 0 mismatches, and Hunspell only flagged the UI label `Hex` (documented in the GNOME review archive). TM validation passed; totals are 137,140 GNOME PO entries and 762,781 unique pairs.
 
 GNOME Help dialogs batch 16 (2026-11-28) added 13 translations and corrected 3 fuzzy strings. The reviewed Swedish name for “Seamless Clone Tool” is now “Verktyget för sömlös kloning”, replacing the awkward prior TM form. Format checks and l10n-lint passed; Hunspell exceptions are documented in the GNOME review archive. TM totals: 137,144 GNOME PO entries and 762,785 unique pairs.
+
+
+GNOME Maps `main/po` was updated from the latest 561-string POT on 2026-11-28: 18 empty strings translated, eight fuzzy entries corrected and 90 existing translations improved. Its reviewed singular pairs were added to the GNOME TM; plural source pairs remain in the archived PO. The TM importer now preserves conflicting project translations under catalog-specific gettext contexts instead of flattening them into one generic entry. This refresh added 2,718 singular pairs, including 2,716 scoped variants, and updated 119 same-context pairs. `scripts/validate.py` confirms 139,862 GNOME PO/TMX entries; all exports contain 884,487 entries and 764,066 unique pairs.
