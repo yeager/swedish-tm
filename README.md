@@ -239,3 +239,7 @@ GNOME Help dialogs batch 16 (2026-11-28) added 13 translations and corrected 3 f
 
 
 GNOME Maps `main/po` was updated from the latest 561-string POT on 2026-11-28: 18 empty strings translated, eight fuzzy entries corrected and 90 existing translations improved. Its reviewed singular pairs were added to the GNOME TM; plural source pairs remain in the archived PO. The TM importer now preserves conflicting project translations under catalog-specific gettext contexts instead of flattening them into one generic entry. This refresh added 2,718 singular pairs, including 2,716 scoped variants, and updated 119 same-context pairs. `scripts/validate.py` confirms 139,862 GNOME PO/TMX entries; all exports contain 884,487 entries and 764,066 unique pairs.
+
+GIMP Help `master/filters~map` is being updated against the latest 562-entry POT. Three individually reviewed batches added 71 strings; 271 visible strings and 85 image metadata entries remain. Batches 2–3 were added to the GNOME TM, including corrections of existing entries where context matched. No Damned Lies upload was made. Current TM validation reports 139,903 GNOME PO entries and 764,404 unique pairs.
+
+GIMP Help `master/filters~map` now has six reviewed batches against the current 562-entry POT: 161 new strings, zero fuzzy entries, 181 visible untranslated strings, and 85 nontranslatable image metadata entries remaining. The six reviewed batches are in `reviews/gnome-progress/`; no GNOME submission was made. TM validation reports 139,973 GNOME PO entries and 764,471 unique pairs.

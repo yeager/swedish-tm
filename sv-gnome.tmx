@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tmx version="1.4">
-  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261128T201232Z">
+  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261128T212502Z">
     <note>Swedish GNOME Translation Memory</note>
   </header>
   <body>
@@ -57964,7 +57964,7 @@ svg:path data måste börja med moveto.</seg></tuv>
     <tu>
       <prop type="project">gnome:Dia</prop>
       <tuv xml:lang="en"><seg>Diffuse</seg></tuv>
-      <tuv xml:lang="sv"><seg>Sprid</seg></tuv>
+      <tuv xml:lang="sv"><seg>Diffus</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:Dia</prop>
@@ -728140,6 +728140,567 @@ Skicka synpunkter på översättningen till
       <prop type="context">GNOME catalog: gnumeric/master/help</prop>
       <tuv xml:lang="en"><seg>&lt;function&gt;OPT_TIME_SWITCH&lt;/function&gt;(&lt;parameter&gt;call_put_flag&lt;/parameter&gt;,&lt;parameter&gt;spot&lt;/parameter&gt;,&lt;parameter&gt;strike&lt;/parameter&gt;,&lt;parameter&gt;a&lt;/parameter&gt;,&lt;parameter&gt;time&lt;/parameter&gt;,&lt;parameter&gt;m&lt;/parameter&gt;,&lt;parameter&gt;dt&lt;/parameter&gt;,&lt;parameter&gt;rate&lt;/parameter&gt;,&lt;parameter&gt;cost_of_carry&lt;/parameter&gt;,&lt;parameter&gt;volatility&lt;/parameter&gt;)</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;function&gt;OPT_TIME_SWITCH&lt;/function&gt;(&lt;parameter&gt;köp_sälj_flagga&lt;/parameter&gt;;&lt;parameter&gt;spot&lt;/parameter&gt;;&lt;parameter&gt;strike&lt;/parameter&gt;;&lt;parameter&gt;a&lt;/parameter&gt;;&lt;parameter&gt;tid&lt;/parameter&gt;;&lt;parameter&gt;m&lt;/parameter&gt;;&lt;parameter&gt;dt&lt;/parameter&gt;;&lt;parameter&gt;ränta&lt;/parameter&gt;;&lt;parameter&gt;cost_of_carry&lt;/parameter&gt;;&lt;parameter&gt;volatilitet&lt;/parameter&gt;)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Dither size</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gitterstorlek</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Once all pixels are displaced, this option scatters them randomly, giving grain to the image. The higher this value (0.00-100.00), the thinner the grain.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När alla bildpunkter har förskjutits sprider det här alternativet ut dem slumpmässigt, så att bilden blir grynig. Ju högre värdet är (0,00–100,00), desto finare blir kornen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>This option sets the displacement angle of pixels according to the slope direction of the gradient. Previous examples have been created with a vertical gradient and a 90° angle: so, pixels were displaced horizontally and nothing went out of the image borders. Here is an example with a 10° angle and 6 iterations:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här alternativet anger bildpunkternas förskjutningsvinkel i förhållande till gradientens lutningsriktning. De föregående exemplen skapades med en lodrät gradient och vinkeln 90°, så bildpunkterna försköts vågrätt utan att lämna bildens kanter. Här visas ett exempel med vinkeln 10° och 6 iterationer:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Displacement is made according to a 10° angle against vertical. Pixels going out the lower border on every iteration are going in through the upper border (Wrap option checked), giving a dotted line.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Förskjutningen följer en vinkel på 10° från lodlinjen. Bildpunkter som lämnar bildens nedre kant vid varje iteration förs in igen vid den övre kanten (alternativet Slå runt är markerat), vilket ger en prickad linje.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Substeps</seg></tuv>
+      <tuv xml:lang="sv"><seg>Substeg</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>If you specify a value &amp;gt; 1, the displacement vector is computed in several substeps, giving you a finer control to the displace process.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du anger ett värde &amp;gt; 1 beräknas förskjutningsvektorn i flera delsteg, så att du kan styra förskjutningen mer exakt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>In addition to displacement map, you can add a Magnitude map. This map should also be a grayscale image, with the same size as the source image and which must be present on your screen when you call the filter. This map gives more or less strength to the filter on some parts of the image, according to the gray levels of this magnitude map. Image areas corresponding to white parts of this map will undergo all the strength of the filter. Image areas corresponding to black parts of the map will be spared by the filter. Intermediate gray levels will lessen the filter action on corresponding areas of the image. &lt;guilabel&gt;Use&amp;nbsp;magnitude&amp;nbsp;map&lt;/guilabel&gt; must be checked for that.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utöver en förskjutningskarta kan du lägga till en magnitudkarta. Även den ska vara en gråskalebild med samma storlek som källbilden och vara öppen i GIMP när du startar filtret. Magnitudkartan styr hur starkt filtret påverkar olika delar av bilden, utifrån kartans gråtoner. Bildområden som motsvarar kartans vita delar påverkas fullt ut av filtret. De svarta delarna skyddas från filtret. Mellangrå toner minskar filtrets påverkan i motsvarande bildområden. Markera &lt;guilabel&gt;Använd&amp;nbsp;magnitudkarta&lt;/guilabel&gt; för att använda kartan.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>From left to right: original image, displacement map, magnitude map, after applying &lt;quote&gt;Warp&lt;/quote&gt; filter. You can see that the black areas of the magnitude map prevent the filter from taking action.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Från vänster till höger: originalbild, förskjutningskarta, magnitudkarta och bilden efter att filtret &lt;quote&gt;Förvrid&lt;/quote&gt; har tillämpats. De svarta områdena i magnitudkartan hindrar filtret från att påverka bilden.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Gradient scale</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gradientskala</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Using a gradient map, (this map should also be a grayscale image), the displacement of pixels depends on the direction of grayscale transitions. The &lt;guilabel&gt;Gradient scale&lt;/guilabel&gt; option lets you set how much the grayscale variations will influence the displacement of pixels. On every iteration, the filter works on the whole image, not only on the red object: this explains blurredness.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Med en gradientkarta (som också ska vara en gråskalebild) beror bildpunkternas förskjutning på riktningen hos gråtonernas övergångar. Alternativet &lt;guilabel&gt;Gradientskala&lt;/guilabel&gt; anger hur mycket variationerna i gråton påverkar bildpunkternas förskjutning. Vid varje iteration bearbetar filtret hela bilden, inte bara det röda objektet: därför blir bilden suddig.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Gradient scale example</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exempel på gradientskala</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>From left to right: original image, Gradient map, filter applied.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Från vänster till höger: originalbild, gradientkarta och tillämpat filter.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>In the example above, &lt;quote&gt;Warp&lt;/quote&gt; filter is applied with a gradient map (Gradient scale = 10.0). The gradient is oblique, from top left to right bottom. The part of the image corresponding to the gradient is moved obliquely, 90° rotated (Rotation angle 90° in Advanced Options).</seg></tuv>
+      <tuv xml:lang="sv"><seg>I exemplet ovan används filtret &lt;quote&gt;Förvrid&lt;/quote&gt; med en gradientkarta (gradientskala = 10,0). Gradientkartan löper snett från övre vänster till nedre höger. Bildområdet som motsvarar gradienten förskjuts snett. Rotationsvinkeln är 90° (i Avancerade alternativ).</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Vector magnitude</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vektormagnitud</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>With this map, the displacement depends on the angle you set in the &lt;guilabel&gt;Angle&lt;/guilabel&gt; text box. 0° is upwards. Angles go counter-clockwise. The &lt;emphasis&gt;vector control map&lt;/emphasis&gt; determines by how many pixels the image will move on every iteration.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Med den här kartan beror förskjutningen på vinkeln du anger i textrutan &lt;guilabel&gt;Vinkel&lt;/guilabel&gt;. 0° är uppåt. Vinklarna räknas moturs. &lt;emphasis&gt;Vektorkontrollkartan&lt;/emphasis&gt; anger hur många bildpunkter bilden förskjuts vid varje iteration.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Vector magnitude example</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exempel på vektormagnitud</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>From left to right: original image, displacement map, filter applied.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Från vänster till höger: originalbild, förskjutningskarta och tillämpat filter.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>In the above example, &lt;quote&gt;Warp&lt;/quote&gt; filter is applied with a Vector magnitude. Gradient is vertical, from top to bottom. Vector angle is 45°. The image is moved obliquely, 45° to the top left corner. The image is blurred because every iteration works on the whole image, and not only on the red bar.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I exemplet ovan används filtret &lt;quote&gt;Förvrid&lt;/quote&gt; med vektormagnitud. Gradientkartan löper lodrätt uppifrån och ned. Vektorvinkeln är 45°. Bilden förskjuts snett mot det övre vänstra hörnet, i 45° vinkel. Bilden blir suddig eftersom varje iteration påverkar hela bilden, inte bara det röda fältet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Angle for fixed vector map (see above).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vinkeln för en fast vektorkarta (se ovan).</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>This filter is found in the main menu under &lt;menuchoice&gt;&lt;guimenu&gt;Filters&lt;/guimenu&gt;&lt;guisubmenu&gt;Map&lt;/guisubmenu&gt;&lt;guimenuitem&gt;Tile…&lt;/guimenuitem&gt;&lt;/menuchoice&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filtret finns i huvudmenyn under &lt;menuchoice&gt;&lt;guimenu&gt;Filter&lt;/guimenu&gt;&lt;guisubmenu&gt;Karta&lt;/guisubmenu&gt;&lt;guimenuitem&gt;Plattlägg…&lt;/guimenuitem&gt;&lt;/menuchoice&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;quote&gt;Tile&lt;/quote&gt; filter options</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filteralternativ för &lt;quote&gt;Plattlägg&lt;/quote&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>New width</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ny bredd</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>New height</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ny höjd</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Input boxes and their arrow-heads allow you to enter the dimensions for the new image.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Med inmatningsfälten och pilknapparna kan du ange den nya bildens mått.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;emphasis&gt;The new image must be bigger than the original one&lt;/emphasis&gt;. Else, you will get an image sample only. Choose sizes which are multiple of original sizes if you don't want to have truncated tiles.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;emphasis&gt;Den nya bilden måste vara större än originalbilden&lt;/emphasis&gt;, annars får du bara ett bildutsnitt. Välj mått som är multiplar av originalbildens mått om plattorna inte ska beskäras.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>By default, &lt;guilabel&gt;New width&lt;/guilabel&gt; and &lt;guilabel&gt;New height&lt;/guilabel&gt; are linked, indicated by the &lt;placeholder-1/&gt; chain symbol below the input boxes. If you want to set them separately, click on that chain symbol to unlink them.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Som standard är &lt;guilabel&gt;Ny bredd&lt;/guilabel&gt; och &lt;guilabel&gt;Ny höjd&lt;/guilabel&gt; länkade. Det visas med kedjesymbolen &lt;placeholder-1/&gt; under inmatningsfälten. Klicka på kedjesymbolen om du vill ange måtten separat.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Keep this option checked to avoid modifying your original image.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Låt det här alternativet vara markerat så att originalbilden inte ändras.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>An example of Tile Seamless.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett exempel på Plattlägg sömlöst.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <prop type="context">GNOME catalog: gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Filter applied</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filter tillämpat</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>This filter is found in the main menu under &lt;menuchoice&gt;&lt;guimenu&gt;Filters&lt;/guimenu&gt;&lt;guisubmenu&gt;Map&lt;/guisubmenu&gt;&lt;guimenuitem&gt;Tile Seamless…&lt;/guimenuitem&gt;&lt;/menuchoice&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filtret finns i huvudmenyn under &lt;menuchoice&gt;&lt;guimenu&gt;Filter&lt;/guimenu&gt;&lt;guisubmenu&gt;Karta&lt;/guisubmenu&gt;&lt;guimenuitem&gt;Plattlägg sömlöst…&lt;/guimenuitem&gt;&lt;/menuchoice&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;quote&gt;Tile Seamless&lt;/quote&gt; filter options</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filteralternativ för &lt;quote&gt;Plattlägg sömlöst&lt;/quote&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <prop type="context">GNOME catalog: gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Presets</seg></tuv>
+      <tuv xml:lang="sv"><seg>Förinställningar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Example for the &lt;quote&gt;Small Tiles&lt;/quote&gt; filter</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exempel på filtret &lt;quote&gt;Små plattor&lt;/quote&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>This filter is found in the main menu under &lt;menuchoice&gt;&lt;guimenu&gt;Filters&lt;/guimenu&gt;&lt;guisubmenu&gt;Map&lt;/guisubmenu&gt;&lt;guimenuitem&gt;Small Tiles…&lt;/guimenuitem&gt;&lt;/menuchoice&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filtret finns i huvudmenyn under &lt;menuchoice&gt;&lt;guimenu&gt;Filter&lt;/guimenu&gt;&lt;guisubmenu&gt;Karta&lt;/guisubmenu&gt;&lt;guimenuitem&gt;Små plattor…&lt;/guimenuitem&gt;&lt;/menuchoice&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;quote&gt;Small Tiles&lt;/quote&gt; filter options</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filteralternativ för &lt;quote&gt;Små plattor&lt;/quote&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>All tiles</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alla plattor</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>All tiles will be flipped.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alla plattor vänds.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Alternate tiles</seg></tuv>
+      <tuv xml:lang="sv"><seg>Varannan platta</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Only odd tiles will be flipped.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Endast udda plattor vänds.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Explicit tile</seg></tuv>
+      <tuv xml:lang="sv"><seg>Enskild platta</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>You can define a particular tile using both &lt;guilabel&gt;Row&lt;/guilabel&gt; and &lt;guilabel&gt;Column&lt;/guilabel&gt; input boxes. This tile will be marked with a box in Preview. Press &lt;guibutton&gt;Apply&lt;/guibutton&gt; to mark this explicit tile. Repeat this procedure to mark more than one tile.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan ange en viss platta med inmatningsfälten &lt;guilabel&gt;Rad&lt;/guilabel&gt; och &lt;guilabel&gt;Kolumn&lt;/guilabel&gt;. Plattan markeras med en ruta i förhandsvisningen. Klicka på &lt;guibutton&gt;Verkställ&lt;/guibutton&gt; för att markera plattan. Upprepa för att markera fler plattor.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;placeholder-1/&gt; Remove transform</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;placeholder-1/&gt; Ta bort transformering</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>To add, duplicate or remove transform.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lägg till, duplicera eller ta bort en transformering.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Using Recursive Transform Filter</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använda filtret Rekursiv transformering</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>You can use this filter to create a Droste effect, 3D effects, trees.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filtret kan användas för att skapa en Drosteeffekt, 3D-effekter och träd.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;quote&gt;Papertile&lt;/quote&gt; filter example.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exempel på filtret &lt;quote&gt;Pappersplattor&lt;/quote&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>This filter is found in the main menu under &lt;menuchoice&gt;&lt;guimenu&gt;Filters&lt;/guimenu&gt;&lt;guisubmenu&gt;Map&lt;/guisubmenu&gt;&lt;guimenuitem&gt;Paper Tile…&lt;/guimenuitem&gt;&lt;/menuchoice&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filtret finns i huvudmenyn under &lt;menuchoice&gt;&lt;guimenu&gt;Filter&lt;/guimenu&gt;&lt;guisubmenu&gt;Karta&lt;/guisubmenu&gt;&lt;guimenuitem&gt;Pappersplattor…&lt;/guimenuitem&gt;&lt;/menuchoice&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;quote&gt;Paper Tile&lt;/quote&gt; filter options</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filteralternativ för &lt;quote&gt;Pappersplattor&lt;/quote&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <prop type="context">GNOME catalog: gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Tile Width</seg></tuv>
+      <tuv xml:lang="sv"><seg>Plattbredd</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Filter starts cutting image before it displaces pieces; so, piece size and number of pieces in horizontal (Width) and vertical (Height) directions must be convenient to image size.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filtret beskär bilden innan det förskjuter delarna. Delarnas storlek och antalet delar i vågrät (bredd) respektive lodrät (höjd) riktning måste därför anpassas efter bildens storlek.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>When these options are linked, tiles are square.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När de här alternativen är länkade blir plattorna kvadratiska.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Move rate</seg></tuv>
+      <tuv xml:lang="sv"><seg>Förflyttningsgrad</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>This is the maximum displacement percentage against the side size of squares.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här är den maximala förskjutningen i procent av kvadraternas sidlängd.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <prop type="context">GNOME catalog: gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Wrap around</seg></tuv>
+      <tuv xml:lang="sv"><seg>Slå runt</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>As tiles move, some can go out image borders. If this option is checked, what goes out on one side goes in on the opposite side.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När plattorna flyttas kan några hamna utanför bildens kanter. Om alternativet är markerat förs de som lämnar ena sidan in igen från den motsatta sidan.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Fractional type</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hantering av delpixlar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <prop type="context">GNOME catalog: gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Force</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tvinga</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Remaining pixels will be cut also.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Även återstående bildpunkter beskärs.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;guilabel&gt;Background Type&lt;/guilabel&gt; option is not taken into account and remaining pixels are kept.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alternativet &lt;guilabel&gt;Bakgrundstyp&lt;/guilabel&gt; ignoreras och återstående bildpunkter behålls.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Remaining pixels will be replaced with the background type defined in the following section.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Återstående bildpunkter ersätts med den bakgrundstyp som anges i nästa avsnitt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Inverted image</seg></tuv>
+      <tuv xml:lang="sv"><seg>Inverterad bild</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Background colors will be inverted (255-value in every color channel).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Bakgrundsfärgerna inverteras (255 minus värdet i varje färgkanal).</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <prop type="context">GNOME catalog: gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Transparent</seg></tuv>
+      <tuv xml:lang="sv"><seg>Genomskinlig</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Background will be transparent.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Bakgrunden blir genomskinlig.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Background colors will be unchanged. The original image is the background.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Bakgrundsfärgerna ändras inte. Originalbilden används som bakgrund.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Remaining pixels will be replaced by the color you can select. Default is the Foreground color of toolbox. You can choose another color using the color button or the color picker.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Återstående bildpunkter ersätts med den färg du väljer. Som standard används verktygslådans förgrundsfärg. Du kan välja en annan färg med färgknappen eller färgväljaren.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>To have preview working as usual.</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att förhandsvisningen ska fungera som vanligt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;quote&gt;Map Object&lt;/quote&gt; options (General)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alternativ för &lt;quote&gt;Avbilda objekt&lt;/quote&gt; (allmänt)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>When this option is checked, a new image is created with the result of the filter, preserving the original image.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När det här alternativet är markerat skapas en ny bild med filtrets resultat, och originalbilden bevaras.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Create new layer</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa nytt lager</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>When this option is checked, a new layer is created with the result of the filter, leaving the original layer unchanged. This has no effect if &lt;guilabel&gt;Create new image&lt;/guilabel&gt; is also checked.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När det här alternativet är markerat skapas ett nytt lager med filtrets resultat, medan originallagret lämnas oförändrat. Alternativet har ingen effekt om även &lt;guilabel&gt;Skapa ny bild&lt;/guilabel&gt; är markerat.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Enabling this setting allows you to remove or reduce the aliasing effect that can show up on borders. When checked, this enables the following settings:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Aktivera inställningen för att ta bort eller minska trappstegseffekter vid kanterna. När den är markerad blir följande inställningar tillgängliga:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Defines the anti-aliasing quality. A higher value gives better quality at the cost of being slower.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger kvaliteten på kantutjämningen. Ett högre värde ger bättre kvalitet men gör filtret långsammare.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Defines anti-aliasing limits. Anti-aliasing stops when the value difference between pixels becomes lower than the value set here.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger gränsen för kantutjämningen. Den avbryts när skillnaden i värde mellan bildpunkter blir mindre än det angivna värdet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;quote&gt;Map Object&lt;/quote&gt; options (Light)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alternativ för &lt;quote&gt;Avbilda objekt&lt;/quote&gt; (ljus)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>You can select among &lt;emphasis&gt;Point light&lt;/emphasis&gt;, &lt;emphasis&gt;Directional light&lt;/emphasis&gt; and &lt;emphasis&gt;No light&lt;/emphasis&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan välja mellan &lt;emphasis&gt;Punktljus&lt;/emphasis&gt;, &lt;emphasis&gt;Riktat ljus&lt;/emphasis&gt; och &lt;emphasis&gt;Inget ljus&lt;/emphasis&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Press this button to open the Color Selector dialog.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Klicka på knappen för att öppna dialogen Färgväljare.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Viewpoint</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utsiktspunkt</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;quote&gt;Map Object&lt;/quote&gt; options (Viewpoint)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alternativ för &lt;quote&gt;Avbilda objekt&lt;/quote&gt; (utsiktspunkt)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>When &lt;guilabel&gt;Light Source Type&lt;/guilabel&gt; is set to "Point Light", changing the X, Y, and Z values moves the "viewer" closer to or further from the object in those directions.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När &lt;guilabel&gt;Typ av ljuskälla&lt;/guilabel&gt; är inställd på ”Punktljus” flyttas vyn närmare eller längre från objektet i motsvarande riktningar när du ändrar X-, Y- och Z-värdena.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Note that this will not visually affect images set to "Plane" in the &lt;guilabel&gt;Map To&lt;/guilabel&gt; field.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här påverkar inte bilder visuellt om &lt;guilabel&gt;Avbilda på&lt;/guilabel&gt; är inställt på ”Plan”.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>When &lt;guilabel&gt;Map To&lt;/guilabel&gt; is set to "Plane", changing the X, Y, and Z values simulates the effect of tilting the plane on the Y and Z axes. This impacts how the Material tab settings affect the render.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När &lt;guilabel&gt;Avbilda på&lt;/guilabel&gt; är inställt på ”Plan” simulerar ändring av X-, Y- och Z-värdena att planet lutas längs Y- och Z-axlarna. Det påverkar hur inställningarna på fliken Material påverkar renderingen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;quote&gt;Map Object&lt;/quote&gt; options (Orientation)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alternativ för &lt;quote&gt;Avbilda objekt&lt;/quote&gt; (orientering)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;quote&gt;Map Object&lt;/quote&gt; options (Material)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alternativ för &lt;quote&gt;Avbilda objekt&lt;/quote&gt; (material)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Amount of color to show where no light falls directly.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Mängden färg som visas där inget ljus faller direkt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Vertical camera panning. Moves line of sight upwards/downwards.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vertikal panorering av kameran. Flyttar siktlinjen uppåt eller nedåt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Spin angle around camera axis. Rotates planet around line of sight.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rotationsvinkel runt kamerans axel. Roterar planeten kring siktlinjen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Zoom level. Zooms planet in/out.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Zoomnivå. Zoomar in eller ut planeten.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Inverse transform</seg></tuv>
+      <tuv xml:lang="sv"><seg>Inverterad transformering</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Do the inverse mapping; useful for touching up zenith, nadir or other parts of panorama.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utför den omvända avbildningen. Det är användbart för att retuschera zenit, nadir eller andra delar av panoramat.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;quote&gt;Cubic&lt;/quote&gt; may give better result.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;quote&gt;Kubisk&lt;/quote&gt; kan ge ett bättre resultat.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Using Little Planet filter with an equirectangular image</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använda filtret Liten planet med en ekvirektangulär bild</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Ettling_Isar_panorama.jpg by © Simon Waldherr under &lt;ulink url="https://creativecommons.org/licenses/by-sa/4.0"&gt; CC by-sa 4.0&lt;/ulink&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Bilden Ettling_Isar_panorama.jpg © Simon Waldherr, licensierad enligt &lt;ulink url="https://creativecommons.org/licenses/by-sa/4.0"&gt; CC by-sa 4.0&lt;/ulink&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>GIMP opened this 16000×8000 pixels original image in a 1000×500 px frame at zoom 6.25. This is a screenshot scaled to 600×300 px. Note the empty sky, the horizon perfectly horizontal, the vanishing perspective.</seg></tuv>
+      <tuv xml:lang="sv"><seg>GIMP öppnade originalbilden på 16 000 × 8 000 bildpunkter i en ram på 1 000 × 500 bildpunkter med zoomnivån 6,25. Skärmbilden är skalad till 600 × 300 bildpunkter. Lägg märke till den tomma himlen, den helt vågräta horisonten och flyktperspektivet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Using Little Planet filter with a normal image</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använda filtret Liten planet med en vanlig bild</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Your panorama rarely satisfies conditions necessary for this filter, especially if you cut it off a larger image. The Little Planet filter brings left and right image sides together, and creates an unwanted sharp limit if sides are different. An uneven horizon gives an irregular circle. A blue empty sky occupying the upper half of the image and a horizontal horizon are perfect. Usually, you will have to prepare your panorama before using filter.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett panorama uppfyller sällan villkoren för det här filtret, särskilt om det har beskurits ur en större bild. Filtret Liten planet sammanför bildens vänstra och högra kanter. Om kanterna inte passar ihop uppstår en oönskad skarp skarv. En ojämn horisont ger en oregelbunden cirkel. Bäst blir resultatet med en blå, tom himmel över bildens övre halva och en vågrät horisont. Vanligtvis behöver du förbereda panoramat innan du använder filtret.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Original Images</seg></tuv>
+      <tuv xml:lang="sv"><seg>Originalbilder</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Original panorama</seg></tuv>
+      <tuv xml:lang="sv"><seg>Originalpanorama</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Filter applied directly with default options</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filtret tillämpat direkt med standardalternativen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Wipe sky: with Color Picker, darker blue to toolbox foreground and lighter blue to toolbox background. Rectangular selection of sky including a small part of horizon. In the selection, draw a Gradient from top to bottom.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ta bort himlen: använd Färgväljaren för att ange den mörkare blå färgen som verktygslådans förgrundsfärg och den ljusare blå som bakgrundsfärg. Markera himlen rektangulärt, inklusive en liten del av horisonten. Dra en gradient uppifrån och ned i markeringen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Select the left border of the image.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Markera bildens vänstra kant.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Copy the selection and Paste it as New layer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kopiera markeringen och klistra in den som ett nytt lager.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>&lt;keycap&gt;Q&lt;/keycap&gt; shortcut to open the Align tool.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kortkommandot &lt;keycap&gt;Q&lt;/keycap&gt; öppnar justeringsverktyget.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Click on new layer (superimposed on selection area): new layer limits appear. Align new layer to image right side.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Klicka på det nya lagret (som ligger över markeringsområdet): lagrets gränser visas. Justera det nya lagret mot bildens högra sida.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Select&amp;gt;None.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Markera&amp;gt;Ingen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Flip new layer horizontally.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vänd det nya lagret vågrätt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>New layer aligned to image right side and flipped: left and right image sides are now the same. Sky wiped out. Horizon horizontalized.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det nya lagret har justerats mot bildens högra sida och vänts vågrätt: bildens vänstra och högra sidor är nu lika. Himlen har tagits bort och horisonten gjorts vågrät.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Add a black Layer Mask to new layer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lägg till en svart lagermask på det nya lagret.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Apply a black-to-white gradient to layer mask.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tillämpa en gradient från svart till vitt på lagermasken.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Apply Little planet filter.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tillämpa filtret Liten planet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/filters~map</prop>
+      <tuv xml:lang="en"><seg>Prepared image</seg></tuv>
+      <tuv xml:lang="sv"><seg>Förberedd bild</seg></tuv>
     </tu>
   </body>
 </tmx>

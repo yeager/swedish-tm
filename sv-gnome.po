@@ -53588,8 +53588,9 @@ msgid "Disperse"
 msgstr "Skingra"
 
 #. from gnome:Dia
+#. from gnome:reviewed/gimp-help/master/filters~map
 msgid "Diffuse"
-msgstr "Sprid"
+msgstr "Diffus"
 
 #. from gnome:Dia
 msgid "Dissipate"
@@ -742562,3 +742563,710 @@ msgid ""
 "<function>OPT_TIME_SWITCH</function>(<parameter>call_put_flag</parameter>,<parameter>spot</parameter>,<parameter>strike</parameter>,<parameter>a</parameter>,<parameter>time</parameter>,<parameter>m</parameter>,<parameter>dt</parameter>,<parameter>rate</parameter>,<parameter>cost_of_carry</parameter>,<parameter>volatility</parameter>)"
 msgstr ""
 "<function>OPT_TIME_SWITCH</function>(<parameter>köp_sälj_flagga</parameter>;<parameter>spot</parameter>;<parameter>strike</parameter>;<parameter>a</parameter>;<parameter>tid</parameter>;<parameter>m</parameter>;<parameter>dt</parameter>;<parameter>ränta</parameter>;<parameter>cost_of_carry</parameter>;<parameter>volatilitet</parameter>)"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Dither size"
+msgstr "Gitterstorlek"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Once all pixels are displaced, this option scatters them randomly, giving "
+"grain to the image. The higher this value (0.00-100.00), the thinner the "
+"grain."
+msgstr ""
+"När alla bildpunkter har förskjutits sprider det här alternativet ut dem "
+"slumpmässigt, så att bilden blir grynig. Ju högre värdet är (0,00–100,00), "
+"desto finare blir kornen."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"This option sets the displacement angle of pixels according to the slope "
+"direction of the gradient. Previous examples have been created with a "
+"vertical gradient and a 90° angle: so, pixels were displaced horizontally "
+"and nothing went out of the image borders. Here is an example with a 10° "
+"angle and 6 iterations:"
+msgstr ""
+"Det här alternativet anger bildpunkternas förskjutningsvinkel i förhållande "
+"till gradientens lutningsriktning. De föregående exemplen skapades med en "
+"lodrät gradient och vinkeln 90°, så bildpunkterna försköts vågrätt utan att "
+"lämna bildens kanter. Här visas ett exempel med vinkeln 10° och 6 "
+"iterationer:"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Displacement is made according to a 10° angle against vertical. Pixels going"
+" out the lower border on every iteration are going in through the upper "
+"border (Wrap option checked), giving a dotted line."
+msgstr ""
+"Förskjutningen följer en vinkel på 10° från lodlinjen. Bildpunkter som "
+"lämnar bildens nedre kant vid varje iteration förs in igen vid den övre "
+"kanten (alternativet Slå runt är markerat), vilket ger en prickad linje."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Substeps"
+msgstr "Substeg"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"If you specify a value &gt; 1, the displacement vector is computed in "
+"several substeps, giving you a finer control to the displace process."
+msgstr ""
+"Om du anger ett värde &gt; 1 beräknas förskjutningsvektorn i flera delsteg, "
+"så att du kan styra förskjutningen mer exakt."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"In addition to displacement map, you can add a Magnitude map. This map "
+"should also be a grayscale image, with the same size as the source image and"
+" which must be present on your screen when you call the filter. This map "
+"gives more or less strength to the filter on some parts of the image, "
+"according to the gray levels of this magnitude map. Image areas "
+"corresponding to white parts of this map will undergo all the strength of "
+"the filter. Image areas corresponding to black parts of the map will be "
+"spared by the filter. Intermediate gray levels will lessen the filter action"
+" on corresponding areas of the image. "
+"<guilabel>Use&nbsp;magnitude&nbsp;map</guilabel> must be checked for that."
+msgstr ""
+"Utöver en förskjutningskarta kan du lägga till en magnitudkarta. Även den "
+"ska vara en gråskalebild med samma storlek som källbilden och vara öppen i "
+"GIMP när du startar filtret. Magnitudkartan styr hur starkt filtret påverkar"
+" olika delar av bilden, utifrån kartans gråtoner. Bildområden som motsvarar "
+"kartans vita delar påverkas fullt ut av filtret. De svarta delarna skyddas "
+"från filtret. Mellangrå toner minskar filtrets påverkan i motsvarande "
+"bildområden. Markera <guilabel>Använd&nbsp;magnitudkarta</guilabel> för att "
+"använda kartan."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"From left to right: original image, displacement map, magnitude map, after "
+"applying <quote>Warp</quote> filter. You can see that the black areas of the"
+" magnitude map prevent the filter from taking action."
+msgstr ""
+"Från vänster till höger: originalbild, förskjutningskarta, magnitudkarta och"
+" bilden efter att filtret <quote>Förvrid</quote> har tillämpats. De svarta "
+"områdena i magnitudkartan hindrar filtret från att påverka bilden."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Gradient scale"
+msgstr "Gradientskala"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Using a gradient map, (this map should also be a grayscale image), the "
+"displacement of pixels depends on the direction of grayscale transitions. "
+"The <guilabel>Gradient scale</guilabel> option lets you set how much the "
+"grayscale variations will influence the displacement of pixels. On every "
+"iteration, the filter works on the whole image, not only on the red object: "
+"this explains blurredness."
+msgstr ""
+"Med en gradientkarta (som också ska vara en gråskalebild) beror "
+"bildpunkternas förskjutning på riktningen hos gråtonernas övergångar. "
+"Alternativet <guilabel>Gradientskala</guilabel> anger hur mycket "
+"variationerna i gråton påverkar bildpunkternas förskjutning. Vid varje "
+"iteration bearbetar filtret hela bilden, inte bara det röda objektet: därför"
+" blir bilden suddig."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Gradient scale example"
+msgstr "Exempel på gradientskala"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "From left to right: original image, Gradient map, filter applied."
+msgstr ""
+"Från vänster till höger: originalbild, gradientkarta och tillämpat filter."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"In the example above, <quote>Warp</quote> filter is applied with a gradient "
+"map (Gradient scale = 10.0). The gradient is oblique, from top left to right"
+" bottom. The part of the image corresponding to the gradient is moved "
+"obliquely, 90° rotated (Rotation angle 90° in Advanced Options)."
+msgstr ""
+"I exemplet ovan används filtret <quote>Förvrid</quote> med en gradientkarta "
+"(gradientskala = 10,0). Gradientkartan löper snett från övre vänster till "
+"nedre höger. Bildområdet som motsvarar gradienten förskjuts snett. "
+"Rotationsvinkeln är 90° (i Avancerade alternativ)."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Vector magnitude"
+msgstr "Vektormagnitud"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"With this map, the displacement depends on the angle you set in the "
+"<guilabel>Angle</guilabel> text box. 0° is upwards. Angles go counter-"
+"clockwise. The <emphasis>vector control map</emphasis> determines by how "
+"many pixels the image will move on every iteration."
+msgstr ""
+"Med den här kartan beror förskjutningen på vinkeln du anger i textrutan "
+"<guilabel>Vinkel</guilabel>. 0° är uppåt. Vinklarna räknas moturs. "
+"<emphasis>Vektorkontrollkartan</emphasis> anger hur många bildpunkter bilden"
+" förskjuts vid varje iteration."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Vector magnitude example"
+msgstr "Exempel på vektormagnitud"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "From left to right: original image, displacement map, filter applied."
+msgstr ""
+"Från vänster till höger: originalbild, förskjutningskarta och tillämpat "
+"filter."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"In the above example, <quote>Warp</quote> filter is applied with a Vector "
+"magnitude. Gradient is vertical, from top to bottom. Vector angle is 45°. "
+"The image is moved obliquely, 45° to the top left corner. The image is "
+"blurred because every iteration works on the whole image, and not only on "
+"the red bar."
+msgstr ""
+"I exemplet ovan används filtret <quote>Förvrid</quote> med vektormagnitud. "
+"Gradientkartan löper lodrätt uppifrån och ned. Vektorvinkeln är 45°. Bilden "
+"förskjuts snett mot det övre vänstra hörnet, i 45° vinkel. Bilden blir "
+"suddig eftersom varje iteration påverkar hela bilden, inte bara det röda "
+"fältet."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Angle for fixed vector map (see above)."
+msgstr "Vinkeln för en fast vektorkarta (se ovan)."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"This filter is found in the main menu under "
+"<menuchoice><guimenu>Filters</guimenu><guisubmenu>Map</guisubmenu><guimenuitem>Tile…</guimenuitem></menuchoice>."
+msgstr ""
+"Filtret finns i huvudmenyn under "
+"<menuchoice><guimenu>Filter</guimenu><guisubmenu>Karta</guisubmenu><guimenuitem>Plattlägg…</guimenuitem></menuchoice>."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<quote>Tile</quote> filter options"
+msgstr "Filteralternativ för <quote>Plattlägg</quote>"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "New width"
+msgstr "Ny bredd"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "New height"
+msgstr "Ny höjd"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Input boxes and their arrow-heads allow you to enter the dimensions for the "
+"new image."
+msgstr ""
+"Med inmatningsfälten och pilknapparna kan du ange den nya bildens mått."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"<emphasis>The new image must be bigger than the original one</emphasis>. "
+"Else, you will get an image sample only. Choose sizes which are multiple of "
+"original sizes if you don't want to have truncated tiles."
+msgstr ""
+"<emphasis>Den nya bilden måste vara större än originalbilden</emphasis>, "
+"annars får du bara ett bildutsnitt. Välj mått som är multiplar av "
+"originalbildens mått om plattorna inte ska beskäras."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"By default, <guilabel>New width</guilabel> and <guilabel>New "
+"height</guilabel> are linked, indicated by the <placeholder-1/> chain symbol"
+" below the input boxes. If you want to set them separately, click on that "
+"chain symbol to unlink them."
+msgstr ""
+"Som standard är <guilabel>Ny bredd</guilabel> och <guilabel>Ny "
+"höjd</guilabel> länkade. Det visas med kedjesymbolen <placeholder-1/> under "
+"inmatningsfälten. Klicka på kedjesymbolen om du vill ange måtten separat."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Keep this option checked to avoid modifying your original image."
+msgstr ""
+"Låt det här alternativet vara markerat så att originalbilden inte ändras."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "An example of Tile Seamless."
+msgstr "Ett exempel på Plattlägg sömlöst."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgctxt "GNOME catalog: gimp-help/master/filters~map"
+msgid "Filter applied"
+msgstr "Filter tillämpat"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"This filter is found in the main menu under "
+"<menuchoice><guimenu>Filters</guimenu><guisubmenu>Map</guisubmenu><guimenuitem>Tile"
+" Seamless…</guimenuitem></menuchoice>"
+msgstr ""
+"Filtret finns i huvudmenyn under "
+"<menuchoice><guimenu>Filter</guimenu><guisubmenu>Karta</guisubmenu><guimenuitem>Plattlägg"
+" sömlöst…</guimenuitem></menuchoice>"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<quote>Tile Seamless</quote> filter options"
+msgstr "Filteralternativ för <quote>Plattlägg sömlöst</quote>"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgctxt "GNOME catalog: gimp-help/master/filters~map"
+msgid "Presets"
+msgstr "Förinställningar"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Example for the <quote>Small Tiles</quote> filter"
+msgstr "Exempel på filtret <quote>Små plattor</quote>"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"This filter is found in the main menu under "
+"<menuchoice><guimenu>Filters</guimenu><guisubmenu>Map</guisubmenu><guimenuitem>Small"
+" Tiles…</guimenuitem></menuchoice>."
+msgstr ""
+"Filtret finns i huvudmenyn under "
+"<menuchoice><guimenu>Filter</guimenu><guisubmenu>Karta</guisubmenu><guimenuitem>Små"
+" plattor…</guimenuitem></menuchoice>."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<quote>Small Tiles</quote> filter options"
+msgstr "Filteralternativ för <quote>Små plattor</quote>"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "All tiles"
+msgstr "Alla plattor"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "All tiles will be flipped."
+msgstr "Alla plattor vänds."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Alternate tiles"
+msgstr "Varannan platta"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Only odd tiles will be flipped."
+msgstr "Endast udda plattor vänds."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Explicit tile"
+msgstr "Enskild platta"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"You can define a particular tile using both <guilabel>Row</guilabel> and "
+"<guilabel>Column</guilabel> input boxes. This tile will be marked with a box"
+" in Preview. Press <guibutton>Apply</guibutton> to mark this explicit tile. "
+"Repeat this procedure to mark more than one tile."
+msgstr ""
+"Du kan ange en viss platta med inmatningsfälten <guilabel>Rad</guilabel> och"
+" <guilabel>Kolumn</guilabel>. Plattan markeras med en ruta i "
+"förhandsvisningen. Klicka på <guibutton>Verkställ</guibutton> för att "
+"markera plattan. Upprepa för att markera fler plattor."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<placeholder-1/> Remove transform"
+msgstr "<placeholder-1/> Ta bort transformering"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "To add, duplicate or remove transform."
+msgstr "Lägg till, duplicera eller ta bort en transformering."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Using Recursive Transform Filter"
+msgstr "Använda filtret Rekursiv transformering"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "You can use this filter to create a Droste effect, 3D effects, trees."
+msgstr ""
+"Filtret kan användas för att skapa en Drosteeffekt, 3D-effekter och träd."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<quote>Papertile</quote> filter example."
+msgstr "Exempel på filtret <quote>Pappersplattor</quote>."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"This filter is found in the main menu under "
+"<menuchoice><guimenu>Filters</guimenu><guisubmenu>Map</guisubmenu><guimenuitem>Paper"
+" Tile…</guimenuitem></menuchoice>."
+msgstr ""
+"Filtret finns i huvudmenyn under "
+"<menuchoice><guimenu>Filter</guimenu><guisubmenu>Karta</guisubmenu><guimenuitem>Pappersplattor…</guimenuitem></menuchoice>."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<quote>Paper Tile</quote> filter options"
+msgstr "Filteralternativ för <quote>Pappersplattor</quote>"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgctxt "GNOME catalog: gimp-help/master/filters~map"
+msgid "Tile Width"
+msgstr "Plattbredd"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Filter starts cutting image before it displaces pieces; so, piece size and "
+"number of pieces in horizontal (Width) and vertical (Height) directions must"
+" be convenient to image size."
+msgstr ""
+"Filtret beskär bilden innan det förskjuter delarna. Delarnas storlek och "
+"antalet delar i vågrät (bredd) respektive lodrät (höjd) riktning måste "
+"därför anpassas efter bildens storlek."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "When these options are linked, tiles are square."
+msgstr "När de här alternativen är länkade blir plattorna kvadratiska."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Move rate"
+msgstr "Förflyttningsgrad"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"This is the maximum displacement percentage against the side size of "
+"squares."
+msgstr ""
+"Det här är den maximala förskjutningen i procent av kvadraternas sidlängd."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgctxt "GNOME catalog: gimp-help/master/filters~map"
+msgid "Wrap around"
+msgstr "Slå runt"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"As tiles move, some can go out image borders. If this option is checked, "
+"what goes out on one side goes in on the opposite side."
+msgstr ""
+"När plattorna flyttas kan några hamna utanför bildens kanter. Om "
+"alternativet är markerat förs de som lämnar ena sidan in igen från den "
+"motsatta sidan."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Fractional type"
+msgstr "Hantering av delpixlar"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgctxt "GNOME catalog: gimp-help/master/filters~map"
+msgid "Force"
+msgstr "Tvinga"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Remaining pixels will be cut also."
+msgstr "Även återstående bildpunkter beskärs."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"<guilabel>Background Type</guilabel> option is not taken into account and "
+"remaining pixels are kept."
+msgstr ""
+"Alternativet <guilabel>Bakgrundstyp</guilabel> ignoreras och återstående "
+"bildpunkter behålls."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Remaining pixels will be replaced with the background type defined in the "
+"following section."
+msgstr ""
+"Återstående bildpunkter ersätts med den bakgrundstyp som anges i nästa "
+"avsnitt."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Inverted image"
+msgstr "Inverterad bild"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Background colors will be inverted (255-value in every color channel)."
+msgstr "Bakgrundsfärgerna inverteras (255 minus värdet i varje färgkanal)."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgctxt "GNOME catalog: gimp-help/master/filters~map"
+msgid "Transparent"
+msgstr "Genomskinlig"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Background will be transparent."
+msgstr "Bakgrunden blir genomskinlig."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Background colors will be unchanged. The original image is the background."
+msgstr "Bakgrundsfärgerna ändras inte. Originalbilden används som bakgrund."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Remaining pixels will be replaced by the color you can select. Default is "
+"the Foreground color of toolbox. You can choose another color using the "
+"color button or the color picker."
+msgstr ""
+"Återstående bildpunkter ersätts med den färg du väljer. Som standard används"
+" verktygslådans förgrundsfärg. Du kan välja en annan färg med färgknappen "
+"eller färgväljaren."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "To have preview working as usual."
+msgstr "För att förhandsvisningen ska fungera som vanligt."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<quote>Map Object</quote> options (General)"
+msgstr "Alternativ för <quote>Avbilda objekt</quote> (allmänt)"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"When this option is checked, a new image is created with the result of the "
+"filter, preserving the original image."
+msgstr ""
+"När det här alternativet är markerat skapas en ny bild med filtrets "
+"resultat, och originalbilden bevaras."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Create new layer"
+msgstr "Skapa nytt lager"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"When this option is checked, a new layer is created with the result of the "
+"filter, leaving the original layer unchanged. This has no effect if "
+"<guilabel>Create new image</guilabel> is also checked."
+msgstr ""
+"När det här alternativet är markerat skapas ett nytt lager med filtrets "
+"resultat, medan originallagret lämnas oförändrat. Alternativet har ingen "
+"effekt om även <guilabel>Skapa ny bild</guilabel> är markerat."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Enabling this setting allows you to remove or reduce the aliasing effect "
+"that can show up on borders. When checked, this enables the following "
+"settings:"
+msgstr ""
+"Aktivera inställningen för att ta bort eller minska trappstegseffekter vid "
+"kanterna. När den är markerad blir följande inställningar tillgängliga:"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Defines the anti-aliasing quality. A higher value gives better quality at "
+"the cost of being slower."
+msgstr ""
+"Anger kvaliteten på kantutjämningen. Ett högre värde ger bättre kvalitet men"
+" gör filtret långsammare."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Defines anti-aliasing limits. Anti-aliasing stops when the value difference "
+"between pixels becomes lower than the value set here."
+msgstr ""
+"Anger gränsen för kantutjämningen. Den avbryts när skillnaden i värde mellan"
+" bildpunkter blir mindre än det angivna värdet."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<quote>Map Object</quote> options (Light)"
+msgstr "Alternativ för <quote>Avbilda objekt</quote> (ljus)"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"You can select among <emphasis>Point light</emphasis>, <emphasis>Directional"
+" light</emphasis> and <emphasis>No light</emphasis>."
+msgstr ""
+"Du kan välja mellan <emphasis>Punktljus</emphasis>, <emphasis>Riktat "
+"ljus</emphasis> och <emphasis>Inget ljus</emphasis>."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Press this button to open the Color Selector dialog."
+msgstr "Klicka på knappen för att öppna dialogen Färgväljare."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Viewpoint"
+msgstr "Utsiktspunkt"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<quote>Map Object</quote> options (Viewpoint)"
+msgstr "Alternativ för <quote>Avbilda objekt</quote> (utsiktspunkt)"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"When <guilabel>Light Source Type</guilabel> is set to \"Point Light\", "
+"changing the X, Y, and Z values moves the \"viewer\" closer to or further "
+"from the object in those directions."
+msgstr ""
+"När <guilabel>Typ av ljuskälla</guilabel> är inställd på ”Punktljus” flyttas"
+" vyn närmare eller längre från objektet i motsvarande riktningar när du "
+"ändrar X-, Y- och Z-värdena."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Note that this will not visually affect images set to \"Plane\" in the "
+"<guilabel>Map To</guilabel> field."
+msgstr ""
+"Det här påverkar inte bilder visuellt om <guilabel>Avbilda på</guilabel> är "
+"inställt på ”Plan”."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"When <guilabel>Map To</guilabel> is set to \"Plane\", changing the X, Y, and"
+" Z values simulates the effect of tilting the plane on the Y and Z axes. "
+"This impacts how the Material tab settings affect the render."
+msgstr ""
+"När <guilabel>Avbilda på</guilabel> är inställt på ”Plan” simulerar ändring "
+"av X-, Y- och Z-värdena att planet lutas längs Y- och Z-axlarna. Det "
+"påverkar hur inställningarna på fliken Material påverkar renderingen."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<quote>Map Object</quote> options (Orientation)"
+msgstr "Alternativ för <quote>Avbilda objekt</quote> (orientering)"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<quote>Map Object</quote> options (Material)"
+msgstr "Alternativ för <quote>Avbilda objekt</quote> (material)"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Amount of color to show where no light falls directly."
+msgstr "Mängden färg som visas där inget ljus faller direkt."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Vertical camera panning. Moves line of sight upwards/downwards."
+msgstr "Vertikal panorering av kameran. Flyttar siktlinjen uppåt eller nedåt."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Spin angle around camera axis. Rotates planet around line of sight."
+msgstr ""
+"Rotationsvinkel runt kamerans axel. Roterar planeten kring siktlinjen."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Zoom level. Zooms planet in/out."
+msgstr "Zoomnivå. Zoomar in eller ut planeten."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Inverse transform"
+msgstr "Inverterad transformering"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Do the inverse mapping; useful for touching up zenith, nadir or other parts "
+"of panorama."
+msgstr ""
+"Utför den omvända avbildningen. Det är användbart för att retuschera zenit, "
+"nadir eller andra delar av panoramat."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<quote>Cubic</quote> may give better result."
+msgstr "<quote>Kubisk</quote> kan ge ett bättre resultat."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Using Little Planet filter with an equirectangular image"
+msgstr "Använda filtret Liten planet med en ekvirektangulär bild"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Ettling_Isar_panorama.jpg by © Simon Waldherr under <ulink "
+"url=\"https://creativecommons.org/licenses/by-sa/4.0\"> CC by-sa 4.0</ulink>"
+msgstr ""
+"Bilden Ettling_Isar_panorama.jpg © Simon Waldherr, licensierad enligt <ulink"
+" url=\"https://creativecommons.org/licenses/by-sa/4.0\"> CC by-sa "
+"4.0</ulink>"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"GIMP opened this 16000×8000 pixels original image in a 1000×500 px frame at "
+"zoom 6.25. This is a screenshot scaled to 600×300 px. Note the empty sky, "
+"the horizon perfectly horizontal, the vanishing perspective."
+msgstr ""
+"GIMP öppnade originalbilden på 16 000 × 8 000 bildpunkter i en ram på 1 000 "
+"× 500 bildpunkter med zoomnivån 6,25. Skärmbilden är skalad till 600 × 300 "
+"bildpunkter. Lägg märke till den tomma himlen, den helt vågräta horisonten "
+"och flyktperspektivet."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Using Little Planet filter with a normal image"
+msgstr "Använda filtret Liten planet med en vanlig bild"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Your panorama rarely satisfies conditions necessary for this filter, "
+"especially if you cut it off a larger image. The Little Planet filter brings"
+" left and right image sides together, and creates an unwanted sharp limit if"
+" sides are different. An uneven horizon gives an irregular circle. A blue "
+"empty sky occupying the upper half of the image and a horizontal horizon are"
+" perfect. Usually, you will have to prepare your panorama before using "
+"filter."
+msgstr ""
+"Ett panorama uppfyller sällan villkoren för det här filtret, särskilt om det"
+" har beskurits ur en större bild. Filtret Liten planet sammanför bildens "
+"vänstra och högra kanter. Om kanterna inte passar ihop uppstår en oönskad "
+"skarp skarv. En ojämn horisont ger en oregelbunden cirkel. Bäst blir "
+"resultatet med en blå, tom himmel över bildens övre halva och en vågrät "
+"horisont. Vanligtvis behöver du förbereda panoramat innan du använder "
+"filtret."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Original Images"
+msgstr "Originalbilder"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Original panorama"
+msgstr "Originalpanorama"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Filter applied directly with default options"
+msgstr "Filtret tillämpat direkt med standardalternativen"
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Wipe sky: with Color Picker, darker blue to toolbox foreground and lighter "
+"blue to toolbox background. Rectangular selection of sky including a small "
+"part of horizon. In the selection, draw a Gradient from top to bottom."
+msgstr ""
+"Ta bort himlen: använd Färgväljaren för att ange den mörkare blå färgen som "
+"verktygslådans förgrundsfärg och den ljusare blå som bakgrundsfärg. Markera "
+"himlen rektangulärt, inklusive en liten del av horisonten. Dra en gradient "
+"uppifrån och ned i markeringen."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Select the left border of the image."
+msgstr "Markera bildens vänstra kant."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Copy the selection and Paste it as New layer."
+msgstr "Kopiera markeringen och klistra in den som ett nytt lager."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "<keycap>Q</keycap> shortcut to open the Align tool."
+msgstr "Kortkommandot <keycap>Q</keycap> öppnar justeringsverktyget."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"Click on new layer (superimposed on selection area): new layer limits "
+"appear. Align new layer to image right side."
+msgstr ""
+"Klicka på det nya lagret (som ligger över markeringsområdet): lagrets "
+"gränser visas. Justera det nya lagret mot bildens högra sida."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Select&gt;None."
+msgstr "Markera&gt;Ingen."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Flip new layer horizontally."
+msgstr "Vänd det nya lagret vågrätt."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid ""
+"New layer aligned to image right side and flipped: left and right image "
+"sides are now the same. Sky wiped out. Horizon horizontalized."
+msgstr ""
+"Det nya lagret har justerats mot bildens högra sida och vänts vågrätt: "
+"bildens vänstra och högra sidor är nu lika. Himlen har tagits bort och "
+"horisonten gjorts vågrät."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Add a black Layer Mask to new layer."
+msgstr "Lägg till en svart lagermask på det nya lagret."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Apply a black-to-white gradient to layer mask."
+msgstr "Tillämpa en gradient från svart till vitt på lagermasken."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Apply Little planet filter."
+msgstr "Tillämpa filtret Liten planet."
+
+#. from gnome:reviewed/gimp-help/master/filters~map
+msgid "Prepared image"
+msgstr "Förberedd bild"
