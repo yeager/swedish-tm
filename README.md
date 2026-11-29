@@ -47,7 +47,7 @@ The GNOME TM was refreshed from the reviewed archive after a full 72-string revi
 entries across five current master and gimp-help-3-0 catalogs (15 unique source
 strings). The Loupe Help review added 66 GNOME TM entries; the 78-string catalog
 also includes 11 unchanged image references and existing pairs. The exported
-GNOME TM now contains 137 111 entries and passes the repository validator. The latest
+GNOME TM now contains 144 533 PO entries and 145 307 TMX translation units, and passes the repository validator. The latest
 GIMP Help glossary added 253 completed translations and corrected four existing
 pairs; all 342 translatable entries are present, with 18 unused image metadata
 markers intentionally left blank. The latest GIMP plug-in catalog completed 149
@@ -68,7 +68,7 @@ The refreshed TM also includes five post-upload Ptyxis corrections, including th
 GNOME Firmware, Ptyxis and GNOME Text Editor were uploaded and verified on Damned Lies on 2026-11-27. Rygel's previous version was uploaded on 2026-11-23; two later quality corrections remain local and are queued for submission.
 
 The refreshed GNOME TM validates with
-137 111 entries (762 750 unique pairs across all exports).
+144 533 GNOME PO entries (768 766 unique pairs across all exports).
 
 ## Translation Project review update, 2026-09-23
 
@@ -92,7 +92,7 @@ gettext validity, XML safety, format agreement and statistics consistency.
 
 | Ecosystem | Pairs in export | TMX | PO compendium |
 |-----------|------------------:|-----|---------------|
-| GNOME | 137 111 | [sv-gnome.tmx](sv-gnome.tmx) | [sv-gnome.po](sv-gnome.po) |
+| GNOME | 144 533 | [sv-gnome.tmx](sv-gnome.tmx) | [sv-gnome.po](sv-gnome.po) |
 | KDE | 35 507 | [sv-kde.tmx](sv-kde.tmx) | [sv-kde.po](sv-kde.po) |
 | Mozilla | 19 293 | [sv-mozilla.tmx](sv-mozilla.tmx) | [sv-mozilla.po](sv-mozilla.po) |
 | Ubuntu | 50 525 | [sv-ubuntu.tmx](sv-ubuntu.tmx) | [sv-ubuntu.po](sv-ubuntu.po) |
@@ -227,13 +227,13 @@ Project-specific reviewed data and context-preserving PO/TMX exports are documen
 
 Resources main/po was reviewed against the latest 395-entry POT on 2026-11-28: 1 new translation and 28 existing translations corrected. The resulting catalog is complete and fuzzy-free; its reviewed singular pairs are included in the GNOME TM. The latest import from 386 completed current-branch GNOME reviews applied 106 new and 4,477 updated pairs, including Papers main/po.
 
-The Quadrapassel `gnome-51` review covered all 103 current POT strings, corrected 48 existing translations and added six new unique pairs to the GNOME TM. The current TM validates with 137 111 entries and 762 750 unique pairs across all exports.
+The Quadrapassel `gnome-51` review covered all 103 current POT strings, corrected 48 existing translations and added six new unique pairs to the GNOME TM. The current TM validates with 144 533 GNOME PO entries and 768 766 unique pairs across all exports.
 
-GNOME Terminal `master/po` was re-reviewed against its current 506-entry POT on 2026-11-28. The stale local 2023 catalog was replaced: 34 strings were translated, 91 fuzzy entries reviewed (85 corrected and six confirmed), and 143 other existing translations corrected. All 506 entries are now complete and fuzzy-free. The current GNOME TM validates with 137 111 entries and 762 750 unique pairs across all exports.
+GNOME Terminal `master/po` was re-reviewed against its current 506-entry POT on 2026-11-28. The stale local 2023 catalog was replaced: 34 strings were translated, 91 fuzzy entries reviewed (85 corrected and six confirmed), and 143 other existing translations corrected. All 506 entries are now complete and fuzzy-free. The current GNOME TM validates with 144 533 GNOME PO entries and 768 766 unique pairs across all exports.
 
-WebKitGTK `main/po` was reviewed against its latest 517-entry POT on 2026-11-28. One fuzzy translation was corrected, 169 additional strings were improved, and all 517 entries are complete. WebKit’s reviewed entries are now in the GNOME TM; the updated TM validates with 137 111 GNOME entries and 762 750 unique pairs across all exports.
+WebKitGTK `main/po` was reviewed against its latest 517-entry POT on 2026-11-28. One fuzzy translation was corrected, 169 additional strings were improved, and all 517 entries are complete. WebKit’s reviewed entries are now in the GNOME TM; the updated TM validates with 144 533 GNOME PO entries and 768 766 unique pairs across all exports.
 
-Papers `main/po` was reviewed against its 493-entry POT on 2026-11-28. Three empty strings were translated, all 13 fuzzy entries were reviewed (12 corrected and one confirmed without a text change), and 95 other translations were corrected. The current TM validates with 137 111 entries and 762 750 unique pairs across all exports.
+Papers `main/po` was reviewed against its 493-entry POT on 2026-11-28. Three empty strings were translated, all 13 fuzzy entries were reviewed (12 corrected and one confirmed without a text change), and 95 other translations were corrected. The current TM validates with 144 533 GNOME PO entries and 768 766 unique pairs across all exports.
 ## GNOME a11y terminology update, 2026-11-28
 
 The current GNOME Control Center search-keyword string was corrected in the TM: its 43 English keywords now align one-to-one with 43 Swedish values, and `Accessibility` in the assistive-technology sense uses `Hjälpmedel`. Other current candidates were checked against the latest POT: some matching entries were obsolete, GNOME Maps referred to physical access, and active GNOME Applets entries already used `hjälpmedel`. The correction updates an existing TM pair; overall entry and unique-pair totals are unchanged.
@@ -250,7 +250,7 @@ GNOME Help dialogs batch 15 (2026-11-28) added two reviewed translations about c
 GNOME Help dialogs batch 16 (2026-11-28) added 13 translations and corrected 3 fuzzy strings. The reviewed Swedish name for “Seamless Clone Tool” is now “Verktyget för sömlös kloning”, replacing the awkward prior TM form. Format checks and l10n-lint passed; Hunspell exceptions are documented in the GNOME review archive. TM totals: 137,144 GNOME PO entries and 762,785 unique pairs.
 
 
-GNOME Maps `main/po` was updated from the latest 561-string POT on 2026-11-28: 18 empty strings translated, eight fuzzy entries corrected and 90 existing translations improved. Its reviewed singular pairs were added to the GNOME TM; plural source pairs remain in the archived PO. The TM importer now preserves conflicting project translations under catalog-specific gettext contexts instead of flattening them into one generic entry. This refresh added 2,718 singular pairs, including 2,716 scoped variants, and updated 119 same-context pairs. `scripts/validate.py` confirms 139,862 GNOME PO/TMX entries; all exports contain 884,487 entries and 764,066 unique pairs.
+GNOME Maps `main/po` was updated from the latest 561-string POT on 2026-11-28: 18 empty strings translated, eight fuzzy entries corrected and 90 existing translations improved. Its reviewed singular pairs were added to the GNOME TM. The TM importer now preserves conflicting project translations under catalog-specific gettext contexts and includes plural pairs as context-scoped entries; TMX stores each plural form separately with its plural index. `scripts/validate.py` confirms 144,533 GNOME PO entries and 145,307 TMX units; all exports contain 889,469 PO entries and 890,243 TMX units, with 768,766 unique pairs.
 
 GIMP Help `master/filters~map` is being updated against the latest 562-entry POT. Three individually reviewed batches added 71 strings; 271 visible strings and 85 image metadata entries remain. Batches 2–3 were added to the GNOME TM, including corrections of existing entries where context matched. No Damned Lies upload was made. Current TM validation reports 139,903 GNOME PO entries and 764,404 unique pairs.
 
@@ -287,3 +287,6 @@ Validation: 18 locally complete catalogs passed `msgfmt --check`; five catalogs 
 After import, the GNOME TM contains 143,303 PO/TMX records. The combined exports contain 888,239 PO records and 767,011 unique source/translation pairs. The reviewed-unit index contains 208,148 units and 208,893 segments.
 
 The GNOME `gedit/main/help` catalog was reviewed against the 2026-11-29 POT: 3 new translations and 132 existing corrections across 389 entries. The resulting singular pairs were imported into the GNOME TM and verified with `msgfmt`, `msgcmp`, l10n-lint, Hunspell-SV-SE, and markup/placeholder checks. The local review and reports are stored in `translations/GNOME-granskning/gedit/main/help`; no GNOME upload was made.
+
+
+GNOME TM plural-form refresh (2026-11-29): the importer now includes complete reviewed plural pairs from all 387 archived current-branch catalogs and individually reviewed batches. This run added 12 singular pairs, updated 254 reviewed translations and added 774 plural pairs. TMX exports each Swedish plural form as a separate translation unit with its gettext plural index. `msgfmt --check --check-format`, XML parsing, and repository validation pass. This also corrected GNOME Software codec terminology (`kodekar`, `tilläggskodekar`, `Sida om kodekar`) and preserved the exact source URL. No GNOME upload was made.

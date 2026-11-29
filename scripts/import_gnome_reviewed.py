@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge verified singular pairs from local GNOME review archives into the GNOME TM."""
+"""Merge verified singular and plural pairs from local GNOME reviews into the TM."""
 
 from __future__ import annotations
 
@@ -8,6 +8,7 @@ import json
 import os
 import subprocess
 import argparse
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -48,17 +49,28 @@ def write_tmx(po: polib.POFile) -> None:
         '    <note>Swedish GNOME Translation Memory</note>', '  </header>', '  <body>',
     ]
     for entry in po:
-        if not entry.msgid or not entry.msgstr or entry.obsolete or entry.fuzzy or entry.msgid_plural:
+        if not entry.msgid or entry.obsolete or entry.fuzzy:
             continue
-        lines.extend((
-            '    <tu>', f'      <prop type="project">{escape(project_name(entry))}</prop>',
-        ))
-        if entry.msgctxt:
-            lines.append(f'      <prop type="context">{escape(entry.msgctxt)}</prop>')
-        lines.extend((
-            f'      <tuv xml:lang="en"><seg>{escape(entry.msgid)}</seg></tuv>',
-            f'      <tuv xml:lang="sv"><seg>{escape(entry.msgstr)}</seg></tuv>', '    </tu>',
-        ))
+        pairs = []
+        if entry.msgid_plural:
+            for index, source in ((0, entry.msgid), (1, entry.msgid_plural)):
+                target = entry.msgstr_plural.get(index, "")
+                if source and target:
+                    pairs.append((source, target, index))
+        elif entry.msgstr:
+            pairs.append((entry.msgid, entry.msgstr, None))
+        for source, target, plural_index in pairs:
+            lines.extend((
+                '    <tu>', f'      <prop type="project">{escape(project_name(entry))}</prop>',
+            ))
+            if entry.msgctxt:
+                lines.append(f'      <prop type="context">{escape(entry.msgctxt)}</prop>')
+            if plural_index is not None:
+                lines.append(f'      <prop type="plural-index">{plural_index}</prop>')
+            lines.extend((
+                f'      <tuv xml:lang="en"><seg>{escape(source)}</seg></tuv>',
+                f'      <tuv xml:lang="sv"><seg>{escape(target)}</seg></tuv>', '    </tu>',
+            ))
     lines.extend(('  </body>', '</tmx>', ''))
     TM_TMX.write_text("\n".join(lines), encoding="utf-8")
 
@@ -68,6 +80,8 @@ def progress_sources() -> list[dict[str, object]]:
     directory = ROOT / "reviews" / "gnome-progress"
     for audit_path in sorted(directory.glob("*.json")):
         audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        if not isinstance(audit, dict) or not {"module", "branch", "component"}.issubset(audit):
+            continue
         source = {
             "module": audit["module"],
             "branch": audit["branch"],
@@ -94,6 +108,8 @@ def progress_reviews() -> list[tuple[dict[str, object], Path, polib.POFile]]:
     directory = ROOT / "reviews" / "gnome-progress"
     for audit_path in sorted(directory.glob("*.json")):
         audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        if not isinstance(audit, dict) or "reviewed_batch_file" not in audit:
+            continue
         batch_name = audit.get("reviewed_batch_file")
         if not batch_name:
             continue
@@ -165,25 +181,28 @@ def main() -> None:
         path = ARCHIVE / review["path"] / review["reviewed"]
         po = polib.pofile(str(path), encoding="utf-8")
         for entry in po:
-            if entry.obsolete or entry.fuzzy or not entry.msgid or entry.msgid_plural or not entry.msgstr or entry.msgid.startswith("@@image:"):
+            if entry.obsolete or entry.fuzzy or not entry.msgid or entry.msgid.startswith("@@image:"):
                 continue
             msgctxt = context_overrides.get(
                 (review["module"], review["branch"], entry.msgid), entry.msgctxt
             )
-            if msgctxt is None:
+            if not entry.msgid_plural and msgctxt is None and entry.msgstr:
                 context_free_variants.setdefault(entry.msgid, set()).add(entry.msgstr)
     for audit, batch_path, batch in progress_review_data:
         for entry in batch:
-            if (entry.obsolete or entry.fuzzy or not entry.msgid or entry.msgid_plural
-                    or not entry.msgstr or entry.msgid.startswith("@@image:") or entry.msgctxt is not None):
+            if (entry.obsolete or entry.fuzzy or not entry.msgid
+                    or entry.msgid.startswith("@@image:") or entry.msgctxt is not None):
                 continue
-            context_free_variants.setdefault(entry.msgid, set()).add(entry.msgstr)
+            if not entry.msgid_plural and entry.msgstr:
+                context_free_variants.setdefault(entry.msgid, set()).add(entry.msgstr)
     baseline = git_baseline()
     tm = polib.pofile(baseline, encoding="utf-8")
     existing = {(entry.msgctxt, entry.msgid): entry for entry in tm if not entry.msgid_plural}
+    existing_plural = {(entry.msgctxt, entry.msgid, entry.msgid_plural): entry
+                       for entry in tm if entry.msgid_plural}
     appended: list[polib.POEntry] = []
     updated_entries: dict[int, polib.POEntry] = {}
-    added = updated = skipped_plural = contextual_variants_added = 0
+    added = updated = plural_added = plural_updated = contextual_variants_added = 0
     progress_added = progress_updated = 0
     progress_results = []
     sources: list[dict[str, object]] = []
@@ -195,8 +214,34 @@ def main() -> None:
             if entry.obsolete or entry.fuzzy or not entry.msgid or entry.msgid.startswith("@@image:"):
                 continue
             if entry.msgid_plural:
+                forms = {int(index): value for index, value in entry.msgstr_plural.items() if value}
+                if not forms:
+                    continue
                 plural += 1
-                skipped_plural += 1
+                # Keep plural entries in their own TM context: gettext keys by
+                # (context, msgid), so a plural source can otherwise collide
+                # with a separately reviewed singular use of the same msgid.
+                msgctxt = f"GNOME plural: {review['path']}"
+                key = (msgctxt, entry.msgid, entry.msgid_plural)
+                target = existing_plural.get(key)
+                if target is None:
+                    target = polib.POEntry(
+                        msgid=entry.msgid, msgid_plural=entry.msgid_plural,
+                        msgstr_plural=forms, msgctxt=msgctxt,
+                        comment=f"from gnome:reviewed/{review['module']}/{review['branch']}",
+                    )
+                    tm.append(target)
+                    existing_plural[key] = target
+                    appended.append(target)
+                    plural_added += 1
+                elif target.msgstr_plural != forms:
+                    target.msgstr_plural = forms
+                    source = f"from gnome:reviewed/{review['module']}/{review['branch']}"
+                    if source not in target.comment.splitlines():
+                        target.comment = f"{target.comment}\n{source}".strip()
+                    if target.linenum is not None:
+                        updated_entries[target.linenum] = target
+                    plural_updated += 1
                 continue
             reviewed_msgstr = translation_overrides.get(
                 (review["module"], review["branch"], entry.msgid), entry.msgstr
@@ -234,12 +279,34 @@ def main() -> None:
                 updated += 1
         sources.append({"module": review["module"], "branch": review["branch"], "kind": review["kind"],
                         "path": str(path.relative_to(WORKSPACE)), "sha256": digest(path),
-                        "singular_pairs": singular, "plural_pairs_not_in_compendium": plural})
+                        "singular_pairs": singular, "plural_pairs": plural})
     for audit, batch_path, batch in progress_review_data:
         origin = f"from gnome:reviewed/{audit['module']}/{audit['branch']}/{audit['component']}"
         batch_added = batch_updated = batch_matched = 0
         for entry in batch:
-            if entry.obsolete or entry.fuzzy or not entry.msgid or entry.msgid_plural or not entry.msgstr or entry.msgid.startswith("@@image:"):
+            if entry.obsolete or entry.fuzzy or not entry.msgid or entry.msgid.startswith("@@image:"):
+                continue
+            if entry.msgid_plural:
+                forms = {int(index): value for index, value in entry.msgstr_plural.items() if value}
+                if not forms:
+                    continue
+                msgctxt = f"GNOME plural: {audit['module']}/{audit['branch']}/{audit['component']}"
+                key = (msgctxt, entry.msgid, entry.msgid_plural)
+                target = existing_plural.get(key)
+                if target is None:
+                    target = polib.POEntry(msgid=entry.msgid, msgid_plural=entry.msgid_plural,
+                                           msgstr_plural=forms, msgctxt=msgctxt, comment=origin)
+                    tm.append(target); existing_plural[key] = target; appended.append(target)
+                    plural_added += 1; progress_added += 1; batch_added += 1
+                elif target.msgstr_plural != forms:
+                    target.msgstr_plural = forms
+                    if origin not in target.comment.splitlines():
+                        target.comment = f"{target.comment}\n{origin}".strip()
+                    if target.linenum is not None:
+                        updated_entries[target.linenum] = target
+                    plural_updated += 1; progress_updated += 1; batch_updated += 1
+                else:
+                    batch_matched += 1
                 continue
             msgctxt = entry.msgctxt
             generic = existing.get((None, entry.msgid)) if msgctxt is None else None
@@ -284,8 +351,15 @@ def main() -> None:
             start, end = entry_bounds(lines, entry.linenum)
             lines[start:end] = [str(entry).rstrip("\n") + "\n"]
         merged = "".join(lines)
-        if added:
-            merged = merged.replace(f"# Entries: {len(existing) - added}\n", f"# Entries: {len(existing)}\n", 1)
+        if appended:
+            merged = re.sub(r"(?m)^# Entries: \d+$",
+                            f"# Entries: {len(tm)}", merged, count=1)
+        if '"Plural-Forms:' not in merged:
+            merged = merged.replace(
+                '"Language: sv\\n"\n',
+                '"Language: sv\\n"\n"Plural-Forms: nplurals=2; plural=(n != 1);\\n"\n',
+                1,
+            )
         if appended:
             merged += "\n" + "\n\n".join(str(entry).rstrip("\n") for entry in appended) + "\n"
         TM_PO.write_text(merged, encoding="utf-8")
@@ -303,12 +377,12 @@ def main() -> None:
         "incremental_sources": progress_sources(),
         "progress_import_results": progress_results,
         "added_singular_pairs": added, "updated_reviewed_pairs": updated,
+        "added_plural_pairs": plural_added, "updated_plural_pairs": plural_updated,
         "contextual_variants_added": contextual_variants_added,
-        "plural_pairs_not_in_context_free_compendium": skipped_plural,
         "reviewed_translation_overrides_applied": len(translation_overrides),
-        "note": "Plural pairs remain in their reviewed PO archives. Explicit context and reviewed-translation overrides preserve corrected shared terminology; automatically scoped conflicting module translations keep ambiguous variants separate in sv-gnome.po. TMX stores project provenance and gettext context metadata.",
+        "note": "Reviewed singular and plural pairs are preserved. Explicit context and reviewed-translation overrides preserve corrected shared terminology; automatically scoped conflicting module translations keep ambiguous variants separate in sv-gnome.po. TMX stores project provenance, gettext context and plural-index metadata.",
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"added={added} updated={updated} plural_skipped={skipped_plural} sources={len(sources)} "
+    print(f"added={added} updated={updated} plural_added={plural_added} plural_updated={plural_updated} sources={len(sources)} "
           f"progress_added={progress_added} progress_updated={progress_updated}")
 
 
