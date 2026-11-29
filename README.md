@@ -61,6 +61,8 @@ seven image references against the latest POT. The 58-string Disk Mounter Help r
 
 The GNOME a11y terminology review corrected 14 Accerciser strings, 23 AT-SPI strings shared by `main` and `gnome-51`, one GTK warning label, one GNOME Maps label, and a GNOME Control Center keyword list. The TM now uses **hjälpmedel** for accessibility support, **hjälpmedelsroll** for accessible role, and **hjälpmedelsobjekt** for accessible objects. The Control Center keyword pair was corrected in the TM; the other pairs already matched. No entries were added.
 
+The GNOME term refresh on 2026-11-29 replaces incorrect translations of `plugin` with `insticksmodul` and preserves component-specific variants. It uses `kodek` for the singular `codec` and `kodekar` for the plural; for example, “add-on codecs” is `tilläggskodekar` and “Codecs page” is `Sida om kodekar`.
+
 The refreshed TM also includes five post-upload Ptyxis corrections, including the reviewed Swedish wording **Profilen ”%s” togs bort** for `Removed profile “%s”`, the post-upload GNOME Text Editor metavariable correction, and the Rygel correction `ill-formed response string` → `felaktigt formaterad svarssträng`. The latest Rygel TM pair replaces the earlier, misleading `otydlig svarssträng` suggestion.
 
 GNOME Firmware, Ptyxis and GNOME Text Editor were uploaded and verified on Damned Lies on 2026-11-27. Rygel's previous version was uploaded on 2026-11-23; two later quality corrections remain local and are queued for submission.
