@@ -133,7 +133,7 @@ def main() -> None:
     # workflow is externally blocked (for example, by a reservation or team
     # membership). Submission status and review eligibility are independent.
     eligible_statuses = {"Klar lokalt", "Klar och inskickad", "Klar utan ändringar",
-                         "Externt blockerad"}
+                         "Externt blockerad", "Behöver arbete"}
     eligible_branches = {"main", "master", "gnome-51"}
     review_index = [review for review in all_reviews
                     if review.get("status") in eligible_statuses
