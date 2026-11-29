@@ -8,7 +8,7 @@ Senast uppdaterad: 2026-11-29
 
 ## Aktuellt läge
 
-Senaste verifiering mot upstream d196f8e1c81f381e13aff5c16173a065e4d63d8a: effektiv täckning **68 568/68 569**. 68 366 nycklar matchar exakt; 198 sparade par har extra terminalt kolon i Lokalise; fyra källblad täcks via options-, plural- eller referensnycklar; en LaMetric-nyckel saknas. Tre råa källdrifter är endast newline-serialisering (normaliserat 0 semantiska drift); 32 tomma/inaktuella poster är container-/arkivmetadata. Rollen saknar Manage keys. Full avstämning: Home-Assistant/Lokalise/2026-11-29-current-core-source-key-coverage.md.
+Senaste verifiering mot upstream d196f8e1c81f381e13aff5c16173a065e4d63d8a: effektiv täckning **68 568/68 569**. Kanonisk HA Core-TMX validerar med **47 485 poster** (47 252 Lokalise-ID:n, 233 historiska poster). 68 366 nycklar matchar exakt; 198 sparade par har extra terminalt kolon i Lokalise; fyra källblad täcks via options-, plural- eller referensnycklar; en LaMetric-nyckel saknas. Tre råa källdrifter är endast newline-serialisering (normaliserat 0 semantiska drift); 32 tomma/inaktuella poster är container-/arkivmetadata. Rollen saknar Manage keys. Full avstämning: Home-Assistant/Lokalise/2026-11-29-current-core-source-key-coverage.md.
 
 Nya radgranskningar 71 897–72 136 den 2026-11-29 finns i `Lokalise/2026-11-29-reviewed-core-71897-72016.md` och `Lokalise/2026-11-29-reviewed-core-72017-72136.md`; två iZone-mål korrigerades och API-återlästes.
 
@@ -1147,4 +1147,14 @@ Två tidigare granskade Core-mål uppdaterades retroaktivt, och en aktiv Fibaro-
 
 ### Granskningslucka 41 · 2026-11-29
 
-120 positioner (5558–5677): 45 direkta källmatchningar och 54 referenser verifierade; 21 historiska nycklar hade redan dokumenterats. Fem mappades till aktiva nycklar, varav ett Overkiz-värde korrigerades till **Vinklad**; 16 källvägar återstår att bedöma. 21 texter sparades och API-återlästes; referenserna matchar 54/54. TMX uppdaterades utan dubbla gamla alias till 47 384 poster. Se `2026-11-29-reviewed-core-gap-0041-position-05558-05677.md`, QA och manifest.
+120 positioner (5558–5677): 45 direkta källmatchningar och 54 referenser verifierade; 21 historiska nycklar hade redan dokumenterats. Fem mappades till aktiva nycklar, varav ett Overkiz-värde korrigerades till **Vinklad**; 16 källvägar återstår att bedöma. 21 postertexter sparades och API-återlästes, ett aktivt Overkiz-alias korrigerades och två beroende referenser synkades; referenserna matchar 54/54. Se `2026-11-29-reviewed-core-gap-0041-position-05558-05677.md`, QA och manifest.
+
+
+### Korrigering efter granskningslucka 41 · 2026-11-29
+
+Två delade Generic-referenser uppdaterades efter sina ägartexter; API-återläsning bekräftade att de nu matchar. Granskningsflaggan kunde inte ändras med aktuell Lokalise-roll (HTTP 403).
+
+
+### Granskningslucka 42 · 2026-11-29
+
+120 positioner (5678–5797): 44 aktuella strängar, 47 referenser verifierade och 21 historiska nycklar mappade till 16 aktiva nycklar; åtta strängar från borttagna integrationer behölls som historisk källvägsuppföljning. 27 måltexter ändrades, fem korrigeringar överfördes till aktiva Thread-nycklar och en beroende Verisure-referens synkades. Totalt 33 Lokalise-värden sparades och lästes tillbaka. TMX validerar med 47 485 poster. `is_reviewed=true` nekades av API-rollen (HTTP 403). Se `2026-11-29-reviewed-core-gap-0042-position-05678-05797.md`, QA och manifest.
