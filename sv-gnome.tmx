@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tmx version="1.4">
-  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261129T003401Z">
+  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261129T003915Z">
     <note>Swedish GNOME Translation Memory</note>
   </header>
   <body>
@@ -438440,7 +438440,7 @@ att deformera bilden</seg></tuv>
     <tu>
       <prop type="project">gnome:reviewed/gimp-help — GIMP User Manual/master</prop>
       <tuv xml:lang="en"><seg>To create a layer mask start with a right click on the layer to call the context menu and select &lt;guimenuitem&gt;Add Layer Masks…&lt;/guimenuitem&gt; in the menu. A dialog appears where you can initialize the content of the mask:</seg></tuv>
-      <tuv xml:lang="sv"><seg>För att skapa en lagermask högerklickar du först på lagret för att öppna snabbmenyn och väljer &lt;guimenuitem&gt;Lägg till lagermasker…&lt;/guimenuitem&gt;. En dialogruta visas där du kan initiera maskens innehåll:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa en lagermask genom att högerklicka på lagret och välja &lt;guimenuitem&gt;Lägg till lagermasker…&lt;/guimenuitem&gt; i snabbmenyn. En dialogruta öppnas där du kan ange maskens innehåll:</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/gimp-help — GIMP User Manual/master</prop>
@@ -438460,7 +438460,7 @@ att deformera bilden</seg></tuv>
     <tu>
       <prop type="project">gnome:reviewed/gimp-help — GIMP User Manual/master</prop>
       <tuv xml:lang="en"><seg>&lt;guilabel&gt;Transfer layer's alpha channel&lt;/guilabel&gt;: Does the same thing as the previous option, except that it also resets the layer's alpha channel to full opacity.</seg></tuv>
-      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Överför lagrets alfakanal&lt;/guilabel&gt;: gör samma sak som föregående alternativ, men återställer även lagrets alfakanal till full ogenomskinlighet.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Överför lagrets alfakanal&lt;/guilabel&gt;: fungerar som föregående alternativ, men återställer också lagrets alfakanal till full opacitet.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/gimp-help — GIMP User Manual/master</prop>
@@ -438480,7 +438480,7 @@ att deformera bilden</seg></tuv>
     <tu>
       <prop type="project">gnome:reviewed/gimp-help — GIMP User Manual/master</prop>
       <tuv xml:lang="en"><seg>&lt;guilabel&gt;Invert mask&lt;/guilabel&gt;: This checkbox allows you to invert: black turns to white and white turns to black.</seg></tuv>
-      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Invertera mask&lt;/guilabel&gt;: kryssrutan låter dig invertera masken; svart blir vitt och vitt blir svart.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Invertera mask&lt;/guilabel&gt;: kryssrutan inverterar masken så att svart blir vitt och vitt blir svart.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/gimp-help — GIMP User Manual/master</prop>
@@ -731070,6 +731070,62 @@ Skicka synpunkter på översättningen till
       <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
       <tuv xml:lang="en"><seg>If you add brushes to your personal &lt;link linkend="gimp-prefs-folders-data"&gt;Brushes Folder&lt;/link&gt; or any other folder in your MyPaint brushes search path, this button causes the list to be reloaded, so that the new entries will be available in the dialog.</seg></tuv>
       <tuv xml:lang="sv"><seg>Om du lägger till penslar i din personliga &lt;link linkend="gimp-prefs-folders-data"&gt;Penselmapp&lt;/link&gt; eller i någon annan mapp i sökvägen för MyPaint-penslar läser den här knappen in listan på nytt, så att de nya penslarna visas i dialogrutan.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>A transparency mask can be added to each layer, which defines what parts of the layer are transparent or opaque. We call this a layer mask. A layer mask has the same size and same number of pixels as the layer to which it is attached. Every pixel of the mask can then be coupled with a pixel at the same location in the layer. The mask is a set of pixels in grayscale. The pixels with a value 0 are black and give a full transparency to the coupled pixel in the layer. The pixels with the maximum value (either 1.0 or 255) are white and give full opacity to the coupled pixel in the layer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan lägga till en transparensmask för varje lager. Den anger vilka delar av lagret som är genomskinliga eller ogenomskinliga. En sådan mask kallas lagermask. Lagermasken har samma storlek och antal pixlar som lagret den hör till. Varje pixel i masken motsvarar en pixel på samma plats i lagret. Masken består av gråskalepixlar. Värdet 0 är svart och gör motsvarande pixel i lagret helt genomskinlig. Det högsta värdet (1,0 eller 255) är vitt och gör motsvarande pixel helt ogenomskinlig.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>&lt;guilabel&gt;White (full opacity)&lt;/guilabel&gt;: the mask is white in the Layers dialog. So, all pixels of the layer are visible in the image window since painting the mask with white makes layer pixels fully visible. You will paint with black to make layer pixels transparent.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Vit (helt ogenomskinlig)&lt;/guilabel&gt;: masken visas vit i dialogrutan Lager. Därför syns alla lagrets pixlar i bildfönstret: när du målar med vitt blir pixlarna helt synliga. Måla med svart för att göra dem genomskinliga.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>&lt;guilabel&gt;Black (full transparency)&lt;/guilabel&gt;: the mask is black in the Layers dialog. So, the layer is fully transparent since painting the mask with black makes layer pixels transparent. Painting with white will remove the mask and make layer pixels visible.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Svart (full genomskinlighet)&lt;/guilabel&gt;: masken visas svart i dialogrutan Lager. Då blir lagret helt genomskinligt, eftersom svart på masken gör lagrets pixlar genomskinliga. Om du målar med vitt tas masken bort och lagrets pixlar blir synliga.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>&lt;guilabel&gt;Layer's alpha channel&lt;/guilabel&gt;: the mask is initialized according to the contents of the layer's alpha channel.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Lagrets alfakanal&lt;/guilabel&gt;: masken initieras utifrån innehållet i lagrets alfakanal.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>&lt;guilabel&gt;Selection&lt;/guilabel&gt;: the mask is initialized according to pixel values found in the current selection.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Markering&lt;/guilabel&gt;: masken initieras utifrån pixelvärdena i den aktuella markeringen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>&lt;guilabel&gt;Grayscale copy of layer&lt;/guilabel&gt;: the mask is initialized according to a grayscale representation of the pixel values of the layer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Gråskalekopia av lagret&lt;/guilabel&gt;: masken initieras utifrån en gråskaleversion av lagrets pixelvärden.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>&lt;guilabel&gt;Channel&lt;/guilabel&gt;: The layer mask is initialized with a selection mask you have created before, stored in the Channels dialog.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Kanal&lt;/guilabel&gt;: lagermasken initieras med en markeringsmask som du har skapat tidigare och sparat i dialogrutan Kanaler.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>When the mask is created, it appears as a thumbnail next to that of the layer itself. You can select the layer or the mask for editing by clicking on their respective thumbnails. The active item has a white border (which may not be clearly visible when you have a white mask).</seg></tuv>
+      <tuv xml:lang="sv"><seg>När masken har skapats visas den som en miniatyr intill lagrets miniatyr. Du kan välja lagret eller masken för redigering genom att klicka på respektive miniatyr. Det aktiva objektet markeras med en vit ram, som kan vara svår att se när masken är vit.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>When working with masks, it is a good idea to keep the Layers Dialog prominently visible, because you can't see, by looking at the canvas, whether the layer or the mask is active.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När du arbetar med masker är det bra att ha dialogrutan Lager tydligt synlig. På ritytan går det inte att se om lagret eller masken är aktiv.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>Pressing &lt;keycap&gt;Alt&lt;/keycap&gt; (or &lt;keycombo&gt;&lt;keycap&gt;Ctrl&lt;/keycap&gt;&lt;keycap&gt;Alt&lt;/keycap&gt;&lt;/keycombo&gt; and clicking on the layer mask thumbnail) is equivalent to the &lt;link linkend="gimp-layer-mask-show"&gt;Show Layer Mask&lt;/link&gt; command: the layer mask border turns to green. If you press &lt;keycap&gt;Ctrl&lt;/keycap&gt; the border is red and the result is equivalent to the &lt;link linkend="gimp-layer-mask-disable"&gt;Disable Layer Mask&lt;/link&gt; command. To return to normal view repeat the last operation. These options are for greater convenience in your work.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du trycker på &lt;keycap&gt;Alt&lt;/keycap&gt; (eller trycker på &lt;keycombo&gt;&lt;keycap&gt;Ctrl&lt;/keycap&gt;&lt;keycap&gt;Alt&lt;/keycap&gt;&lt;/keycombo&gt; och klickar på lagermaskens miniatyr) motsvarar det kommandot &lt;link linkend="gimp-layer-mask-show"&gt;Visa lagermask&lt;/link&gt;: lagermaskens ram blir grön. Om du trycker på &lt;keycap&gt;Ctrl&lt;/keycap&gt; blir ramen röd, vilket motsvarar kommandot &lt;link linkend="gimp-layer-mask-disable"&gt;Inaktivera lagermask&lt;/link&gt;. Upprepa den senaste åtgärden för att återgå till normal visning. Dessa alternativ gör arbetet smidigare.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <prop type="context">GNOME catalog: gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>Original image.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ursprungsbild.</seg></tuv>
     </tu>
   </body>
 </tmx>
