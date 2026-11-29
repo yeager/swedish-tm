@@ -20,6 +20,12 @@ intervall. Text före `|` i en Crowdin-sträng är kontextmetadata och får inte
 visas i översättningen. Bedöm alltid betydelse, stilnivå och terminologi rad
 för rad.
 
+## GNOME catalog review, 2026-11-29
+
+GNOME Boxes `main/help` was compared with the current 233-message POT and reviewed line by line. The local catalog now has 233 translated messages, no fuzzy entries and no empty entries; 148 existing translations were corrected. GNOME activity still reports one fuzzy entry, so the reviewed file remains local and has not been submitted. The GNOME archive includes the source PO, latest POT, reviewed PO, unified diff and validation report.
+
+The GNOME TM importer now applies 30 reviewed gnome-51 Sudoku translations to matching `main` entries so later imports do not restore older, incorrect terminology. The reviewed GNOME terminology list uses **insticksmodul** for *plugin* and **virtuell maskin** for a GNOME Boxes virtual machine.
+
 ## English reference
 
 **764 066 unique English–Swedish translation pairs** in 16 ecosystem exports

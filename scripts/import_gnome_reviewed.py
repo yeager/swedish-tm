@@ -26,6 +26,7 @@ TM_PO = ROOT / "sv-gnome.po"
 TM_TMX = ROOT / "sv-gnome.tmx"
 MANIFEST = ROOT / "gnome-reviewed-manifest.json"
 CONTEXT_OVERRIDES = ROOT / "gnome-context-overrides.json"
+TRANSLATION_OVERRIDES = ROOT / "gnome-reviewed-translation-overrides.json"
 
 
 def digest(path: Path) -> str:
@@ -144,6 +145,13 @@ def main() -> None:
             (item["module"], item["branch"], item["msgid"]): item["msgctxt"]
             for item in overrides
         }
+    translation_overrides = {}
+    if TRANSLATION_OVERRIDES.exists():
+        override_data = json.loads(TRANSLATION_OVERRIDES.read_text(encoding="utf-8"))
+        translation_overrides = {
+            (item["module"], item["branch"], item["msgid"]): item["msgstr"]
+            for item in override_data.get("entries", [])
+        }
     for review in review_index:
         if not review.get("reviewed"):
             raise ValueError(f"completed review has no reviewed catalog: {review.get('module')}/{review.get('branch')}")
@@ -190,7 +198,10 @@ def main() -> None:
                 plural += 1
                 skipped_plural += 1
                 continue
-            if not entry.msgstr:
+            reviewed_msgstr = translation_overrides.get(
+                (review["module"], review["branch"], entry.msgid), entry.msgstr
+            )
+            if not reviewed_msgstr:
                 continue
             singular += 1
             msgctxt = context_overrides.get(
@@ -203,7 +214,7 @@ def main() -> None:
             key = (msgctxt, entry.msgid)
             target = existing.get(key)
             if target is None:
-                target = polib.POEntry(msgid=entry.msgid, msgstr=entry.msgstr, msgctxt=msgctxt,
+                target = polib.POEntry(msgid=entry.msgid, msgstr=reviewed_msgstr, msgctxt=msgctxt,
                                        comment=f"from gnome:reviewed/{review['module']}/{review['branch']}")
                 tm.append(target)
                 existing[key] = target
@@ -211,10 +222,10 @@ def main() -> None:
                 added += 1
                 if msgctxt and msgctxt.startswith("GNOME catalog: "):
                     contextual_variants_added += 1
-            elif target.msgstr != entry.msgstr:
+            elif target.msgstr != reviewed_msgstr:
                 # A completed line review is authoritative. Keep an audit
                 # trail when replacing an older context-free TM suggestion.
-                target.msgstr = entry.msgstr
+                target.msgstr = reviewed_msgstr
                 source = f"from gnome:reviewed/{review['module']}/{review['branch']}"
                 if source not in target.comment.splitlines():
                     target.comment = f"{target.comment}\n{source}".strip()
@@ -294,7 +305,8 @@ def main() -> None:
         "added_singular_pairs": added, "updated_reviewed_pairs": updated,
         "contextual_variants_added": contextual_variants_added,
         "plural_pairs_not_in_context_free_compendium": skipped_plural,
-        "note": "Plural pairs remain in their reviewed PO archives. Explicit context overrides and automatically scoped conflicting module translations keep ambiguous variants separate in sv-gnome.po; TMX stores project provenance and gettext context metadata.",
+        "reviewed_translation_overrides_applied": len(translation_overrides),
+        "note": "Plural pairs remain in their reviewed PO archives. Explicit context and reviewed-translation overrides preserve corrected shared terminology; automatically scoped conflicting module translations keep ambiguous variants separate in sv-gnome.po. TMX stores project provenance and gettext context metadata.",
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"added={added} updated={updated} plural_skipped={skipped_plural} sources={len(sources)} "
           f"progress_added={progress_added} progress_updated={progress_updated}")
