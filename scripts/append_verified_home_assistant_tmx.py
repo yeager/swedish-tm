@@ -19,7 +19,13 @@ from xml.etree import ElementTree as ET
 
 def unit(entry: dict[str, str]) -> str:
     required = {"key", "key_id", "translation_id", "en", "sv"}
-    optional = {"verification_method", "verified_date", "status", "source_revision"}
+    optional = {
+        "verification_method",
+        "verified_date",
+        "status",
+        "source_revision",
+        "previous_review",
+    }
     if not required.issubset(entry) or not set(entry).issubset(required | optional) or any(not entry[name] for name in required):
         raise ValueError("each entry must have non-empty key_id, key, translation_id, en and sv")
     # JSON producers may emit these numeric Lokalise identifiers as JSON
@@ -28,7 +34,7 @@ def unit(entry: dict[str, str]) -> str:
     key_id = str(entry["key_id"])
     if not translation_id.isdigit() or not key_id.isdigit():
         raise ValueError(f"{entry['key']}: IDs must be decimal")
-    properties = (
+    properties = [
         ("source", entry["key"]),
         ("lokalise-key-id", key_id),
         ("lokalise-project-id", "130246255a974bd3b5e8a1.51616605"),
@@ -36,13 +42,41 @@ def unit(entry: dict[str, str]) -> str:
         ("status", entry.get("status", "saved-and-read-back")),
         ("verified-date", entry.get("verified_date", "2026-11-20")),
         ("source-revision", entry.get("source_revision", "")),
-    )
+    ]
+    if entry.get("previous_review"):
+        properties.append(("review-history", entry["previous_review"]))
     props = "".join(f'<prop type="{name}">{escape(value)}</prop>' for name, value in properties)
     return (
         f'<tu tuid="lokalise:{translation_id}">{props}'
         f'<tuv xml:lang="en"><seg>{escape(entry["en"])}</seg></tuv>'
         f'<tuv xml:lang="sv"><seg>{escape(entry["sv"])}</seg></tuv></tu>'
     )
+
+
+def replacement_with_existing_layout(rendered_unit: bytes, original_unit: bytes) -> bytes:
+    """Keep an existing TMX unit's multiline layout when replacing its data."""
+    match = re.search(rb"\n([ \t]+)<prop\b", original_unit)
+    if match is None:
+        return rendered_unit
+    child_indent = match.group(1)
+    close_match = re.search(rb"\n([ \t]+)</tu>$", original_unit)
+    close_indent = close_match.group(1) if close_match else b""
+    segment_match = re.search(rb"\n([ \t]+)<seg\b", original_unit)
+    segment_indent = segment_match.group(1) if segment_match else child_indent + b"  "
+
+    value = rendered_unit
+    value = value.replace(b"><prop", b">\n" + child_indent + b"<prop", 1)
+    value = value.replace(b"</prop><prop", b"</prop>\n" + child_indent + b"<prop")
+    value = value.replace(b"</prop><tuv", b"</prop>\n" + child_indent + b"<tuv")
+    value = re.sub(
+        rb'(<tuv xml:lang="[^"]+">)<seg>',
+        lambda m: m.group(1) + b"\n" + segment_indent + b"<seg>",
+        value,
+    )
+    value = value.replace(b"</seg></tuv>", b"</seg>\n" + child_indent + b"</tuv>")
+    value = value.replace(b"</tuv><tuv", b"</tuv>\n" + child_indent + b"<tuv")
+    value = value.replace(b"</tuv></tu>", b"</tuv>\n" + close_indent + b"</tu>")
+    return value
 
 
 def append(canonical: Path, manifest: Path, *, write: bool) -> int:
@@ -94,7 +128,13 @@ def append(canonical: Path, manifest: Path, *, write: bool) -> int:
         data = canonical.read_bytes()
         for tuid, rendered_unit in replacements:
             pattern = rb'<tu tuid="' + re.escape(tuid.encode()) + rb'">.*?</tu>'
-            data, count = re.subn(pattern, rendered_unit.encode(), data, count=1, flags=re.DOTALL)
+            match = re.search(pattern, data, flags=re.DOTALL)
+            if match is None:
+                count = 0
+            else:
+                original_unit = match.group(0)
+                formatted_unit = replacement_with_existing_layout(rendered_unit.encode(), original_unit)
+                data, count = re.subn(pattern, formatted_unit, data, count=1, flags=re.DOTALL)
             if count != 1:
                 raise ValueError(f"could not replace canonical entry: {tuid}")
         marker = b"</body>"

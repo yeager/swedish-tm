@@ -65,8 +65,12 @@ def validate(path: Path, *, require_lokalise_ids: bool = False) -> Counter:
         # follow-ups without presenting them as fully source-verified entries.
         valid_statuses = {
             "saved-and-read-back",
+            "retroactive-correction-saved-and-read-back",
             "revalidated-prior-review",
             "verified-existing",
+            # A complete source/context review can validate the current text
+            # without requiring a translation edit or API write.
+            "reviewed-no-change",
             "source-path-follow-up",
             "reference-target-updated-and-read-back",
         }

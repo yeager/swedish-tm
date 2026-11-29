@@ -1128,3 +1128,8 @@ Nästa 120 nycklar (Lokalise-positioner 3100–3230) har radgranskats: 102 aktue
 ### Terminologikorrigering · 2026-11-29-plugin-to-insticksmodul-reconciliation
 
 Två tidigare granskade Core-mål uppdaterades retroaktivt, och en aktiv Fibaro-hjälptext rättades vid samma termgenomgång från `plugin/plugins` till `insticksmodul/insticksmoduler` enligt användarens termbeslut. Båda värdena sparades och återlästes från Lokalise; aktuell TMX uppdaterades. Se `2026-11-29-plugin-to-insticksmodul-reconciliation.md` och JSON.
+
+
+### Granskningslucka 38 · 2026-11-29
+
+120 poster, positioner 5198–5317: 92 aktuella poster (50 direkta och 42 referenser) samt 28 historiska nycklar utan aktuell källväg som redan dokumenterats. 26 ändringar sparades och API-återlästes; referenserna matchar 42/42 och platshållare 120/120. Se `2026-11-29-reviewed-core-gap-0038-position-05198-05317.md`, QA och manifest.
