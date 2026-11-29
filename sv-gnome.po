@@ -391463,6 +391463,7 @@ msgid "The WebP Export dialog"
 msgstr "Dialogrutan för WebP-export"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "When checked, the image will be saved in a way that keeps the original "
 "quality. This disables the <guilabel>Image quality</guilabel> and "
@@ -391470,41 +391471,42 @@ msgid ""
 "be saved based on the quality settings below, which may cause some loss of "
 "quality, but at a better compression ratio. This is the default."
 msgstr ""
-"När detta är markerat sparas bilden på ett sätt som bevarar den ursprungliga"
-" kvaliteten. Detta inaktiverar inställningarna "
-"<guilabel>Bildkvalitet</guilabel> och <guilabel>Alfakvalitet</guilabel>. När"
-" det inte är markerat sparas bilden utifrån kvalitetsinställningarna nedan, "
-"vilket kan ge viss kvalitetsförlust men ett bättre komprimeringsförhållande."
-" Detta är standard."
+"Om det här är markerat sparas bilden utan att den ursprungliga kvaliteten "
+"försämras. Då inaktiveras inställningarna <guilabel>Bildkvalitet</guilabel> "
+"och <guilabel>Alfakvalitet</guilabel>. Om det inte är markerat sparas bilden"
+" enligt kvalitetsinställningarna nedan. Kvaliteten kan då försämras något, "
+"men komprimeringsgraden blir bättre. Detta är standardinställningen."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
 msgid "Image quality, Alpha quality"
 msgstr "Bildkvalitet, alfakvalitet"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "These settings determine at what quality the image will be saved. A higher "
 "image quality usually means a larger filesize. When filesize is important "
 "you can check if a lower quality is still good enough for your purposes."
 msgstr ""
-"Dessa inställningar avgör med vilken kvalitet bilden sparas. Högre "
-"bildkvalitet innebär vanligen en större filstorlek. När filstorleken är "
-"viktig kan du kontrollera om en lägre kvalitet fortfarande räcker för dina "
-"ändamål."
+"De här inställningarna avgör med vilken kvalitet bilden sparas. Högre "
+"bildkvalitet innebär oftast en större fil. Om filstorleken är viktig kan du "
+"kontrollera om en lägre kvalitet ändå räcker för dina behov."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
 msgid "Source Type"
 msgstr "Källtyp"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "This selects the type of image you are trying to export. Presumably this "
 "will help in deciding the best way to compress the image."
 msgstr ""
-"Detta väljer vilken typ av bild du försöker exportera. Antagligen hjälper "
-"det till att avgöra det bästa sättet att komprimera bilden."
+"Här väljer du vilken typ av bild du ska exportera. Valet kan hjälpa till att"
+" avgöra vilket komprimeringssätt som passar bäst."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "Choices are: <guilabel>Default</guilabel>, <guilabel>Picture</guilabel> for "
 "digital pictures, like portraits or inside shots, <guilabel>Photo</guilabel>"
@@ -391513,12 +391515,13 @@ msgid ""
 "<guilabel>Icon</guilabel> for small-sized colorful images, and "
 "<guilabel>Text</guilabel> for images containing mostly text."
 msgstr ""
-"Alternativen är <guilabel>Standard</guilabel>, <guilabel>Bild</guilabel> för"
-" digitala bilder, exempelvis porträtt eller inomhusbilder, "
-"<guilabel>Foto</guilabel> för utomhusfotografi med naturlig belysning, "
-"<guilabel>Teckning</guilabel> för frihands- eller linjeteckning med "
-"högkontrastdetaljer, <guilabel>Ikon</guilabel> för små färgstarka bilder "
-"samt <guilabel>Text</guilabel> för bilder som främst innehåller text."
+"Alternativen är följande: <guilabel>Standard</guilabel>, "
+"<guilabel>Bild</guilabel> för digitalbilder som porträtt och interiörbilder,"
+" <guilabel>Foto</guilabel> för utomhusfotografier i naturligt ljus, "
+"<guilabel>Teckning</guilabel> för handritade bilder eller linjeteckningar "
+"med detaljer i hög kontrast, <guilabel>Ikon</guilabel> för små färgbilder "
+"och <guilabel>Text</guilabel> för bilder som till största delen innehåller "
+"text."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
 msgid ""
@@ -749086,3 +749089,110 @@ msgstr ""
 #. from gnome:reviewed/gimp-help/master/dialogs
 msgid "When the above setting is enabled, you can enter your comment here."
 msgstr "När inställningen ovan är aktiverad kan du skriva kommentaren här."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid ""
+"This allows you to set the suffix that will be added to the name of your "
+"image. The name with suffix will be used to write the mask file."
+msgstr ""
+"Här kan du ange suffixet som läggs till bildens namn. Namnet med suffix "
+"används när maskfilen skrivs."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid "Mask file extensions"
+msgstr "Maskfilens filändelser"
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid ""
+"When checked, a separate mask file will be created. The mask file contains "
+"the alpha channel for the XBM image. This setting is only enabled when your "
+"image has an alpha channel."
+msgstr ""
+"Om det här är markerat skapas en separat maskfil. Maskfilen innehåller "
+"alfakanalen för XBM-bilden. Inställningen är bara tillgänglig om bilden har "
+"en alfakanal."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid "Use Sharp YUV"
+msgstr "Använd Sharp YUV"
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid ""
+"When checked, a sharper and more accurate RGB to YUV conversion method is "
+"used to export the image. This can better preserve fine details like thin "
+"lines in the final image. Setting this option can increase the export time "
+"for an image, and it is only available when <guilabel>Lossless</guilabel> is"
+" not checked."
+msgstr ""
+"Om det här är markerat används en skarpare och mer exakt metod för RGB-till-"
+"YUV-konvertering när bilden exporteras. Det kan bevara fina detaljer, till "
+"exempel tunna linjer, bättre i den färdiga bilden. Exporten kan ta längre "
+"tid med det här alternativet. Det är bara tillgängligt när "
+"<guilabel>Förlustfri</guilabel> inte är markerat."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid ""
+"When enabled, an animation will be created, where each layer is a separate "
+"frame in the animation."
+msgstr ""
+"När det här är aktiverat skapas en animering där varje lager blir en separat"
+" bildruta."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid ""
+"The Playstation TIM file format is a standard image file format for the Sony"
+" Playstation. It supports 4- and 8-bit indexed images, as well as 15- and "
+"24-bit full color images."
+msgstr ""
+"TIM är ett standardiserat bildfilformat för Sony PlayStation. Det stöder 4- "
+"och 8-bitars indexerade bilder samt 15- och 24-bitars bilder i full färg."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid "Select the type of TIM texture to export. Choices are:"
+msgstr "Välj vilken typ av TIM-textur som ska exporteras. Alternativen är:"
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid "Export as 4-bits (16 colors) indexed image."
+msgstr "Exportera som en 4-bitars indexerad bild (16 färger)."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid "Export as 8-bits (256 colors) indexed image."
+msgstr "Exportera som en 8-bitars indexerad bild (256 färger)."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid "Export as 16-bits RGB color image."
+msgstr "Exportera som en 16-bitars RGB-färgbild."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid "Export as 24-bits RGB image."
+msgstr "Exportera som en 24-bitars RGB-bild."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid "The origin X and Y coordinates of the image."
+msgstr "Bildens ursprungspunkt anges med X- och Y-koordinaterna."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid ""
+"The palette X and Y coordinates. Only used when one of the indexed formats "
+"is chosen."
+msgstr ""
+"Palettens X- och Y-koordinater. Används bara när ett indexerat format har "
+"valts."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid ""
+"No compression is used. This is fast, and lossless, but the resulting file "
+"can be very large."
+msgstr ""
+"Ingen komprimering används. Det går snabbt och är förlustfritt, men den "
+"resulterande filen kan bli mycket stor."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid ""
+"The image is compressed using the <quote>Lempel-Ziv-Welch</quote> algorithm,"
+" a lossless compression technique. This is efficient and fast. More "
+"information at <xref linkend=\"bibliography-online-wkpd-lzw\"/>."
+msgstr ""
+"Bilden komprimeras med algoritmen <quote>Lempel-Ziv-Welch</quote>, en "
+"förlustfri komprimeringsmetod. Den är effektiv och snabb. Mer information "
+"finns i <xref linkend=\"bibliography-online-wkpd-lzw\"/>."
