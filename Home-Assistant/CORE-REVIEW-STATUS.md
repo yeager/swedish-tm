@@ -1178,3 +1178,7 @@ Två delade Generic-referenser uppdaterades efter sina ägartexter; API-återlä
 ### Granskningslucka 45 · 2026-11-29
 
 120 positioner (6038–6157): 47 direkta källmatchningar, 53 live-referenser och 20 historiska källvägar. Nitton nycklar mappades till 13 aktiva mål; en Volvo On Call-nyckel följs upp historiskt. 17 texter sparades och API-återlästes. Referenser 53/53, platshållare 120/120. `svlang` utan skrivregelfel eller anglicismer; Hunspell-namnunderlaget uppdaterades. TMX validerar med 47 784 poster. Se `2026-11-29-reviewed-core-gap-0045-position-06038-06157.md`, QA och manifest.
+
+### Granskningslucka 49 · 2026-11-29
+
+120 positioner (6518–6637): 30 direkta källmatchningar, 22 live-referenser och 68 historiska källvägar. 65 historiska nycklar mappades till aktiva ägare; två gamla Scrape-menyposter står kvar som uppföljningar. En strukturell plural-/containerpost exkluderades från TMX. 25 ändringar sparades och API-återlästes. Referenser 22/22; platshållare 119/119 vanliga strängar; tomma mål 0. `svlang` gav inga skrivregelfel eller anglicismer. Källtextfelet `Beautifulsoup` rapporterades i [Home Assistant Core issue #195310](https://github.com/home-assistant/core/issues/195310). TMX validerar med **48 125 poster**. Nästa gap-indexposition: **6638**. Core-granskningen fortsätter. Se `2026-11-29-reviewed-core-gap-0049-position-06518-06637.md` och JSON-underlagen.
