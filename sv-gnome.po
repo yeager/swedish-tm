@@ -387916,19 +387916,21 @@ msgid "Colormap Dialog"
 msgstr "Dialogrutan Färgkarta"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid "An indexed image with 6 colors and its Colormap dialog"
-msgstr "En indexerad bild med sex färger och dess dialogruta Färgkarta"
+msgstr "En indexerad bild med sex färger och dialogrutan Färgkarta"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "The Colormap (Indexed Palette is a better name) dialog allows you to edit "
 "the colormap of an indexed image. (If the mode of the active image is RGB or"
 " Grayscale instead of Indexed, the dialog is empty and unusable.)"
 msgstr ""
-"Dialogrutan Färgkarta, där Indexpalett är ett bättre namn, låter dig "
-"redigera färgkartan för en indexerad bild. Om den aktiva bilden har läget "
-"RGB eller Gråskala i stället för Indexerad är dialogrutan tom och "
-"oanvändbar."
+"Dialogrutan Färgkarta (”Indexpalett” vore ett bättre namn) låter dig "
+"redigera färgkartan i en indexerad bild (om den aktiva bilden har läget RGB "
+"eller Gråskala i stället för Indexerad är dialogrutan tom och kan inte "
+"användas.)"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
 msgid ""
@@ -387971,16 +387973,18 @@ msgid "Colormaps and Indexed Images"
 msgstr "Färgkartor och indexerade bilder"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "In an Indexed image, instead of being assigned a color directly (as happens "
 "in RGB and Grayscale images), colors are assigned to pixels by an indirect "
 "method, using a look-up table called a <emphasis>colormap</emphasis>."
 msgstr ""
-"I en indexerad bild tilldelas färger bildpunkter indirekt med en "
+"I en indexerad bild tilldelas färger bildpunkterna indirekt genom en "
 "uppslagstabell som kallas <emphasis>färgkarta</emphasis>, i stället för "
 "direkt som i RGB- och gråskalebilder."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "To determine the color that should be shown for that pixel, GIMP looks up "
 "the index in the image's colormap. Each indexed image has its own private "
@@ -387989,15 +387993,15 @@ msgid ""
 "RGB color. There are no rules restricting the colors that can be assigned to"
 " an index or the order they appear in: any index can be assigned any color."
 msgstr ""
-"För att avgöra vilken färg som ska visas för en bildpunkt slår GIMP upp "
-"indexet i bildens färgkarta. Varje indexerad bild har en egen färgkarta. I "
-"GIMP kan en färgkarta innehålla högst 256 poster. I en färgkarta med maximal"
-" storlek tilldelas varje index från 0 till 255 en godtycklig RGB-färg. Det "
-"finns inga regler som begränsar vilka färger som kan tilldelas ett index "
-"eller i vilken ordning de visas: varje index kan tilldelas vilken färg som "
-"helst."
+"För att avgöra vilken färg som ska visas för en bildpunkt slår GIMP upp dess"
+" index i bildens färgkarta. Varje indexerad bild har en egen färgkarta. I "
+"GIMP kan en färgkarta innehålla högst 256 poster. I en fullstor färgkarta "
+"tilldelas varje index från 0 till 255 en godtycklig RGB-färg. Det finns inga"
+" regler för vilka färger som kan tilldelas ett index eller i vilken ordning "
+"de visas: varje index kan tilldelas vilken färg som helst."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "It is important to realize that the colors in the colormap are the "
 "<emphasis>only colors available</emphasis> for an indexed image (that is, "
@@ -388011,14 +388015,15 @@ msgid ""
 msgstr ""
 "Det är viktigt att förstå att färgerna i färgkartan är de <emphasis>enda "
 "tillgängliga färgerna</emphasis> för en indexerad bild, såvida du inte "
-"lägger till nya färger i färgkartan. Det påverkar många GIMP-åtgärder "
-"väsentligt. Vid exempelvis en mönsterfyllning kan GIMP vanligen inte hitta "
-"exakt rätt färger i färgkartan, utan approximerar dem med närmast "
-"tillgängliga färg. Detta kallas ibland <link linkend=\"glossary-"
+"lägger till nya färger i färgkartan. Det påverkar många GIMP-åtgärder: vid "
+"en mönsterfyllning kan GIMP vanligen inte hitta exakt rätt färger i "
+"färgkartan, utan approximerar dem med den närmaste tillgängliga färgen. "
+"Detta kallas ibland <link linkend=\"glossary-"
 "quantization\">kvantisering</link>. Om färgkartan är alltför begränsad eller"
-" illa vald kan detta lätt ge mycket dålig bildkvalitet."
+" illa vald kan bildkvaliteten bli mycket dålig."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "The Colormap dialog allows you to alter the colormap for an image, either by"
 " creating new entries, or by changing the colors for the existing entries. "
@@ -388030,7 +388035,7 @@ msgstr ""
 "I dialogrutan Färgkarta kan du ändra en bilds färgkarta genom att skapa nya "
 "poster eller ändra färgerna i befintliga poster. Om du ändrar färgen som hör"
 " till ett visst index återspeglas ändringen i hela bilden som ett färgskifte"
-" för alla bildpunkter som har indexet. Posterna numreras med 0 i övre "
+" för alla bildpunkter med det indexet. Posterna numreras med 0 i det övre "
 "vänstra hörnet, 1 till höger om den och så vidare."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
@@ -388038,32 +388043,35 @@ msgid "Using the Colormap dialog"
 msgstr "Använda dialogrutan Färgkarta"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid "Here are the operations you can perform using this dialog:"
-msgstr "Här är de åtgärder du kan utföra med dialogrutan:"
+msgstr "Med dialogrutan kan du utföra följande åtgärder:"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
 msgid "Click on a color entry"
 msgstr "Klicka på en färgpost"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "This sets GIMP's foreground color to the color you click on, as shown in the"
 " Toolbox color area. As a result, this color will be used for the next "
 "painting operation you do."
 msgstr ""
-"Detta anger GIMP:s förgrundsfärg till färgen du klickar på, vilket visas i "
-"verktygslådans färgområde. Färgen används sedan vid nästa målningsåtgärd."
+"Detta anger GIMP:s förgrundsfärg till den färg du klickar på, vilket visas i"
+" verktygslådans färgområde. Färgen används sedan vid nästa målningsåtgärd."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
 msgid "<keycap>Ctrl</keycap>-click on a color entry"
 msgstr "<keycap>Ctrl</keycap>-klicka på en färgpost"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "This sets <acronym>GIMP</acronym>'s background color to the color you "
 "<keycap>Ctrl</keycap>-click on, as shown in the Toolbox color area."
 msgstr ""
-"Detta anger <acronym>GIMP</acronym>:s bakgrundsfärg till färgen du "
+"Detta anger <acronym>GIMP</acronym>:s bakgrundsfärg till den färg du "
 "<keycap>Ctrl</keycap>-klickar på, vilket visas i verktygslådans färgområde."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
@@ -388071,55 +388079,59 @@ msgid "Double-click on a color entry"
 msgstr "Dubbelklicka på en färgpost"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "This sets GIMP's foreground color to the color you click on, and also brings"
 " up a Color Editor that allows you to change that colormap entry to a new "
 "color."
 msgstr ""
-"Detta anger GIMP:s förgrundsfärg till färgen du klickar på och öppnar också "
-"en färgredigerare där du kan ändra färgkartsposten till en ny färg."
+"Detta anger GIMP:s förgrundsfärg till den färg du klickar på och öppnar "
+"också en färgredigerare där du kan ändra färgen i färgkartsposten."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
 msgid "Color index"
 msgstr "Färgindex"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "You can select a different colormap entry by typing its index here, or "
 "clicking the spinbutton to the right."
 msgstr ""
 "Du kan välja en annan färgkartspost genom att skriva dess index här eller "
-"klicka på stegräknaren till höger."
+"klicka på snurrknappen till höger."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
 msgid "HTML-Notation"
 msgstr "HTML-notation"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "This area shows a hex-code representation (such as is used in HTML) for the "
 "color assigned to the currently selected colormap entry. You can edit the "
 "color here, instead of using a Color Editor, if you want to. See <link "
 "linkend=\"glossary-html-notation\">HTML notation</link>"
 msgstr ""
-"Området visar en hexadecimal representation, som den som används i HTML, för"
-" färgen som tilldelats den valda färgkartsposten. Du kan redigera färgen här"
-" i stället för att använda en färgredigerare. Se <link linkend=\"glossary-"
-"html-notation\">HTML-notation</link>."
+"Området visar en hexadecimal kod för färgen som tilldelats den valda "
+"färgkartsposten, av samma typ som används i HTML. Du kan ändra färgen här i "
+"stället för i en färgredigerare. Se <link linkend=\"glossary-html-"
+"notation\">HTML-notation</link>"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
 msgid "Edit color"
 msgstr "Redigera färg"
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
+#. from gnome:reviewed/gimp-help/master/dialogs
 msgid ""
 "This button (in the lower left corner of the dialog) brings up a Color "
 "Editor that allows you to change the color for the currently selected "
 "colormap entry. The effect is similar to double-clicking on the entry, "
 "except that it does not set GIMP's foreground color."
 msgstr ""
-"Knappen, längst ned till vänster i dialogrutan, öppnar en färgredigerare där"
-" du kan ändra färgen för den valda färgkartsposten. Effekten liknar ett "
+"Knappen längst ned till vänster i dialogrutan öppnar en färgredigerare där "
+"du kan ändra färgen för den valda färgkartsposten. Effekten liknar ett "
 "dubbelklick på posten, förutom att GIMP:s förgrundsfärg inte ändras."
 
 #. from gnome:reviewed/gimp-help — GIMP User Manual/master
@@ -748220,3 +748232,25 @@ msgid ""
 msgstr ""
 "Skapar en kodström som uppfyller Digital Cinema Specifications för "
 "4K-innehåll med 24 bilder/s."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid ""
+"In the <guimenu>Windows</guimenu> menu, there is a list of <link "
+"linkend=\"gimp-dockable-menu\">detached windows</link> which exists only if "
+"at least one dialog remains open. In this case, you can raise the "
+"<quote>Colormap</quote> dialog from the main menu: "
+"<menuchoice><guimenu>Windows</guimenu><guimenuitem>Colormap</guimenuitem></menuchoice>."
+msgstr ""
+"I menyn <guimenu>Fönster</guimenu> finns en lista över <link linkend=\"gimp-"
+"dockable-menu\">frikopplade fönster</link>, men bara om minst en dialogruta "
+"fortfarande är öppen. Då kan du visa dialogrutan <quote>Färgkarta</quote> "
+"från huvudmenyn: "
+"<menuchoice><guimenu>Fönster</guimenu><guimenuitem>Färgkarta</guimenuitem></menuchoice>."
+
+#. from gnome:reviewed/gimp-help/master/dialogs
+msgid ""
+"This button (in the lower left corner of the dialog) allows you to delete a "
+"color which is not used in the image from the colormap."
+msgstr ""
+"Knappen längst ned till vänster i dialogrutan tar bort en färg som inte "
+"används i bilden från färgkartan."
