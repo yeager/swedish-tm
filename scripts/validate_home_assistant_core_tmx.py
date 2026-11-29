@@ -30,6 +30,36 @@ RUNTIME_PLACEHOLDER = re.compile(
 )
 KEY_REFERENCE = re.compile(r"\[%key:[^%]+%\]")
 
+VALID_STATUSES = {
+    "saved-and-read-back",
+    "retroactive-correction-saved-and-read-back",
+    "revalidated-prior-review",
+    "verified-existing",
+    "reviewed-no-change",
+    "source-path-follow-up",
+    "reference-target-updated-and-read-back",
+}
+
+# Older, already-reviewed TMX units used descriptive values in `status` or
+# `review-status`. Keep their provenance intact while validating them using
+# the current normalized status vocabulary.
+STATUS_ALIASES = {
+    "live-value-revalidated": "revalidated-prior-review",
+    "existing-value-live-revalidated": "revalidated-prior-review",
+    "saved-and-read-back-related-source-owner": "reference-target-updated-and-read-back",
+}
+LEGACY_REVIEW_STATUSES = {
+    "reviewed in Lokalise; API source/readback checked": "revalidated-prior-review",
+    "Existing Lokalise value live revalidated": "revalidated-prior-review",
+    "Existing Lokalise value; live revalidated during review": "revalidated-prior-review",
+    "Existing Lokalise value live revalidated during row review": "revalidated-prior-review",
+    "Lokalise value changed during row review and GET-read back": "saved-and-read-back",
+    "Lokalise text changed and GET read-back": "saved-and-read-back",
+    "Lokalise text changed and GET-read back": "saved-and-read-back",
+    "Lokalise change saved and GET-read back after review": "saved-and-read-back",
+    "Previously blank live reference owner filled from matching localized alias and GET-read back": "reference-target-updated-and-read-back",
+}
+
 
 def runtime_placeholders(value: str) -> list[str]:
     """Extract runtime formatting placeholders, excluding source key aliases."""
@@ -56,27 +86,20 @@ def validate(path: Path, *, require_lokalise_ids: bool = False) -> Counter:
     for unit in units:
         tuid = unit.get("tuid")
         source = unit.find("prop[@type='source']")
-        status = unit.find("prop[@type='status']")
+        status = unit.findtext("prop[@type='status']")
+        if status is None:
+            legacy_status = unit.findtext("prop[@type='review-status']")
+            status = LEGACY_REVIEW_STATUSES.get(legacy_status)
+        status = STATUS_ALIASES.get(status, status)
         variants = unit.findall("tuv")
         languages = {item.get("{http://www.w3.org/XML/1998/namespace}lang") for item in variants}
         if source is None or not source.text:
             raise ValueError(f"{tuid}: missing source provenance")
         # Keep unresolved source-path cases in the TMX as traceable review
         # follow-ups without presenting them as fully source-verified entries.
-        valid_statuses = {
-            "saved-and-read-back",
-            "retroactive-correction-saved-and-read-back",
-            "revalidated-prior-review",
-            "verified-existing",
-            # A complete source/context review can validate the current text
-            # without requiring a translation edit or API write.
-            "reviewed-no-change",
-            "source-path-follow-up",
-            "reference-target-updated-and-read-back",
-        }
-        if status is None or status.text not in valid_statuses:
+        if status not in VALID_STATUSES:
             raise ValueError(
-                f"{tuid}: expected one of {', '.join(sorted(valid_statuses))} statuses"
+                f"{tuid}: expected one of {', '.join(sorted(VALID_STATUSES))} statuses"
             )
         if len(variants) != 2 or languages != {"en", "sv"}:
             raise ValueError(f"{tuid}: expected one en and one sv segment")
