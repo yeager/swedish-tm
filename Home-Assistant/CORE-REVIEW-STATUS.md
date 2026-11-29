@@ -1133,3 +1133,8 @@ Två tidigare granskade Core-mål uppdaterades retroaktivt, och en aktiv Fibaro-
 ### Granskningslucka 38 · 2026-11-29
 
 120 poster, positioner 5198–5317: 92 aktuella poster (50 direkta och 42 referenser) samt 28 historiska nycklar utan aktuell källväg som redan dokumenterats. 26 ändringar sparades och API-återlästes; referenserna matchar 42/42 och platshållare 120/120. Se `2026-11-29-reviewed-core-gap-0038-position-05198-05317.md`, QA och manifest.
+
+
+### Granskningslucka 39 · 2026-11-29
+
+120 positioner (5318–5437): 90 aktuella källsträngar (44 direkta och 46 referenser), 28 äldre strängar utan aktuell källväg som redan dokumenterats och två tidigare rapporterade tomma containrar. 21 textvärden ändrades och API-återlästes; referenserna matchar 46/46. De två testvärdena Tom/Tomma exkluderades från TMX eftersom källan saknar text och Lokalise kräver pluralvärden. Se `2026-11-29-reviewed-core-gap-0039-position-05318-05437.md`, QA och manifest.
