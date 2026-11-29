@@ -100,6 +100,7 @@ def append(canonical: Path, manifest: Path, *, write: bool) -> int:
         raise ValueError("manifest must contain a JSON list")
     rendered = []
     replacements = []
+    removals = []
     for entry in entries:
         rendered_unit = unit(entry)
         tuid = f"lokalise:{entry['translation_id']}"
@@ -116,6 +117,13 @@ def append(canonical: Path, manifest: Path, *, write: bool) -> int:
             # still a conflict and must never be overwritten implicitly.
             if by_id is not None and (by_key is None or by_key is by_id):
                 replacements.append((tuid, rendered_unit))
+            elif by_id is not None and by_key is by_legacy_id:
+                # Both the current translation ID and an older key-ID record
+                # exist. Replace the current translation record and remove
+                # the legacy duplicate; replacing only the legacy unit would
+                # create two TUs with the same translation ID.
+                replacements.append((tuid, rendered_unit))
+                removals.append(legacy_tuid)
             elif by_key is not None and by_key is by_legacy_id:
                 # Older UI-review records used the Lokalise key ID as tuid.
                 # A live manifest supplies the actual translation ID.
@@ -126,6 +134,11 @@ def append(canonical: Path, manifest: Path, *, write: bool) -> int:
             rendered.append(rendered_unit)
     if write:
         data = canonical.read_bytes()
+        for tuid in removals:
+            pattern = rb'<tu tuid="' + re.escape(tuid.encode()) + rb'">.*?</tu>'
+            data, count = re.subn(pattern, b"", data, count=1, flags=re.DOTALL)
+            if count != 1:
+                raise ValueError(f"could not remove legacy canonical entry: {tuid}")
         for tuid, rendered_unit in replacements:
             pattern = rb'<tu tuid="' + re.escape(tuid.encode()) + rb'">.*?</tu>'
             match = re.search(pattern, data, flags=re.DOTALL)
@@ -159,6 +172,10 @@ def append(canonical: Path, manifest: Path, *, write: bool) -> int:
                 raise ValueError("missing closing TMX body")
         if rendered:
             data = data[:index] + ("\n" + "\n".join(rendered) + "\n").encode() + data[index:]
+        output_root = ET.fromstring(data)
+        output_ids = [item.get("tuid") for item in output_root.findall("./body/tu")]
+        if len(output_ids) != len(set(output_ids)):
+            raise ValueError("write would create duplicate TMX translation IDs")
         canonical.write_bytes(data)
     return len(rendered) + len(replacements)
 
