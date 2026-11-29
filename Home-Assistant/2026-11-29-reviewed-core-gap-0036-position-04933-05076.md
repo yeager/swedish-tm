@@ -133,6 +133,6 @@ Radgranskad 2026-11-29 mot Core-revision `d196f8e1c81f381e13aff5c16173a065e4d63d
 
 - De 10 äldre nycklarna saknar exakt aktuell Core-sökväg; samtliga är redan rapporterade.
 - De två sensorfälten `Precision` har källhjälptext som anger antal decimaler; svenska etiketter harmoniserades därför till **Antal decimaler**.
-- `svlang skrivregler --enable-interpunktion` och `svlang svengelska` gav inga träffar. Hunspell-SV flaggade fyra giltiga svenska HA-sammansättningar; de har lagts till som ordlistetermer och regressioner. `python3 -m unittest discover -s tools/hunspell-sv/tests -v`: 19/19 godkända; ingen ny release skapades.
+- `svlang skrivregler --enable-interpunktion` och `svlang svengelska` gav inga träffar. Hunspell-SV flaggade fyra giltiga svenska HA-sammansättningar; de har lagts till som ordlistetermer och regressioner. `python3 -m unittest discover -s tools/hunspell-sv/tests -v`: 20/20 godkända; ingen ny release skapades.
 - Terminologirapporten korrigerades samtidigt: dess tabellrubrik hade tidigare räknats som termpost och dess källstigar pekade fel. Den validerade rapporten har 213 termposter och kommentarer på alla rader.
 - Lokalise `is_reviewed` kan inte sättas med tillgänglig tokenroll (tidigare HTTP 403 `No permission to update translation status`); textvärdena är sparade och API-återlästa.
