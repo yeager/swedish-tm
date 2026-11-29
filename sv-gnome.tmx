@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tmx version="1.4">
-  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261129T052011Z">
+  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261129T052949Z">
     <note>Swedish GNOME Translation Memory</note>
   </header>
   <body>
@@ -733231,6 +733231,106 @@ Lägg först till en alfakanal</seg></tuv>
       <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
       <tuv xml:lang="en"><seg>This is a bilinear filter, may enable better switching between mipmaps.</seg></tuv>
       <tuv xml:lang="sv"><seg>Det här är ett bilinjärt filter som kan ge bättre övergångar mellan mipmap-bilder.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This is a polyphase box filter. Outside of the &lt;guilabel&gt;Lanczos&lt;/guilabel&gt; and &lt;guilabel&gt;Kaiser&lt;/guilabel&gt; filters, it’s a good choice for most cases and also much faster than other filters.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här är ett polyfasfilter med rektangulär kärna. Bortsett från &lt;guilabel&gt;Lanczos&lt;/guilabel&gt; och &lt;guilabel&gt;Kaiser&lt;/guilabel&gt; är det ett bra val i de flesta fall och dessutom mycket snabbare än andra filter.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This uses a triangle filter. The kernel has a larger width and thus produces blurrier results than the &lt;guilabel&gt;Box&lt;/guilabel&gt; filter.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här använder ett triangelfilter. Kärnan är bredare och ger därför mer oskärpa än filtret &lt;guilabel&gt;Ruta&lt;/guilabel&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This is a gaussian type filter.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här är ett gaussiskt filter.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This is a trilinear filter.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här är ett trilineärt filter.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This filter is used primarily to reduce loss of detail while upsampling.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filtret används främst för att minska detaljförlust vid uppskalning.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This is similar to the &lt;guilabel&gt;Kaiser&lt;/guilabel&gt; filter. The results are usually indistinguishable between the two. Lanczos may handle ringing and artifacts better. This filter can be further tweaked using the &lt;guilabel&gt;Wrap mode&lt;/guilabel&gt; setting.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här liknar filtret &lt;guilabel&gt;Kaiser&lt;/guilabel&gt; och resultaten går oftast inte att skilja åt. Lanczos kan hantera ringningar och artefakter bättre. Filtret kan finjusteras med inställningen &lt;guilabel&gt;Övergångsläge&lt;/guilabel&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This filter is generally considered the best choice for downsampling, but in order to obtain best results it is advisable to experiment with the &lt;guilabel&gt;Wrap mode&lt;/guilabel&gt; setting. Otherwise the resulting images could suffer from fringing artifacts or the result may not be as sharp as desired.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här filtret anses i allmänhet vara bäst för nedskalning. Prova gärna olika värden för &lt;guilabel&gt;Övergångsläge&lt;/guilabel&gt; för att få bästa resultat. Annars kan bilderna få fransartefakter eller bli mindre skarpa än önskat.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>When evaluating the color of texels that are near the border, most of the filters usually sample outside of the texture. This setting determines how these samples are handled.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När färgen på texlar nära kanten beräknas hämtar de flesta filter vanligtvis färgdata utanför texturen. Den här inställningen avgör hur sådana sampel hanteras.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This generally looks good enough. Often better results can be achieved by explicitly specifying one of the next modes.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här ser oftast tillräckligt bra ut. Ofta blir resultatet bättre om du uttryckligen väljer något av de följande lägena.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>Mirroring is used for many other image processing operations, like normal map generation, and is generally considered the best option. It takes the data from the other side of the image.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Spegelvändning används även i många andra bildbehandlingsoperationer, till exempel när normalkartor skapas, och anses i allmänhet vara det bästa alternativet. Bilddata hämtas då från den motsatta sidan.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This takes the data outside the edges from the value just inside it.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utanför kanterna används värdet från bildpunkten precis innanför kanten.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>This clamps the data outside the edges to the values at the edges.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utanför kanterna används värdena från själva kanterna.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>Apply gamma correction</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tillämpa gammakorrigering</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>When checked, uses gamma correction for mipmap filtering. This adjusts the reflectiveness of an object while also making the entire image lighter or darker, depending on the value used below.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om det här är markerat används gammakorrigering vid filtrering av mipmap-bilder. Den justerar objektets reflektionsförmåga och gör samtidigt hela bilden ljusare eller mörkare, beroende på värdet nedan.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>When checked, uses the sRGB color space for gamma correction of mipmaps.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om det här är markerat används sRGB-färgrymden för gammakorrigering av mipmap-bilder.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>You can set the desired &lt;guilabel&gt;Gamma&lt;/guilabel&gt; value to be used for gamma correction here.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här kan du ange önskat värde för &lt;guilabel&gt;Gamma&lt;/guilabel&gt; vid gammakorrigeringen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>Preserve alpha test coverage</seg></tuv>
+      <tuv xml:lang="sv"><seg>Behåll alfatesttäckning</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>When checked, this preserves alpha test coverage for alpha channel maps, based on a threshold set below.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om det här är markerat bevaras alfatesttäckningen för alfakanalmappningar utifrån tröskelvärdet nedan.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>Alpha test threshold</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tröskelvärde för alfatest</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gimp-help/master/dialogs</prop>
+      <tuv xml:lang="en"><seg>The threshold value to be used for preserving test coverage of alpha channels.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tröskelvärdet som används för att bevara alfatesttäckningen för alfakanaler.</seg></tuv>
     </tu>
   </body>
 </tmx>
