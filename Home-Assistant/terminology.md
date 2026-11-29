@@ -241,3 +241,10 @@ påfyllningsräknare.
 | From Harbour (ferry route) | avgångshamn | Startpunkt för en färjerutt. |
 | To Harbour (ferry route) | ankomsthamn | Slutpunkt för en färjerutt. |
 | Application credentials (Home Assistant) | autentiseringsuppgifter för program | Home Assistants uppgifter för att ett program ska kunna autentisera sig mot en tjänst. |
+
+| Power production phase Lx | producerad effekt i fas Lx | DSMR momentaneffekt; använd samma fras för L1, L2 och L3. |
+| Power consumption phase Lx | förbrukad effekt i fas Lx | DSMR momentaneffekt; använd samma fras för L1, L2 och L3. |
+| Voltage sag count | antal spänningsdippar i fas Lx | DSMR-räknare för kortvariga spänningssänkningar; Svenska kraftnät använder termen spänningsdipp. |
+| Voltage swell count | antal spänningshöjningar i fas Lx | DSMR-räknare för kortvariga spänningshöjningar. |
+| Room size (square meters) | rumsstorlek | Rituals Perfume Genie-inställning som väljer rumsytan i kvadratmeter. |
+| Device override (Insteon) | åsidosättning för enheten | Menyåtgärd för att lägga till eller ta bort särskilda enhetsinställningar. |
