@@ -1285,3 +1285,54 @@ Två delade Generic-referenser uppdaterades efter sina ägartexter; API-återlä
 ### Batch 75: 9638–9757
 
 120 positioner granskades mot Core `caed1d35c8939e89e5a4431cb4e0efb5429eefca`: 79 direkta källmatchningar, 30 referenser (21 unika live-ägare), 11 källvägar utan aktuellt blad. Samtliga 30 referenser verifierade. Alla 11 gamla vägar fanns i full-core saknadsrapporten 2026-11-25; 3 mappades till aktiva YouTube/gemensamma ägare, 8 historiska TM-poster. 21 textvärden sparades och API-återlästes; 4 var retroaktiva DSMR-fasrättningar. Tomma mål 0, platshållaravvikelser 0, tidigare radgranskade 0. svlang utan fel. Hunspellregressioner för spänningsdipp och rumsstorlek passerar; verktygsgrenen pushad utan extra release. Lokalise nekar `is_reviewed` med HTTP 403. TMX validerar med 111 poster. Nästa position: **9758**. Se `2026-11-29-reviewed-core-gap-0075-position-09638-09757.md`.
+
+### Batch 76: 9758–9877
+
+120 positioner granskade mot Core `caed1d35c8939e89e5a4431cb4e0efb5429eefca`: 25 direkta källmatchningar, 95 referensrader och 17 live-ägare; alla referenser verifierade. Tomma mål 0, platshållaravvikelser 0, pluralrader 0. 15 ändringar i intervallet samt 3 retroaktiva rättningar på dag 5 sparades/lästes tillbaka. Tolv äldre nycklar hittades; 11 tidigare förslag var redan sparade, en felaktig rekommendation om lättare regn ersattes. Hunspell kompletterades med väderkod och böjningar, utan ny release. Lokalise `is_reviewed`-flagga kan inte ändras (HTTP 403); textvärden sparade och återlästa. TMX validerad med 50267 poster. Nästa position **9878**. Se `2026-11-29-reviewed-core-gap-0076-position-09758-09877.md`.
+
+### Batch 77: 9878–9997
+
+120 rader granskade mot Core `caed1d35c8939e89e5a4431cb4e0efb5429eefca`: 92 direkta källmatchningar, 28 referenser och 21 ägare; alla referenser verifierade. Alla 120 täcktes av historiska sidor 494–500, och gamla granskningsnoteringar stämdes av mot stabil nyckelordning. Skillnader mot 2026-11-28-snapshoten: 22, varav 3 rättades i batch 76 och 19 sparades/lästes tillbaka i denna batch. Nederbördssensorernas namn preciserades utifrån enheterna mm respektive mm/h. Tomma mål, platshållaravvikelser, pluraler och svlang/Hunspell-fel: 0. TMX validerad med 50384 poster; 117 nya ID och 3 uppdaterade från batch 76. Nästa position **9998**. Se `2026-11-29-reviewed-core-gap-0077-position-09878-09997.md`.
+
+### Batch 78: 9998–10117
+
+120 rader återgranskade mot Core `caed1d35c8939e89e5a4431cb4e0efb5429eefca`; alla 120 finns i historiska sidor 500–506. 73 direkta källmatchningar, 45 live-referenser och 25 ägare; 45/45 referenser verifierade. Två äldre källvägar saknar aktiva blad och dokumenteras som uppföljning. Åtta översättningar rättades, sparades och API-återlästes: Roborock punktstädning, Yale radiosignalstörning, group maximum/variationsbredd, två multiprotokollmenyreferenser, YAML-plattformsvarning och YouTube-återautentisering. Tomma mål 0, pluraler 0, platshållaravvikelser 0. `svlang skrivregler` utan fel. Hunspell saknade det belagda ordet `arsin`; ordlista och regressionstest uppdaterade i gren `codex/ha-arsin-20261129` (`633bac0`), 19 tester passerade; ingen release skapades. TMX före batchen hade 50 384 poster, 14 batchnycklar var redan representerade (2 inaktuella), 106 läggs till. TMX validerad med 50 490 poster; 106 nya poster och 14 uppdaterade. Nästa position **10118**. Se `Lokalise/{prefix}.md`.
+
+### Batch 79: 10118–10237
+
+120 rader granskade mot aktuell Core `7c74666feee00510df9b690fd6bcbdc5cc40e700`; samtliga fanns i tidigare rapportsidor. 104 direkta källnycklar, 9 referenser med livehämtade ägare och 7 äldre källvägar utan lokalt blad (uppföljning dokumenterad). 22 ändringar sparades och API-återlästes: AirQ fosfin/silan, AdGuard bearbetningstid, Airthings BLE radonmedelvärden/status, BAF rörelsedetektering och värmeassistans, ESPHome tillåtelsemeddelanden och EasyEnergy-prisetiketter. Fyra ytterligare ändringar gjordes efter Hunspell-granskning: `metantiol`, BAF-värmeassistans och `Varmare ljus vid dimring`. Tomma 0, pluraler 0, platshållaravvikelser 0; alla 120 hade tidigare rapporttäckning. TMX validerad med 50610 poster; 3 nya, 117 befintliga enheter uppdaterade/återverifierade. Nästa position **10238**. Se `Lokalise/2026-11-29-reviewed-core-gap-0079-position-10118-10237.md` och JSON-underlagen.
+
+### Batch 80: 10238–10357
+
+120 rader återgranskade mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700`; alla fanns i tidigare sidorapporter. 85 direkta källnycklar, 5 verifierade referenser och 30 äldre BMW Connected Drive-nycklar utan aktiva entitetstexter eftersom integrationen tagits bort. 25 ändringar sparades och API-återlästes: EasyEnergy-priser, Dormakaba hakregel, Environment Canada-vädertermer/Humidex, EDL21-mätarnamn och Dremel temperaturmål. Platshållare 120/120; tomma 0; pluraler 0. `svlang` utan fynd; Hunspell 20 tester passerar (gren `codex/ha-core-terms-20261129`, commit `1d5fdaf`). TMX validerad med 50730 unika enheter, 120 nya och 0 uppdaterade. Nästa position **10358**. Se `Lokalise/2026-11-29-reviewed-core-gap-0080-position-10238-10357.md` och JSON-underlagen.
+
+### Batch 81: 10358–10477
+
+120 rader återgranskade mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700`; alla hade historisk rapporttäckning. 104 direkta källnycklar, 8/8 live-verifierade referensrader, och åtta äldre vägar: en EufyLife-viktpost mappad till gemensam aktiv ägare; sex Flipr- och en Flick Electric-post kommer från borttagna integrationer. Åtta unika värden korrigerades; nio API-skrivningar och återläsningar gjordes, inklusive en språkförfining av samma SwitchBot-nyckel: EnergyZero timpriser, Eufy vikt, SwitchBot Bot-läge och Litter-Robot-portionsstorlek/väntetid. Platshållare 120/120; tomma 0; pluraler 0. `svlang` utan fynd; Hunspell 20 tester passerar (gren `codex/ha-core-terms-20261129`, commit `1d5fdaf`). TMX validerad med 50850 enheter, 120 nya. Nästa position **10478**. Se `Lokalise/2026-11-29-reviewed-core-gap-0081-position-10358-10477.md` och JSON-underlagen.
+
+### Batch 82: 10478–10597 (backfill)
+
+120 rader granskade mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700`; alla hade historisk rapporttäckning. 99 direkta nycklar, 16/16 liveverifierade referenser och fem äldre källpaths mappade till aktuella generella ägare eller ersatta config-fält. Tre ändringar sparades och återlästes: Flume aktuellt flöde, månadsperiodens etikett och LOQED:s länkade instruktion. Platshållare 120/120, tomma mål 0, pluraler 0. `svlang` utan fynd; Hunspell-regressioner 20/20. TMX 51211 poster, 0 nya och 120 uppdaterade. Nästa position **10598**. Se `2026-11-29-reviewed-core-gap-0082-position-10478-10597.md` och JSON-underlagen.
+
+### Batch 83: 10598–10717
+
+120 rader livegranskade mot aktuell Core; manifestets fullständiga nycklar motsvarar positionerna 10598–10717. Åtta rättningar sparades och återlästes. TMX validerad med 50970 poster. Se `2026-11-29-reviewed-core-gap-0083-position-10598-10717.md`.
+
+### Batch 84: 10718–10837
+
+120 rader livegranskade mot aktuell Core; manifestets fullständiga nycklar motsvarar positionerna 10718–10837. 29 ändringar och en LIFX-referensägare sparades och återlästes. TMX validerad med 51091 poster. Se `2026-11-29-reviewed-core-gap-0084-position-10718-10837.md`. Nästa position **10838**.
+
+### Batch 85: 10838–10957
+
+120 rader återgranskade mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700` och tidigare rapporter: 109 direkta källnycklar, 8/8 liveverifierade referenser och tre historiska källpaths mappade till aktiva ägare. 28 strängar rättades, sparades och API-återlästes: RDW-fordonstermer, vindkyla, RainMachine-begränsningar och pulser, PVOutput specifik produktion samt Plugwise tariffperioder och wattmätningar. Platshållare 120/120, tomma 0, pluraler 0. `svlang` utan fynd; Hunspell 20/20 tester och inga oerkända svenska ord efter att `aviseringstagg`, `PM5`, `Transmogrifier` och läckagepulsböjningar lagts till (gren `codex/ha-core-terms-20261129`, commit `c5ecc92`). TMX 51331 poster, 120 nya, 0 uppdaterade/återverifierade. Nästa position **10958**. Se `2026-11-29-reviewed-core-gap-0085-position-10838-10957.md` och JSON-underlagen.
+
+### Batch 86: 10958–11077
+
+120 rader återgranskade mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700`: 67 direkta källnycklar, 2/2 liveverifierade referenser och 51 äldre källpaths mappade till aktiva sensor-/SQL-/Sensibo-ägare. 14 ändringar sparades och API-återlästes: Plugwise låg-/högpristid, effekt-/gas-/nettomätvärden, Sensibo Climate React och AirQ samt Slack sluttid för Stör ej. Två gamla SQL-beskrivningar skiljer sig från aktiva ägare och dokumenteras som historiska alias. Platshållare 120/120, tomma 0, pluraler 0. `svlang` utan fynd; Hunspell 20/20 och inga okända svenska ord (gren `codex/ha-core-terms-20261129`, commit `7530500`). TMX 51440 poster, 109 nya, 11 uppdaterade. Nästa position **11078**. Se `2026-11-29-reviewed-core-gap-0086-position-10958-11077.md` och JSON-underlagen.
+
+### Batch 87: 11078–11197
+
+
+### Batch 87: 11078–11197
+
+120 rader återhämtades på nytt från Lokalise och granskades mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700` och historik. 99 direkta källmatchningar, 3 liveverifierade referenser; 14 föråldrade sökvägar mappade till aktiva ägare, fyra saknar exakt aktiv motsvarighet och är dokumenterade. 21 ändringar i intervallet samt en relaterad aktiv Ring-ägare sparades och återlästes. Rättelser omfattar Roborock-feltexter, Starlink-alarmer och omstart, historiska Ring-etiketter samt CSS-färgnamn. `svlang` utan fynd; Hunspell 20/20 tester, inga oerkända målord. Ny Hunspell-vokabulär pushad (`d94ae5a`), ingen release. TMX 51559 poster; 0 nya och 121 uppdaterade/återverifierade. Nästa position **11198**. Se `2026-11-29-reviewed-core-gap-0087-position-11078-11197.md` och dess JSON-audit.

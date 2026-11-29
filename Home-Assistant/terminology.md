@@ -248,3 +248,101 @@ påfyllningsräknare.
 | Voltage swell count | antal spänningshöjningar i fas Lx | DSMR-räknare för kortvariga spänningshöjningar. |
 | Room size (square meters) | rumsstorlek | Rituals Perfume Genie-inställning som väljer rumsytan i kvadratmeter. |
 | Device override (Insteon) | åsidosättning för enheten | Menyåtgärd för att lägga till eller ta bort särskilda enhetsinställningar. |
+| Light rain | lätt regn | Buienradar-väderprognos; undvik jämförande lättare när källan bara anger light. |
+| Light snow | lätt snöfall | Buienradar-väderprognos; skriv lätt snöfall, inte lättare snöfall. |
+| Weather code | väderkod | Svensk sammansättning för Buienradars prognoskod. |
+| Rain amount (Buienradar) | regnmängd | Nederbördsgivare vars värde anges i millimeter; använd för daily, hourly, minimum och maximum amount. |
+| Minimum/maximum rain (Buienradar) | minsta/största regnmängd | Prognosspann i millimeter; undvik substantivet ”regn” ensamt efter minsta/största. |
+| Precipitation forecast average | genomsnittlig nederbördsintensitet | Buienradar anger enheten mm/h, alltså intensitet. |
+| Precipitation forecast total | total nederbörd enligt prognosen | Total mängd enligt prognosen, mätt i millimeter. |
+| spot cleaning (Roborock) | punktstädning | Status för riktad rengöring av en liten yta. |
+| radio signal jamming (Yale alarm) | radiosignalstörning | Yale-sensor för störning som hindrar hubbens radiokommunikation. |
+| Maximum (group sensor option) | maximum | Substantiv och parallellt alternativ till `Minimum`. |
+| Statistical range (group sensor) | variationsbredd | Group-källkoden beräknar maximum minus minimum. |
+| re-authenticate (YouTube) | autentisera på nytt | Idiomatisk verbfras i integrationsflödet. |
+| phosphine / hydrogen phosphide (AirQ) | fosfin | Etablerat svenskt kemiskt namn för PH₃; ILO:s svenska kemikaliekort. |
+| silane / silicon hydride (AirQ) | silan | Etablerat svenskt kemiskt namn för SiH₄; ILO:s svenska kemikalielista. |
+| processing speed (duration metric) | bearbetningstid | Följ Home Assistant-fältets `avg_processing_time` och millisekundenhet. |
+| radon 1-day average | radon, dygnsmedelvärde | Avser koncentrationens medelvärde under ett dygn. |
+| radon level (good/fair/poor) | radonstatus | Enum för kvalitetsnivå, inte mätvärde för koncentration. |
+| motion sense | rörelsedetektering | Används för funktion som detekterar rörelse, inte sensorkomponenten. |
+| current hour price | pris för aktuell timme | EasyEnergy visar pris, med varierande energi-/volymenhet. |
+
+
+| methanethiol | metantiol | Svensk kemisk term enligt Tullverkets nomenklatur. |
+| Dim to Warm (BAF light) | varmare ljus vid dimring | Beskriver att ljuset blir varmare när det dimras. |
+| Auto Comfort Heat Assist | värmeassistans i autokomfortläget | Tydliggör funktionen utan tung sammansättning. |
+
+| deadbolt (dormakaba dKey) | hakregel | dormakaba benämner säkerhetsregelns låsdel hakregel. |
+| Humidex | upplevd temperatur (humidex) | Environment Canada definierar värdet som upplevd temperatur utifrån lufttemperatur och relativ luftfuktighet. |
+| firmware version | version av fast programvara | Etablerad svensk term i Home Assistant-minnet. |
+
+| momentary switch mode (SwitchBot) | tryckläge | Läge för momentan tryckning av en knapp. |
+| Pull/Retract (SwitchBot Bot mode) | läge för tryck och drag | SwitchBot-läge för att hantera vippbrytare genom att trycka och dra. |
+| meal insert size (Litter-Robot) | portionsstorlek | Mängd foder per portion; källvärdet anges i cups. |
+| cycle delay (Litter-Robot) | väntetid före rengöringscykeln | Fördröjning innan rengöringscykeln börjar. |
+
+| battery discharging power | batteriets urladdningseffekt | Growatt power sensors; explicitly distinguish W/kW power from accumulated energy. |
+| battery charging power | laddningseffekt för batteri | Growatt TLX sensor values measured in W. |
+| battery power flow | batteriets effektflöde (negativt vid urladdning) | Growatt source explicitly marks discharge values negative. |
+| load percentage | belastning i procent | Provisional Growatt label; the source has `loadPercent`, while Core classifies the sensor as battery. |
+
+| iBeacon measured power | referenssignalstyrka vid 1 m | Reference RSSI used for iBeacon distance estimates. |
+| image aspect ratio | bildförhållande | Reviewed in Kaleidescape screen-mask sensor context. |
+| screen mask absolute position | dukmaskens absoluta position | Kaleidescape top/bottom mask position on the screen. |
+| screen mask relative trim | relativ justering av dukmasken | Kaleidescape relative adjustment of top/bottom mask edge. |
+| conservative image aspect ratio | försiktigt uppskattat bildförhållande | Kaleidescape’s conservative estimate used by screen masking. |
+| video chroma sampling | färgundersampling för video | Kaleidescape video color sampling states. |
+| watering schedule duration | bevattningstid enligt schema | Melnor Bluetooth watering timer duration setting. |
+| watering interval | bevattningsintervall | Melnor schedule frequency in hours. |
+| manual watering duration | manuell bevattningstid | Melnor manual watering time setting. |
+| UV protection window | solskyddsperiod | OpenUV sensor indicates when sun protection is needed. |
+| high/low tariff price | pris vid hög/låg tariff | P1 Monitor energy consumption/production tariff sensors. |
+
+| current water flow | aktuellt flöde | Flume sensor is a live water volume flow rate, not a generic “current” state. |
+| current month (month to date) | denna månad | Flume month-to-date consumption. |
+| pull request | pull-begäran | GitHub sensor label; compound and plural forms are covered in hunspell-sv. |
+| LOQED personal access tokens portal | portal för personliga åtkomsttoken | Localized instruction while preserving the link placeholder and exact external button label. |
+
+| current water flow | aktuellt flöde | Flume sensor is a live water volume flow rate, not a generic “current” state. |
+| current month (month to date) | denna månad | Flume month-to-date consumption. |
+| pull request | pull-begäran | GitHub sensor label; compound and plural forms are covered in hunspell-sv. |
+| LOQED personal access tokens portal | portal för personliga åtkomsttoken | Localized instruction while preserving the link placeholder and exact external button label. |
+
+| current water flow | aktuellt flöde | Flume sensor is a live water volume flow rate, not a generic “current” state. |
+| current month (month to date) | denna månad | Flume month-to-date consumption. |
+| pull request | pull-begäran | GitHub sensor label; compound and plural forms are covered in hunspell-sv. |
+| LOQED personal access tokens portal | portal för personliga åtkomsttoken | Localized instruction while preserving the link placeholder and exact external button label. |
+
+| wind chill | vindkyla | RFXtrx `Chill` temperature field on wind sensors. |
+| liability insurance (vehicle) | trafikförsäkring | RDW liability coverage flag for a registered vehicle. |
+| APK expiration | besiktningens sista giltighetsdag | RDW Dutch vehicle inspection expiration date. |
+| last ascription date | datum för senaste ägarregistrering | RDW date vehicle was last registered to an owner. |
+| off-peak/peak electricity tariff | lågpristid/högpristid | Plugwise time-of-use meter segments. |
+| point electricity consumption/production (W) | effektförbrukning/effektproduktion | Plugwise instantaneous power reading in watts. |
+| flow meter clicks | pulser från flödesmätaren | RainMachine flow meter count is reported as pulses. |
+| normalized PV output (kWh/kW) | specifik produktion | PVOutput normalized output measurement. |
+
+| net electricity use, signed | nettoelförbrukning | Plugwise net use can be negative when electricity is exported. |
+| instantaneous net electric power | momentan nettoeffekt | Plugwise P1 net point sensor uses watts and can be negative. |
+| gas volume flow | gasflöde | Plugwise interval unit is m³/h. |
+| Climate React temperature threshold | temperaturtröskel i Climate React | Sensibo feature name followed by high/low temperature threshold. |
+| do not disturb until (timestamp) | stör ej till | Slack sensor state is an end time. |
+
+| NAT hairpinning / NAT loopback | NAT-loopback | Tailscale API's networking capability for routing between LAN endpoints through their public mappings. |
+| LiDAR sensor | LiDAR-sensor | Preserve the acronym's standard capitalization in Home Assistant entity labels. |
+| Alice blue | Alice-blå | CSS color display label derived from proper name Alice; use a hyphen in Swedish compounds with proper names. |
+| aqua (CSS color) | cyan | CSS aqua and cyan name the same color value (#00FFFF). |
+| bisque (CSS color) | ljus persika | The CSS label identifies a pale peach shade; avoid the Swedish food false friend “biskvi”. |
+| blanched almond (CSS color) | ljus mandel | Natural Swedish descriptive label for the pale CSS shade. |
+| burlywood (CSS color) | sandbrun | Natural Swedish descriptive label for the CSS color shade. |
+| doorbell ding event | pling | Ring doorbell event; keep consistent across the current event entity and reviewed archived key. |
+
+| NAT hairpinning / NAT loopback | NAT-loopback | Tailscale API's networking capability for routing between LAN endpoints through their public mappings. |
+| LiDAR sensor | LiDAR-sensor | Preserve the acronym's standard capitalization in Home Assistant entity labels. |
+| Alice blue | Alice-blå | CSS color display label derived from proper name Alice; use a hyphen in Swedish compounds with proper names. |
+| aqua (CSS color) | cyan | CSS aqua and cyan name the same color value (#00FFFF). |
+| bisque (CSS color) | ljus persika | The CSS label identifies a pale peach shade; avoid the Swedish food false friend “biskvi”. |
+| blanched almond (CSS color) | ljus mandel | Natural Swedish descriptive label for the pale CSS shade. |
+| burlywood (CSS color) | sandbrun | Natural Swedish descriptive label for the CSS color shade. |
+| doorbell ding event | pling | Ring doorbell event; keep consistent across the current event entity and reviewed archived key. |
