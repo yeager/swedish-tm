@@ -1273,3 +1273,7 @@ Två delade Generic-referenser uppdaterades efter sina ägartexter; API-återlä
 ### Senaste batch: 9278–9397
 
 120 positioner granskades mot Core `caed1d35c8939e89e5a4431cb4e0efb5429eefca`: 47 direkta källmatchningar, 46 referenser och 27 historiska/omlagda vägar. Alla 46 referenser verifierades; 14 vägar mappades till aktuella ägare och 13 AccuWeather-värden klassades som historiska. 13 textvärden sparades; 18 poster API-återlästes. Tomma mål 0, platshållaravvikelser 0, tidigare fullgranskade 0. `svlang` utan skrivregelfel eller anglicismer. Hunspell-träffarna var kodidentifierare, datumformat och en korrekt sammansättning. Lokalise nekar granskningsstatus med HTTP 403. TMX validerar med 104 poster. Nästa position: **9398**. Se `2026-11-29-reviewed-core-gap-0072-position-09278-09397.md`.
+
+### Senaste batch: 9398–9517
+
+120 positioner granskades mot Core `caed1d35c8939e89e5a4431cb4e0efb5429eefca`: 92 direkta källmatchningar, 22 referenser och 6 historiska/omlagda vägar. Alla 22 referenser verifierades; 1 väg mappades till aktuell ägare och 5 klassades som historiska/semantiska TM-träffar. 18 textvärden sparades och API-återlästes. Tomma mål 0, platshållaravvikelser 0, tidigare fullgranskade 0. `svlang` inga skrivregelfel; anglicismträff endast för produktnamnet Backup Gateway. Hunspell-träffar var kodidentifierare/platshållare och facktermer. Lokalise nekar granskningsstatus med HTTP 403. TMX validerar med 116 poster. Nästa position: **9518**. Se `2026-11-29-reviewed-core-gap-0073-position-09398-09517.md`.
