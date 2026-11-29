@@ -26,6 +26,10 @@ GNOME Boxes `main/help` was compared with the current 233-message POT and review
 
 The GNOME TM importer now applies 30 reviewed gnome-51 Sudoku translations to matching `main` entries so later imports do not restore older, incorrect terminology. The reviewed GNOME terminology list uses **insticksmodul** for *plugin* and **virtuell maskin** for a GNOME Boxes virtual machine.
 
+## Calls `gnome-51` review, 2026-11-29
+
+The 122-message Calls `gnome-51/po` catalog reused its freshly reviewed `main` catalog as the template. Only three branch differences needed review: the online account status was mistranslated as disconnected, and two modem-service statuses were aligned with the reviewed terminology. The full catalog remains 122/122 translated with no fuzzy entries. The original, reviewed file, POT, diff and validation report are archived in `translations/GNOME-granskning/calls/gnome-51/po/`.
+
 ## English reference
 
 **764 066 unique English–Swedish translation pairs** in 16 ecosystem exports
