@@ -1535,3 +1535,7 @@ Två delade Generic-referenser uppdaterades efter sina ägartexter; API-återlä
 ### Batch 128: 15998–16117
 
 120 Core-strängar granskades; 47 ändringar sparades och API-lästes tillbaka. Källmatchning 120/120, aliasreferenser 0, tomma mål 0, platshållare 120/120. `svlang` utan skrivregelfynd; naturlighet 10,0/10. Hunspell-SV fick `avluft`/`avluften` och `Memcache`; 20 tester passerar. Källfel flaggat: Nextcloud `Amount of user` bör sannolikt vara `Amount of users`. Vallox `optional_air` lämnas markerad för kontextkontroll. TMX validerad: 55 794 poster (+112). Nästa position 16118. Se `2026-11-30-reviewed-core-gap-0128-position-15998-16117.md` och underlagen.
+
+### Batch 130: 16118–16237
+
+120 Lokalise-rader granskades mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700`: 90 aktiva källmatchningar, 10 aliasreferenser och 20 tidigare rapporterade nycklar utan aktiv källväg. Alla 10 referenser matchar sina ägare. 44 ändringar sparades och API-lästes tillbaka. Tomma mål 0, pluraler 0, platshållarmismatch 0. `svlang skrivregler` utan fynd; Hunspell 20/20 tester passerar. Hunspell kompletterades med `Domäninnehavare`, `Domänombud`, `Molnrecept`, `Närdetektering` och böjningsformer för domäntermer. HA-TMX validerad: 55 910 poster (116 nya translation-ID:n, 4 ersättningar). Osäker Tuya-källbetydelse dokumenterad för uppföljning. Nästa position: 16238. Se `2026-11-30-reviewed-core-gap-0130-position-16118-16237.md` och underlagen.
