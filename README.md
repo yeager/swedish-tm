@@ -32,8 +32,8 @@ The 122-message Calls `gnome-51/po` catalog reused its freshly reviewed `main` c
 
 ## English reference
 
-**768 810 unique English–Swedish translation pairs** in 16 ecosystem exports
-(889 570 entries before deduplicating across ecosystems). These counts describe
+**768 811 unique English–Swedish translation pairs** in 16 ecosystem exports
+(889 572 entries before deduplicating across ecosystems). These counts describe
 the files currently shipped in this repository, including the latest reviewed
 GNOME and Translation Project updates.
 
@@ -69,7 +69,7 @@ GNOME Firmware, Ptyxis and GNOME Text Editor were uploaded and verified on Damne
 
 On 2026-11-30, `d-spy/gnome-51/po` was reviewed line by line against its latest POT and upstream source: 68 entries checked, three existing translations corrected, and no untranslated or fuzzy entries. The reviewed source was imported into the GNOME TM. The import added four unique GNOME pairs and updated 173 existing reviewed pairs across the archived catalogs. `msgcmp`, `msgfmt`, l10n-lint, Hunspell-SV and structural checks pass; no GNOME upload was made.
 
-The current GNOME TM validates with 144 634 PO entries and 145 409 TMX units. The full exports contain 889 570 PO entries and 768 810 unique pairs.
+The current GNOME TM validates with 144 636 PO entries and 145 411 TMX units. The full exports contain 889 572 PO entries and 768 811 unique pairs.
 
 ## Translation Project review update, 2026-09-23
 
@@ -93,7 +93,7 @@ gettext validity, XML safety, format agreement and statistics consistency.
 
 | Ecosystem | Pairs in export | TMX | PO compendium |
 |-----------|------------------:|-----|---------------|
-| GNOME | 144 634 | [sv-gnome.tmx](sv-gnome.tmx) | [sv-gnome.po](sv-gnome.po) |
+| GNOME | 144 636 | [sv-gnome.tmx](sv-gnome.tmx) | [sv-gnome.po](sv-gnome.po) |
 | KDE | 35 507 | [sv-kde.tmx](sv-kde.tmx) | [sv-kde.po](sv-kde.po) |
 | Mozilla | 19 293 | [sv-mozilla.tmx](sv-mozilla.tmx) | [sv-mozilla.po](sv-mozilla.po) |
 | Ubuntu | 50 525 | [sv-ubuntu.tmx](sv-ubuntu.tmx) | [sv-ubuntu.po](sv-ubuntu.po) |
@@ -293,3 +293,6 @@ The GNOME `gedit/main/help` catalog was reviewed against the 2026-11-29 POT: 3 n
 GNOME TM plural-form refresh (2026-11-29): the importer now includes complete reviewed plural pairs from all 387 archived current-branch catalogs and individually reviewed batches. This run added 12 singular pairs, updated 254 reviewed translations and added 774 plural pairs. TMX exports each Swedish plural form as a separate translation unit with its gettext plural index. `msgfmt --check --check-format`, XML parsing, and repository validation pass. This also corrected GNOME Software codec terminology (`kodekar`, `tilläggskodekar`, `Sida om kodekar`) and preserved the exact source URL. No GNOME upload was made.
 
 GNOME Control Center `main/po` was completed locally against the 2026-11-29 POT (2,172/0/0): 5 empty entries translated, 27 fuzzy entries completed, and 10 existing strings corrected. TM import added one singular and one plural pair, updated 217 reviewed translations, and refreshed 10 progress entries. Current GNOME TM exports contain 144,535 PO entries and 145,310 TMX translation units; all exports total 889,471 PO entries and 768,768 unique pairs. Validation passed; no GNOME upload was made.
+
+
+On 2026-11-30, `swell-foop/main/help` was reviewed against the latest 72-entry POT and current upstream source. Twenty-two existing translations were corrected; no new strings were needed, and no fuzzy or untranslated entries remain. The original, reviewed PO, POT, unified diff, row audit and validation notes are archived in `translations/GNOME-granskning/swell-foop/main/help/`. The reviewed pairs were imported into the GNOME TM; no GNOME upload was made.
