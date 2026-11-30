@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Append read-back Home Assistant Core translations to the canonical TMX.
+"""Update the canonical TMX with read-back Home Assistant Core translations.
 
 The input is a checked-in JSON list so that each memory addition is reviewable
 without reproducing a Lokalise session. It appends new entries and replaces an
@@ -77,6 +77,61 @@ def replacement_with_existing_layout(rendered_unit: bytes, original_unit: bytes)
     value = value.replace(b"</tuv><tuv", b"</tuv>\n" + child_indent + b"<tuv")
     value = value.replace(b"</tuv></tu>", b"</tuv>\n" + close_indent + b"</tu>")
     return value
+
+
+def reconcile_review_history(data: bytes, root: ET.Element) -> tuple[bytes, int]:
+    """Make verified saved ``after`` text the actual Swedish TMX segment.
+
+    Older manifests could record the corrected target in review-history while
+    leaving the pre-edit value in ``sv``.  Reconcile that inconsistency on each
+    write so the memory itself always contains the latest reviewed translation.
+    """
+    statuses = {
+        "saved-and-read-back",
+        "retroactive-correction-saved-and-read-back",
+        "reference-target-updated-and-read-back",
+    }
+    changed = 0
+    for item in root.findall("./body/tu"):
+        props = {prop.get("type"): prop.text or "" for prop in item.findall("prop")}
+        if props.get("status") not in statuses or not props.get("review-history"):
+            continue
+        try:
+            history = json.loads(props["review-history"])
+        except (json.JSONDecodeError, TypeError):
+            continue
+        if not isinstance(history, dict) or not isinstance(history.get("after"), str):
+            continue
+        current = item.findtext(
+            "./tuv[@xml:lang='sv']/seg",
+            namespaces={"xml": "http://www.w3.org/XML/1998/namespace"},
+        )
+        after = history["after"]
+        if current == after:
+            continue
+        tuid = item.get("tuid")
+        if not tuid:
+            continue
+        unit_pattern = rb'<tu tuid="' + re.escape(tuid.encode()) + rb'">.*?</tu>'
+        match = re.search(unit_pattern, data, flags=re.DOTALL)
+        if match is None:
+            raise ValueError(f"could not locate TMX unit for reviewed history: {tuid}")
+        original_unit = match.group(0)
+        target_pattern = rb'(<tuv xml:lang="sv">\s*<seg>).*?(</seg>\s*</tuv>)'
+        corrected_unit, count = re.subn(
+            target_pattern,
+            lambda target: target.group(1) + escape(after).encode("utf-8") + target.group(2),
+            original_unit,
+            count=1,
+            flags=re.DOTALL,
+        )
+        if count != 1:
+            raise ValueError(f"could not locate Swedish target segment for reviewed history: {tuid}")
+        data, count = re.subn(unit_pattern, corrected_unit, data, count=1, flags=re.DOTALL)
+        if count != 1:
+            raise ValueError(f"could not reconcile reviewed history: {tuid}")
+        changed += 1
+    return data, changed
 
 
 def append(canonical: Path, manifest: Path, *, write: bool) -> int:
@@ -173,11 +228,13 @@ def append(canonical: Path, manifest: Path, *, write: bool) -> int:
         if rendered:
             data = data[:index] + ("\n" + "\n".join(rendered) + "\n").encode() + data[index:]
         output_root = ET.fromstring(data)
+        data, reconciled = reconcile_review_history(data, output_root)
+        output_root = ET.fromstring(data)
         output_ids = [item.get("tuid") for item in output_root.findall("./body/tu")]
         if len(output_ids) != len(set(output_ids)):
             raise ValueError("write would create duplicate TMX translation IDs")
         canonical.write_bytes(data)
-    return len(rendered) + len(replacements)
+    return len(rendered) + len(replacements) + (reconciled if write else 0)
 
 
 def main() -> int:
@@ -186,7 +243,7 @@ def main() -> int:
     parser.add_argument("manifest", type=Path)
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
-    print(f"{'appended' if args.write else 'would append'}: {append(args.canonical, args.manifest, write=args.write)} entries")
+    print(f"{'updated' if args.write else 'would update'}: {append(args.canonical, args.manifest, write=args.write)} entries")
     return 0
 
 

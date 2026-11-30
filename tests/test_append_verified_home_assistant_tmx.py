@@ -94,3 +94,27 @@ def test_replaces_colliding_legacy_key_and_translation_id_without_duplicate_tuid
     assert units[0].get("tuid") == "lokalise:42"
     assert units[0].findtext("prop[@type='source']") == "component::test::name"
     assert units[0].findall("tuv")[1].findtext("seg") == "Nyans-/mättnadsfärg"
+
+
+def test_reconciles_saved_after_text_into_existing_tmx_target(tmp_path):
+    canonical = tmp_path / "canonical.tmx"
+    canonical.write_text(
+        '<?xml version="1.0"?><tmx version="1.4"><body>'
+        '<tu tuid="lokalise:42"><prop type="source">component::test::name</prop>'
+        '<prop type="status">saved-and-read-back</prop>'
+        '<prop type="review-history">{"before":"Gammal text","after":"Korrigerad text"}</prop>'
+        '<tuv xml:lang="en"><seg>Hue/Sat color</seg></tuv>'
+        '<tuv xml:lang="sv"><seg>Gammal text</seg></tuv></tu>'
+        '</body></tmx>',
+        encoding="utf-8",
+    )
+    manifest = tmp_path / "manifest.json"
+    manifest.write_text("[]", encoding="utf-8")
+
+    assert append_tool.append(canonical, manifest, write=True) == 1
+    unit = ET.parse(canonical).find(".//tu")
+    assert unit is not None
+    assert unit.findtext(
+        "./tuv[@xml:lang='sv']/seg",
+        namespaces={"xml": "http://www.w3.org/XML/1998/namespace"},
+    ) == "Korrigerad text"
