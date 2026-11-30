@@ -65,11 +65,21 @@ def validate(root):
         po = polib.pofile(str(path), encoding='utf-8')
         if po.metadata.get('Language') != 'sv':
             raise ValueError(f'{path.name}: expected Language: sv')
-        if any(e.obsolete or e.fuzzy or not e.msgid or not e.msgstr or e.msgid_plural for e in po):
-            raise ValueError(f'{path.name}: expected active, translated singular pairs')
+        if any(e.obsolete or e.fuzzy or not e.msgid for e in po):
+            raise ValueError(f'{path.name}: expected active translations')
+        if any((e.msgid_plural and (
+                    not e.msgstr_plural or any(not e.msgstr_plural.get(index, '') for index in (0, 1))
+                )) or (not e.msgid_plural and not e.msgstr) for e in po):
+            raise ValueError(f'{path.name}: expected complete singular and plural translations')
         if len({(e.msgctxt, e.msgid) for e in po}) != len(po):
             raise ValueError(f'{path.name}: duplicate source/context key')
-        pairs = collections.Counter((e.msgid, e.msgstr) for e in po)
+        pairs = collections.Counter()
+        for entry in po:
+            if entry.msgid_plural:
+                pairs[(entry.msgid, entry.msgstr_plural[0])] += 1
+                pairs[(entry.msgid_plural, entry.msgstr_plural[1])] += 1
+            else:
+                pairs[(entry.msgid, entry.msgstr)] += 1
         all_pairs.update(pairs)
         info = {'po_entries': len(po)}
         tmx = path.with_suffix('.tmx')
