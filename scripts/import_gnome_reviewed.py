@@ -259,8 +259,12 @@ def main() -> None:
                 (review["module"], review["branch"], entry.msgid), entry.msgctxt
             )
             generic = existing.get((None, entry.msgid)) if msgctxt is None else None
+            has_shared_translation_override = (
+                review["module"], review["branch"], entry.msgid
+            ) in translation_overrides
             if (msgctxt is None and len(context_free_variants.get(entry.msgid, ())) > 1
-                    and (generic is None or generic.msgstr != entry.msgstr)):
+                    and (generic is None or generic.msgstr != reviewed_msgstr)
+                    and not has_shared_translation_override):
                 msgctxt = f"GNOME catalog: {review['path']}"
             key = (msgctxt, entry.msgid)
             target = existing.get(key)
@@ -325,10 +329,14 @@ def main() -> None:
             has_component_override = (
                 audit["module"], audit["branch"], audit["component"], entry.msgid
             ) in progress_translation_overrides
+            has_shared_translation_override = (
+                audit["module"], audit["branch"], entry.msgid
+            ) in translation_overrides
             if msgctxt is None and has_component_override:
                 msgctxt = f"GNOME catalog: {audit['module']}/{audit['branch']}/{audit['component']}"
             elif (msgctxt is None and len(context_free_variants.get(entry.msgid, ())) > 1
-                    and (generic is None or generic.msgstr != reviewed_msgstr)):
+                    and (generic is None or generic.msgstr != reviewed_msgstr)
+                    and not has_shared_translation_override):
                 msgctxt = f"GNOME catalog: {audit['module']}/{audit['branch']}/{audit['component']}"
             key = (msgctxt, entry.msgid)
             target = existing.get(key)
