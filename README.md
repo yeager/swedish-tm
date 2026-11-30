@@ -12,6 +12,8 @@ terminology and interface context.
 
 The repository currently contains 22 TMX files, including historical snapshots. The canonical memories include review provenance and confirmed Lokalise identifiers. Some older Home Assistant entries retain their full source key because a Lokalise ID could not be confirmed; do not treat that key as an ID. Status metadata records saved and API-read-back translations, reviewed unchanged values and documented follow-ups. It does not replace checking the current source.
 
+On 2026-11-30, the Home Assistant canonical TMX was reconciled with the fuller backup in `yeager/translations` and checked against live Lokalise values. It now contains 64,516 units. See `Home-Assistant/2026-11-30-canonical-core-tmx-cross-repository-reconciliation.md` and the batch 213 review record.
+
 ## Use
 
 Import the relevant TMX file in a CAT tool or read it with a TMX-compatible

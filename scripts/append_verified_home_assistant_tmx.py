@@ -167,7 +167,16 @@ def append(canonical: Path, manifest: Path, *, write: bool) -> int:
         by_key = existing_keys.get(entry["key"])
         legacy_tuid = f"lokalise:{entry['key_id']}"
         by_legacy_id = existing_ids.get(legacy_tuid)
-        if by_id is not None or by_key is not None or by_legacy_id is not None:
+        key_id_matches = [
+            item
+            for item in body.findall("tu")
+            if item.findtext("prop[@type='lokalise-key-id']") == str(entry["key_id"])
+            and item.findtext("prop[@type='source']") == entry["key"]
+        ]
+        by_key_id = key_id_matches[0] if len(key_id_matches) == 1 else None
+        if len(key_id_matches) > 1:
+            raise ValueError(f"multiple canonical entries for Lokalise key: {entry['key']}")
+        if by_id is not None or by_key is not None or by_legacy_id is not None or by_key_id is not None:
             # Lokalise can retain a translation ID while moving it to a new
             # key/source during upstream catalogue migrations.  The manifest
             # has just been verified against the live key, so replace this
@@ -187,6 +196,12 @@ def append(canonical: Path, manifest: Path, *, write: bool) -> int:
                 # Older UI-review records used the Lokalise key ID as tuid.
                 # A live manifest supplies the actual translation ID.
                 replacements.append((legacy_tuid, rendered_unit))
+            elif by_key is not None and by_key is by_key_id:
+                # A Lokalise key can receive a new translation ID after
+                # catalog changes. A live-verified manifest ties the stable
+                # key ID and name to the new translation ID, so replace the
+                # stale unit instead of retaining two records for one key.
+                replacements.append((by_key.get("tuid", ""), rendered_unit))
             else:
                 raise ValueError(f"conflicting canonical entry: {entry['key']}")
         else:
