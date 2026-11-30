@@ -2,7 +2,7 @@
 
 ## Omfattning och verifiering
 
-120 Lokalise-rader granskades mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700` och tidigare rapporter: 42 direkta källmatchningar, 62 referenser och 16 historiska nycklar utan aktiv källväg. Samtliga 16 historiska källnycklarna var tidigare rapporterade; ytterligare 18 aktiva nycklar hade tidigare fullnyckelgranskats.
+120 Lokalise-rader granskades mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700` och tidigare rapporter: 42 direkta källmatchningar, 62 referenser och 16 historiska nycklar utan aktiv källväg. Alla 16 historiska källnycklar var tidigare rapporterade; ytterligare 18 aktiva nycklar hade tidigare fullnyckelgranskats.
 
 Fem värden i intervallet korrigerades och API-lästes tillbaka: en ägarsträng och fyra automatiskt synkade referenser. En ytterligare ägarsträng utanför intervallet uppdaterades via API och ingår i TMX. 99 aktiva värden behölls. Alla 62 aliasreferenser matchar sina 26 ägare. Platshållare 120/120, tomma mål 0, pluralposter 0. `svlang skrivregler` och `svlang svengelska` gav inga fynd. Hunspell-SV kompletterades med Bearer-token och böjningar av förgodkänd; 20 tester passerade, commit `c86ade1`. Endast API-enumvärden, codec-namn och URL-platshållarfragment flaggas. TMX-appendverktyget som upptäcktes felaktigt i föregående bunt är fixat i commit `eb24e7ba`; 27 regressionstester passerade.
 
