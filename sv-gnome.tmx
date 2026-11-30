@@ -802247,5 +802247,225 @@ Luna Jernberg &lt;droidbittin@gmail.com&gt;</seg></tuv></tu>
       <tuv xml:lang="en"><seg>translator-credits</seg></tuv>
       <tuv xml:lang="sv"><seg>Daniel Nylander &lt;gnome@danielnylander.se&gt;, 2026</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:256)</prop>
+      <tuv xml:lang="en"><seg>Installing From Source</seg></tuv>
+      <tuv xml:lang="sv"><seg>Installera från källkod</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:258)</prop>
+      <tuv xml:lang="en"><seg>If your distribution does not provide a pre-built &lt;application&gt;gtkmm&lt;/application&gt; package, or if you want to install a different version than the one provided by your distribution, you can also install &lt;application&gt;gtkmm&lt;/application&gt; from source. The source code for &lt;application&gt;gtkmm&lt;/application&gt; can be downloaded from &lt;link xlink:href="https://download.gnome.org/sources/gtkmm/"/&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om distributionen inte erbjuder ett färdigbyggt paket med &lt;application&gt;gtkmm&lt;/application&gt;, eller om du vill installera en annan version än den som distributionen tillhandahåller, kan du också installera &lt;application&gt;gtkmm&lt;/application&gt; från källkod. Källkoden för &lt;application&gt;gtkmm&lt;/application&gt; kan hämtas från &lt;link xlink:href="https://download.gnome.org/sources/gtkmm/"/&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:264)</prop>
+      <tuv xml:lang="en"><seg>After you've installed all of the dependencies, download the &lt;application&gt;gtkmm&lt;/application&gt; source code, unpack it, and change to the newly created directory. &lt;application&gt;gtkmm&lt;/application&gt; can be built with Meson. See the &lt;filename&gt;README&lt;/filename&gt; file in the &lt;application&gt;gtkmm&lt;/application&gt; version you've downloaded.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När du har installerat alla beroenden laddar du ned källkoden till &lt;application&gt;gtkmm&lt;/application&gt;, packar upp den och går till den nya katalogen. &lt;application&gt;gtkmm&lt;/application&gt; byggs med Meson. Se filen &lt;filename&gt;README&lt;/filename&gt; i den version av &lt;application&gt;gtkmm&lt;/application&gt; som du har hämtat.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:271)</prop>
+      <tuv xml:lang="en"><seg>Remember that on a Unix or Linux operating system, you will probably need to be &lt;literal&gt;root&lt;/literal&gt; to install software. The &lt;command&gt;su&lt;/command&gt; or &lt;command&gt;sudo&lt;/command&gt; command will allow you to enter the &lt;literal&gt;root&lt;/literal&gt; password and have &lt;literal&gt;root&lt;/literal&gt; status temporarily.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kom ihåg att du på Unix eller Linux förmodligen behöver vara &lt;literal&gt;root&lt;/literal&gt; för att installera programvara. Med kommandot &lt;command&gt;su&lt;/command&gt; eller &lt;command&gt;sudo&lt;/command&gt; kan du ange &lt;literal&gt;root&lt;/literal&gt;-lösenordet och tillfälligt få &lt;literal&gt;root&lt;/literal&gt;-behörighet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:278)</prop>
+      <tuv xml:lang="en"><seg>The &lt;filename&gt;configure&lt;/filename&gt; script or &lt;command&gt;meson&lt;/command&gt; will check to make sure all of the required dependencies are already installed. If you are missing any dependencies, it will exit and display an error.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skriptet &lt;filename&gt;configure&lt;/filename&gt; eller &lt;command&gt;meson&lt;/command&gt; kontrollerar att alla nödvändiga beroenden redan är installerade. Om något beroende saknas avslutas körningen och ett felmeddelande visas.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:289)</prop>
+      <tuv xml:lang="en"><seg>
+# meson setup --prefix=/usr &amp;lt;builddir&amp;gt; &amp;lt;srcdir&amp;gt;
+# meson configure --prefix=/usr
+# ./configure --prefix=/usr
+</seg></tuv>
+      <tuv xml:lang="sv"><seg>
+# meson setup --prefix=/usr &amp;lt;builddir&amp;gt; &amp;lt;srcdir&amp;gt;
+# meson configure --prefix=/usr
+# ./configure --prefix=/usr
+</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:283)</prop>
+      <tuv xml:lang="en"><seg>By default, &lt;application&gt;gtkmm&lt;/application&gt; if built with Meson or Autotools, will be installed under the &lt;filename&gt;/usr/local&lt;/filename&gt; directory. On some systems you may need to install to a different location. For instance, on Red Hat Linux systems you might use the &lt;literal&gt;--prefix&lt;/literal&gt; option with configure, like one of: &lt;_:screen-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Som standard installeras &lt;application&gt;gtkmm&lt;/application&gt; i katalogen &lt;filename&gt;/usr/local&lt;/filename&gt; när det byggs med Meson eller Autotools. På vissa system kan du behöva installera det på en annan plats. På Red Hat Linux kan du till exempel använda alternativet &lt;literal&gt;--prefix&lt;/literal&gt; med configure på något av följande sätt: &lt;_:screen-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:296)</prop>
+      <tuv xml:lang="en"><seg>You should be very careful when installing to standard system prefixes such as &lt;filename&gt;/usr&lt;/filename&gt;. Linux distributions install software packages to &lt;filename&gt;/usr&lt;/filename&gt;, so installing a source package to this prefix could corrupt or conflict with software installed using your distribution's package-management system. Ideally, you should use a separate prefix for all software you install from source.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Var försiktig när du installerar i vanliga systemprefix som &lt;filename&gt;/usr&lt;/filename&gt;. Linuxdistributioner installerar programpaket i &lt;filename&gt;/usr&lt;/filename&gt;, så ett källkodspaket som installeras där kan skada eller krocka med programvara som installerats via distributionens pakethanterare. Helst bör du använda ett separat prefix för all programvara som du installerar från källkod.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:305)</prop>
+      <tuv xml:lang="en"><seg>If you want to help develop &lt;application&gt;gtkmm&lt;/application&gt; or experiment with new features, you can also install &lt;application&gt;gtkmm&lt;/application&gt; from git. Most users will never need to do this, but if you're interested in helping with &lt;application&gt;gtkmm&lt;/application&gt; development, see the &lt;link linkend="chapter-working-with-source"&gt;Working with gtkmm's Source Code&lt;/link&gt; appendix.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du vill hjälpa till med utvecklingen av &lt;application&gt;gtkmm&lt;/application&gt; eller prova nya funktioner kan du också installera &lt;application&gt;gtkmm&lt;/application&gt; från Git. De flesta användare behöver aldrig göra det, men om du vill bidra till utvecklingen av &lt;application&gt;gtkmm&lt;/application&gt; kan du läsa bilagan &lt;link linkend="chapter-working-with-source"&gt;Arbeta med gtkmm:s källkod&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:315)</prop>
+      <tuv xml:lang="en"><seg>Microsoft Windows</seg></tuv>
+      <tuv xml:lang="sv"><seg>Microsoft Windows</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:317)</prop>
+      <tuv xml:lang="en"><seg>GTK and &lt;application&gt;gtkmm&lt;/application&gt; were designed to work well with Microsoft Windows, and the developers encourage its use on the win32 platform. However, Windows has no standard installation system for development libraries. Please see the &lt;link xlink:href="https://wiki.gnome.org/Projects/gtkmm/MSWindows"&gt;Windows Installation&lt;/link&gt; page (somewhat outdated) or the &lt;link linkend="sec-windows-installation"&gt;&lt;application&gt;gtkmm&lt;/application&gt; and Win32&lt;/link&gt; appendix for Windows-specific installation instructions and notes.</seg></tuv>
+      <tuv xml:lang="sv"><seg>GTK och &lt;application&gt;gtkmm&lt;/application&gt; är utformade för att fungera bra med Microsoft Windows, och utvecklarna uppmuntrar användning på win32-plattformen. Windows saknar dock ett standardiserat installationssystem för utvecklingsbibliotek. Läs sidan &lt;link xlink:href="https://wiki.gnome.org/Projects/gtkmm/MSWindows"&gt;Windows-installation&lt;/link&gt; (något föråldrad) eller bilagan &lt;link linkend="sec-windows-installation"&gt;&lt;application&gt;gtkmm&lt;/application&gt; och Win32&lt;/link&gt; för installationsanvisningar och information som gäller Windows.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:328)</prop>
+      <tuv xml:lang="en"><seg>Basics</seg></tuv>
+      <tuv xml:lang="sv"><seg>Grunderna</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:330)</prop>
+      <tuv xml:lang="en"><seg>This chapter will introduce some of the most important aspects of &lt;application&gt;gtkmm&lt;/application&gt; coding. These will be demonstrated with simple working example code. However, this is just a taster, so you need to look at the other chapters for more substantial information.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det här kapitlet går vi igenom några av de viktigaste delarna av programmering med &lt;application&gt;gtkmm&lt;/application&gt;. De visas med enkla, fungerande kodexempel. Kapitlet ger bara en introduktion, så läs de andra kapitlen för mer utförlig information.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:333)</prop>
+      <tuv xml:lang="en"><seg>Your existing knowledge of &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; will help you with &lt;application&gt;gtkmm&lt;/application&gt; as it would with any library. Unless we state otherwise, you can expect &lt;application&gt;gtkmm&lt;/application&gt; classes to behave like any other &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; class, and you can expect to use your existing &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; techniques with &lt;application&gt;gtkmm&lt;/application&gt; classes.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Dina befintliga kunskaper i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; hjälper dig att använda &lt;application&gt;gtkmm&lt;/application&gt;, precis som med andra bibliotek. Om inget annat anges kan du räkna med att klasser i &lt;application&gt;gtkmm&lt;/application&gt; fungerar som andra &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-klasser och att du kan använda dina befintliga &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-tekniker med klasser i &lt;application&gt;gtkmm&lt;/application&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:338)</prop>
+      <tuv xml:lang="en"><seg>Simple Example</seg></tuv>
+      <tuv xml:lang="sv"><seg>Enkelt exempel</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:340)</prop>
+      <tuv xml:lang="en"><seg>To begin our introduction to &lt;application&gt;gtkmm&lt;/application&gt;, we'll start with the simplest program possible. This program will create an empty 200 x 200 pixel window.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vi inleder presentationen av &lt;application&gt;gtkmm&lt;/application&gt; med det enklaste tänkbara programmet. Programmet skapar ett tomt fönster på 200 x 200 pixlar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:345)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/base"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/base"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:347)</prop>
+      <tuv xml:lang="en"><seg>We will now explain each part of the example</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nu går vi igenom varje del av exemplet</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:348)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;#include &amp;lt;gtkmm.h&amp;gt;&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;#include &amp;lt;gtkmm.h&amp;gt;&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:349)</prop>
+      <tuv xml:lang="en"><seg>All &lt;application&gt;gtkmm&lt;/application&gt; programs must include certain &lt;application&gt;gtkmm&lt;/application&gt; headers; &lt;filename&gt;gtkmm.h&lt;/filename&gt; includes the entire &lt;application&gt;gtkmm&lt;/application&gt; kit. This is usually not a good idea, because it includes a megabyte or so of headers, but for simple programs, it suffices.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alla program som använder &lt;application&gt;gtkmm&lt;/application&gt; måste inkludera vissa &lt;application&gt;gtkmm&lt;/application&gt;-huvudfiler. &lt;filename&gt;gtkmm.h&lt;/filename&gt; inkluderar hela &lt;application&gt;gtkmm&lt;/application&gt;-paketet. Det är vanligtvis ingen bra idé, eftersom det inkluderar ungefär en megabyte huvudfiler, men för enkla program räcker det.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:356)</prop>
+      <tuv xml:lang="en"><seg>The next part of the program:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nästa del av programmet:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:357)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;class MyWindow : public Gtk::Window
+{
+public:
+  MyWindow();
+};
+
+MyWindow::MyWindow()
+{
+  set_title("Basic application");
+  set_default_size(200, 200);
+}&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;class MyWindow : public Gtk::Window
+{
+public:
+  MyWindow();
+};
+
+MyWindow::MyWindow()
+{
+  set_title("Basic application");
+  set_default_size(200, 200);
+}&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:368)</prop>
+      <tuv xml:lang="en"><seg>defines the &lt;classname&gt;MyWindow&lt;/classname&gt; class. Its default constructor sets the window's title and default (initial) size.</seg></tuv>
+      <tuv xml:lang="sv"><seg>definierar klassen &lt;classname&gt;MyWindow&lt;/classname&gt;. Dess standardkonstruktor anger fönstrets titel och standardstorlek (den ursprungliga storleken).</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:373)</prop>
+      <tuv xml:lang="en"><seg>The &lt;function&gt;main()&lt;/function&gt; function's first statement:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den första satsen i funktionen &lt;function&gt;main()&lt;/function&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:374)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;auto app = Gtk::Application::create("org.gtkmm.examples.base");&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;auto app = Gtk::Application::create("org.gtkmm.examples.base");&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:375)</prop>
+      <tuv xml:lang="en"><seg>creates a &lt;classname&gt;Gtk::Application&lt;/classname&gt; object, stored in a &lt;classname&gt;Glib::RefPtr&lt;/classname&gt; smartpointer. This is needed in all &lt;application&gt;gtkmm&lt;/application&gt; applications. The &lt;methodname&gt;create()&lt;/methodname&gt; method for this object initializes &lt;application&gt;gtkmm&lt;/application&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>skapar ett objekt av typen &lt;classname&gt;Gtk::Application&lt;/classname&gt;, som lagras i en smartpekare av typen &lt;classname&gt;Glib::RefPtr&lt;/classname&gt;. Alla &lt;application&gt;gtkmm&lt;/application&gt;-program behöver ett sådant objekt. Objektets metod &lt;methodname&gt;create()&lt;/methodname&gt; initierar &lt;application&gt;gtkmm&lt;/application&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:380)</prop>
+      <tuv xml:lang="en"><seg>The last line creates and shows a window and enters the &lt;application&gt;gtkmm&lt;/application&gt; main processing loop, which will finish when the window is closed. Your &lt;function&gt;main()&lt;/function&gt; function will then return with an appropriate success or error code. The &lt;parameter&gt;argc&lt;/parameter&gt; and &lt;parameter&gt;argv&lt;/parameter&gt; arguments, passed to your application on the command line, can be checked when &lt;methodname&gt;make_window_and_run()&lt;/methodname&gt; is called, but this simple application does not use those arguments.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den sista raden skapar och visar ett fönster och startar &lt;application&gt;gtkmm&lt;/application&gt;s huvudloop, som avslutas när fönstret stängs. Därefter returnerar funktionen &lt;function&gt;main()&lt;/function&gt; en lämplig statuskod för lyckad körning eller fel. Argumenten &lt;parameter&gt;argc&lt;/parameter&gt; och &lt;parameter&gt;argv&lt;/parameter&gt;, som skickas till programmet på kommandoraden, kan kontrolleras när &lt;methodname&gt;make_window_and_run()&lt;/methodname&gt; anropas, men det här enkla programmet använder inte argumenten.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:386)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;return app-&amp;gt;make_window_and_run&amp;lt;MyWindow&amp;gt;(argc, argv);&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;return app-&amp;gt;make_window_and_run&amp;lt;MyWindow&amp;gt;(argc, argv);&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:388)</prop>
+      <tuv xml:lang="en"><seg>After putting the source code in &lt;filename&gt;base.cc&lt;/filename&gt; you can compile the above program with &lt;application&gt;gcc&lt;/application&gt; using:</seg></tuv>
+      <tuv xml:lang="sv"><seg>När du har sparat källkoden i &lt;filename&gt;base.cc&lt;/filename&gt; kan du kompilera programmet ovan med &lt;application&gt;gcc&lt;/application&gt; så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:392)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;g++ base.cc -o base `pkg-config --cflags --libs gtkmm-4.0` -std=c++17&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;g++ base.cc -o base `pkg-config --cflags --libs gtkmm-4.0` -std=c++17&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:393)</prop>
+      <tuv xml:lang="en"><seg>Note that you must surround the &lt;application&gt;pkg-config&lt;/application&gt; invocation with backquotes. Backquotes cause the shell to execute the command inside them, and to use the command's output as part of the command line. Note also that &lt;filename&gt;base.cc&lt;/filename&gt; must come before the &lt;application&gt;pkg-config&lt;/application&gt; invocation on the command line. &lt;literal&gt;&lt;phrase role="nowrap"&gt;-std=c++17&lt;/phrase&gt;&lt;/literal&gt; is necessary only if your compiler is not &lt;phrase role="nowrap"&gt;C++17&lt;/phrase&gt; compliant by default.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Observera att du måste omge anropet till &lt;application&gt;pkg-config&lt;/application&gt; med bakåtcitattecken. Då kör skalet kommandot inom tecknen och använder utdata som en del av kommandoraden. Observera också att &lt;filename&gt;base.cc&lt;/filename&gt; måste stå före anropet till &lt;application&gt;pkg-config&lt;/application&gt; på kommandoraden. &lt;literal&gt;&lt;phrase role="nowrap"&gt;-std=c++17&lt;/phrase&gt;&lt;/literal&gt; behövs bara om kompilatorn inte har stöd för &lt;phrase role="nowrap"&gt;C++17&lt;/phrase&gt; som standard.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:404)</prop>
+      <tuv xml:lang="en"><seg>Headers and Linking</seg></tuv>
+      <tuv xml:lang="sv"><seg>Huvudfiler och länkning</seg></tuv>
+    </tu>
   </body>
 </tmx>
