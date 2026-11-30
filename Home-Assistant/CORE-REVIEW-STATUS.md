@@ -1531,3 +1531,7 @@ Två delade Generic-referenser uppdaterades efter sina ägartexter; API-återlä
 ### Batch 127: 15878–15997
 
 120 Lokalise-rader granskades mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700`: 106 direkta källmatchningar, 11 referenser och 3 historiska rader utan aktiv källväg (samtliga redan rapporterade). 117 aktiva rader: 101 nygranskade och 16 tidigare rapporterade. 26 ändringar sparades och API-lästes tillbaka. Alla 11 referenser matchar sina 11 ägare. Platshållare 120/120, tomma 0, pluraler 0. `svlang` utan skrivregelfynd; naturlighet 10,0/10. Hunspell fick `Loudness-korrigering` och `Pekkontroller`; 20 tester passerar, båda regressionlistorna är rena. TMX validerad: 55 682 poster (+118). Nästa position: 15998.
+
+### Batch 128: 15998–16117
+
+120 Core-strängar granskades; 47 ändringar sparades och API-lästes tillbaka. Källmatchning 120/120, aliasreferenser 0, tomma mål 0, platshållare 120/120. `svlang` utan skrivregelfynd; naturlighet 10,0/10. Hunspell-SV fick `avluft`/`avluften` och `Memcache`; 20 tester passerar. Källfel flaggat: Nextcloud `Amount of user` bör sannolikt vara `Amount of users`. Vallox `optional_air` lämnas markerad för kontextkontroll. TMX validerad: 55 794 poster (+112). Nästa position 16118. Se `2026-11-30-reviewed-core-gap-0128-position-15998-16117.md` och underlagen.
