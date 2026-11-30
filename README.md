@@ -36,8 +36,8 @@ The 122-message Calls `gnome-51/po` catalog reused its freshly reviewed `main` c
 
 ## English reference
 
-**769 000 unique English–Swedish translation pairs** in 16 ecosystem exports
-(889 797 entries before deduplicating across ecosystems). These counts describe
+**777 900 unique English–Swedish translation pairs** in 17 ecosystem exports
+(900 797 entries before deduplicating across ecosystems). These counts describe
 the files currently shipped in this repository, including the latest reviewed
 GNOME and Translation Project updates.
 
@@ -90,7 +90,7 @@ plural identity safely. [TP-REVIEW.md](TP-REVIEW.md) and the
 selection and exact output digests.
 
 Every export remains a translation suggestion to be checked in its destination
-context. All 16 PO files and 15 corresponding TMX files are checked in CI for
+context. All 17 PO files and 16 corresponding TMX files are checked in CI for
 gettext validity, XML safety, format agreement and statistics consistency.
 
 ## Contents
@@ -107,12 +107,15 @@ gettext validity, XML safety, format agreement and statistics consistency.
 | Translation Project | 117 723 | [sv-tp.tmx](sv-tp.tmx) | [sv-tp.po](sv-tp.po) |
 | Transifex | 227 083 | — | [sv-transifex.po](sv-transifex.po) |
 | Crowdin | 1 918 | [sv-crowdin.tmx](sv-crowdin.tmx) | [sv-crowdin.po](sv-crowdin.po) |
+| Discourse (Crowdin) | 10 948 | [sv-discourse.tmx](sv-discourse.tmx) | [sv-discourse.po](sv-discourse.po) |
 | Weblate | 38 672 | [sv-weblate.tmx](sv-weblate.tmx) | [sv-weblate.po](sv-weblate.po) |
 | Blender | 75 674 | [sv-blender.tmx](sv-blender.tmx) | [sv-blender.po](sv-blender.po) |
 | Inkscape | 16 733 | [sv-inkscape.tmx](sv-inkscape.tmx) | [sv-inkscape.po](sv-inkscape.po) |
 | Stellarium | 44 409 | [sv-stellarium.tmx](sv-stellarium.tmx) | [sv-stellarium.po](sv-stellarium.po) |
 | QGIS | 39 685 | [sv-qgis.tmx](sv-qgis.tmx) | [sv-qgis.po](sv-qgis.po) |
 | ScummVM | 15 156 | [sv-scummvm.tmx](sv-scummvm.tmx) | [sv-scummvm.po](sv-scummvm.po) |
+
+The Discourse TM was built from current Crowdin API snapshots for all 93 projects and 94 active branches (2026-11-30). It contains 10 948 nonempty translations not marked as machine pretranslations; machine pretranslations (8 213), translation records for hidden/duplicate strings (9 011), empty forms (556), and four newline or placeholder mismatches are excluded. Each TMX unit retains component, branch, string, translation and QA-status metadata. The export includes 9 508 QA-passed and 1 440 QA-failed suggestions; QA status is not approval status, and failed-QA entries must be checked before reuse. The translation listing does not provide approval state; all entries remain unapproved suggestions for memory purposes. Full selection counts are in [discourse-manifest.json](discourse-manifest.json); the reproducible export script is [scripts/export_discourse_crowdin.py](scripts/export_discourse_crowdin.py).
 
 The Fedora memory includes reviewed libvirt strings and 319 distinct sources from the libosinfo project review. Conflicting meanings are kept in component-scoped entries; three incorrect RNG translations were corrected.
 
@@ -156,7 +159,7 @@ tm = {(e.msgctxt, e.msgid): e.msgstr
 print(tm.get(('menu', 'Save')))
 ```
 
-TMX files can be imported into CAT tools. All 15 TMX exports contain the same
+TMX files can be imported into CAT tools. All 16 TMX exports contain the same
 source/target pairs as their corresponding PO exports. Transifex is PO-only.
 
 The GNOME PO export preserves message contexts. The TMX exports preserve project
