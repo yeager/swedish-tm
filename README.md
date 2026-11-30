@@ -32,8 +32,8 @@ The 122-message Calls `gnome-51/po` catalog reused its freshly reviewed `main` c
 
 ## English reference
 
-**764 066 unique English–Swedish translation pairs** in 16 ecosystem exports
-(884 487 entries before deduplicating across ecosystems). These counts describe
+**768 810 unique English–Swedish translation pairs** in 16 ecosystem exports
+(889 570 entries before deduplicating across ecosystems). These counts describe
 the files currently shipped in this repository, including the latest reviewed
 GNOME and Translation Project updates.
 
@@ -67,8 +67,9 @@ The refreshed TM also includes five post-upload Ptyxis corrections, including th
 
 GNOME Firmware, Ptyxis and GNOME Text Editor were uploaded and verified on Damned Lies on 2026-11-27. Rygel's previous version was uploaded on 2026-11-23; two later quality corrections remain local and are queued for submission.
 
-The refreshed GNOME TM validates with
-144 533 GNOME PO entries (768 766 unique pairs across all exports).
+On 2026-11-30, `d-spy/gnome-51/po` was reviewed line by line against its latest POT and upstream source: 68 entries checked, three existing translations corrected, and no untranslated or fuzzy entries. The reviewed source was imported into the GNOME TM. The import added four unique GNOME pairs and updated 173 existing reviewed pairs across the archived catalogs. `msgcmp`, `msgfmt`, l10n-lint, Hunspell-SV and structural checks pass; no GNOME upload was made.
+
+The current GNOME TM validates with 144 634 PO entries and 145 409 TMX units. The full exports contain 889 570 PO entries and 768 810 unique pairs.
 
 ## Translation Project review update, 2026-09-23
 
@@ -92,7 +93,7 @@ gettext validity, XML safety, format agreement and statistics consistency.
 
 | Ecosystem | Pairs in export | TMX | PO compendium |
 |-----------|------------------:|-----|---------------|
-| GNOME | 144 533 | [sv-gnome.tmx](sv-gnome.tmx) | [sv-gnome.po](sv-gnome.po) |
+| GNOME | 144 634 | [sv-gnome.tmx](sv-gnome.tmx) | [sv-gnome.po](sv-gnome.po) |
 | KDE | 35 507 | [sv-kde.tmx](sv-kde.tmx) | [sv-kde.po](sv-kde.po) |
 | Mozilla | 19 293 | [sv-mozilla.tmx](sv-mozilla.tmx) | [sv-mozilla.po](sv-mozilla.po) |
 | Ubuntu | 50 525 | [sv-ubuntu.tmx](sv-ubuntu.tmx) | [sv-ubuntu.po](sv-ubuntu.po) |
