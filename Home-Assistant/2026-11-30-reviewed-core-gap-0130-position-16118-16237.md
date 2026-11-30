@@ -2,7 +2,7 @@
 
 ## Omfattning och kontroll
 
-120 Lokalise-poster kontrollerades mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700`: 90 aktiva källmatchningar, 10 aliasreferenser och 20 historiskt rapporterade poster utan aktiv källväg. Aliasvärden jämfördes med alla tio ägare och matchar. 44 översättningar ändrades, sparades via API och lästes tillbaka. Tomma mål 0, pluralposter 0, platshållarmismatch 0. `svlang skrivregler` hittade inga fel. Hunspell-tester: 20/20.
+120 Lokalise-poster kontrollerades mot Core `7c74666feee00510df9b690fd6bcbdc5cc40e700`: 90 aktiva källmatchningar, 10 aliasreferenser och 20 historiskt rapporterade poster utan aktiv källväg. Aliasvärden jämfördes med alla tio ägare och matchar. 30 översättningar ändrades och sparades via API. Samtliga 44 granskningsförslag lästes tillbaka; 14 värden bedömdes korrekta och behölls. Tomma mål 0, pluralposter 0, platshållarmismatch 0. `svlang skrivregler` hittade inga fel. Hunspell-tester: 20/20; commit `eed0e76`.
 
 ## Ändringar sparade i Lokalise
 
