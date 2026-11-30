@@ -10,7 +10,7 @@ terminology and interface context.
 - `Music-Assistant/sv-music-assistant-lokalise-verified-canonical.tmx` is the Lokalise-derived Music Assistant memory.
 - Root-level `sv-*.tmx` files contain memories for other projects and collections.
 
-The repository currently contains 22 TMX files, including historical snapshots. The Home Assistant and Music Assistant canonical memories retain Lokalise identifiers and review provenance. Status metadata distinguishes saved and API-read-back translations, reviewed unchanged values and documented follow-ups; it does not replace checking the current source.
+The repository currently contains 22 TMX files, including historical snapshots. The canonical memories include review provenance and confirmed Lokalise identifiers. Some older Home Assistant entries retain their full source key because a Lokalise ID could not be confirmed; do not treat that key as an ID. Status metadata records saved and API-read-back translations, reviewed unchanged values and documented follow-ups. It does not replace checking the current source.
 
 ## Use
 
