@@ -162,12 +162,18 @@ def main() -> None:
             for item in overrides
         }
     translation_overrides = {}
+    progress_translation_overrides = {}
     if TRANSLATION_OVERRIDES.exists():
         override_data = json.loads(TRANSLATION_OVERRIDES.read_text(encoding="utf-8"))
-        translation_overrides = {
-            (item["module"], item["branch"], item["msgid"]): item["msgstr"]
-            for item in override_data.get("entries", [])
-        }
+        for item in override_data.get("entries", []):
+            if "component" in item:
+                progress_translation_overrides[
+                    (item["module"], item["branch"], item["component"], item["msgid"])
+                ] = item["msgstr"]
+            else:
+                translation_overrides[
+                    (item["module"], item["branch"], item["msgid"])
+                ] = item["msgstr"]
     for review in review_index:
         if not review.get("reviewed"):
             raise ValueError(f"completed review has no reviewed catalog: {review.get('module')}/{review.get('branch')}")
@@ -308,15 +314,26 @@ def main() -> None:
                 else:
                     batch_matched += 1
                 continue
+            reviewed_msgstr = progress_translation_overrides.get(
+                (audit["module"], audit["branch"], audit["component"], entry.msgid),
+                translation_overrides.get(
+                    (audit["module"], audit["branch"], entry.msgid), entry.msgstr
+                ),
+            )
             msgctxt = entry.msgctxt
             generic = existing.get((None, entry.msgid)) if msgctxt is None else None
-            if (msgctxt is None and len(context_free_variants.get(entry.msgid, ())) > 1
-                    and (generic is None or generic.msgstr != entry.msgstr)):
+            has_component_override = (
+                audit["module"], audit["branch"], audit["component"], entry.msgid
+            ) in progress_translation_overrides
+            if msgctxt is None and has_component_override:
+                msgctxt = f"GNOME catalog: {audit['module']}/{audit['branch']}/{audit['component']}"
+            elif (msgctxt is None and len(context_free_variants.get(entry.msgid, ())) > 1
+                    and (generic is None or generic.msgstr != reviewed_msgstr)):
                 msgctxt = f"GNOME catalog: {audit['module']}/{audit['branch']}/{audit['component']}"
             key = (msgctxt, entry.msgid)
             target = existing.get(key)
             if target is None:
-                target = polib.POEntry(msgid=entry.msgid, msgstr=entry.msgstr, msgctxt=msgctxt,
+                target = polib.POEntry(msgid=entry.msgid, msgstr=reviewed_msgstr, msgctxt=msgctxt,
                                        comment=origin)
                 tm.append(target)
                 existing[key] = target
@@ -326,8 +343,8 @@ def main() -> None:
                     contextual_variants_added += 1
                 progress_added += 1
                 batch_added += 1
-            elif target.msgstr != entry.msgstr:
-                target.msgstr = entry.msgstr
+            elif target.msgstr != reviewed_msgstr:
+                target.msgstr = reviewed_msgstr
                 if origin not in target.comment.splitlines():
                     target.comment = f"{target.comment}\n{origin}".strip()
                 if target.linenum is not None:
