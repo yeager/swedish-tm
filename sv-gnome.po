@@ -1,6 +1,6 @@
 # Swedish Translation Memory — GNOME
 # Exported from TR Intelligence 2026-03-28
-# Entries: 144739
+# Entries: 144861
 msgid ""
 msgstr ""
 "Project-Id-Version: Swedish GNOME Translation Memory\n"
@@ -16722,17 +16722,17 @@ msgid "Use Default Font"
 msgstr "Använd standardtypsnitt"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Whether to use the system’s default fixed width font for editing text "
 "instead of a font specific to gedit. If this option is turned off, then the "
 "font named in the “Editor Font” option will be used instead of the system "
 "font."
 msgstr ""
-"Huruvida systemets standardtypsnitt med fast breddsteg ska användas för "
-"redigering av text i stället för ett typsnitt som är specifikt för gedit. Om"
-" detta alternativ är inaktiverat, kommer typsnittet som är angivet i "
-"alternativet ”Redigerartypsnitt” att användas i stället för "
-"systemtypsnittet."
+"Om gedit ska använda systemets standardtypsnitt med fast bredd för "
+"textredigering i stället för ett gedit-specifikt typsnitt. Om alternativet "
+"inaktiveras används typsnittet som anges under ”Redigerartypsnitt” i stället"
+" för systemtypsnittet."
 
 #. from gnome:gedit
 msgid "'Monospace 12'"
@@ -16745,44 +16745,48 @@ msgid "Editor Font"
 msgstr "Redigerartypsnitt"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "A custom font that will be used for the editing area. This will only take "
 "effect if the “Use Default Font” option is turned off."
 msgstr ""
-"Ett anpassat typsnitt som används för redigeringsytan. Detta kommer endast "
-"att ha effekt om alternativet ”Använd standardtypsnitt” är frånslaget."
+"Ett anpassat typsnitt för redigeringsytan. Det används bara om alternativet "
+"”Använd standardtypsnitt” är inaktiverat."
 
 #. from gnome:gedit
 msgid "Style Scheme for Light Theme Variant"
 msgstr "Stilschema för ljus temavariant"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The ID of a libgedit-gtksourceview style scheme used to color the main text "
 "area when the application has a light theme applied."
 msgstr ""
-"ID för ett libgedit-gtksourceview-stilschema som används för att färga det "
-"huvudsakliga textområdet när ett ljust tema är tillämpat för programmet."
+"ID för ett libgedit-gtksourceview-stilschema som anger färgerna i "
+"huvudtextområdet när programmet använder ett ljust tema."
 
 #. from gnome:gedit
 msgid "Style Scheme for Dark Theme Variant"
 msgstr "Stilschema för mörk temavariant"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The ID of a libgedit-gtksourceview style scheme used to color the main text "
 "area when the application has a dark theme applied."
 msgstr ""
-"ID för ett libgedit-gtksourceview-stilschema som används för att färga det "
-"huvudsakliga textområdet när ett mörkt tema är tillämpat för programmet."
+"ID för ett libgedit-gtksourceview-stilschema som anger färgerna i "
+"huvudtextområdet när programmet använder ett mörkt tema."
 
 #. from gnome:gedit
 msgid "Create Backup Copies"
 msgstr "Skapa säkerhetskopior"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Whether gedit should create backup copies for the files it saves."
-msgstr "Huruvida gedit ska skapa säkerhetskopior för filerna som sparas."
+msgstr "Om gedit ska skapa säkerhetskopior av filerna när de sparas."
 
 #. from gnome:gedit
 #. from gnome:reviewed/highscore/main
@@ -16790,36 +16794,38 @@ msgid "Autosave"
 msgstr "Automatisk sparning"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Whether gedit should automatically save modified files after a time "
 "interval. You can set the time interval with the “Autosave Interval” option."
 msgstr ""
-"Huruvida gedit automatiskt ska spara ändrade filer efter ett tidsintervall. "
-"Du kan ange tidsintervallet med alternativet ”Intervall för automatiskt "
-"sparande”."
+"Om gedit automatiskt ska spara ändrade filer med jämna mellanrum. "
+"Intervallet ställs in med alternativet ”Intervall för automatiskt sparande”."
 
 #. from gnome:gedit
 msgid "Autosave Interval"
 msgstr "Intervall för automatiskt sparande"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Number of minutes after which gedit will automatically save modified files. "
 "This will only take effect if the “Autosave” option is turned on."
 msgstr ""
-"Antal minuter efter vilket gedit automatiskt kommer att spara ändrade filer."
-" Detta har endast effekt då alternativet ”Spara automatiskt” är påslaget."
+"Antal minuter mellan gångerna då gedit automatiskt sparar ändrade filer. "
+"Gäller bara om alternativet ”Spara automatiskt” är aktiverat."
 
 #. from gnome:gedit
 msgid "Maximum Number of Undo Actions"
 msgstr "Maximalt antal ångringsåtgärder"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Maximum number of actions that gedit will be able to undo or redo. Use “-1” "
 "for unlimited number of actions."
 msgstr ""
-"Maximalt antal åtgärder som gedit kan ångra eller göra om. Använd ”-1” för "
+"Högsta antal åtgärder som gedit kan ångra eller göra om. Ange ”-1” för "
 "obegränsat antal åtgärder."
 
 #. from gnome:gedit
@@ -16827,6 +16833,7 @@ msgid "Line Wrapping Mode"
 msgstr "Radbrytningsläge"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Specifies how to wrap long lines in the editing area. Use “none” for no "
 "wrapping, “word” for wrapping at word boundaries, and “char” for wrapping at"
@@ -16835,59 +16842,64 @@ msgid ""
 msgstr ""
 "Anger hur långa rader ska radbrytas i redigeringsytan. Använd ”none” för "
 "ingen radbrytning, ”word” för radbrytning vid ordgränser och ”char” för "
-"radbrytning vid enskilda teckengränser. Observera att det görs skillnad på "
-"versaler och gemener i värdena, så försäkra dig om att de visas exakt som de"
-" visas här."
+"radbrytning vid teckengränser. Värdena är skiftlägeskänsliga och måste "
+"skrivas exakt som här."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Last split mode choice for line wrapping mode"
-msgstr "Senast valda uppdelningsläge för radbrytningsläge"
+msgstr "Senast valda radbrytningsmetod"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Specifies the last split mode used with line wrapping mode, so that when "
 "wrapping mode is off we still remember the split mode choice. Use “word” for"
 " wrapping at word boundaries, and “char” for wrapping at individual "
 "character boundaries."
 msgstr ""
-"Anger det senast valda uppdelningsläget för radbrytningsläge, så att vi "
-"fortfarande kommer ihåg inställt uppdelningsläge även då radbrytningsläget "
-"är inaktiverat. Använd ”word” för radbrytning vid ordgränser, och ”char” för"
-" radbrytning vid enskilda teckengränser."
+"Anger den senast använda radbrytningsmetoden, så att valet finns kvar även "
+"när radbrytning är avstängd. Använd ”word” för radbrytning vid ordgränser "
+"och ”char” för radbrytning vid teckengränser."
 
 #. from gnome:gedit
 msgid "Tab Size"
 msgstr "Tabulatorbredd"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Specifies the number of spaces that should be displayed instead of Tab "
 "characters."
-msgstr "Anger antalet blanksteg som ska visas i stället för tabulatortecken."
+msgstr "Anger hur många blanksteg som ska visas för varje tabulatortecken."
 
 #. from gnome:gedit
 msgid "Insert spaces"
 msgstr "Infoga blanksteg"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Whether gedit should insert spaces instead of tabs."
-msgstr "Huruvida gedit ska infoga blanksteg i stället för tabulatortecken."
+msgstr "Om gedit ska infoga blanksteg i stället för tabulatortecken."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Automatic indent"
-msgstr "Automatisk indentering"
+msgstr "Automatisk indragning"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Whether gedit should enable automatic indentation."
-msgstr "Huruvida gedit ska aktivera automatisk indentering."
+msgstr "Om gedit ska lägga in indrag automatiskt."
 
 #. from gnome:gedit
 msgid "Display Line Numbers"
 msgstr "Visa radnummer"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Whether gedit should display line numbers in the editing area."
-msgstr "Huruvida gedit ska visa radnummer i redigeringsytan."
+msgstr "Om gedit ska visa radnummer i redigeringsytan."
 
 #. from gnome:gedit
 #. from gnome:reviewed/meld/main
@@ -16897,8 +16909,9 @@ msgid "Highlight Current Line"
 msgstr "Markera aktuell rad"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Whether gedit should highlight the current line."
-msgstr "Huruvida gedit ska färgmarkera den aktuella raden."
+msgstr "Om gedit ska färgmarkera den aktuella raden."
 
 #. from gnome:gedit
 #. from gnome:reviewed/foundry/main
@@ -16907,16 +16920,18 @@ msgid "Highlight Matching Brackets"
 msgstr "Färgmarkera matchande parenteser"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Whether gedit should highlight matching brackets."
-msgstr "Huruvida gedit ska färgmarkera matchande parenteser."
+msgstr "Om gedit ska färgmarkera matchande parenteser."
 
 #. from gnome:gedit
 msgid "Display Right Margin"
 msgstr "Visa högermarginal"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Whether gedit should display the right margin in the editing area."
-msgstr "Huruvida gedit ska visa högermarginalen i redigeringsytan."
+msgstr "Om gedit ska visa högermarginalen i redigeringsytan."
 
 #. from gnome:gedit
 #. from gnome:reviewed/gnome-text-editor/main
@@ -16932,6 +16947,7 @@ msgid "Smart Home End"
 msgstr "Smarta Home och End"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Specifies how the cursor moves when the HOME and END keys are pressed. Use "
 "“disabled” to always move at the start/end of the line, “after” to move to "
@@ -16941,98 +16957,101 @@ msgid ""
 "start/end of the line and “always” to always move to the start/end of the "
 "text instead of the start/end of the line."
 msgstr ""
-"Anger hur markören flyttas när tangenterna HOME och END används. Använd "
-"”disabled” för att alltid flytta till början/slutet av raden, ”after” för "
-"att flytta till början/slutet av raden första gången tangenterna används och"
-" till början/slutet av texten samt ignorera tomrum andra gången som "
-"tangenterna används, ”before” för att flytta till början/slutet av texten "
-"innan flytt till början/slutet av raden och ”always” för att alltid flytta "
-"till början/slutet av texten i stället för början/slutet av raden."
+"Anger hur markören flyttas när tangenterna HOME och END trycks ned. Använd "
+"”disabled” för att alltid flytta till radens början eller slut. Med ”after” "
+"flyttas markören till radens början eller slut första gången och till "
+"textens början eller slut, förbi blanktecken, andra gången. Med ”before” "
+"flyttas markören först till textens början eller slut och sedan till radens."
+" Med ”always” flyttas markören alltid till textens början eller slut i "
+"stället för till radens."
 
 #. from gnome:gedit
 msgid "Restore Previous Cursor Position"
 msgstr "Återställ tidigare markörposition"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Whether gedit should restore the previous cursor position when a file is "
 "loaded."
 msgstr ""
-"Huruvida gedit ska återställa den tidigare markörpositionen när en fil läses"
-" in."
+"Om gedit ska återställa markörens tidigare position när en fil öppnas."
 
 #. from gnome:gedit
 msgid "Enable Syntax Highlighting"
 msgstr "Aktivera syntaxmarkering"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Whether gedit should enable syntax highlighting."
-msgstr "Huruvida gedit ska aktivera syntaxmarkering."
+msgstr "Om gedit ska aktivera syntaxmarkering."
 
 #. from gnome:gedit
 msgid "Enable Search Highlighting"
 msgstr "Aktivera färgmarkering vid sökning"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Whether gedit should highlight all the occurrences of the searched text."
-msgstr "Huruvida gedit ska färgmarkera alla förekomster av söktexten."
+msgstr "Om gedit ska färgmarkera alla träffar på den sökta texten."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Ensure Trailing Newline"
-msgstr "Försäkra efterliggande nyrad"
+msgstr "Säkerställ avslutande radbrytning"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Whether gedit will ensure that documents always end with a trailing newline."
-msgstr ""
-"Huruvida gedit ska försäkra att dokument alltid avslutas med en "
-"efterliggande nyrad."
+msgstr "Om gedit ska se till att dokument alltid avslutas med en radbrytning."
 
 #. from gnome:gedit
 msgid "Maximum File Size"
 msgstr "Maximal filstorlek"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "The limit on the number of bytes to read when loading a document."
-msgstr "Gränsen på antal byte att läsa då ett dokument läses in."
+msgstr "Högsta antal byte som läses in när ett dokument öppnas."
 
 #. from gnome:gedit
 msgid "Notebook Show Tabs Mode"
 msgstr "Visningsläge för anteckningsblocksflikar"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Specifies when to show the notebook tabs. Use “never” to never show the "
 "tabs, “always” to always show the tabs, and “auto” to show the tabs only "
 "when there is more than one tab. Note that the values are case-sensitive, so"
 " make sure they appear exactly as mentioned here."
 msgstr ""
-"Anger när anteckningsblocksflikar ska visas. Använd ”never” för att aldrig "
-"visa flikarna, ”always” för att alltid visa flikarna och ”auto” för att visa"
-" flikarna endast när det finns fler än en flik. Observera att det görs "
-"skillnad på versaler och gemener i värdena, så försäkra dig om att de visas "
-"exakt som de visas här."
+"Anger när flikarna ska visas. Använd ”never” för att aldrig visa dem, "
+"”always” för att alltid visa dem och ”auto” för att bara visa dem när det "
+"finns flera flikar. Värdena är skiftlägeskänsliga och måste skrivas exakt "
+"som här."
 
 #. from gnome:gedit
 msgid "Status Bar is Visible"
 msgstr "Statusrad är synlig"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Whether the status bar at the bottom of editing windows should be visible."
-msgstr ""
-"Huruvida statusraden i nederkanten på redigeringsfönster ska vara synlig."
+msgstr "Om statusraden längst ned i redigeringsfönstren ska visas."
 
 #. from gnome:gedit
 msgid "Side panel is Visible"
 msgstr "Sidopanelen är synlig"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Whether the side panel at the left of editing windows should be visible."
-msgstr ""
-"Huruvida sidopanelen till vänster i redigeringsfönstret ska vara synlig."
+msgstr "Om sidopanelen till vänster i redigeringsfönstren ska visas."
 
 #. from gnome:gedit
 #. from gnome:reviewed/gnome-panel/master
@@ -17045,26 +17064,28 @@ msgid "Print Syntax Highlighting"
 msgstr "Skriv ut syntaxmarkering"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Whether gedit should print syntax highlighting when printing documents."
-msgstr ""
-"Huruvida gedit ska skriva ut syntaxmarkering vid utskrift av dokument."
+msgstr "Om gedit ska skriva ut syntaxmarkering när dokument skrivs ut."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Print Header"
-msgstr "Skriv ut huvud"
+msgstr "Skriv ut sidhuvud"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Whether gedit should include a document header when printing documents."
-msgstr ""
-"Huruvida gedit ska inkludera ett dokumenthuvud vid utskrift av dokument."
+msgstr "Om gedit ska lägga till ett sidhuvud när dokument skrivs ut."
 
 #. from gnome:gedit
 msgid "Printing Line Wrapping Mode"
 msgstr "Radbrytningsläge för utskrift"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Specifies how to wrap long lines for printing. Use “none” for no wrapping, "
 "“word” for wrapping at word boundaries, and “char” for wrapping at "
@@ -17073,9 +17094,8 @@ msgid ""
 msgstr ""
 "Anger hur långa rader ska radbrytas vid utskrift. Använd ”none” för ingen "
 "radbrytning, ”word” för radbrytning vid ordgränser och ”char” för "
-"radbrytning vid enskilda teckengränser. Observera att det görs skillnad på "
-"versaler och gemener i värdena, så försäkra dig om att de visas exakt som de"
-" visas här."
+"radbrytning vid teckengränser. Värdena är skiftlägeskänsliga och måste "
+"skrivas exakt som här."
 
 #. from gnome:gedit
 msgid "Print Line Numbers"
@@ -17096,48 +17116,51 @@ msgid "'Monospace 9'"
 msgstr "'Monospace 9'"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Body Font for Printing"
-msgstr "Texttypsnitt för utskrift"
+msgstr "Typsnitt för dokumenttext vid utskrift"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Specifies the font to use for a document’s body when printing documents."
-msgstr ""
-"Anger det typsnitt som ska användas för dokumentets text vid utskrift av "
-"dokument."
+msgstr "Anger vilket typsnitt som ska användas för dokumenttext vid utskrift."
 
 #. from gnome:gedit
 msgid "'Sans 11'"
 msgstr "'Sans 11'"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Header Font for Printing"
-msgstr "Sidhuvudstypsnitt för utskrift"
+msgstr "Sidhuvudets typsnitt vid utskrift"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Specifies the font to use for page headers when printing a document. This "
 "will only take effect if the “Print Header” option is turned on."
 msgstr ""
-"Anger det typsnitt som ska användas för sidhuvud vid utskrift av ett "
-"dokument. Detta kommer endast att ha effekt om alternativet ”Skriv ut huvud”"
-" är påslaget."
+"Anger vilket typsnitt som ska användas för sidhuvuden vid utskrift. Gäller "
+"bara om alternativet ”Skriv ut sidhuvud” är aktiverat."
 
 #. from gnome:gedit
 msgid "'Sans 8'"
 msgstr "'Sans 8'"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Line Number Font for Printing"
-msgstr "Radnummerstypsnitt för utskrift"
+msgstr "Typsnitt för radnummer vid utskrift"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Specifies the font to use for line numbers when printing. This will only "
 "take effect if the “Print Line Numbers” option is non-zero."
 msgstr ""
-"Anger det typsnitt som ska användas för radnummer vid utskrift. Detta kommer"
-" endast att ha effekt om alternativet ”Skriv ut radnummer” inte är noll."
+"Anger vilket typsnitt som ska användas för radnummer vid utskrift. Gäller "
+"bara om alternativet ”Skriv ut radnummer” har ett värde större än noll."
 
 #. from gnome:gedit
 msgid "Margin Left"
@@ -17152,8 +17175,9 @@ msgid "Margin Top"
 msgstr "Övre marginal"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "The top margin, in millimeters."
-msgstr "Överkantsmarginalen i millimeter."
+msgstr "Den övre marginalen, i millimeter."
 
 #. from gnome:gedit
 msgid "Margin Right"
@@ -17176,6 +17200,7 @@ msgid "Candidate Encodings"
 msgstr "Kandidatkodningar"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "List of candidate encodings shown in the Character Encoding menu in the "
 "open/save file chooser. “CURRENT” represents the current locale encoding. "
@@ -17183,10 +17208,10 @@ msgid ""
 "which case gedit will choose good defaults depending on the country and "
 "language."
 msgstr ""
-"Lista över kandidatkodningar som visas i menyn Teckenkodning i väljaren "
-"öppna/spara fil. ”CURRENT” representerar kodningen för aktuell lokal. Enbart"
-" kodningar som känns igen används. Standardvärdet är en tom lista, i vilket "
-"fall gedit kommer att välja bra standardvärden beroende på land och språk."
+"Lista över möjliga teckenkodningar i menyn Teckenkodning i filväljaren för "
+"att öppna eller spara filer. ”CURRENT” står för kodningen för den aktuella "
+"lokalen. Endast kodningar som känns igen används. Standardvärdet är en tom "
+"lista; då väljer gedit lämpliga standardvärden utifrån land och språk."
 
 #. from gnome:gedit
 #. from gnome:reviewed/metacity/master
@@ -17265,8 +17290,9 @@ msgid "ENCODING"
 msgstr "KODNING"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Create a new top-level window in an existing instance of gedit"
-msgstr "Skapa ett nytt topplagerfönster i en befintlig instans av gedit"
+msgstr "Skapa ett nytt toppnivåfönster i en befintlig instans av gedit"
 
 #. from gnome:gedit
 msgid "Create a new document in an existing instance of gedit"
@@ -17308,11 +17334,12 @@ msgstr ""
 " borta för alltid."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "If you don’t save, changes from the last hour will be permanently lost."
 msgstr ""
-"Om du inte sparar kommer ändringar gjorda under den senaste timmen att vara "
-"borta för alltid."
+"Om du inte sparar går ändringarna från den senaste timmen förlorade "
+"permanent."
 
 #. from gnome:gedit
 msgid "Save changes to document “%s” before closing?"
@@ -17395,19 +17422,21 @@ msgstr ""
 "borta för alltid."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Changes made to the document in the last hour will be permanently lost."
 msgstr ""
-"Ändringar i dokumentet gjorda under den senaste timmen kommer att vara borta"
-" för alltid."
+"Ändringar som gjorts i dokumentet under den senaste timmen går förlorade."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Main authors:"
-msgstr "Huvudsakliga upphovsmän:"
+msgstr "Huvudsakliga upphovspersoner:"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Many thanks also to:"
-msgstr "Även många tack till:"
+msgstr "Stort tack också till:"
 
 #. from gnome:gedit
 msgid "and many other contributors."
@@ -17522,12 +17551,14 @@ msgid "File not found."
 msgstr "Filen hittades inte."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "“%s:” locations are not supported."
-msgstr "”%s:”-platser stöds ej."
+msgstr "Platsadresser av typen ”%s:” stöds inte."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "The location of the file cannot be accessed."
-msgstr "Platsen för filen kan inte kommas åt."
+msgstr "Det går inte att komma åt filen."
 
 #. from gnome:gedit
 msgid "“%s” is not a valid location."
@@ -17538,8 +17569,9 @@ msgid "Please check that you typed the location correctly and try again."
 msgstr "Kontrollera att du angav platsen korrekt och försök igen."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Hostname “%s” not known."
-msgstr "Värdnamnet ”%s” är inte känt."
+msgstr "Värdnamnet ”%s” kunde inte hittas."
 
 #. from gnome:gedit
 msgid "The problem could come from the proxy settings."
@@ -17564,12 +17596,13 @@ msgid "_Edit Anyway"
 msgstr "R_edigera i alla fall"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The number of followed links is limited and the actual file could not be "
 "found within this limit."
 msgstr ""
-"Antalet följda länkar är begränsat och den faktiska filen kunde inte hittas "
-"inom denna gräns."
+"Antalet länkar som följs är begränsat, och filen hittades inte inom den "
+"gränsen."
 
 #. from gnome:gedit
 msgid "You do not have the permissions necessary to open the file."
@@ -17593,16 +17626,18 @@ msgid "There was a problem opening the file “%s”."
 msgstr "Det uppstod ett problem vid öppnandet av filen ”%s”."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The file you opened has some invalid characters. If you continue editing "
 "this file you could corrupt this document."
 msgstr ""
-"Filen som du öppnat innehåller ogiltiga tecken. Om du fortsätter att "
-"redigera denna fil så kanske du skadar dokumentet."
+"Filen innehåller ogiltiga tecken. Om du fortsätter att redigera den kan "
+"dokumentet skadas."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "You can also choose another character encoding and try again."
-msgstr "Du kan även välja en annan teckenkodning och försöka igen."
+msgstr "Du kan också välja en annan teckenkodning och försöka igen."
 
 #. from gnome:gedit
 msgid "Could not open the file “%s” using the “%s” character encoding."
@@ -17637,12 +17672,13 @@ msgstr ""
 "platsen korrekt och försök igen."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Cannot handle this location in write mode. Please check that you typed the "
 "location correctly and try again."
 msgstr ""
-"Kan inte hantera denna plats i skrivläget. Kontrollera att du har angivit "
-"platsen korrekt och försök igen."
+"Det går inte att använda den här platsen i skrivläge. Kontrollera att du har"
+" angett den rätt och försök igen."
 
 #. from gnome:gedit
 msgid ""
@@ -17653,40 +17689,42 @@ msgstr ""
 "försök igen."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "You do not have the permissions necessary to save the file. Please check "
 "that you typed the location correctly and try again."
 msgstr ""
-"Du har inte de nödvändiga rättigheterna för att spara filen. Kontrollera att"
-" du angav platsen korrekt och försök igen."
+"Du saknar behörighet att spara filen. Kontrollera att du har angett platsen "
+"rätt och försök igen."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "There is not enough disk space to save the file. Please free some disk space"
 " and try again."
 msgstr ""
-"Det finns inte tillräckligt med diskutrymme för att spara filen. Frigör en "
-"del utrymme på disken och försök igen."
+"Det finns inte tillräckligt med diskutrymme för att spara filen. Frigör "
+"utrymme och försök igen."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "You are trying to save the file on a read-only disk. Please check that you "
 "typed the location correctly and try again."
 msgstr ""
-"Du försöker att spara filen på en skrivskyddad disk. Kontrollera att du "
-"angav platsen korrekt och försök igen."
+"Du försöker spara filen på en skrivskyddad disk. Kontrollera att du har "
+"angett platsen rätt och försök igen."
 
 #. from gnome:gedit
 msgid "A file with the same name already exists. Please use a different name."
 msgstr "En fil med samma namn finns redan. Använd ett annat namn."
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The disk where you are trying to save the file has a limitation on length of"
 " the file names. Please use a shorter name."
-msgstr ""
-"Disken där du försöker att spara filen har en begränsning för längden på "
-"filnamn. Använd ett kortare namn."
+msgstr "Disken begränsar hur långa filnamn får vara. Använd ett kortare namn."
 
 #. from gnome:gedit
 msgid "Could not save the file “%s”."
@@ -17739,8 +17777,9 @@ msgid "Do you really want to reset all preferences?"
 msgstr "Är du säker på att du vill återställa alla inställningar?"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Note that plugins will not be affected."
-msgstr "Observera att insticksmoduler inte kommer påverkas."
+msgstr "Observera att insticksmodulerna inte påverkas."
 
 #. from gnome:gedit
 msgid "_Reset All"
@@ -17767,8 +17806,9 @@ msgid "Page %N of %Q"
 msgstr "Sida %N av %Q"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Rendering page %d of %d…"
-msgstr "Renderar sida %d av %d…"
+msgstr "Återger sidan %d av %d…"
 
 #. from gnome:gedit
 msgid "Text Editor"
@@ -17811,8 +17851,9 @@ msgid "Error reverting file %s"
 msgstr "Fel vid återställning av filen %s"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Error saving file %s"
-msgstr "Fel vid sparande av filen %s"
+msgstr "Det gick inte att spara filen %s"
 
 #. from gnome:gedit
 msgid "Name:"
@@ -18237,8 +18278,9 @@ msgid "C_ut"
 msgstr "Klipp _ut"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Overwrite _Mode"
-msgstr "_Överskrivningsläge"
+msgstr "Överskrivnings_läge"
 
 #. from gnome:gedit
 #. from gnome:reviewed/rhythmbox/master
@@ -18282,8 +18324,9 @@ msgid "_Find…"
 msgstr "_Sök…"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Find Ne_xt"
-msgstr "Sök n_ästa"
+msgstr "Sök _nästa"
 
 #. from gnome:gedit
 msgid "Find Pre_vious"
@@ -18435,8 +18478,9 @@ msgid "He_aders and footers:"
 msgstr "Sidh_uvuden och sidfötter:"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "_Restore Default Fonts"
-msgstr "_Återställ standardtypsnitt"
+msgstr "Återställ _standardtypsnitt"
 
 #. from gnome:gedit
 msgid "Show the previous page"
@@ -18455,8 +18499,9 @@ msgid "of"
 msgstr "av"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Page total"
-msgstr "Sidor totalt"
+msgstr "Sidantal"
 
 #. from gnome:gedit
 msgid "The total number of pages in the document"
@@ -18471,8 +18516,9 @@ msgid "Zoom 1:1"
 msgstr "Zooma 1:1"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Zoom to fit the whole page"
-msgstr "Zooma för att passa hela sidan"
+msgstr "Zooma så att hela sidan får plats"
 
 #. from gnome:gedit
 msgid "Zoom the page in"
@@ -18495,8 +18541,9 @@ msgid "Page Preview"
 msgstr "Förhandsvisning"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "The preview of a page in the document to be printed"
-msgstr "Förhandsgranskningen av dokumentsidan som ska skrivas ut"
+msgstr "Förhandsvisning av sidan som ska skrivas ut"
 
 #. from gnome:gedit
 msgid "Replace _All"
@@ -18553,24 +18600,27 @@ msgid "Code Comment"
 msgstr "Kodkommentar"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Comment out or uncomment a selected block of code."
-msgstr "Kommentera ut eller avkommentera ett markerat kodblock."
+msgstr "Kommentera eller ta bort kommentaren från ett markerat kodblock."
 
 #. from gnome:gedit
 msgid "Co_mment Code"
 msgstr "Ko_mmentera kod"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "U_ncomment Code"
-msgstr "A_vkommentera kod"
+msgstr "Ta bort _kommentar från kod"
 
 #. from gnome:gedit
 msgid "Document Statistics"
 msgstr "Dokumentstatistik"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Report the number of words, lines and characters in a document."
-msgstr "Rapporterar antalet ord, rader, och tecken i ett dokument."
+msgstr "Rapporterar antalet ord, rader och tecken i ett dokument."
 
 #. from gnome:gedit
 msgid "_Document Statistics"
@@ -18600,8 +18650,9 @@ msgid "Bytes"
 msgstr "Byte"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "File Browser Panel"
-msgstr "Filbläddrarpanel"
+msgstr "Panel för filbläddring"
 
 #. from gnome:gedit
 msgid "Easy file access from the side panel."
@@ -18616,32 +18667,39 @@ msgid "File Browser"
 msgstr "Filbläddrare"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "An error occurred while creating a new directory"
-msgstr "Ett fel uppstod vid skapandet av en ny katalog"
+msgstr "Ett fel uppstod när en ny katalog skulle skapas"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "An error occurred while creating a new file"
-msgstr "Ett fel uppstod vid skapandet av en ny fil"
+msgstr "Ett fel uppstod när en ny fil skulle skapas"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "An error occurred while renaming a file or directory"
-msgstr "Ett fel uppstod vid namnbyte av en fil eller katalog"
+msgstr "Ett fel uppstod när en fil eller katalog skulle byta namn"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "An error occurred while deleting a file or directory"
-msgstr "Ett fel uppstod vid borttagning av en fil eller katalog"
+msgstr "Ett fel uppstod när en fil eller katalog skulle tas bort"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "An error occurred while opening a directory in the file manager"
-msgstr "Ett fel uppstod vid öppnandet av en katalog i filhanteraren"
+msgstr "Ett fel uppstod när katalogen skulle öppnas i filhanteraren"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "An error occurred while setting a root directory"
-msgstr "Ett fel uppstod vid inställning av en rotkatalog"
+msgstr "Ett fel uppstod när rotkatalogen skulle anges"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "An error occurred while loading a directory"
-msgstr "Ett fel uppstod vid inläsning av en katalog"
+msgstr "Ett fel uppstod när en katalog lästes in"
 
 #. from gnome:gedit
 #. from gnome:reviewed/shortwave/main
@@ -18650,11 +18708,12 @@ msgid "An error occurred"
 msgstr "Ett fel inträffade"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Cannot move file to trash, do you\n"
 "want to delete permanently?"
 msgstr ""
-"Kan inte flytta filen till papperskorgen.\n"
+"Det går inte att flytta filen till papperskorgen.\n"
 "Vill du ta bort den permanent?"
 
 #. from gnome:gedit
@@ -18682,36 +18741,39 @@ msgid "(Empty)"
 msgstr "(Tom)"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The renamed file is currently filtered out. You need to adjust your filter "
 "settings to make the file visible"
 msgstr ""
-"Filen med det nya namnet är för närvarande bortfiltrerad. Du behöver justera"
-" dina filterinställningar för att göra filen synlig"
+"Filen med det nya namnet filtreras bort. Justera filterinställningarna för "
+"att visa den"
 
 #. from gnome:gedit
 msgid "Untitled File"
 msgstr "Namnlös fil"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The new file is currently filtered out. You need to adjust your filter "
 "settings to make the file visible"
 msgstr ""
-"Den nya filen är för närvarande bortfiltrerad. Du behöver justera dina "
-"filterinställningar för att göra filen synlig"
+"Den nya filen filtreras bort. Justera filterinställningarna för att visa den"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The new directory is currently filtered out. You need to adjust your filter "
 "settings to make the directory visible"
 msgstr ""
-"Den nya katalogen är för närvarande bortfiltrerad. Du behöver justera dina "
-"filterinställningar för att göra katalogen synlig"
+"Den nya katalogen filtreras bort. Justera filterinställningarna för att visa"
+" den"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "No mount object for mounted volume: %s"
-msgstr "Inga monteringsobjekt för monterad volym: %s"
+msgstr "Det saknas ett monteringsobjekt för den monterade volymen: %s"
 
 #. from gnome:gedit
 msgid "Could not open media: %s"
@@ -18730,88 +18792,94 @@ msgid "Open With Tree View"
 msgstr "Öppna med trädvy"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "Open the tree view when the file browser plugin gets loaded instead of the "
 "bookmarks view"
 msgstr ""
-"Öppna trädvyn när filbläddrarens insticksmodul blir inläst i stället för "
-"bokmärkesvyn"
+"Öppna trädvyn i stället för bokmärkesvyn när filbläddrarens insticksmodul "
+"läses in"
 
 #. from gnome:gedit
 msgid "File Browser Root Directory"
 msgstr "Filbläddrarens rotkatalog"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The file browser root directory to use when loading the file browser plugin "
 "and onload/tree_view is TRUE."
 msgstr ""
-"Filbläddrarens rotkatalog att använda när filbläddrarens insticksmodul läses"
-" in och onload/tree_view är TRUE (sant)."
+"Filbläddrarens rotkatalog som används när insticksmodulen läses in och "
+"onload/tree_view är TRUE."
 
 #. from gnome:gedit
 msgid "File Browser Virtual Root Directory"
 msgstr "Filbläddrarens virtuella rotkatalog"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The file browser virtual root directory to use when loading the file browser"
 " plugin when onload/tree_view is TRUE. The virtual root must always be below"
 " the actual root."
 msgstr ""
-"Filbläddrarens virtuella rotkatalog att använda när filbläddrarens "
-"insticksmodul läses in när onload/tree_view är TRUE (sant). Den virtuella "
-"roten måste alltid vara under den aktuella roten."
+"Filbläddrarens virtuella rotkatalog som används när insticksmodulen läses in"
+" och onload/tree_view är TRUE. Den virtuella rotkatalogen måste alltid ligga"
+" under den verkliga rotkatalogen."
 
 #. from gnome:gedit
 msgid "Enable Restore of Remote Locations"
 msgstr "Aktivera återställning av fjärrplatser"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Sets whether to enable restoring of remote locations."
-msgstr "Ställer in huruvida återställning av fjärrplatser ska aktiveras."
+msgstr "Anger om återställning av fjärrplatser ska aktiveras."
 
 #. from gnome:gedit
 msgid "Set Location to First Document"
 msgstr "Ställ in plats till första dokumentet"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "If TRUE the file browser plugin will view the directory of the first opened "
 "document given that the file browser hasn’t been used yet. (Thus this "
 "generally applies to opening a document from the command line or opening it "
 "with Nautilus, etc.)"
 msgstr ""
-"Om TRUE (sant) kommer filbläddraren att visa katalogen för det först öppnade"
-" dokumentet om filbläddraren ännu inte har använts. (Även om detta normalt "
-"sett gäller för dokument som öppnas från kommandoraden eller öppnas med "
-"Nautilus, etc.)"
+"Om värdet är TRUE visas katalogen för det först öppnade dokumentet i "
+"filbläddraren, så länge den inte redan har använts. Det gäller vanligtvis "
+"dokument som öppnas från kommandoraden eller med Nautilus"
 
 #. from gnome:gedit
 msgid "File Browser Filter Mode"
 msgstr "Filbläddrarens filterläge"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "This value determines what files get filtered from the file browser. Valid "
 "values are: none (filter nothing), hide-hidden (filter hidden files) and "
 "hide-binary (filter binary files)."
 msgstr ""
-"Detta värde bestämmer vilka filer som blir filtrerade från filbläddraren. "
-"Giltiga värden är: none (filtrera ingenting), hidden (filtrera dolda filer) "
-"och hide- binary (filtrera binära filer)."
+"Det här värdet avgör vilka filer som filtreras bort i filbläddraren. Giltiga"
+" värden är: none (filtrera inget), hide-hidden (filtrera dolda filer) och "
+"hide-binary (filtrera binärfiler)."
 
 #. from gnome:gedit
 msgid "File Browser Filter Pattern"
 msgstr "Filbläddrarens filtermönster"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The filter pattern to filter the file browser with. This filter works on top"
 " of the filter_mode."
 msgstr ""
-"Filtermönstret att filtrera med i filbläddraren. Detta filter fungerar på "
-"toppen av filter_mode."
+"Mönstret som används för att filtrera filbläddraren. Filtret tillämpas "
+"utöver inställningen filter_mode."
 
 #. from gnome:gedit
 msgid "File Browser Binary Patterns"
@@ -18854,8 +18922,9 @@ msgid "_View Folder"
 msgstr "_Visa mapp"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "_Open in Terminal"
-msgstr "_Öppna i terminal"
+msgstr "Öppna i _terminal"
 
 #. from gnome:gedit
 msgid "Show _Hidden"
@@ -18870,8 +18939,9 @@ msgid "Match Filename"
 msgstr "Matcha filnamn"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Open history menu"
-msgstr "Öppna historikmeny"
+msgstr "Öppna menyn Historik"
 
 #. from gnome:gedit
 msgid "Modelines"
@@ -18886,8 +18956,9 @@ msgid "Quick Highlight"
 msgstr "Snabb färgmarkering"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Highlights every occurrences of selected text."
-msgstr "Färgmarkerar varje förekomst av markerad text."
+msgstr "Färgmarkerar alla förekomster av den markerade texten."
 
 #. from gnome:gedit
 msgid "S_ort…"
@@ -18948,20 +19019,22 @@ msgid "Highlight Misspelled Words"
 msgstr "Färgmarkera felstavade ord"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid "Whether misspelled words are highlighted by default."
-msgstr "Huruvida felstavade ord ska färgmarkeras som standard."
+msgstr "Om felstavade ord ska färgmarkeras som standard."
 
 #. from gnome:gedit
 msgid "Spell-Checking Language"
 msgstr "Språk för stavningskontroll"
 
 #. from gnome:gedit
+#. from gnome:reviewed/gedit/main
 msgid ""
 "The default language used for the spell-checking. Set to the empty string to"
 " take the best language available based on the environment."
 msgstr ""
-"Standardspråket som används för stavningskontroll. Ange som tom sträng för "
-"att ta det bästa tillgängliga språket baserat på miljön."
+"Standardspråket för stavningskontrollen. Lämna strängen tom för att välja "
+"det lämpligaste tillgängliga språket utifrån systemmiljön."
 
 #. from gnome:gedit
 msgid "Spell Checker"
@@ -768558,10 +768631,9 @@ msgid ""
 "configuration files, all the way up to software development by enabling more"
 " advanced features thanks to its powerful plugin system."
 msgstr ""
-"Användningsområdena sträcker sig från att skriva enkla anteckningar och "
-"dokument och redigera konfigurationsfiler till programutveckling. Det "
-"kraftfulla systemet med insticksmoduler gör det möjligt att aktivera fler "
-"avancerade funktioner."
+"Använd gedit till allt från enkla anteckningar och dokument till "
+"konfigurationsfiler och programutveckling. Det kraftfulla "
+"insticksmodulsystemet ger stöd för mer avancerade funktioner."
 
 #. from gnome:reviewed/gedit/main
 msgctxt "_"
@@ -778680,3 +778752,715 @@ msgid "{} pending job in queue"
 msgid_plural "{} pending jobs in queue"
 msgstr[0] "{} väntande jobb i kö"
 msgstr[1] "{} väntande jobb i kö"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Autosave"
+msgstr "Spara automatiskt"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Highlight Current Line"
+msgstr "Färgmarkera aktuell rad"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Right Margin Position"
+msgstr "Position för högermarginalen"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Maximized"
+msgstr "Maximerat"
+
+#. from gnome:reviewed/gedit/main
+msgid ""
+"gedit is a general-purpose text editor. It is easy to learn and comfortable "
+"to use."
+msgstr ""
+"gedit är en textredigerare för allmänt bruk som är lätt att lära sig och "
+"smidig att använda."
+
+#. from gnome:reviewed/gedit/main
+msgid ""
+"Its development started in 1998 and is multi-platform. It is best known on "
+"Linux, as part of the GNOME desktop environment community."
+msgstr ""
+"Utvecklingen startade 1998, och gedit finns för flera plattformar. "
+"Programmet är mest känt som en del av GNOME-skrivbordsmiljön på Linux."
+
+#. from gnome:reviewed/gedit/main
+msgid "The gedit team"
+msgstr "Teamet bakom gedit"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Show the application’s version"
+msgstr "Visa programmets version"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Save As…"
+msgstr "Spara s_om…"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid ""
+"If you don’t save, changes from the last %ld second will be permanently "
+"lost."
+msgid_plural ""
+"If you don’t save, changes from the last %ld seconds will be permanently "
+"lost."
+msgstr[0] ""
+"Om du inte sparar går ändringarna från den senaste %ld sekunden förlorade."
+msgstr[1] ""
+"Om du inte sparar går ändringarna från de senaste %ld sekunderna förlorade."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid ""
+"If you don’t save, changes from the last minute and %ld second will be "
+"permanently lost."
+msgid_plural ""
+"If you don’t save, changes from the last minute and %ld seconds will be "
+"permanently lost."
+msgstr[0] ""
+"Om du inte sparar går ändringarna från den senaste minuten och ytterligare "
+"%ld sekund förlorade."
+msgstr[1] ""
+"Om du inte sparar går ändringarna från den senaste minuten och ytterligare "
+"%ld sekunder förlorade."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid ""
+"If you don’t save, changes from the last %ld minute will be permanently "
+"lost."
+msgid_plural ""
+"If you don’t save, changes from the last %ld minutes will be permanently "
+"lost."
+msgstr[0] ""
+"Om du inte sparar går ändringarna från den senaste %ld minuten förlorade."
+msgstr[1] ""
+"Om du inte sparar går ändringarna från de senaste %ld minuterna förlorade."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid ""
+"If you don’t save, changes from the last hour and %d minute will be "
+"permanently lost."
+msgid_plural ""
+"If you don’t save, changes from the last hour and %d minutes will be "
+"permanently lost."
+msgstr[0] ""
+"Om du inte sparar går ändringarna från den senaste timmen och ytterligare %d"
+" minut förlorade."
+msgstr[1] ""
+"Om du inte sparar går ändringarna från den senaste timmen och ytterligare %d"
+" minuter förlorade."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid ""
+"If you don’t save, changes from the last %d hour will be permanently lost."
+msgid_plural ""
+"If you don’t save, changes from the last %d hours will be permanently lost."
+msgstr[0] ""
+"Om du inte sparar går ändringarna från den senaste %d timmen förlorade."
+msgstr[1] ""
+"Om du inte sparar går ändringarna från de senaste %d timmarna förlorade."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid ""
+"There is %d document with unsaved changes. Save changes before closing?"
+msgid_plural ""
+"There are %d documents with unsaved changes. Save changes before closing?"
+msgstr[0] ""
+"Det finns %d dokument med osparade ändringar. Vill du spara ändringarna "
+"innan du stänger?"
+msgstr[1] ""
+"Det finns %d dokument med osparade ändringar. Vill du spara ändringarna "
+"innan du stänger?"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid "Loading %d file…"
+msgid_plural "Loading %d files…"
+msgstr[0] "Läser in %d fil…"
+msgstr[1] "Läser in %d filer…"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Replace"
+msgstr "_Ersätt"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "window title"
+msgid "Save As"
+msgstr "Spara som"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid ""
+"Changes made to the document in the last %ld second will be permanently "
+"lost."
+msgid_plural ""
+"Changes made to the document in the last %ld seconds will be permanently "
+"lost."
+msgstr[0] ""
+"Ändringar som gjorts i dokumentet under den senaste %ld sekunden går "
+"förlorade."
+msgstr[1] ""
+"Ändringar som gjorts i dokumentet under de senaste %ld sekunderna går "
+"förlorade."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid ""
+"Changes made to the document in the last minute and %ld second will be "
+"permanently lost."
+msgid_plural ""
+"Changes made to the document in the last minute and %ld seconds will be "
+"permanently lost."
+msgstr[0] ""
+"Ändringar som gjorts i dokumentet under den senaste minuten och ytterligare "
+"%ld sekund går förlorade."
+msgstr[1] ""
+"Ändringar som gjorts i dokumentet under den senaste minuten och ytterligare "
+"%ld sekunder går förlorade."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid ""
+"Changes made to the document in the last %ld minute will be permanently "
+"lost."
+msgid_plural ""
+"Changes made to the document in the last %ld minutes will be permanently "
+"lost."
+msgstr[0] ""
+"Ändringar som gjorts i dokumentet under den senaste %ld minuten går "
+"förlorade."
+msgstr[1] ""
+"Ändringar som gjorts i dokumentet under de senaste %ld minuterna går "
+"förlorade."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid ""
+"Changes made to the document in the last hour and %d minute will be "
+"permanently lost."
+msgid_plural ""
+"Changes made to the document in the last hour and %d minutes will be "
+"permanently lost."
+msgstr[0] ""
+"Ändringar som gjorts i dokumentet under den senaste timmen och ytterligare "
+"%d minut går förlorade."
+msgstr[1] ""
+"Ändringar som gjorts i dokumentet under den senaste timmen och ytterligare "
+"%d minuter går förlorade."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid ""
+"Changes made to the document in the last %d hour will be permanently lost."
+msgid_plural ""
+"Changes made to the document in the last %d hours will be permanently lost."
+msgstr[0] ""
+"Ändringar som gjorts i dokumentet under den senaste %d timmen går förlorade."
+msgstr[1] ""
+"Ändringar som gjorts i dokumentet under de senaste %d timmarna går "
+"förlorade."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Revert"
+msgstr "Åter_ställ"
+
+#. from gnome:reviewed/gedit/main
+msgid "gedit is an easy-to-learn and general-purpose text editor"
+msgstr "gedit är en lättlärd textredigerare för allmänt bruk"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "translator-credits"
+msgstr ""
+"Daniel Nylander <po@danielnylander.se>\n"
+"Christian Rose\n"
+"Andreas Hydén\n"
+"Martin Norbäck\n"
+"Martin Wahlén\n"
+"Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
+"\n"
+"Skicka synpunkter på översättningen till\n"
+"<tp-sv@listor.tp-sv.se>."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME plural: gedit/main/po"
+msgid "Found and replaced %d occurrence"
+msgid_plural "Found and replaced %d occurrences"
+msgstr[0] "Hittade och ersatte %d förekomst"
+msgstr[1] "Hittade och ersatte %d förekomster"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Automatically Detected"
+msgstr "Automatiskt identifierad"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Reset"
+msgstr "Åte_rställ"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "window title"
+msgid "Open Files"
+msgstr "Öppna filer"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Leave Fullscreen"
+msgstr "Lämna helskärmsläge"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Save the current file"
+msgstr "Spara den aktiva filen"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Edit Anyway"
+msgstr "R_edigera ändå"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "There was a problem opening the file “%s”."
+msgstr "Ett fel inträffade vid öppnandet av filen ”%s”."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Text Wrapping"
+msgstr "Textradbrytning"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Reset All"
+msgstr "Återställ _alla"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Reset All…"
+msgstr "Återställ _alla…"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Windows"
+msgstr "Windows"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Plain Text"
+msgstr "Oformaterad text"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Create a new document in a tab"
+msgstr "Skapa nytt dokument i en flik"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Open a document"
+msgstr "Öppna ett dokument"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Save the document"
+msgstr "Spara dokumentet"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Save the document with a new filename"
+msgstr "Spara dokumentet under ett nytt filnamn"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Save all the documents"
+msgstr "Spara alla dokument"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Close the document"
+msgstr "Stäng dokumentet"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Close all the documents"
+msgstr "Stäng alla dokument"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Reopen the most recently closed document"
+msgstr "Öppna det senast stängda dokumentet igen"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Switch to the next document"
+msgstr "Växla till nästa dokument"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Switch to the previous document"
+msgstr "Växla till föregående dokument"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Switch to the first — ninth document"
+msgstr "Växla till dokument 1–9"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Windows and Panels"
+msgstr "Fönster och paneler"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Create a new document in a window"
+msgstr "Skapa ett nytt dokument i ett fönster"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Create a new tab group"
+msgstr "Skapa en ny flikgrupp"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Show side panel"
+msgstr "Visa sidopanel"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Show bottom panel"
+msgstr "Visa underpanel"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Fullscreen on / off"
+msgstr "Helskärmsläge av/på"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Find and Replace"
+msgstr "Sök och ersätt"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Find the next match"
+msgstr "Sök nästa träff"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Find the previous match"
+msgstr "Sök föregående träff"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Clear highlight"
+msgstr "Rensa färgmarkering"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Select all text"
+msgstr "Markera all text"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Unselect all text"
+msgstr "Avmarkera all text"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move to the beginning of the current line"
+msgstr "Gå till början av den aktuella raden"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move to the end of the current line"
+msgstr "Gå till slutet av den aktuella raden"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move to the beginning of the document"
+msgstr "Gå till början på dokumentet"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move to the end of the document"
+msgstr "Gå till slutet på dokumentet"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move viewport up within the file"
+msgstr "Flytta visningsområdet uppåt i filen"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move viewport down within the file"
+msgstr "Flytta visningsområdet nedåt i filen"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move viewport to end of file"
+msgstr "Flytta visningsområdet till filens slut"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move viewport to beginning of file"
+msgstr "Flytta visningsområdet till filens början"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move to matching bracket"
+msgstr "Gå till matchande parentes"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Go to previous tab group"
+msgstr "Gå till föregående flikgrupp"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Go to next tab group"
+msgstr "Gå till nästa flikgrupp"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Toggle insert / overwrite"
+msgstr "Växla mellan infognings- och överskrivningsläge"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Toggle cursor visibility"
+msgstr "Visa eller dölj markören"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Delete current line"
+msgstr "Ta bort aktuell rad"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move current line up"
+msgstr "Flytta aktuell rad uppåt"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move current line down"
+msgstr "Flytta aktuell rad nedåt"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move current word left"
+msgstr "Flytta aktuellt ord åt vänster"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Move current word right"
+msgstr "Flytta aktuellt ord åt höger"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Convert to uppercase"
+msgstr "Konvertera till versaler"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Convert to lowercase"
+msgstr "Konvertera till gemener"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Invert case"
+msgstr "Invertera skiftläge"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Tools"
+msgstr "Verktyg"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Check spelling"
+msgstr "Kontrollera stavning"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Print the document"
+msgstr "Skriv ut dokumentet"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "shortcut window"
+msgid "Show completion window"
+msgstr "Visa kompletteringsfönstret"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Move to New _Window"
+msgstr "_Flytta till nytt fönster"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Reopen Closed _Tab"
+msgstr "Återöppna stängd _flik"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Save _As…"
+msgstr "_Spara som…"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Quit"
+msgstr "A_vsluta"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Edit"
+msgstr "_Redigera"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Undo"
+msgstr "Å_ngra"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Paste"
+msgstr "Klistra _in"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Clear Highlight"
+msgstr "_Rensa färgmarkering"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Tools"
+msgstr "_Verktyg"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Close All"
+msgstr "S_täng alla"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Go to Line…"
+msgstr "Gå till _rad…"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Keyboard Shortcuts"
+msgstr "Tan_gentbordsgenvägar"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "lines"
+msgstr "rad"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "label of the find button"
+msgid "_Find"
+msgstr "_Sök"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "label on the left of the GtkEntry containing text to search"
+msgid "F_ind "
+msgstr "Sö_k "
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Match case"
+msgstr "_Gör skillnad på skiftläge"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Match _entire word only"
+msgstr "Sök endast _hela ord"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Re_gular expression"
+msgstr "_Reguljärt uttryck"
+
+#. from gnome:reviewed/gedit/main
+msgid "Easy document navigation with bookmarks."
+msgstr "Enkel dokumentnavigering med bokmärken."
+
+#. from gnome:reviewed/gedit/main
+msgid "Toggle Bookmark"
+msgstr "Växla bokmärke"
+
+#. from gnome:reviewed/gedit/main
+msgid "Go to Next Bookmark"
+msgstr "Gå till nästa bokmärke"
+
+#. from gnome:reviewed/gedit/main
+msgid "Go to Previous Bookmark"
+msgstr "Gå till föregående bokmärke"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Draw Spaces"
+msgstr "Visa blanktecken"
+
+#. from gnome:reviewed/gedit/main
+msgid "Draw spaces and tabs."
+msgstr "Visa blanksteg och tabulatortecken."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Move to Trash"
+msgstr "_Flytta till papperskorg"
+
+#. from gnome:reviewed/gedit/main
+msgid "Smart Spaces"
+msgstr "Smarta blanksteg"
+
+#. from gnome:reviewed/gedit/main
+msgid "Forget you’re not using tabulations."
+msgstr "Du märker knappt att du använder blanksteg i stället för tabbar."
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "_Language:"
+msgstr "_Språk:"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Inserts current date and time at the cursor position."
+msgstr "Infogar aktuellt datum och tid vid markörpositionen."
+
+#. from gnome:reviewed/gedit/main
+msgid "Minimum word size:"
+msgstr "Minsta ordstorlek:"
+
+#. from gnome:reviewed/gedit/main
+msgctxt "GNOME catalog: gedit/main/po"
+msgid "Document Words"
+msgstr "Ord i dokumentet"
+
+#. from gnome:reviewed/gedit/main
+msgid "Whether to enable interactive completion."
+msgstr "Om interaktiv komplettering ska aktiveras."
+
+#. from gnome:reviewed/gedit/main
+msgid "Minimum Word Size"
+msgstr "Minsta ordlängd"
+
+#. from gnome:reviewed/gedit/main
+msgid "The minimum word size to complete."
+msgstr "Minsta ordlängd för komplettering."
+
+#. from gnome:reviewed/gedit/main
+msgid "Auto-completion using words already present in open documents."
+msgstr "Automatisk komplettering med ord som redan finns i öppna dokument."

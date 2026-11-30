@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tmx version="1.4">
-  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261130T015849Z">
+  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261130T023055Z">
     <note>Swedish GNOME Translation Memory</note>
   </header>
   <body>
@@ -18021,7 +18021,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether to use the system’s default fixed width font for editing text instead of a font specific to gedit. If this option is turned off, then the font named in the “Editor Font” option will be used instead of the system font.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida systemets standardtypsnitt med fast breddsteg ska användas för redigering av text i stället för ett typsnitt som är specifikt för gedit. Om detta alternativ är inaktiverat, kommer typsnittet som är angivet i alternativet ”Redigerartypsnitt” att användas i stället för systemtypsnittet.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska använda systemets standardtypsnitt med fast bredd för textredigering i stället för ett gedit-specifikt typsnitt. Om alternativet inaktiveras används typsnittet som anges under ”Redigerartypsnitt” i stället för systemtypsnittet.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18036,7 +18036,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>A custom font that will be used for the editing area. This will only take effect if the “Use Default Font” option is turned off.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ett anpassat typsnitt som används för redigeringsytan. Detta kommer endast att ha effekt om alternativet ”Använd standardtypsnitt” är frånslaget.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett anpassat typsnitt för redigeringsytan. Det används bara om alternativet ”Använd standardtypsnitt” är inaktiverat.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18046,7 +18046,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The ID of a libgedit-gtksourceview style scheme used to color the main text area when the application has a light theme applied.</seg></tuv>
-      <tuv xml:lang="sv"><seg>ID för ett libgedit-gtksourceview-stilschema som används för att färga det huvudsakliga textområdet när ett ljust tema är tillämpat för programmet.</seg></tuv>
+      <tuv xml:lang="sv"><seg>ID för ett libgedit-gtksourceview-stilschema som anger färgerna i huvudtextområdet när programmet använder ett ljust tema.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18056,7 +18056,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The ID of a libgedit-gtksourceview style scheme used to color the main text area when the application has a dark theme applied.</seg></tuv>
-      <tuv xml:lang="sv"><seg>ID för ett libgedit-gtksourceview-stilschema som används för att färga det huvudsakliga textområdet när ett mörkt tema är tillämpat för programmet.</seg></tuv>
+      <tuv xml:lang="sv"><seg>ID för ett libgedit-gtksourceview-stilschema som anger färgerna i huvudtextområdet när programmet använder ett mörkt tema.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18066,7 +18066,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should create backup copies for the files it saves.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska skapa säkerhetskopior för filerna som sparas.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska skapa säkerhetskopior av filerna när de sparas.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18076,7 +18076,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should automatically save modified files after a time interval. You can set the time interval with the “Autosave Interval” option.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit automatiskt ska spara ändrade filer efter ett tidsintervall. Du kan ange tidsintervallet med alternativet ”Intervall för automatiskt sparande”.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit automatiskt ska spara ändrade filer med jämna mellanrum. Intervallet ställs in med alternativet ”Intervall för automatiskt sparande”.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18086,7 +18086,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Number of minutes after which gedit will automatically save modified files. This will only take effect if the “Autosave” option is turned on.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Antal minuter efter vilket gedit automatiskt kommer att spara ändrade filer. Detta har endast effekt då alternativet ”Spara automatiskt” är påslaget.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Antal minuter mellan gångerna då gedit automatiskt sparar ändrade filer. Gäller bara om alternativet ”Spara automatiskt” är aktiverat.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18096,7 +18096,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Maximum number of actions that gedit will be able to undo or redo. Use “-1” for unlimited number of actions.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Maximalt antal åtgärder som gedit kan ångra eller göra om. Använd ”-1” för obegränsat antal åtgärder.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Högsta antal åtgärder som gedit kan ångra eller göra om. Ange ”-1” för obegränsat antal åtgärder.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18106,17 +18106,17 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Specifies how to wrap long lines in the editing area. Use “none” for no wrapping, “word” for wrapping at word boundaries, and “char” for wrapping at individual character boundaries. Note that the values are case-sensitive, so make sure they appear exactly as mentioned here.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Anger hur långa rader ska radbrytas i redigeringsytan. Använd ”none” för ingen radbrytning, ”word” för radbrytning vid ordgränser och ”char” för radbrytning vid enskilda teckengränser. Observera att det görs skillnad på versaler och gemener i värdena, så försäkra dig om att de visas exakt som de visas här.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger hur långa rader ska radbrytas i redigeringsytan. Använd ”none” för ingen radbrytning, ”word” för radbrytning vid ordgränser och ”char” för radbrytning vid teckengränser. Värdena är skiftlägeskänsliga och måste skrivas exakt som här.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Last split mode choice for line wrapping mode</seg></tuv>
-      <tuv xml:lang="sv"><seg>Senast valda uppdelningsläge för radbrytningsläge</seg></tuv>
+      <tuv xml:lang="sv"><seg>Senast valda radbrytningsmetod</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Specifies the last split mode used with line wrapping mode, so that when wrapping mode is off we still remember the split mode choice. Use “word” for wrapping at word boundaries, and “char” for wrapping at individual character boundaries.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Anger det senast valda uppdelningsläget för radbrytningsläge, så att vi fortfarande kommer ihåg inställt uppdelningsläge även då radbrytningsläget är inaktiverat. Använd ”word” för radbrytning vid ordgränser, och ”char” för radbrytning vid enskilda teckengränser.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger den senast använda radbrytningsmetoden, så att valet finns kvar även när radbrytning är avstängd. Använd ”word” för radbrytning vid ordgränser och ”char” för radbrytning vid teckengränser.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18126,7 +18126,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Specifies the number of spaces that should be displayed instead of Tab characters.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Anger antalet blanksteg som ska visas i stället för tabulatortecken.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger hur många blanksteg som ska visas för varje tabulatortecken.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18136,17 +18136,17 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should insert spaces instead of tabs.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska infoga blanksteg i stället för tabulatortecken.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska infoga blanksteg i stället för tabulatortecken.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Automatic indent</seg></tuv>
-      <tuv xml:lang="sv"><seg>Automatisk indentering</seg></tuv>
+      <tuv xml:lang="sv"><seg>Automatisk indragning</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should enable automatic indentation.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska aktivera automatisk indentering.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska lägga in indrag automatiskt.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18156,7 +18156,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should display line numbers in the editing area.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska visa radnummer i redigeringsytan.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska visa radnummer i redigeringsytan.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18166,7 +18166,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should highlight the current line.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska färgmarkera den aktuella raden.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska färgmarkera den aktuella raden.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18176,7 +18176,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should highlight matching brackets.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska färgmarkera matchande parenteser.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska färgmarkera matchande parenteser.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18186,7 +18186,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should display the right margin in the editing area.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska visa högermarginalen i redigeringsytan.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska visa högermarginalen i redigeringsytan.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18206,7 +18206,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Specifies how the cursor moves when the HOME and END keys are pressed. Use “disabled” to always move at the start/end of the line, “after” to move to the start/end of the line the first time the keys are pressed and to the start/end of the text ignoring whitespaces the second time the keys are pressed, “before” to move to the start/end of the text before moving to the start/end of the line and “always” to always move to the start/end of the text instead of the start/end of the line.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Anger hur markören flyttas när tangenterna HOME och END används. Använd ”disabled” för att alltid flytta till början/slutet av raden, ”after” för att flytta till början/slutet av raden första gången tangenterna används och till början/slutet av texten samt ignorera tomrum andra gången som tangenterna används, ”before” för att flytta till början/slutet av texten innan flytt till början/slutet av raden och ”always” för att alltid flytta till början/slutet av texten i stället för början/slutet av raden.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger hur markören flyttas när tangenterna HOME och END trycks ned. Använd ”disabled” för att alltid flytta till radens början eller slut. Med ”after” flyttas markören till radens början eller slut första gången och till textens början eller slut, förbi blanktecken, andra gången. Med ”before” flyttas markören först till textens början eller slut och sedan till radens. Med ”always” flyttas markören alltid till textens början eller slut i stället för till radens.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18216,7 +18216,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should restore the previous cursor position when a file is loaded.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska återställa den tidigare markörpositionen när en fil läses in.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska återställa markörens tidigare position när en fil öppnas.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18226,7 +18226,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should enable syntax highlighting.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska aktivera syntaxmarkering.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska aktivera syntaxmarkering.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18236,17 +18236,17 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should highlight all the occurrences of the searched text.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska färgmarkera alla förekomster av söktexten.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska färgmarkera alla träffar på den sökta texten.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Ensure Trailing Newline</seg></tuv>
-      <tuv xml:lang="sv"><seg>Försäkra efterliggande nyrad</seg></tuv>
+      <tuv xml:lang="sv"><seg>Säkerställ avslutande radbrytning</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit will ensure that documents always end with a trailing newline.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska försäkra att dokument alltid avslutas med en efterliggande nyrad.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska se till att dokument alltid avslutas med en radbrytning.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18256,7 +18256,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The limit on the number of bytes to read when loading a document.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Gränsen på antal byte att läsa då ett dokument läses in.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Högsta antal byte som läses in när ett dokument öppnas.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18266,7 +18266,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Specifies when to show the notebook tabs. Use “never” to never show the tabs, “always” to always show the tabs, and “auto” to show the tabs only when there is more than one tab. Note that the values are case-sensitive, so make sure they appear exactly as mentioned here.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Anger när anteckningsblocksflikar ska visas. Använd ”never” för att aldrig visa flikarna, ”always” för att alltid visa flikarna och ”auto” för att visa flikarna endast när det finns fler än en flik. Observera att det görs skillnad på versaler och gemener i värdena, så försäkra dig om att de visas exakt som de visas här.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger när flikarna ska visas. Använd ”never” för att aldrig visa dem, ”always” för att alltid visa dem och ”auto” för att bara visa dem när det finns flera flikar. Värdena är skiftlägeskänsliga och måste skrivas exakt som här.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18276,7 +18276,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether the status bar at the bottom of editing windows should be visible.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida statusraden i nederkanten på redigeringsfönster ska vara synlig.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om statusraden längst ned i redigeringsfönstren ska visas.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18286,7 +18286,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether the side panel at the left of editing windows should be visible.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida sidopanelen till vänster i redigeringsfönstret ska vara synlig.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om sidopanelen till vänster i redigeringsfönstren ska visas.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18301,17 +18301,17 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should print syntax highlighting when printing documents.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska skriva ut syntaxmarkering vid utskrift av dokument.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska skriva ut syntaxmarkering när dokument skrivs ut.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Print Header</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skriv ut huvud</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skriv ut sidhuvud</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether gedit should include a document header when printing documents.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida gedit ska inkludera ett dokumenthuvud vid utskrift av dokument.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gedit ska lägga till ett sidhuvud när dokument skrivs ut.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18321,7 +18321,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Specifies how to wrap long lines for printing. Use “none” for no wrapping, “word” for wrapping at word boundaries, and “char” for wrapping at individual character boundaries. Note that the values are case-sensitive, so make sure they appear exactly as mentioned here.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Anger hur långa rader ska radbrytas vid utskrift. Använd ”none” för ingen radbrytning, ”word” för radbrytning vid ordgränser och ”char” för radbrytning vid enskilda teckengränser. Observera att det görs skillnad på versaler och gemener i värdena, så försäkra dig om att de visas exakt som de visas här.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger hur långa rader ska radbrytas vid utskrift. Använd ”none” för ingen radbrytning, ”word” för radbrytning vid ordgränser och ”char” för radbrytning vid teckengränser. Värdena är skiftlägeskänsliga och måste skrivas exakt som här.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18341,12 +18341,12 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Body Font for Printing</seg></tuv>
-      <tuv xml:lang="sv"><seg>Texttypsnitt för utskrift</seg></tuv>
+      <tuv xml:lang="sv"><seg>Typsnitt för dokumenttext vid utskrift</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Specifies the font to use for a document’s body when printing documents.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Anger det typsnitt som ska användas för dokumentets text vid utskrift av dokument.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger vilket typsnitt som ska användas för dokumenttext vid utskrift.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18356,12 +18356,12 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Header Font for Printing</seg></tuv>
-      <tuv xml:lang="sv"><seg>Sidhuvudstypsnitt för utskrift</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sidhuvudets typsnitt vid utskrift</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Specifies the font to use for page headers when printing a document. This will only take effect if the “Print Header” option is turned on.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Anger det typsnitt som ska användas för sidhuvud vid utskrift av ett dokument. Detta kommer endast att ha effekt om alternativet ”Skriv ut huvud” är påslaget.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger vilket typsnitt som ska användas för sidhuvuden vid utskrift. Gäller bara om alternativet ”Skriv ut sidhuvud” är aktiverat.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18371,12 +18371,12 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Line Number Font for Printing</seg></tuv>
-      <tuv xml:lang="sv"><seg>Radnummerstypsnitt för utskrift</seg></tuv>
+      <tuv xml:lang="sv"><seg>Typsnitt för radnummer vid utskrift</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Specifies the font to use for line numbers when printing. This will only take effect if the “Print Line Numbers” option is non-zero.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Anger det typsnitt som ska användas för radnummer vid utskrift. Detta kommer endast att ha effekt om alternativet ”Skriv ut radnummer” inte är noll.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger vilket typsnitt som ska användas för radnummer vid utskrift. Gäller bara om alternativet ”Skriv ut radnummer” har ett värde större än noll.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18396,7 +18396,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The top margin, in millimeters.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Överkantsmarginalen i millimeter.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den övre marginalen, i millimeter.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18426,7 +18426,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>List of candidate encodings shown in the Character Encoding menu in the open/save file chooser. “CURRENT” represents the current locale encoding. Only recognized encodings are used. The default value is the empty list, in which case gedit will choose good defaults depending on the country and language.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Lista över kandidatkodningar som visas i menyn Teckenkodning i väljaren öppna/spara fil. ”CURRENT” representerar kodningen för aktuell lokal. Enbart kodningar som känns igen används. Standardvärdet är en tom lista, i vilket fall gedit kommer att välja bra standardvärden beroende på land och språk.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lista över möjliga teckenkodningar i menyn Teckenkodning i filväljaren för att öppna eller spara filer. ”CURRENT” står för kodningen för den aktuella lokalen. Endast kodningar som känns igen används. Standardvärdet är en tom lista; då väljer gedit lämpliga standardvärden utifrån land och språk.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18501,7 +18501,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Create a new top-level window in an existing instance of gedit</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skapa ett nytt topplagerfönster i en befintlig instans av gedit</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa ett nytt toppnivåfönster i en befintlig instans av gedit</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18551,7 +18551,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>If you don’t save, changes from the last hour will be permanently lost.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om du inte sparar kommer ändringar gjorda under den senaste timmen att vara borta för alltid.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte sparar går ändringarna från den senaste timmen förlorade permanent.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18641,17 +18641,17 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Changes made to the document in the last hour will be permanently lost.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ändringar i dokumentet gjorda under den senaste timmen kommer att vara borta för alltid.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar som gjorts i dokumentet under den senaste timmen går förlorade.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Main authors:</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huvudsakliga upphovsmän:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Huvudsakliga upphovspersoner:</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Many thanks also to:</seg></tuv>
-      <tuv xml:lang="sv"><seg>Även många tack till:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Stort tack också till:</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18776,12 +18776,12 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>“%s:” locations are not supported.</seg></tuv>
-      <tuv xml:lang="sv"><seg>”%s:”-platser stöds ej.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Platsadresser av typen ”%s:” stöds inte.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The location of the file cannot be accessed.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Platsen för filen kan inte kommas åt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det går inte att komma åt filen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18796,7 +18796,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Hostname “%s” not known.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Värdnamnet ”%s” är inte känt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Värdnamnet ”%s” kunde inte hittas.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18826,7 +18826,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The number of followed links is limited and the actual file could not be found within this limit.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Antalet följda länkar är begränsat och den faktiska filen kunde inte hittas inom denna gräns.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Antalet länkar som följs är begränsat, och filen hittades inte inom den gränsen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18856,12 +18856,12 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The file you opened has some invalid characters. If you continue editing this file you could corrupt this document.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Filen som du öppnat innehåller ogiltiga tecken. Om du fortsätter att redigera denna fil så kanske du skadar dokumentet.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filen innehåller ogiltiga tecken. Om du fortsätter att redigera den kan dokumentet skadas.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>You can also choose another character encoding and try again.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Du kan även välja en annan teckenkodning och försöka igen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan också välja en annan teckenkodning och försöka igen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18896,7 +18896,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Cannot handle this location in write mode. Please check that you typed the location correctly and try again.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kan inte hantera denna plats i skrivläget. Kontrollera att du har angivit platsen korrekt och försök igen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det går inte att använda den här platsen i skrivläge. Kontrollera att du har angett den rätt och försök igen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18906,17 +18906,17 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>You do not have the permissions necessary to save the file. Please check that you typed the location correctly and try again.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Du har inte de nödvändiga rättigheterna för att spara filen. Kontrollera att du angav platsen korrekt och försök igen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du saknar behörighet att spara filen. Kontrollera att du har angett platsen rätt och försök igen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>There is not enough disk space to save the file. Please free some disk space and try again.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Det finns inte tillräckligt med diskutrymme för att spara filen. Frigör en del utrymme på disken och försök igen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns inte tillräckligt med diskutrymme för att spara filen. Frigör utrymme och försök igen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>You are trying to save the file on a read-only disk. Please check that you typed the location correctly and try again.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Du försöker att spara filen på en skrivskyddad disk. Kontrollera att du angav platsen korrekt och försök igen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du försöker spara filen på en skrivskyddad disk. Kontrollera att du har angett platsen rätt och försök igen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18926,7 +18926,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The disk where you are trying to save the file has a limitation on length of the file names. Please use a shorter name.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Disken där du försöker att spara filen har en begränsning för längden på filnamn. Använd ett kortare namn.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Disken begränsar hur långa filnamn får vara. Använd ett kortare namn.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -18986,7 +18986,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Note that plugins will not be affected.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Observera att insticksmoduler inte kommer påverkas.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Observera att insticksmodulerna inte påverkas.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19021,7 +19021,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Rendering page %d of %d…</seg></tuv>
-      <tuv xml:lang="sv"><seg>Renderar sida %d av %d…</seg></tuv>
+      <tuv xml:lang="sv"><seg>Återger sidan %d av %d…</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19076,7 +19076,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Error saving file %s</seg></tuv>
-      <tuv xml:lang="sv"><seg>Fel vid sparande av filen %s</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det gick inte att spara filen %s</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19536,7 +19536,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Overwrite _Mode</seg></tuv>
-      <tuv xml:lang="sv"><seg>_Överskrivningsläge</seg></tuv>
+      <tuv xml:lang="sv"><seg>Överskrivnings_läge</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19576,7 +19576,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Find Ne_xt</seg></tuv>
-      <tuv xml:lang="sv"><seg>Sök n_ästa</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sök _nästa</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19756,7 +19756,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>_Restore Default Fonts</seg></tuv>
-      <tuv xml:lang="sv"><seg>_Återställ standardtypsnitt</seg></tuv>
+      <tuv xml:lang="sv"><seg>Återställ _standardtypsnitt</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19781,7 +19781,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Page total</seg></tuv>
-      <tuv xml:lang="sv"><seg>Sidor totalt</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sidantal</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19801,7 +19801,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Zoom to fit the whole page</seg></tuv>
-      <tuv xml:lang="sv"><seg>Zooma för att passa hela sidan</seg></tuv>
+      <tuv xml:lang="sv"><seg>Zooma så att hela sidan får plats</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19831,7 +19831,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The preview of a page in the document to be printed</seg></tuv>
-      <tuv xml:lang="sv"><seg>Förhandsgranskningen av dokumentsidan som ska skrivas ut</seg></tuv>
+      <tuv xml:lang="sv"><seg>Förhandsvisning av sidan som ska skrivas ut</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19896,7 +19896,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Comment out or uncomment a selected block of code.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kommentera ut eller avkommentera ett markerat kodblock.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kommentera eller ta bort kommentaren från ett markerat kodblock.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19906,7 +19906,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>U_ncomment Code</seg></tuv>
-      <tuv xml:lang="sv"><seg>A_vkommentera kod</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ta bort _kommentar från kod</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19916,7 +19916,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Report the number of words, lines and characters in a document.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Rapporterar antalet ord, rader, och tecken i ett dokument.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rapporterar antalet ord, rader och tecken i ett dokument.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19951,7 +19951,7 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>File Browser Panel</seg></tuv>
-      <tuv xml:lang="sv"><seg>Filbläddrarpanel</seg></tuv>
+      <tuv xml:lang="sv"><seg>Panel för filbläddring</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -19971,37 +19971,37 @@ Kodning: %s
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>An error occurred while creating a new directory</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ett fel uppstod vid skapandet av en ny katalog</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett fel uppstod när en ny katalog skulle skapas</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>An error occurred while creating a new file</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ett fel uppstod vid skapandet av en ny fil</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett fel uppstod när en ny fil skulle skapas</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>An error occurred while renaming a file or directory</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ett fel uppstod vid namnbyte av en fil eller katalog</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett fel uppstod när en fil eller katalog skulle byta namn</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>An error occurred while deleting a file or directory</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ett fel uppstod vid borttagning av en fil eller katalog</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett fel uppstod när en fil eller katalog skulle tas bort</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>An error occurred while opening a directory in the file manager</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ett fel uppstod vid öppnandet av en katalog i filhanteraren</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett fel uppstod när katalogen skulle öppnas i filhanteraren</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>An error occurred while setting a root directory</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ett fel uppstod vid inställning av en rotkatalog</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett fel uppstod när rotkatalogen skulle anges</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>An error occurred while loading a directory</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ett fel uppstod vid inläsning av en katalog</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett fel uppstod när en katalog lästes in</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20012,7 +20012,7 @@ Kodning: %s
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Cannot move file to trash, do you
 want to delete permanently?</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kan inte flytta filen till papperskorgen.
+      <tuv xml:lang="sv"><seg>Det går inte att flytta filen till papperskorgen.
 Vill du ta bort den permanent?</seg></tuv>
     </tu>
     <tu>
@@ -20048,7 +20048,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The renamed file is currently filtered out. You need to adjust your filter settings to make the file visible</seg></tuv>
-      <tuv xml:lang="sv"><seg>Filen med det nya namnet är för närvarande bortfiltrerad. Du behöver justera dina filterinställningar för att göra filen synlig</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filen med det nya namnet filtreras bort. Justera filterinställningarna för att visa den</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20058,17 +20058,17 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The new file is currently filtered out. You need to adjust your filter settings to make the file visible</seg></tuv>
-      <tuv xml:lang="sv"><seg>Den nya filen är för närvarande bortfiltrerad. Du behöver justera dina filterinställningar för att göra filen synlig</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den nya filen filtreras bort. Justera filterinställningarna för att visa den</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The new directory is currently filtered out. You need to adjust your filter settings to make the directory visible</seg></tuv>
-      <tuv xml:lang="sv"><seg>Den nya katalogen är för närvarande bortfiltrerad. Du behöver justera dina filterinställningar för att göra katalogen synlig</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den nya katalogen filtreras bort. Justera filterinställningarna för att visa den</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>No mount object for mounted volume: %s</seg></tuv>
-      <tuv xml:lang="sv"><seg>Inga monteringsobjekt för monterad volym: %s</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det saknas ett monteringsobjekt för den monterade volymen: %s</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20093,7 +20093,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Open the tree view when the file browser plugin gets loaded instead of the bookmarks view</seg></tuv>
-      <tuv xml:lang="sv"><seg>Öppna trädvyn när filbläddrarens insticksmodul blir inläst i stället för bokmärkesvyn</seg></tuv>
+      <tuv xml:lang="sv"><seg>Öppna trädvyn i stället för bokmärkesvyn när filbläddrarens insticksmodul läses in</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20103,7 +20103,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The file browser root directory to use when loading the file browser plugin and onload/tree_view is TRUE.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Filbläddrarens rotkatalog att använda när filbläddrarens insticksmodul läses in och onload/tree_view är TRUE (sant).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filbläddrarens rotkatalog som används när insticksmodulen läses in och onload/tree_view är TRUE.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20113,7 +20113,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The file browser virtual root directory to use when loading the file browser plugin when onload/tree_view is TRUE. The virtual root must always be below the actual root.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Filbläddrarens virtuella rotkatalog att använda när filbläddrarens insticksmodul läses in när onload/tree_view är TRUE (sant). Den virtuella roten måste alltid vara under den aktuella roten.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filbläddrarens virtuella rotkatalog som används när insticksmodulen läses in och onload/tree_view är TRUE. Den virtuella rotkatalogen måste alltid ligga under den verkliga rotkatalogen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20123,7 +20123,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Sets whether to enable restoring of remote locations.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ställer in huruvida återställning av fjärrplatser ska aktiveras.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger om återställning av fjärrplatser ska aktiveras.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20133,7 +20133,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>If TRUE the file browser plugin will view the directory of the first opened document given that the file browser hasn’t been used yet. (Thus this generally applies to opening a document from the command line or opening it with Nautilus, etc.)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om TRUE (sant) kommer filbläddraren att visa katalogen för det först öppnade dokumentet om filbläddraren ännu inte har använts. (Även om detta normalt sett gäller för dokument som öppnas från kommandoraden eller öppnas med Nautilus, etc.)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om värdet är TRUE visas katalogen för det först öppnade dokumentet i filbläddraren, så länge den inte redan har använts. Det gäller vanligtvis dokument som öppnas från kommandoraden eller med Nautilus</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20143,7 +20143,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>This value determines what files get filtered from the file browser. Valid values are: none (filter nothing), hide-hidden (filter hidden files) and hide-binary (filter binary files).</seg></tuv>
-      <tuv xml:lang="sv"><seg>Detta värde bestämmer vilka filer som blir filtrerade från filbläddraren. Giltiga värden är: none (filtrera ingenting), hidden (filtrera dolda filer) och hide- binary (filtrera binära filer).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här värdet avgör vilka filer som filtreras bort i filbläddraren. Giltiga värden är: none (filtrera inget), hide-hidden (filtrera dolda filer) och hide-binary (filtrera binärfiler).</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20153,7 +20153,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The filter pattern to filter the file browser with. This filter works on top of the filter_mode.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Filtermönstret att filtrera med i filbläddraren. Detta filter fungerar på toppen av filter_mode.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Mönstret som används för att filtrera filbläddraren. Filtret tillämpas utöver inställningen filter_mode.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20203,7 +20203,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>_Open in Terminal</seg></tuv>
-      <tuv xml:lang="sv"><seg>_Öppna i terminal</seg></tuv>
+      <tuv xml:lang="sv"><seg>Öppna i _terminal</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20223,7 +20223,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Open history menu</seg></tuv>
-      <tuv xml:lang="sv"><seg>Öppna historikmeny</seg></tuv>
+      <tuv xml:lang="sv"><seg>Öppna menyn Historik</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20243,7 +20243,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Highlights every occurrences of selected text.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Färgmarkerar varje förekomst av markerad text.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Färgmarkerar alla förekomster av den markerade texten.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20318,7 +20318,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>Whether misspelled words are highlighted by default.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Huruvida felstavade ord ska färgmarkeras som standard.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om felstavade ord ska färgmarkeras som standard.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -20328,7 +20328,7 @@ Vill du ta bort den permanent?</seg></tuv>
     <tu>
       <prop type="project">gnome:gedit</prop>
       <tuv xml:lang="en"><seg>The default language used for the spell-checking. Set to the empty string to take the best language available based on the environment.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Standardspråket som används för stavningskontroll. Ange som tom sträng för att ta det bästa tillgängliga språket baserat på miljön.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Standardspråket för stavningskontrollen. Lämna strängen tom för att välja det lämpligaste tillgängliga språket utifrån systemmiljön.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:gedit</prop>
@@ -747134,7 +747134,7 @@ Skicka synpunkter på översättningen till
     <tu>
       <prop type="project">gnome:reviewed/gedit/main</prop>
       <tuv xml:lang="en"><seg>Use cases range from writing simple notes and documents, editing configuration files, all the way up to software development by enabling more advanced features thanks to its powerful plugin system.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Användningsområdena sträcker sig från att skriva enkla anteckningar och dokument och redigera konfigurationsfiler till programutveckling. Det kraftfulla systemet med insticksmoduler gör det möjligt att aktivera fler avancerade funktioner.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd gedit till allt från enkla anteckningar och dokument till konfigurationsfiler och programutveckling. Det kraftfulla insticksmodulsystemet ger stöd för mer avancerade funktioner.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/gedit/main</prop>
@@ -761589,6 +761589,834 @@ Skicka synpunkter på översättningen till
       <prop type="plural-index">1</prop>
       <tuv xml:lang="en"><seg>{} pending jobs in queue</seg></tuv>
       <tuv xml:lang="sv"><seg>{} väntande jobb i kö</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Autosave</seg></tuv>
+      <tuv xml:lang="sv"><seg>Spara automatiskt</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Highlight Current Line</seg></tuv>
+      <tuv xml:lang="sv"><seg>Färgmarkera aktuell rad</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Right Margin Position</seg></tuv>
+      <tuv xml:lang="sv"><seg>Position för högermarginalen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Maximized</seg></tuv>
+      <tuv xml:lang="sv"><seg>Maximerat</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>gedit is a general-purpose text editor. It is easy to learn and comfortable to use.</seg></tuv>
+      <tuv xml:lang="sv"><seg>gedit är en textredigerare för allmänt bruk som är lätt att lära sig och smidig att använda.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Its development started in 1998 and is multi-platform. It is best known on Linux, as part of the GNOME desktop environment community.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utvecklingen startade 1998, och gedit finns för flera plattformar. Programmet är mest känt som en del av GNOME-skrivbordsmiljön på Linux.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>The gedit team</seg></tuv>
+      <tuv xml:lang="sv"><seg>Teamet bakom gedit</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Show the application’s version</seg></tuv>
+      <tuv xml:lang="sv"><seg>Visa programmets version</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Save As…</seg></tuv>
+      <tuv xml:lang="sv"><seg>Spara s_om…</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>If you don’t save, changes from the last %ld second will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte sparar går ändringarna från den senaste %ld sekunden förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>If you don’t save, changes from the last %ld seconds will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte sparar går ändringarna från de senaste %ld sekunderna förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>If you don’t save, changes from the last minute and %ld second will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte sparar går ändringarna från den senaste minuten och ytterligare %ld sekund förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>If you don’t save, changes from the last minute and %ld seconds will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte sparar går ändringarna från den senaste minuten och ytterligare %ld sekunder förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>If you don’t save, changes from the last %ld minute will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte sparar går ändringarna från den senaste %ld minuten förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>If you don’t save, changes from the last %ld minutes will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte sparar går ändringarna från de senaste %ld minuterna förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>If you don’t save, changes from the last hour and %d minute will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte sparar går ändringarna från den senaste timmen och ytterligare %d minut förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>If you don’t save, changes from the last hour and %d minutes will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte sparar går ändringarna från den senaste timmen och ytterligare %d minuter förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>If you don’t save, changes from the last %d hour will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte sparar går ändringarna från den senaste %d timmen förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>If you don’t save, changes from the last %d hours will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte sparar går ändringarna från de senaste %d timmarna förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>There is %d document with unsaved changes. Save changes before closing?</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns %d dokument med osparade ändringar. Vill du spara ändringarna innan du stänger?</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>There are %d documents with unsaved changes. Save changes before closing?</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns %d dokument med osparade ändringar. Vill du spara ändringarna innan du stänger?</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>Loading %d file…</seg></tuv>
+      <tuv xml:lang="sv"><seg>Läser in %d fil…</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>Loading %d files…</seg></tuv>
+      <tuv xml:lang="sv"><seg>Läser in %d filer…</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Replace</seg></tuv>
+      <tuv xml:lang="sv"><seg>_Ersätt</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">window title</prop>
+      <tuv xml:lang="en"><seg>Save As</seg></tuv>
+      <tuv xml:lang="sv"><seg>Spara som</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>Changes made to the document in the last %ld second will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar som gjorts i dokumentet under den senaste %ld sekunden går förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>Changes made to the document in the last %ld seconds will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar som gjorts i dokumentet under de senaste %ld sekunderna går förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>Changes made to the document in the last minute and %ld second will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar som gjorts i dokumentet under den senaste minuten och ytterligare %ld sekund går förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>Changes made to the document in the last minute and %ld seconds will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar som gjorts i dokumentet under den senaste minuten och ytterligare %ld sekunder går förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>Changes made to the document in the last %ld minute will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar som gjorts i dokumentet under den senaste %ld minuten går förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>Changes made to the document in the last %ld minutes will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar som gjorts i dokumentet under de senaste %ld minuterna går förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>Changes made to the document in the last hour and %d minute will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar som gjorts i dokumentet under den senaste timmen och ytterligare %d minut går förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>Changes made to the document in the last hour and %d minutes will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar som gjorts i dokumentet under den senaste timmen och ytterligare %d minuter går förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>Changes made to the document in the last %d hour will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar som gjorts i dokumentet under den senaste %d timmen går förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>Changes made to the document in the last %d hours will be permanently lost.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar som gjorts i dokumentet under de senaste %d timmarna går förlorade.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Revert</seg></tuv>
+      <tuv xml:lang="sv"><seg>Åter_ställ</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>gedit is an easy-to-learn and general-purpose text editor</seg></tuv>
+      <tuv xml:lang="sv"><seg>gedit är en lättlärd textredigerare för allmänt bruk</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>translator-credits</seg></tuv>
+      <tuv xml:lang="sv"><seg>Daniel Nylander &lt;po@danielnylander.se&gt;
+Christian Rose
+Andreas Hydén
+Martin Norbäck
+Martin Wahlén
+Anders Jonsson &lt;anders.jonsson@norsjovallen.se&gt;
+
+Skicka synpunkter på översättningen till
+&lt;tp-sv@listor.tp-sv.se&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">0</prop>
+      <tuv xml:lang="en"><seg>Found and replaced %d occurrence</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hittade och ersatte %d förekomst</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME plural: gedit/main/po</prop>
+      <prop type="plural-index">1</prop>
+      <tuv xml:lang="en"><seg>Found and replaced %d occurrences</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hittade och ersatte %d förekomster</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Automatically Detected</seg></tuv>
+      <tuv xml:lang="sv"><seg>Automatiskt identifierad</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Reset</seg></tuv>
+      <tuv xml:lang="sv"><seg>Åte_rställ</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">window title</prop>
+      <tuv xml:lang="en"><seg>Open Files</seg></tuv>
+      <tuv xml:lang="sv"><seg>Öppna filer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Leave Fullscreen</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lämna helskärmsläge</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Save the current file</seg></tuv>
+      <tuv xml:lang="sv"><seg>Spara den aktiva filen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Edit Anyway</seg></tuv>
+      <tuv xml:lang="sv"><seg>R_edigera ändå</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>There was a problem opening the file “%s”.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett fel inträffade vid öppnandet av filen ”%s”.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Text Wrapping</seg></tuv>
+      <tuv xml:lang="sv"><seg>Textradbrytning</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Reset All</seg></tuv>
+      <tuv xml:lang="sv"><seg>Återställ _alla</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Reset All…</seg></tuv>
+      <tuv xml:lang="sv"><seg>Återställ _alla…</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Windows</seg></tuv>
+      <tuv xml:lang="sv"><seg>Windows</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Plain Text</seg></tuv>
+      <tuv xml:lang="sv"><seg>Oformaterad text</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Create a new document in a tab</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa nytt dokument i en flik</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Open a document</seg></tuv>
+      <tuv xml:lang="sv"><seg>Öppna ett dokument</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Save the document</seg></tuv>
+      <tuv xml:lang="sv"><seg>Spara dokumentet</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Save the document with a new filename</seg></tuv>
+      <tuv xml:lang="sv"><seg>Spara dokumentet under ett nytt filnamn</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Save all the documents</seg></tuv>
+      <tuv xml:lang="sv"><seg>Spara alla dokument</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Close the document</seg></tuv>
+      <tuv xml:lang="sv"><seg>Stäng dokumentet</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Close all the documents</seg></tuv>
+      <tuv xml:lang="sv"><seg>Stäng alla dokument</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Reopen the most recently closed document</seg></tuv>
+      <tuv xml:lang="sv"><seg>Öppna det senast stängda dokumentet igen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Switch to the next document</seg></tuv>
+      <tuv xml:lang="sv"><seg>Växla till nästa dokument</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Switch to the previous document</seg></tuv>
+      <tuv xml:lang="sv"><seg>Växla till föregående dokument</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Switch to the first — ninth document</seg></tuv>
+      <tuv xml:lang="sv"><seg>Växla till dokument 1–9</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Windows and Panels</seg></tuv>
+      <tuv xml:lang="sv"><seg>Fönster och paneler</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Create a new document in a window</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa ett nytt dokument i ett fönster</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Create a new tab group</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa en ny flikgrupp</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Show side panel</seg></tuv>
+      <tuv xml:lang="sv"><seg>Visa sidopanel</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Show bottom panel</seg></tuv>
+      <tuv xml:lang="sv"><seg>Visa underpanel</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Fullscreen on / off</seg></tuv>
+      <tuv xml:lang="sv"><seg>Helskärmsläge av/på</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Find and Replace</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sök och ersätt</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Find the next match</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sök nästa träff</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Find the previous match</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sök föregående träff</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Clear highlight</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rensa färgmarkering</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Select all text</seg></tuv>
+      <tuv xml:lang="sv"><seg>Markera all text</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Unselect all text</seg></tuv>
+      <tuv xml:lang="sv"><seg>Avmarkera all text</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move to the beginning of the current line</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gå till början av den aktuella raden</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move to the end of the current line</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gå till slutet av den aktuella raden</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move to the beginning of the document</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gå till början på dokumentet</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move to the end of the document</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gå till slutet på dokumentet</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move viewport up within the file</seg></tuv>
+      <tuv xml:lang="sv"><seg>Flytta visningsområdet uppåt i filen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move viewport down within the file</seg></tuv>
+      <tuv xml:lang="sv"><seg>Flytta visningsområdet nedåt i filen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move viewport to end of file</seg></tuv>
+      <tuv xml:lang="sv"><seg>Flytta visningsområdet till filens slut</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move viewport to beginning of file</seg></tuv>
+      <tuv xml:lang="sv"><seg>Flytta visningsområdet till filens början</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move to matching bracket</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gå till matchande parentes</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Go to previous tab group</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gå till föregående flikgrupp</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Go to next tab group</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gå till nästa flikgrupp</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Toggle insert / overwrite</seg></tuv>
+      <tuv xml:lang="sv"><seg>Växla mellan infognings- och överskrivningsläge</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Toggle cursor visibility</seg></tuv>
+      <tuv xml:lang="sv"><seg>Visa eller dölj markören</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Delete current line</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ta bort aktuell rad</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move current line up</seg></tuv>
+      <tuv xml:lang="sv"><seg>Flytta aktuell rad uppåt</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move current line down</seg></tuv>
+      <tuv xml:lang="sv"><seg>Flytta aktuell rad nedåt</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move current word left</seg></tuv>
+      <tuv xml:lang="sv"><seg>Flytta aktuellt ord åt vänster</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Move current word right</seg></tuv>
+      <tuv xml:lang="sv"><seg>Flytta aktuellt ord åt höger</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Convert to uppercase</seg></tuv>
+      <tuv xml:lang="sv"><seg>Konvertera till versaler</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Convert to lowercase</seg></tuv>
+      <tuv xml:lang="sv"><seg>Konvertera till gemener</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Invert case</seg></tuv>
+      <tuv xml:lang="sv"><seg>Invertera skiftläge</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Tools</seg></tuv>
+      <tuv xml:lang="sv"><seg>Verktyg</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Check spelling</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollera stavning</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Print the document</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skriv ut dokumentet</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">shortcut window</prop>
+      <tuv xml:lang="en"><seg>Show completion window</seg></tuv>
+      <tuv xml:lang="sv"><seg>Visa kompletteringsfönstret</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Move to New _Window</seg></tuv>
+      <tuv xml:lang="sv"><seg>_Flytta till nytt fönster</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Reopen Closed _Tab</seg></tuv>
+      <tuv xml:lang="sv"><seg>Återöppna stängd _flik</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Save _As…</seg></tuv>
+      <tuv xml:lang="sv"><seg>_Spara som…</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Quit</seg></tuv>
+      <tuv xml:lang="sv"><seg>A_vsluta</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Edit</seg></tuv>
+      <tuv xml:lang="sv"><seg>_Redigera</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Undo</seg></tuv>
+      <tuv xml:lang="sv"><seg>Å_ngra</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Paste</seg></tuv>
+      <tuv xml:lang="sv"><seg>Klistra _in</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Clear Highlight</seg></tuv>
+      <tuv xml:lang="sv"><seg>_Rensa färgmarkering</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Tools</seg></tuv>
+      <tuv xml:lang="sv"><seg>_Verktyg</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Close All</seg></tuv>
+      <tuv xml:lang="sv"><seg>S_täng alla</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Go to Line…</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gå till _rad…</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Keyboard Shortcuts</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tan_gentbordsgenvägar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>lines</seg></tuv>
+      <tuv xml:lang="sv"><seg>rad</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">label of the find button</prop>
+      <tuv xml:lang="en"><seg>_Find</seg></tuv>
+      <tuv xml:lang="sv"><seg>_Sök</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">label on the left of the GtkEntry containing text to search</prop>
+      <tuv xml:lang="en"><seg>F_ind </seg></tuv>
+      <tuv xml:lang="sv"><seg>Sö_k </seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Match case</seg></tuv>
+      <tuv xml:lang="sv"><seg>_Gör skillnad på skiftläge</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Match _entire word only</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sök endast _hela ord</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Re_gular expression</seg></tuv>
+      <tuv xml:lang="sv"><seg>_Reguljärt uttryck</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Easy document navigation with bookmarks.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Enkel dokumentnavigering med bokmärken.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Toggle Bookmark</seg></tuv>
+      <tuv xml:lang="sv"><seg>Växla bokmärke</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Go to Next Bookmark</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gå till nästa bokmärke</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Go to Previous Bookmark</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gå till föregående bokmärke</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Draw Spaces</seg></tuv>
+      <tuv xml:lang="sv"><seg>Visa blanktecken</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Draw spaces and tabs.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Visa blanksteg och tabulatortecken.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Move to Trash</seg></tuv>
+      <tuv xml:lang="sv"><seg>_Flytta till papperskorg</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Smart Spaces</seg></tuv>
+      <tuv xml:lang="sv"><seg>Smarta blanksteg</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Forget you’re not using tabulations.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du märker knappt att du använder blanksteg i stället för tabbar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>_Language:</seg></tuv>
+      <tuv xml:lang="sv"><seg>_Språk:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Inserts current date and time at the cursor position.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Infogar aktuellt datum och tid vid markörpositionen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Minimum word size:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Minsta ordstorlek:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <prop type="context">GNOME catalog: gedit/main/po</prop>
+      <tuv xml:lang="en"><seg>Document Words</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ord i dokumentet</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Whether to enable interactive completion.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om interaktiv komplettering ska aktiveras.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Minimum Word Size</seg></tuv>
+      <tuv xml:lang="sv"><seg>Minsta ordlängd</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>The minimum word size to complete.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Minsta ordlängd för komplettering.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gedit/main</prop>
+      <tuv xml:lang="en"><seg>Auto-completion using words already present in open documents.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Automatisk komplettering med ord som redan finns i öppna dokument.</seg></tuv>
     </tu>
   </body>
 </tmx>

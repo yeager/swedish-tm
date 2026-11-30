@@ -20,6 +20,10 @@ intervall. Text före `|` i en Crowdin-sträng är kontextmetadata och får inte
 visas i översättningen. Bedöm alltid betydelse, stilnivå och terminologi rad
 för rad.
 
+## GNOME catalog review, 2026-11-30
+
+gedit `main/po` was reviewed line by line against the latest 574-entry POT (2026-11-29) and current upstream source. Two empty strings were translated and 136 existing translations were corrected, including both fuzzy entries; the local result is 574/0/0. `msgcmp`, `msgfmt --check --check-format`, placeholder/markup/accelerator checks and Hunspell-SV passed. `l10n-lint` reports no errors and one documented Swedish plural exception (`dokument` is invariant). The reviewed catalog is archived in `translations/GNOME-granskning/gedit/main/po/`; it has not been submitted to GNOME. The TM import added 109 pairs, updated 272 pairs and added 13 plural units. Repository validation passed: 144,861 GNOME PO entries, 145,652 GNOME TMX units, 889,797 PO entries across exports and 769,000 unique pairs.
+
 ## GNOME catalog review, 2026-11-29
 
 GNOME Boxes `main/help` was compared with the current 233-message POT and reviewed line by line. The local catalog now has 233 translated messages, no fuzzy entries and no empty entries; 148 existing translations were corrected. GNOME activity still reports one fuzzy entry, so the reviewed file remains local and has not been submitted. The GNOME archive includes the source PO, latest POT, reviewed PO, unified diff and validation report.
@@ -32,8 +36,8 @@ The 122-message Calls `gnome-51/po` catalog reused its freshly reviewed `main` c
 
 ## English reference
 
-**768 898 unique English–Swedish translation pairs** in 16 ecosystem exports
-(889 675 entries before deduplicating across ecosystems). These counts describe
+**769 000 unique English–Swedish translation pairs** in 16 ecosystem exports
+(889 797 entries before deduplicating across ecosystems). These counts describe
 the files currently shipped in this repository, including the latest reviewed
 GNOME and Translation Project updates.
 
