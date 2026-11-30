@@ -32,8 +32,8 @@ The 122-message Calls `gnome-51/po` catalog reused its freshly reviewed `main` c
 
 ## English reference
 
-**768 891 unique English–Swedish translation pairs** in 16 ecosystem exports
-(889 659 entries before deduplicating across ecosystems). These counts describe
+**768 898 unique English–Swedish translation pairs** in 16 ecosystem exports
+(889 675 entries before deduplicating across ecosystems). These counts describe
 the files currently shipped in this repository, including the latest reviewed
 GNOME and Translation Project updates.
 
@@ -69,7 +69,7 @@ GNOME Firmware, Ptyxis and GNOME Text Editor were uploaded and verified on Damne
 
 On 2026-11-30, `d-spy/gnome-51/po` was reviewed line by line against its latest POT and upstream source: 68 entries checked, three existing translations corrected, and no untranslated or fuzzy entries. The reviewed source was imported into the GNOME TM. The import added four unique GNOME pairs and updated 173 existing reviewed pairs across the archived catalogs. `msgcmp`, `msgfmt`, l10n-lint, Hunspell-SV and structural checks pass; no GNOME upload was made.
 
-The current GNOME TM validates with 144 724 PO entries and 145 499 TMX units. The full exports contain 889 660 PO entries and 768 891 unique pairs.
+The current GNOME TM validates with 144 739 PO entries and 145 517 TMX units. The full exports contain 889 675 PO entries and 768 898 unique pairs.
 
 ## Translation Project review update, 2026-09-23
 
@@ -93,7 +93,7 @@ gettext validity, XML safety, format agreement and statistics consistency.
 
 | Ecosystem | Pairs in export | TMX | PO compendium |
 |-----------|------------------:|-----|---------------|
-| GNOME | 144 724 | [sv-gnome.tmx](sv-gnome.tmx) | [sv-gnome.po](sv-gnome.po) |
+| GNOME | 144 739 | [sv-gnome.tmx](sv-gnome.tmx) | [sv-gnome.po](sv-gnome.po) |
 | KDE | 35 507 | [sv-kde.tmx](sv-kde.tmx) | [sv-kde.po](sv-kde.po) |
 | Mozilla | 19 293 | [sv-mozilla.tmx](sv-mozilla.tmx) | [sv-mozilla.po](sv-mozilla.po) |
 | Ubuntu | 50 525 | [sv-ubuntu.tmx](sv-ubuntu.tmx) | [sv-ubuntu.po](sv-ubuntu.po) |
@@ -305,3 +305,6 @@ On 2026-11-30, gnome-initial-setup/gnome-51/po was checked against its latest PO
 
 
 On 2026-11-30, `gdm/gnome-51/po` was verified against the latest POT (118/0/0). Five existing translations were refreshed from the recently reviewed `main` catalog because every source key matched exactly. `msgfmt --check --check-format`, `msgcmp`, l10n-lint, placeholder/accelerator checks and Hunspell-SV passed; exceptions are documented in the module report. The source PO, reviewed PO, POT, diff and audit are archived in `translations/GNOME-granskning/gdm/gnome-51/po/`. The TM import added one distinct pair and updated 175 reviewed translations. Current GNOME exports contain 144 724 PO entries and 145 499 TMX units; all ecosystem exports contain 889 660 PO entries and 768 891 unique pairs. Damned Lies upload remains blocked by authentication and Swedish-team membership requirements.
+
+
+On 2026-11-30, `papers/main/po` was reviewed against the latest 493-entry POT and upstream `main`: 3 new translations, 106 existing translations corrected, and all 13 fuzzy entries resolved. The reviewed catalog is 493/0/0 and is archived with its POT, diff, row audit and lint/Hunspell records in `translations/GNOME-granskning/papers/main/po/`. Importing it added 12 unique singular pairs and 3 plural pairs and updated 262 reviewed translations. The TM validates with 144 739 GNOME PO entries and 145 517 TMX units; all exports total 889 675 PO entries and 768 898 unique pairs. No GNOME upload was made under the active instruction.
