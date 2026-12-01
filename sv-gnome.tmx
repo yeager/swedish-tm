@@ -805429,5 +805429,185 @@ rb3-&amp;gt;set_group(*rb1);
       <tuv xml:lang="en"><seg>Iterating over Model Rows</seg></tuv>
       <tuv xml:lang="sv"><seg>Iterera över modellrader</seg></tuv>
     </tu>
-  </body>
+      <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;Gtk::TreeModel&lt;/classname&gt; provides a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; Standard Library-style container of its children, via the &lt;methodname&gt;children()&lt;/methodname&gt; method. You can use the familiar &lt;methodname&gt;begin()&lt;/methodname&gt; and &lt;methodname&gt;end()&lt;/methodname&gt; methods iterator incrementing, like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;Gtk::TreeModel&lt;/classname&gt; tillhandahåller en behållare med sina underordnade rader enligt &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-standardbibliotekets modell, via metoden &lt;methodname&gt;children()&lt;/methodname&gt;. Du kan använda de välbekanta metoderna &lt;methodname&gt;begin()&lt;/methodname&gt; och &lt;methodname&gt;end()&lt;/methodname&gt; och öka iteratorn, så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>If you always want to iterate across the entire range, much more succinct syntax is possible using &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;'s range-based &lt;literal&gt;for&lt;/literal&gt; loop:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du alltid vill iterera över hela intervallet kan du skriva betydligt kortare kod med &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;:s intervallbaserade &lt;literal&gt;for&lt;/literal&gt;-loop:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Row children</seg></tuv>
+      <tuv xml:lang="sv"><seg>Underordnade rader</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>When using a &lt;classname&gt;Gtk::TreeStore&lt;/classname&gt;, the rows can have child rows, which can have their own children in turn. Use &lt;methodname&gt;Gtk::TreeModel::Row::children()&lt;/methodname&gt; to get the container of child &lt;classname&gt;Row&lt;/classname&gt;s:</seg></tuv>
+      <tuv xml:lang="sv"><seg>I en &lt;classname&gt;Gtk::TreeStore&lt;/classname&gt; kan rader ha underordnade rader, som i sin tur kan ha egna underordnade rader. Använd &lt;methodname&gt;Gtk::TreeModel::Row::children()&lt;/methodname&gt; för att få behållaren med underordnade &lt;classname&gt;Row&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The Selection</seg></tuv>
+      <tuv xml:lang="sv"><seg>Markeringen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>To find out what rows the user has selected, get the &lt;classname&gt;Gtk::TreeView::Selection&lt;/classname&gt; object from the &lt;classname&gt;TreeView&lt;/classname&gt;, like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hämta objektet &lt;classname&gt;Gtk::TreeView::Selection&lt;/classname&gt; från &lt;classname&gt;TreeView&lt;/classname&gt; för att ta reda på vilka rader användaren har markerat, så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Single or multiple selection</seg></tuv>
+      <tuv xml:lang="sv"><seg>En markering eller flera</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>By default, only single rows can be selected, but you can allow multiple selection by setting the mode, like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Som standard kan du bara markera en rad åt gången, men du kan tillåta flera markeringar genom att ställa in läget, så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The selected rows</seg></tuv>
+      <tuv xml:lang="sv"><seg>Markerade rader</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>For single-selection, you can just call &lt;methodname&gt;get_selected()&lt;/methodname&gt;, like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vid enkelmarkering räcker det att anropa &lt;methodname&gt;get_selected()&lt;/methodname&gt;, så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>For multiple-selection, you need to call &lt;methodname&gt;get_selected_rows()&lt;/methodname&gt; or define a callback, and give it to &lt;methodname&gt;selected_foreach()&lt;/methodname&gt;, &lt;methodname&gt;selected_foreach_path()&lt;/methodname&gt;, or &lt;methodname&gt;selected_foreach_iter()&lt;/methodname&gt;, like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vid flermarkering behöver du anropa &lt;methodname&gt;get_selected_rows()&lt;/methodname&gt; eller definiera en återanropsfunktion och skicka den till &lt;methodname&gt;selected_foreach()&lt;/methodname&gt;, &lt;methodname&gt;selected_foreach_path()&lt;/methodname&gt; eller &lt;methodname&gt;selected_foreach_iter()&lt;/methodname&gt;, så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The "changed" signal</seg></tuv>
+      <tuv xml:lang="sv"><seg>Signalen ”changed”</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>To respond to the user clicking on a row or range of rows, connect to the signal like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du vill reagera när användaren klickar på en rad eller ett radintervall ansluter du till signalen så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Preventing row selection</seg></tuv>
+      <tuv xml:lang="sv"><seg>Förhindra radmarkering</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Maybe the user should not be able to select every item in your list or tree. For instance, in the gtk-demo, you can select a demo to see the source code, but it doesn't make any sense to select a demo category.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kanske inte vill att användaren ska kunna markera alla objekt i listan eller trädet. I gtk-demo kan man till exempel markera en demonstration för att visa källkoden, men det är meningslöst att markera en demonstrationskategori.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>To control which rows can be selected, use the &lt;methodname&gt;set_select_function()&lt;/methodname&gt; method, providing a &lt;classname&gt;sigc::slot&lt;/classname&gt; callback. For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd metoden &lt;methodname&gt;set_select_function()&lt;/methodname&gt; för att styra vilka rader som får markeras; ange ett återanrop av typen &lt;classname&gt;sigc::slot&lt;/classname&gt;. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>and then</seg></tuv>
+      <tuv xml:lang="sv"><seg>och sedan</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Changing the selection</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändra markeringen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>To change the selection, specify a &lt;classname&gt;Gtk::TreeModel::iterator&lt;/classname&gt; or &lt;classname&gt;Gtk::TreeModel::Row&lt;/classname&gt;, like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ange en &lt;classname&gt;Gtk::TreeModel::iterator&lt;/classname&gt; eller en &lt;classname&gt;Gtk::TreeModel::Row&lt;/classname&gt; för att ändra markeringen, så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The standard tree models (&lt;classname&gt;TreeStore&lt;/classname&gt; and &lt;classname&gt;ListStore&lt;/classname&gt;) derive from &lt;classname&gt;TreeSortable&lt;/classname&gt;, so they offer sorting functionality. For instance, call &lt;methodname&gt;set_sort_column()&lt;/methodname&gt;, to sort the model by the specified column. Or supply a callback function to &lt;methodname&gt;set_sort_func()&lt;/methodname&gt; to implement a more complicated sorting algorithm.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Standardmodellerna för träd (&lt;classname&gt;TreeStore&lt;/classname&gt; och &lt;classname&gt;ListStore&lt;/classname&gt;) ärver från &lt;classname&gt;TreeSortable&lt;/classname&gt; och har därför sorteringsfunktioner. Anropa till exempel &lt;methodname&gt;set_sort_column()&lt;/methodname&gt; för att sortera modellen efter den angivna kolumnen. Du kan också skicka en återanropsfunktion till &lt;methodname&gt;set_sort_func()&lt;/methodname&gt; för att implementera en mer avancerad sorteringsalgoritm.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1TreeSortable.html"&gt;TreeSortable Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1TreeSortable.html"&gt;TreeSortable – referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Sorting by clicking on columns</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sortera genom att klicka på kolumnrubriker</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>So that a user can click on a &lt;classname&gt;TreeView&lt;/classname&gt;'s column header to sort the &lt;classname&gt;TreeView&lt;/classname&gt;'s contents, call &lt;methodname&gt;Gtk::TreeView::Column::set_sort_column()&lt;/methodname&gt;, supplying the model column on which model should be sorted when the header is clicked. For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om användaren ska kunna klicka på en &lt;classname&gt;TreeView&lt;/classname&gt;-kolumnrubrik för att sortera innehållet i &lt;classname&gt;TreeView&lt;/classname&gt; anropar du &lt;methodname&gt;Gtk::TreeView::Column::set_sort_column()&lt;/methodname&gt; och anger den modellkolumn som modellen ska sorteras efter när rubriken klickas. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Independently sorted views of the same model</seg></tuv>
+      <tuv xml:lang="sv"><seg>Oberoende sorterade vyer av samma modell</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;classname&gt;TreeView&lt;/classname&gt; already allows you to show the same &lt;classname&gt;TreeModel&lt;/classname&gt; in two &lt;classname&gt;TreeView&lt;/classname&gt; widgets. If you need one of these TreeViews to sort the model differently than the other then you should use a &lt;classname&gt;TreeModelSort&lt;/classname&gt; instead of just, for instance, &lt;methodname&gt;Gtk::TreeViewColumn::set_sort_column()&lt;/methodname&gt;. &lt;classname&gt;TreeModelSort&lt;/classname&gt; is a model that contains another model, presenting a sorted version of that model. For instance, you might add a sorted version of a model to a &lt;classname&gt;TreeView&lt;/classname&gt; like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;TreeView&lt;/classname&gt; låter dig redan visa samma &lt;classname&gt;TreeModel&lt;/classname&gt; i två &lt;classname&gt;TreeView&lt;/classname&gt;-widgetar. Om du vill att de ska sortera modellen på olika sätt använder du &lt;classname&gt;TreeModelSort&lt;/classname&gt; i stället för att till exempel bara anropa &lt;methodname&gt;Gtk::TreeViewColumn::set_sort_column()&lt;/methodname&gt;. &lt;classname&gt;TreeModelSort&lt;/classname&gt; är en modell som innehåller en annan modell och visar en sorterad version av den. Du kan till exempel lägga till en sorterad modell i en &lt;classname&gt;TreeView&lt;/classname&gt;, så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Note, however, that the TreeView will provide iterators to the sorted model. You must convert them to iterators to the underlying child model in order to perform actions on that model. For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Observera dock att TreeView tillhandahåller iteratorer till den sorterade modellen. Du måste omvandla dem till iteratorer för den underliggande modellen för att kunna utföra åtgärder på den. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1TreeModelSort.html"&gt;TreeModelSort Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1TreeModelSort.html"&gt;TreeModelSort – referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drag and Drop</seg></tuv>
+      <tuv xml:lang="sv"><seg>Dra och släpp</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;Gtk::TreeView&lt;/classname&gt; already implements simple drag-and-drop when used with the &lt;classname&gt;Gtk::ListStore&lt;/classname&gt; or &lt;classname&gt;Gtk::TreeStore&lt;/classname&gt; models (since gtk 4.8). If necessary, it also allows you to implement more complex behavior when items are dragged and dropped, using the normal &lt;link linkend="chapter-draganddrop"&gt;Drag and Drop&lt;/link&gt; API.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;Gtk::TreeView&lt;/classname&gt; har redan stöd för enkel dra-och-släpp när den används med modellerna &lt;classname&gt;Gtk::ListStore&lt;/classname&gt; eller &lt;classname&gt;Gtk::TreeStore&lt;/classname&gt; (sedan gtk 4.8). Vid behov kan du också implementera mer avancerat beteende med hjälp av det vanliga API:et för &lt;link linkend="chapter-draganddrop"&gt;dra och släpp&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Reorderable rows</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rader som kan ordnas om</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>If you call &lt;methodname&gt;Gtk::TreeView::set_reorderable()&lt;/methodname&gt; then your TreeView's items can be moved within the treeview itself. This is demonstrated in the &lt;classname&gt;TreeStore&lt;/classname&gt; example.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du anropar &lt;methodname&gt;Gtk::TreeView::set_reorderable()&lt;/methodname&gt; kan objekten ordnas om direkt i din TreeView. Detta visas i exemplet &lt;classname&gt;TreeStore&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>However, this does not allow you any control of which items can be dragged, and where they can be dropped. If you need that extra control then you might create a derived &lt;literal&gt;Gtk::TreeModel&lt;/literal&gt; from &lt;literal&gt;Gtk::TreeStore&lt;/literal&gt; or &lt;literal&gt;Gtk::ListStore&lt;/literal&gt; and override the &lt;literal&gt;Gtk::TreeDragSource::row_draggable_vfunc()&lt;/literal&gt; and &lt;literal&gt;Gtk::TreeDragDest::row_drop_possible_vfunc()&lt;/literal&gt; virtual methods. You can examine the &lt;literal&gt;Gtk::TreeModel::Path&lt;/literal&gt;s provided and allow or disallow dragging or dropping by returning &lt;literal&gt;true&lt;/literal&gt; or &lt;literal&gt;false&lt;/literal&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det ger dig däremot ingen kontroll över vilka objekt som kan dras eller var de kan släppas. Om du behöver den kontrollen kan du härleda en egen &lt;literal&gt;Gtk::TreeModel&lt;/literal&gt; från &lt;literal&gt;Gtk::TreeStore&lt;/literal&gt; eller &lt;literal&gt;Gtk::ListStore&lt;/literal&gt; och åsidosätta de virtuella metoderna &lt;literal&gt;Gtk::TreeDragSource::row_draggable_vfunc()&lt;/literal&gt; och &lt;literal&gt;Gtk::TreeDragDest::row_drop_possible_vfunc()&lt;/literal&gt;. Du kan undersöka de &lt;literal&gt;Gtk::TreeModel::Path&lt;/literal&gt;-objekt som skickas in och tillåta eller förhindra dragning och släpp genom att returnera &lt;literal&gt;true&lt;/literal&gt; eller &lt;literal&gt;false&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>This is demonstrated in the drag_and_drop example.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Detta visas i exemplet drag_and_drop.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Popup Context Menu</seg></tuv>
+      <tuv xml:lang="sv"><seg>Snabbmeny</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Lots of people need to implement right-click context menus for &lt;classname&gt;TreeView&lt;/classname&gt;s so we will explain how to do that here to save you some time. It's much the same as a normal context menu, as described in the &lt;link linkend="sec-menus-popup"&gt;menus chapter&lt;/link&gt;. You use a &lt;classname&gt;Gtk::GestureClick&lt;/classname&gt; to detect the mouse click.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Många behöver skapa snabbmenyer för högerklick på &lt;classname&gt;TreeView&lt;/classname&gt;-widgetar, så här går vi igenom hur du gör för att spara tid. Det fungerar ungefär som en vanlig snabbmeny, enligt beskrivningen i kapitlet &lt;link linkend="sec-menus-popup"&gt;menyer&lt;/link&gt;. Använd &lt;classname&gt;Gtk::GestureClick&lt;/classname&gt; för att upptäcka musklicket.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>This is demonstrated in the Popup Context Menu example. In that example a derived &lt;classname&gt;TreeView&lt;/classname&gt; is used, but that's not necessary.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Detta visas i exemplet Snabbmeny. Där används en klass som härletts från &lt;classname&gt;TreeView&lt;/classname&gt;, men det är inte nödvändigt.</seg></tuv>
+    </tu>
+</body>
 </tmx>
