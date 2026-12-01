@@ -47,9 +47,17 @@ VALID_STATUSES = {
 # `review-status`. Keep their provenance intact while validating them using
 # the current normalized status vocabulary.
 STATUS_ALIASES = {
+    # Historical status vocabulary already present in published canonical HA TMX files.
+    # Normalize only during validation; preserve the original evidence in TMX.
     "live-value-revalidated": "revalidated-prior-review",
     "existing-value-live-revalidated": "revalidated-prior-review",
+    "current-source-verified": "verified-existing",
+    "historical-source-verified": "reviewed-historical-lokalise-source",
+    "historical-source-unresolved": "source-path-follow-up",
+    "source-follow-up": "source-path-follow-up",
+    "legacy-source-alias-verified": "reference-live-owner-verified",
     "saved-and-read-back-related-source-owner": "reference-target-updated-and-read-back",
+    "mapped-source-updated": "saved-and-read-back",
 }
 LEGACY_REVIEW_STATUSES = {
     "reviewed in Lokalise; API source/readback checked": "revalidated-prior-review",
