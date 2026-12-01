@@ -50,8 +50,6 @@ STATUS_ALIASES = {
     "live-value-revalidated": "revalidated-prior-review",
     "existing-value-live-revalidated": "revalidated-prior-review",
     "saved-and-read-back-related-source-owner": "reference-target-updated-and-read-back",
-    "reviewed-historical-lokalise-source": "saved-and-read-back",
-    "reviewed-historical-lokalise-source": "saved-and-read-back",
 }
 LEGACY_REVIEW_STATUSES = {
     "reviewed in Lokalise; API source/readback checked": "revalidated-prior-review",
