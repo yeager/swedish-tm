@@ -804661,5 +804661,197 @@ rb3-&amp;gt;set_group(*rb1);
         <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/notebook/"&gt;Source Code&lt;/link&gt;</seg></tuv>
         <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/notebook/"&gt;Källkod&lt;/link&gt;</seg></tuv>
       </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2289)</prop>
+      <tuv xml:lang="en"><seg>Assistant</seg></tuv>
+      <tuv xml:lang="sv"><seg>Assistent</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2291)</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;Gtk::Assistant&lt;/classname&gt; is deprecated since &lt;application&gt;gtkmm&lt;/application&gt; 4.10. There is no replacement in &lt;application&gt;gtkmm&lt;/application&gt;. libadwaita (a C library) has replacement parts (like AdwCarousel). In some cases, a &lt;classname&gt;Gtk::Notebook&lt;/classname&gt; might be an acceptable replacement.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;Gtk::Assistant&lt;/classname&gt; är föråldrad sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10. Det finns ingen ersättare i &lt;application&gt;gtkmm&lt;/application&gt;. libadwaita (ett C-bibliotek) innehåller ersättningskomponenter, till exempel AdwCarousel. I vissa fall kan &lt;classname&gt;Gtk::Notebook&lt;/classname&gt; vara ett godtagbart alternativ.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2297)</prop>
+      <tuv xml:lang="en"><seg>An &lt;classname&gt;Assistant&lt;/classname&gt; splits a complex operation into steps. Each step is a page, containing a header, a child widget and an action area. The Assistant's action area has navigation buttons which update automatically depending on the type of the page, set with &lt;methodname&gt;set_page_type()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En &lt;classname&gt;Assistant&lt;/classname&gt; delar upp en komplex åtgärd i flera steg. Varje steg är en sida som innehåller en rubrik, en underordnad widget och ett åtgärdsområde. Assistentens åtgärdsområde har navigeringsknappar som uppdateras automatiskt beroende på sidtypen, vilken anges med &lt;methodname&gt;set_page_type()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2301)</prop>
+      <tuv xml:lang="en"><seg>Use the &lt;methodname&gt;append_page()&lt;/methodname&gt;, &lt;methodname&gt;prepend_page&lt;/methodname&gt; and &lt;methodname&gt;insert_page()&lt;/methodname&gt; methods to add pages to the &lt;classname&gt;Assistant&lt;/classname&gt;, supplying the child widget for each page.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd metoderna &lt;methodname&gt;append_page()&lt;/methodname&gt;, &lt;methodname&gt;prepend_page&lt;/methodname&gt; och &lt;methodname&gt;insert_page()&lt;/methodname&gt; för att lägga till sidor i &lt;classname&gt;Assistant&lt;/classname&gt;. Ange den underordnade widgeten för varje sida.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2305)</prop>
+      <tuv xml:lang="en"><seg>To determine the currently-visible page, use the &lt;methodname&gt;get_current_page()&lt;/methodname&gt; method, and pass the result to &lt;methodname&gt;get_nth_page()&lt;/methodname&gt;, which returns a pointer to the actual widget. To programmatically change the current page, use the &lt;methodname&gt;set_current_page()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd metoden &lt;methodname&gt;get_current_page()&lt;/methodname&gt; för att ta reda på vilken sida som visas. Skicka resultatet till &lt;methodname&gt;get_nth_page()&lt;/methodname&gt;, som returnerar en pekare till själva widgeten. Använd metoden &lt;methodname&gt;set_current_page()&lt;/methodname&gt; för att byta sida programmatiskt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2309)</prop>
+      <tuv xml:lang="en"><seg>To set the title of a page, use the &lt;methodname&gt;set_page_title()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd metoden &lt;methodname&gt;set_page_title()&lt;/methodname&gt; för att ställa in sidans rubrik.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2313)</prop>
+      <tuv xml:lang="en"><seg>To add widgets to the action area, use the &lt;methodname&gt;add_action_widget()&lt;/methodname&gt; method. They will be packed alongside the default buttons. Use the &lt;methodname&gt;remove_action_widget()&lt;/methodname&gt; method to remove widgets.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd metoden &lt;methodname&gt;add_action_widget()&lt;/methodname&gt; för att lägga till widgetar i åtgärdsområdet. De placeras intill standardknapparna. Använd metoden &lt;methodname&gt;remove_action_widget()&lt;/methodname&gt; för att ta bort widgetar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2317)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Assistant.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Assistant.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2329)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/assistant/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/assistant/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2336)</prop>
+      <tuv xml:lang="en"><seg>Other Multi-item Containers</seg></tuv>
+      <tuv xml:lang="sv"><seg>Andra behållare med flera widgetar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2338)</prop>
+      <tuv xml:lang="en"><seg>There are other multi-item containers. See the reference documentation for a complete list. Here are links to some example programs that show containers, which are not mentioned elsewhere in this tutorial.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns även andra behållare med flera widgetar. Se referensdokumentationen för en fullständig lista. Här är länkar till några exempelprogram som visar behållare som inte tas upp på andra ställen i den här handledningen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2344)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/actionbar"&gt;Source Code, ActionBar&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/actionbar"&gt;Källkod, ActionBar&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2345)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/listbox_flowbox/flowbox"&gt;Source Code, FlowBox&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/listbox_flowbox/flowbox"&gt;Källkod, FlowBox&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2352)</prop>
+      <tuv xml:lang="en"><seg>ListView, GridView, ColumnView</seg></tuv>
+      <tuv xml:lang="sv"><seg>ListView, GridView, ColumnView</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2354)</prop>
+      <tuv xml:lang="en"><seg>Lists are intended to be used whenever developers want to display many objects in roughly the same way. They are perfectly fine to be used for very short lists of only 2 or 3 items, but generally scale fine to thousands of items.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Listor är avsedda att användas när utvecklare vill visa många objekt på ungefär samma sätt. De fungerar bra även för korta listor med bara två eller tre objekt, men skalar i allmänhet väl till tusentals objekt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2360)</prop>
+      <tuv xml:lang="en"><seg>Lists are meant to be used with changing data, both with the items themselves changing as well as the list adding and removing items. Of course, they work just as well with static data.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Listor är avsedda för data som förändras: både när själva objekten ändras och när listan lägger till eller tar bort objekt. De fungerar förstås lika bra med statiska data.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2366)</prop>
+      <tuv xml:lang="en"><seg>The &lt;link xlink:href="https://docs.gtk.org/gtk4/section-list-widget.html"&gt;List Widget Overview&lt;/link&gt; chapter in the GTK documentation contains more information about list widgets.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kapitlet &lt;link xlink:href="https://docs.gtk.org/gtk4/section-list-widget.html"&gt;Översikt över listwidgetar&lt;/link&gt; i GTK-dokumentationen innehåller mer information om listwidgetar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2371)</prop>
+      <tuv xml:lang="en"><seg>Some examples are shown in this chapter. There are more examples in the &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/listmodelviews/"&gt;listmodelviews directory&lt;/link&gt; in &lt;application&gt;gtkmm-documentation&lt;/application&gt;'s examples.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Några exempel visas i det här kapitlet. Fler exempel finns i katalogen &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/listmodelviews/"&gt;listmodelviews&lt;/link&gt; bland exempelprogrammen för &lt;application&gt;gtkmm-documentation&lt;/application&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2377)</prop>
+      <tuv xml:lang="en"><seg>The Data Model</seg></tuv>
+      <tuv xml:lang="sv"><seg>Datamodellen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2379)</prop>
+      <tuv xml:lang="en"><seg>The data model is a class that implements the &lt;classname&gt;Gio::ListModel&lt;/classname&gt; interface. Examples of such classes are &lt;classname&gt;Gio::ListStore&lt;/classname&gt; (not to be confused with the deprecated &lt;classname&gt;Gtk::ListStore&lt;/classname&gt;), &lt;classname&gt;Gtk:StringList&lt;/classname&gt;, &lt;classname&gt;Gtk:DirectoryList&lt;/classname&gt; and &lt;classname&gt;Pango::FontMap&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Datamodellen är en klass som implementerar gränssnittet &lt;classname&gt;Gio::ListModel&lt;/classname&gt;. Exempel på sådana klasser är &lt;classname&gt;Gio::ListStore&lt;/classname&gt; (som inte ska förväxlas med den föråldrade &lt;classname&gt;Gtk::ListStore&lt;/classname&gt;), &lt;classname&gt;Gtk:StringList&lt;/classname&gt;, &lt;classname&gt;Gtk:DirectoryList&lt;/classname&gt; och &lt;classname&gt;Pango::FontMap&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2387)</prop>
+      <tuv xml:lang="en"><seg>The elements in a model are called &lt;emphasis&gt;items&lt;/emphasis&gt;. All items are instances of a subclass of &lt;classname&gt;Glib::Object&lt;/classname&gt;. For instance, you might have a &lt;classname&gt;ColumnView&lt;/classname&gt; with one integer and one text column, like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Elementen i en modell kallas &lt;emphasis&gt;objekt&lt;/emphasis&gt;. Alla objekt är instanser av en underklass till &lt;classname&gt;Glib::Object&lt;/classname&gt;. Du kan till exempel ha en &lt;classname&gt;ColumnView&lt;/classname&gt; med en heltalskolumn och en textkolumn, så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2415)</prop>
+      <tuv xml:lang="en"><seg>Every item in a model has a position which is the unsigned integer that describes where in the model the item is located. The first item in a model is at position 0. The position of an item can of course change as other items are added to or removed from the model.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Varje objekt i en modell har en position, ett osignerat heltal som anger var objektet finns i modellen. Det första objektet har position 0. Positionen kan förstås ändras när andra objekt läggs till i eller tas bort från modellen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2421)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/glibmm/classGio_1_1ListStore.html"&gt;Gio::ListStore Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/glibmm/classGio_1_1ListStore.html"&gt;Gio::ListStore – referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2422)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1StringList.html"&gt;StringList Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1StringList.html"&gt;StringList – referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2423)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1DirectoryList.html"&gt;DirectoryList Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1DirectoryList.html"&gt;DirectoryList – referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2427)</prop>
+      <tuv xml:lang="en"><seg>The Selection Model</seg></tuv>
+      <tuv xml:lang="sv"><seg>Markeringsmodellen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2429)</prop>
+      <tuv xml:lang="en"><seg>The selection model is a class that implements the &lt;classname&gt;Gtk::SelectionModel&lt;/classname&gt; interface. You can choose between &lt;classname&gt;NoSelection&lt;/classname&gt;, &lt;classname&gt;SingleSelection&lt;/classname&gt; and &lt;classname&gt;MultiSelection&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Markeringsmodellen är en klass som implementerar gränssnittet &lt;classname&gt;Gtk::SelectionModel&lt;/classname&gt;. Du kan välja mellan &lt;classname&gt;NoSelection&lt;/classname&gt;, &lt;classname&gt;SingleSelection&lt;/classname&gt; och &lt;classname&gt;MultiSelection&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2434)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1NoSelection.html"&gt;NoSelection Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1NoSelection.html"&gt;NoSelection – referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2435)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1SingleSelection.html"&gt;SingleSelection Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1SingleSelection.html"&gt;SingleSelection – referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2436)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1MultiSelection.html"&gt;MultiSelection Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1MultiSelection.html"&gt;MultiSelection – referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2440)</prop>
+      <tuv xml:lang="en"><seg>The Factory</seg></tuv>
+      <tuv xml:lang="sv"><seg>Fabriken</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2442)</prop>
+      <tuv xml:lang="en"><seg>Data from the data model is added to the view by a factory, which is a subclass of &lt;classname&gt;ListItemFactory&lt;/classname&gt;. There is only one such subclass in &lt;application&gt;gtkmm&lt;/application&gt;, &lt;classname&gt;SignalListItemFactory&lt;/classname&gt;. Data from the model is added to the view with signal handlers connected to a &lt;classname&gt;SignalListItemFactory&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Data från datamodellen läggs till i vyn av en fabrik, som är en underklass till &lt;classname&gt;ListItemFactory&lt;/classname&gt;. I &lt;application&gt;gtkmm&lt;/application&gt; finns bara en sådan underklass: &lt;classname&gt;SignalListItemFactory&lt;/classname&gt;. Data från modellen läggs till i vyn med signalhanterare som är anslutna till en &lt;classname&gt;SignalListItemFactory&lt;/classname&gt;.</seg></tuv>
+    </tu>
   </body>
 </tmx>
