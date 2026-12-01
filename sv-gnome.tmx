@@ -806973,5 +806973,185 @@ void example_widget_construct(ExampleWidget* widget, int something, const char* 
       <tuv xml:lang="en"><seg>&lt;classname&gt;TextView&lt;/classname&gt; has various methods which allow you to change the presentation of the buffer for this particular view. Some of these may be overridden by the &lt;classname&gt;Gtk::TextTag&lt;/classname&gt;s in the buffer, if they specify the same things. For instance, &lt;methodname&gt;set_left_margin()&lt;/methodname&gt;, &lt;methodname&gt;set_right_margin()&lt;/methodname&gt;, &lt;methodname&gt;set_indent()&lt;/methodname&gt;, etc.</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;classname&gt;TextView&lt;/classname&gt; har flera metoder som låter dig ändra hur bufferten visas i just den här vyn. Vissa inställningar kan åsidosättas av &lt;classname&gt;Gtk::TextTag&lt;/classname&gt;-objekt i bufferten om de anger samma egenskaper. Exempel på sådana metoder är &lt;methodname&gt;set_left_margin()&lt;/methodname&gt;, &lt;methodname&gt;set_right_margin()&lt;/methodname&gt;, &lt;methodname&gt;set_indent()&lt;/methodname&gt; med flera.</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Scrolling</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rullning</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;Gtk::TextView&lt;/classname&gt; has various &lt;methodname&gt;scroll_to()&lt;/methodname&gt; methods. These allow you to ensure that a particular part of the text buffer is visible. For instance, your application's Find feature might use &lt;methodname&gt;Gtk::TextView::scroll_to()&lt;/methodname&gt; to show the found text.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Widgeten &lt;classname&gt;Gtk::TextView&lt;/classname&gt; har flera metoder av typen &lt;methodname&gt;scroll_to()&lt;/methodname&gt; som gör att en viss del av textbufferten blir synlig. Programmets sökfunktion kan till exempel använda &lt;methodname&gt;Gtk::TextView::scroll_to()&lt;/methodname&gt; för att visa den hittade texten.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Widgets and ChildAnchors</seg></tuv>
+      <tuv xml:lang="sv"><seg>Widgetar och underordnade ankare</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>You can embed widgets, such as &lt;classname&gt;Gtk::Button&lt;/classname&gt;s, in the text. Each such child widget needs a &lt;classname&gt;ChildAnchor&lt;/classname&gt;. ChildAnchors are associated with &lt;classname&gt;iterator&lt;/classname&gt;s. For instance, to create a child anchor at a particular position, use &lt;methodname&gt;Gtk::TextBuffer::create_child_anchor()&lt;/methodname&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Widgetar, till exempel objekt av typen &lt;classname&gt;Gtk::Button&lt;/classname&gt;, kan bäddas in i texten. Varje sådan widget behöver ett objekt av typen &lt;classname&gt;ChildAnchor&lt;/classname&gt;. Underordnade ankare är kopplade till objekt av typen &lt;classname&gt;iterator&lt;/classname&gt;. Skapa till exempel ett underordnat ankare på en viss position med metoden &lt;methodname&gt;Gtk::TextBuffer::create_child_anchor()&lt;/methodname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Then, to add a widget at that position, use &lt;methodname&gt;Gtk::TextView::add_child_at_anchor()&lt;/methodname&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lägg sedan till en widget på den positionen med metoden &lt;methodname&gt;Gtk::TextView::add_child_at_anchor()&lt;/methodname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1TextChildAnchor.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1TextChildAnchor.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/textview/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/textview/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Other Examples</seg></tuv>
+      <tuv xml:lang="sv"><seg>Andra exempel</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The example in the &lt;link linkend="sec-i18n-example"&gt; Internationalization and Localization&lt;/link&gt; chapter uses &lt;classname&gt;TextView&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exemplet i kapitlet &lt;link linkend="sec-i18n-example"&gt; Internationalisering och lokalisering&lt;/link&gt; använder widgeten &lt;classname&gt;TextView&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>There is a more complicated example among &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm/tree/master/demos/gtk-demo/example_textview.cc"&gt;&lt;application&gt;gtkmm&lt;/application&gt;'s demo programs&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett mer komplicerat exempel finns bland &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm/tree/master/demos/gtk-demo/example_textview.cc"&gt;&lt;application&gt;gtkmm&lt;/application&gt;s demoprogram&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Menus and Toolbars</seg></tuv>
+      <tuv xml:lang="sv"><seg>Menyer och verktygsfält</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>There are specific APIs for menus and toolbars, but you should usually deal with them together, creating &lt;classname&gt;Gio::SimpleAction&lt;/classname&gt;s that you can refer to in both menus and toolbars. In this way you can handle activation of the action instead of responding to the menu and toolbar items separately. And you can enable or disable both the menu and toolbar item via the action. &lt;classname&gt;Gtk::Builder&lt;/classname&gt; can create menus and toolbars.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns särskilda API:er för menyer och verktygsfält, men du bör vanligtvis hantera dem tillsammans genom att skapa &lt;classname&gt;Gio::SimpleAction&lt;/classname&gt;-objekt som kan användas både i menyer och verktygsfält. Då kan du hantera aktiveringen av åtgärden i stället för att reagera separat på menyobjekt och verktygsfältsknappar. Du kan också aktivera eller inaktivera både menyobjektet och verktygsfältsknappen med åtgärden. &lt;classname&gt;Gtk::Builder&lt;/classname&gt; kan skapa menyer och verktygsfält.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>This involves the use of the &lt;classname&gt;Gio::SimpleActionGroup&lt;/classname&gt;, &lt;classname&gt;Gio::SimpleAction&lt;/classname&gt; and &lt;classname&gt;Gtk::Builder&lt;/classname&gt; classes, all of which should be instantiated via their &lt;methodname&gt;create()&lt;/methodname&gt; methods, which return &lt;classname&gt;RefPtr&lt;/classname&gt;s.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Detta innebär att använda klasserna &lt;classname&gt;Gio::SimpleActionGroup&lt;/classname&gt;, &lt;classname&gt;Gio::SimpleAction&lt;/classname&gt; och &lt;classname&gt;Gtk::Builder&lt;/classname&gt;. De bör alla instansieras med respektive metod &lt;methodname&gt;create()&lt;/methodname&gt;. Metoderna returnerar objekt av typen &lt;classname&gt;RefPtr&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Actions</seg></tuv>
+      <tuv xml:lang="sv"><seg>Åtgärder</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>First create the &lt;classname&gt;Gio::SimpleAction&lt;/classname&gt;s and add them to a &lt;classname&gt;Gio::SimpleActionGroup&lt;/classname&gt;, with &lt;methodname&gt;Gio::ActionMap::add_action()&lt;/methodname&gt;. (&lt;classname&gt;Gio::ActionMap&lt;/classname&gt; is a base class of &lt;classname&gt;Gio::SimpleActionGroup&lt;/classname&gt;.) Then add the action group to your window with &lt;methodname&gt;Gtk::Widget::insert_action_group()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa först objekt av typen &lt;classname&gt;Gio::SimpleAction&lt;/classname&gt; och lägg till dem i en &lt;classname&gt;Gio::SimpleActionGroup&lt;/classname&gt; med metoden &lt;methodname&gt;Gio::ActionMap::add_action()&lt;/methodname&gt;. (&lt;classname&gt;Gio::ActionMap&lt;/classname&gt; är en basklass till &lt;classname&gt;Gio::SimpleActionGroup&lt;/classname&gt;.) Lägg sedan till åtgärdsgruppen i fönstret med metoden &lt;methodname&gt;Gtk::Widget::insert_action_group()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The arguments to &lt;methodname&gt;add_action()&lt;/methodname&gt; specify the action's name, which is used in the menu items and toolbar buttons. You can also specify a signal handler when calling &lt;methodname&gt;add_action()&lt;/methodname&gt;. This signal handler will be called when the action is activated via either a menu item or a toolbar button.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Argumenten till &lt;methodname&gt;add_action()&lt;/methodname&gt; anger åtgärdens namn, som används för menyobjekten och verktygsfältsknapparna. Du kan också ange en signalhanterare när du anropar &lt;methodname&gt;add_action()&lt;/methodname&gt;. Signalhanteraren anropas när åtgärden aktiveras via ett menyobjekt eller en verktygsfältsknapp.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>If you use an &lt;classname&gt;Gtk::ApplicationWindow&lt;/classname&gt;, you don't have to create your own action group. &lt;classname&gt;Gio::ActionGroup&lt;/classname&gt; and &lt;classname&gt;Gio::ActionMap&lt;/classname&gt; are base classes of &lt;classname&gt;Gtk::ApplicationWindow&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du använder &lt;classname&gt;Gtk::ApplicationWindow&lt;/classname&gt; behöver du inte skapa en egen åtgärdsgrupp. &lt;classname&gt;Gio::ActionGroup&lt;/classname&gt; och &lt;classname&gt;Gio::ActionMap&lt;/classname&gt; är basklasser till &lt;classname&gt;Gtk::ApplicationWindow&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Menubar and Toolbar</seg></tuv>
+      <tuv xml:lang="sv"><seg>Menyrad och verktygsfält</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Next you should create a &lt;classname&gt;Gtk::Builder&lt;/classname&gt;. At this point is also a good idea to tell the application to respond to keyboard shortcuts, by using &lt;methodname&gt;Gtk::Application::set_accel_for_action()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa sedan en &lt;classname&gt;Gtk::Builder&lt;/classname&gt;. Nu är det också lämpligt att ställa in programmet så att det reagerar på tangentbordsgenvägar med metoden &lt;methodname&gt;Gtk::Application::set_accel_for_action()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>For instance,</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Then, you can define the actual visible layout of the menus and toolbars, and add the UI layout to the &lt;classname&gt;Builder&lt;/classname&gt;. This "ui string" uses an XML format, in which you should mention the names of the actions that you have already created. For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Därefter kan du definiera den synliga layouten för menyerna och verktygsfälten och lägga till gränssnittslayouten i &lt;classname&gt;Builder&lt;/classname&gt;. Den här ”UI-strängen” använder XML-format. Ange namnen på de åtgärder som du redan har skapat. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>This is where we specify the names of the menu items as they will be seen by users in the menu. Therefore, this is where you should make strings translatable, by adding &lt;literal&gt;translatable='yes'&lt;/literal&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här anger du namnen på menyobjekten så som de ska visas för användaren. Därför ska du göra strängarna översättningsbara genom att lägga till &lt;literal&gt;translatable='yes'&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>To instantiate a &lt;classname&gt;Gtk::PopoverMenuBar&lt;/classname&gt; and toolbar (a horizontal &lt;classname&gt;Gtk::Box&lt;/classname&gt;) which you can actually show, you should use the &lt;methodname&gt;Builder::get_object()&lt;/methodname&gt; and &lt;methodname&gt;Builder::get_widget()&lt;/methodname&gt; methods, and then add the widgets to a container. For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att skapa en &lt;classname&gt;Gtk::PopoverMenuBar&lt;/classname&gt; och ett verktygsfält (en vågrät &lt;classname&gt;Gtk::Box&lt;/classname&gt;) som faktiskt kan visas använder du metoderna &lt;methodname&gt;Builder::get_object()&lt;/methodname&gt; och &lt;methodname&gt;Builder::get_widget()&lt;/methodname&gt;. Lägg sedan till widgetarna i en behållare. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Popup Menus</seg></tuv>
+      <tuv xml:lang="sv"><seg>Snabbmenyer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;Menu&lt;/classname&gt;s are normally just added to a window, but they can also be displayed temporarily as the result of a mouse button click. For instance, a context menu might be displayed when the user clicks their right mouse button.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Objekt av typen &lt;classname&gt;Menu&lt;/classname&gt; läggs vanligtvis till i ett fönster, men de kan också visas tillfälligt när användaren klickar med musen. En snabbmeny kan till exempel visas när användaren högerklickar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>To show the popup menu, use a &lt;classname&gt;Gtk::GestureClick&lt;/classname&gt; and connect to its &lt;literal&gt;pressed&lt;/literal&gt; signal. In the signal handler, use &lt;classname&gt;Gtk::PopoverMenu&lt;/classname&gt;'s &lt;methodname&gt;popup()&lt;/methodname&gt; method. For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Visa snabbmenyn genom att använda en &lt;classname&gt;Gtk::GestureClick&lt;/classname&gt; och ansluta till dess signal &lt;literal&gt;pressed&lt;/literal&gt;. I signalhanteraren använder du &lt;classname&gt;Gtk::PopoverMenu&lt;/classname&gt;s metod &lt;methodname&gt;popup()&lt;/methodname&gt;. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Gio::Resource and glib-compile-resources</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gio::Resource och glib-compile-resources</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Applications and libraries often contain binary or textual data that is really part of the application, rather than user data. For instance &lt;classname&gt;Gtk::Builder&lt;/classname&gt; &lt;filename class="extension"&gt;.ui&lt;/filename&gt; files, splashscreen images, &lt;classname&gt;Gio::Menu&lt;/classname&gt; markup xml, CSS files, icons, etc. These are often shipped as files in &lt;filename class="directory"&gt;$datadir/appname&lt;/filename&gt;, or manually included as literal strings in the code.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Program och bibliotek innehåller ofta binära eller textbaserade data som hör till själva programmet snarare än till användardata. Det kan till exempel vara &lt;classname&gt;Gtk::Builder&lt;/classname&gt;-filer med filändelsen &lt;filename class="extension"&gt;.ui&lt;/filename&gt;, startbilder, XML-kod för &lt;classname&gt;Gio::Menu&lt;/classname&gt;, CSS-filer, ikoner med mera. Ofta levereras de som filer i &lt;filename class="directory"&gt;$datadir/appname&lt;/filename&gt; eller bäddas in direkt som strängar i koden.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;classname&gt;Gio::Resource&lt;/classname&gt; API and the &lt;application&gt;glib-compile-resources&lt;/application&gt; program provide a convenient and efficient alternative to this, which has some nice properties. You maintain the files as normal files, so it's easy to edit them, but during the build the files are combined into a binary bundle that is linked into the executable. This means that loading the resource files is efficient (as they are already in memory, shared with other instances) and simple (no need to check for things like I/O errors or locate the files in the filesystem). It also makes it easier to create relocatable applications.</seg></tuv>
+      <tuv xml:lang="sv"><seg>API:et &lt;classname&gt;Gio::Resource&lt;/classname&gt; och programmet &lt;application&gt;glib-compile-resources&lt;/application&gt; är ett smidigt och effektivt alternativ med flera fördelar. Du hanterar filerna som vanliga filer, så de är enkla att redigera. Under bygget sammanfogas de till ett binärt resurspaket som länkas in i den körbara filen. Då blir inläsningen effektiv eftersom filerna redan finns i minnet och delas med andra instanser. Den blir också enkel eftersom du slipper hantera exempelvis I/O-fel och söka efter filerna i filsystemet. Det blir dessutom enklare att skapa flyttbara program.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Resource bundles are created by the &lt;application&gt;glib-compile-resources&lt;/application&gt; program which takes an xml file that describes the bundle, and a set of files that the xml references. These are combined into a binary resource bundle.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Resurspaket skapas av programmet &lt;application&gt;glib-compile-resources&lt;/application&gt;, som läser en XML-fil med en beskrivning av paketet och en uppsättning filer som XML-filen refererar till. Dessa sammanfogas till ett binärt resurspaket.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/glibmm/classGio_1_1Resource.html"&gt;Gio::Resource Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/glibmm/classGio_1_1Resource.html"&gt;Gio::Resource-referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>An example:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>This will create a resource bundle with the files &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Detta skapar ett resurspaket med filerna &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>You can then use &lt;application&gt;glib-compile-resources&lt;/application&gt; to compile the xml to a binary bundle that you can load with &lt;methodname&gt;Gio::Resource::create_from_file()&lt;/methodname&gt;. However, it's more common to use the &lt;parameter class="command"&gt;--generate-source&lt;/parameter&gt; argument to create a C source file to link directly into your application. E.g. &lt;_:screen-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sedan kan du använda &lt;application&gt;glib-compile-resources&lt;/application&gt; för att kompilera XML-filen till ett binärt paket som du läser in med metoden &lt;methodname&gt;Gio::Resource::create_from_file()&lt;/methodname&gt;. Vanligare är dock att använda argumentet &lt;parameter class="command"&gt;--generate-source&lt;/parameter&gt; för att skapa en C-källfil som länkas direkt in i programmet. Till exempel: &lt;_:screen-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Once a &lt;classname&gt;Gio::Resource&lt;/classname&gt; has been created and registered all the data in it can be accessed globally in the process by using API calls like &lt;methodname&gt;Gio::Resource::open_stream_from_global_resources()&lt;/methodname&gt; to stream the data or &lt;methodname&gt;Gio::Resource::lookup_data_in_global_resources()&lt;/methodname&gt; to get a direct pointer to the data. You can also use URIs like &lt;uri&gt;resource:///toolbar/rain.png&lt;/uri&gt; with &lt;classname&gt;Gio::File&lt;/classname&gt; to access the resource data.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När ett objekt av typen &lt;classname&gt;Gio::Resource&lt;/classname&gt; har skapats och registrerats kan alla dess data nås globalt i processen med API-anrop som &lt;methodname&gt;Gio::Resource::open_stream_from_global_resources()&lt;/methodname&gt; för att läsa dataströmmen eller &lt;methodname&gt;Gio::Resource::lookup_data_in_global_resources()&lt;/methodname&gt; för att hämta en direktpekare till data. Du kan också använda URI:er som &lt;uri&gt;resource:///toolbar/rain.png&lt;/uri&gt; tillsammans med &lt;classname&gt;Gio::File&lt;/classname&gt; för att komma åt resursdata.</seg></tuv>
+    </tu>
 </body>
 </tmx>
