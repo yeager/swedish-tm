@@ -807333,5 +807333,185 @@ void example_widget_construct(ExampleWidget* widget, int something, const char* 
       <tuv xml:lang="en"><seg>There are several derived &lt;classname&gt;Dialog&lt;/classname&gt; classes which you might find useful. &lt;classname&gt;Gtk::MessageDialog&lt;/classname&gt; is used for most simple notifications. But at other times you might need to derive your own dialog class to provide more complex functionality.</seg></tuv>
       <tuv xml:lang="sv"><seg>Det finns flera klasser som ärver från &lt;classname&gt;Dialog&lt;/classname&gt; och som kan vara användbara. &lt;classname&gt;Gtk::MessageDialog&lt;/classname&gt; används för de flesta enkla aviseringarna. I andra fall kan du behöva härleda en egen dialogklass för mer avancerad funktionalitet.</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>To pack widgets into a custom dialog, you should pack them into the &lt;classname&gt;Gtk::Box&lt;/classname&gt;, available via &lt;methodname&gt;get_content_area()&lt;/methodname&gt;. To just add a &lt;classname&gt;Button&lt;/classname&gt; to the bottom of the &lt;classname&gt;Dialog&lt;/classname&gt;, you could use the &lt;methodname&gt;add_button()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att placera widgetar i en anpassad dialogruta lägger du dem i &lt;classname&gt;Gtk::Box&lt;/classname&gt;, som du når via metoden &lt;methodname&gt;get_content_area()&lt;/methodname&gt;. Om du bara vill lägga till en &lt;classname&gt;Button&lt;/classname&gt; längst ned i &lt;classname&gt;Dialog&lt;/classname&gt; kan du använda metoden &lt;methodname&gt;add_button()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;literal&gt;response&lt;/literal&gt; signal handler receives an &lt;literal&gt;int&lt;/literal&gt;. This may be a value from the &lt;type&gt;Gtk::ResponseType&lt;/type&gt; if the user closed the dialog by clicking a standard button, or it could be the custom response value that you specified when using &lt;methodname&gt;add_button()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Signalhanteraren för signalen &lt;literal&gt;response&lt;/literal&gt; tar emot ett värde av typen &lt;literal&gt;int&lt;/literal&gt;. Det kan vara ett värde av typen &lt;type&gt;Gtk::ResponseType&lt;/type&gt; om användaren stänger dialogrutan med en standardknapp, eller det egna svarsvärde som du angav med metoden &lt;methodname&gt;add_button()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>To show the dialog, call &lt;methodname&gt;set_visible(true)&lt;/methodname&gt;. If the same dialog instance will be shown several times, you must also call &lt;methodname&gt;set_hide_on_close()&lt;/methodname&gt;, or else the dialog will be destroyed when it's closed. Connect to the &lt;literal&gt;response&lt;/literal&gt; signal, if you want to know which button was pressed. The &lt;literal&gt;response&lt;/literal&gt; signal handler is also where you should hide the dialog.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Visa dialogrutan genom att anropa &lt;methodname&gt;set_visible(true)&lt;/methodname&gt;. Om samma dialogruta ska visas flera gånger måste du också anropa &lt;methodname&gt;set_hide_on_close()&lt;/methodname&gt;, annars förstörs dialogrutan när den stängs. Anslut till signalen &lt;literal&gt;response&lt;/literal&gt; om du vill veta vilken knapp som trycktes. Signalhanteraren för &lt;literal&gt;response&lt;/literal&gt; är också rätt plats att dölja dialogrutan på.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Dialog.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Dialog.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>AlertDialog and MessageDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>AlertDialog och MessageDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;MessageDialog&lt;/classname&gt; (deprecated since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) and &lt;classname&gt;AlertDialog&lt;/classname&gt; (available since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) are convenience classes, used to create simple, standard message dialogs, with a message and buttons for user response.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;MessageDialog&lt;/classname&gt; (föråldrad sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) och &lt;classname&gt;AlertDialog&lt;/classname&gt; (tillgänglig sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) är färdiga klasser för att skapa enkla, standardiserade meddelandedialogrutor med ett meddelande och svarsknappar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1AlertDialog.html"&gt;AlertDialog Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1AlertDialog.html"&gt;AlertDialog-referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1MessageDialog.html"&gt;MessageDialog Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1MessageDialog.html"&gt;MessageDialog-referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>AlertDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>AlertDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/dialogs/alertdialog"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/dialogs/alertdialog"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>FileDialog and FileChooserDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>FileDialog och FileChooserDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;classname&gt;FileChooserDialog&lt;/classname&gt; (deprecated since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) and &lt;classname&gt;FileDialog&lt;/classname&gt; (available since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) are suitable for use with "Open" or "Save" menu items.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;FileChooserDialog&lt;/classname&gt; (föråldrad sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) och &lt;classname&gt;FileDialog&lt;/classname&gt; (tillgänglig sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) passar för menyobjekten ”Öppna” och ”Spara”.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Most of the useful member methods for &lt;classname&gt;FileChooserDialog&lt;/classname&gt; are actually in the &lt;classname&gt;Gtk::FileChooser&lt;/classname&gt; base class.</seg></tuv>
+      <tuv xml:lang="sv"><seg>De flesta användbara medlemsmetoderna för &lt;classname&gt;FileChooserDialog&lt;/classname&gt; finns egentligen i basklassen &lt;classname&gt;Gtk::FileChooser&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1FileDialog.html"&gt;FileDialog Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1FileDialog.html"&gt;FileDialog-referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1FileChooserDialog.html"&gt;FileChooserDialog Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1FileChooserDialog.html"&gt;FileChooserDialog-referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>FileDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>FileDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/dialogs/filedialog"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/dialogs/filedialog"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>ColorDialog and ColorChooserDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>ColorDialog och ColorChooserDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;classname&gt;ColorChooserDialog&lt;/classname&gt; (deprecated since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) and &lt;classname&gt;ColorDialog&lt;/classname&gt; (available since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) allow the user to choose a color. The &lt;classname&gt;ColorButton&lt;/classname&gt; (deprecated since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) and &lt;classname&gt;ColorDialogButton&lt;/classname&gt; (available since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) open a color selection dialog when it is clicked.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;ColorChooserDialog&lt;/classname&gt; (föråldrad sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) och &lt;classname&gt;ColorDialog&lt;/classname&gt; (tillgänglig sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) låter användaren välja en färg. &lt;classname&gt;ColorButton&lt;/classname&gt; (föråldrad sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) och &lt;classname&gt;ColorDialogButton&lt;/classname&gt; (tillgänglig sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) öppnar en färgväljardialog när användaren klickar på knappen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1ColorDialog.html"&gt;ColorDialog Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1ColorDialog.html"&gt;ColorDialog-referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1ColorChooserDialog.html"&gt;ColorChooserDialog Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1ColorChooserDialog.html"&gt;ColorChooserDialog-referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>ColorDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>ColorDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/dialogs/colordialog"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/dialogs/colordialog"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>FontDialog and FontChooserDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>FontDialog och FontChooserDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;classname&gt;FontChooserDialog&lt;/classname&gt; (deprecated since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) and &lt;classname&gt;FontDialog&lt;/classname&gt; (available since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) allow the user to choose a font. The &lt;classname&gt;FontButton&lt;/classname&gt; (deprecated since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) and &lt;classname&gt;FontDialogButton&lt;/classname&gt; (available since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) open a font chooser dialog when it is clicked.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;FontChooserDialog&lt;/classname&gt; (föråldrad sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) och &lt;classname&gt;FontDialog&lt;/classname&gt; (tillgänglig sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) låter användaren välja ett teckensnitt. &lt;classname&gt;FontButton&lt;/classname&gt; (föråldrad sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) och &lt;classname&gt;FontDialogButton&lt;/classname&gt; (tillgänglig sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) öppnar en teckensnittsväljardialog när användaren klickar på knappen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1FontDialog.html"&gt;FontDialog Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1FontDialog.html"&gt;FontDialog-referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1FontChooserDialog.html"&gt;FontChooserDialog Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1FontChooserDialog.html"&gt;FontChooserDialog-referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>FontDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>FontDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/dialogs/fontdialog"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/dialogs/fontdialog"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Non-modal AboutDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>Icke-modal AboutDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;classname&gt;AboutDialog&lt;/classname&gt; offers a simple way to display information about a program, like its logo, name, copyright, website and license.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;AboutDialog&lt;/classname&gt; är ett enkelt sätt att visa information om ett program, till exempel dess logotyp, namn, upphovsrätt, webbplats och licens.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Most dialogs in this chapter are modal, that is, they freeze the rest of the application while they are shown. It's also possible to create a non-modal dialog, which does not freeze other windows in the application. The following example shows a non-modal &lt;classname&gt;AboutDialog&lt;/classname&gt;. This is perhaps not the kind of dialog you would normally make non-modal, but non-modal dialogs can be useful in other cases. E.g. &lt;application&gt;gedit&lt;/application&gt;'s search-and-replace dialog is non-modal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>De flesta dialogrutorna i det här kapitlet är modala, vilket innebär att resten av programmet inte kan användas medan de visas. Det går också att skapa en icke-modal dialogruta som inte hindrar användaren från att använda programmets övriga fönster. Exemplet nedan visar en icke-modal &lt;classname&gt;AboutDialog&lt;/classname&gt;. Det är kanske inte en dialogruta som man vanligtvis gör icke-modal, men icke-modala dialogrutor kan vara användbara i andra fall. Till exempel är sök-och-ersätt-dialogrutan i &lt;application&gt;gedit&lt;/application&gt; icke-modal.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1AboutDialog.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1AboutDialog.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>AboutDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>AboutDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/dialogs/aboutdialog"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/dialogs/aboutdialog"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Custom Dialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anpassad dialogruta</seg></tuv>
+    </tu>
 </body>
 </tmx>
