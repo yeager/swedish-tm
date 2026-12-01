@@ -811957,5 +811957,53 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step3"&gt;Source Code&lt;/link&gt;</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step3"&gt;Källkod&lt;/link&gt;</seg></tuv>
     </tu>
+      <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8423–8464; batch 052, segment 1)</prop>
+      <tuv xml:lang="en"><seg>A menu</seg></tuv>
+      <tuv xml:lang="sv"><seg>En meny</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8423–8464; batch 052, segment 2)</prop>
+      <tuv xml:lang="en"><seg>The menu is shown at the right side of the headerbar. It is meant to collect infrequently used actions that affect the whole application.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Menyn visas till höger i rubrikraden. Den är avsedd för åtgärder som används sällan och påverkar hela programmet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8423–8464; batch 052, segment 3)</prop>
+      <tuv xml:lang="en"><seg>Just like the application window, we specify our menu in a ui file, and add it as a resource to our binary.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Precis som programfönstret anger vi menyn i en gränssnittsfil och lägger till den som en resurs i den körbara filen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8423–8464; batch 052, segment 4)</prop>
+      <tuv xml:lang="en"><seg>To make the menu appear, we have to load the ui file and associate the resulting menu model with the menu button that we've added to the headerbar. Since menus work by activating &lt;classname&gt;Gio::Action&lt;/classname&gt;s, we also have to add a suitable set of actions to our application.</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att visa menyn läser vi in gränssnittsfilen och kopplar den skapade menymodellen till menyknappen som vi har lagt till i rubrikraden. Eftersom menyer fungerar genom att aktivera &lt;classname&gt;Gio::Action&lt;/classname&gt;-objekt måste vi också lägga till lämpliga åtgärder i programmet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8423–8464; batch 052, segment 5)</prop>
+      <tuv xml:lang="en"><seg>Adding the actions is best done in the &lt;methodname&gt;on_startup()&lt;/methodname&gt; default signal handler, which is guaranteed to be called once for each primary application instance.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Åtgärderna läggs bäst till i standardhanteraren för signalen &lt;methodname&gt;on_startup()&lt;/methodname&gt;, som garanterat anropas en gång för varje primär programinstans.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8423–8464; batch 052, segment 6)</prop>
+      <tuv xml:lang="en"><seg>Our preferences menu item does not do anything yet, but the Quit menu item is fully functional. It can also be activated by the usual Ctrl-Q shortcut. The shortcut is added with &lt;methodname&gt;Gtk::Application::set_accel_for_action()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Menyobjektet Inställningar gör ännu ingenting, men menyobjektet Avsluta fungerar. Det kan också aktiveras med den vanliga genvägen Ctrl-Q. Genvägen läggs till med &lt;methodname&gt;Gtk::Application::set_accel_for_action()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8423–8464; batch 052, segment 7)</prop>
+      <tuv xml:lang="en"><seg>The menu looks like this:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Menyn ser ut så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8423–8464; batch 052, segment 8)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step4"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step4"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
   </body>
 </tmx>
