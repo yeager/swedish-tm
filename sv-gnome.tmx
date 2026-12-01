@@ -811801,5 +811801,71 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>The full, buildable sources for these examples can be found in the &lt;filename&gt;examples/book/buildapp&lt;/filename&gt; directory of the &lt;application&gt;gtkmm-documentation&lt;/application&gt; source distribution, or online in the &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp"&gt;&lt;application&gt;gtkmm-documentation&lt;/application&gt; git repository&lt;/link&gt;. You can build each example separately by using &lt;command&gt;meson&lt;/command&gt; and &lt;command&gt;ninja&lt;/command&gt; with the &lt;filename&gt;meson.build&lt;/filename&gt; file or by using &lt;command&gt;make&lt;/command&gt; with the &lt;filename&gt;Makefile.example&lt;/filename&gt; file. For more information, see the &lt;filename&gt;README&lt;/filename&gt; included in the &lt;filename&gt;buildapp&lt;/filename&gt; directory.</seg></tuv>
       <tuv xml:lang="sv"><seg>De fullständiga källfilerna för exemplen, som går att bygga, finns i katalogen &lt;filename&gt;examples/book/buildapp&lt;/filename&gt; i källdistributionen av &lt;application&gt;gtkmm-documentation&lt;/application&gt; eller på nätet i &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp"&gt;&lt;application&gt;gtkmm-documentation&lt;/application&gt;s git-arkiv&lt;/link&gt;. Du kan bygga varje exempel separat med &lt;command&gt;meson&lt;/command&gt; och &lt;command&gt;ninja&lt;/command&gt; tillsammans med filen &lt;filename&gt;meson.build&lt;/filename&gt;, eller med &lt;command&gt;make&lt;/command&gt; tillsammans med filen &lt;filename&gt;Makefile.example&lt;/filename&gt;. Mer information finns i filen &lt;filename&gt;README&lt;/filename&gt; i katalogen &lt;filename&gt;buildapp&lt;/filename&gt;.</seg></tuv>
     </tu>
+      <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8262–8317; batch 049, segment 1)</prop>
+      <tuv xml:lang="en"><seg>A trivial application</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett enkelt program</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8262–8317; batch 049, segment 2)</prop>
+      <tuv xml:lang="en"><seg>When using &lt;classname&gt;Gtk::Application&lt;/classname&gt;, the &lt;function&gt;main()&lt;/function&gt; function can be very simple. We just call &lt;methodname&gt;Gtk::Application::run()&lt;/methodname&gt; on an instance of our application class.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När du använder &lt;classname&gt;Gtk::Application&lt;/classname&gt; kan funktionen &lt;function&gt;main()&lt;/function&gt; vara mycket enkel. Vi anropar bara &lt;methodname&gt;Gtk::Application::run()&lt;/methodname&gt; på en instans av programklassen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8262–8317; batch 049, segment 3)</prop>
+      <tuv xml:lang="en"><seg>All the application logic is in the application class, which is a subclass of &lt;classname&gt;Gtk::Application&lt;/classname&gt;. Our example does not yet have any interesting functionality. All it does is open a window when it is activated without arguments, and open the files it is given, if it is started with arguments. (Or rather, our application class tries to open the files, but our subclassed application window does not yet do what it's told to do.)</seg></tuv>
+      <tuv xml:lang="sv"><seg>All programlogik finns i programklassen, som är en underklass av &lt;classname&gt;Gtk::Application&lt;/classname&gt;. Vårt exempel har ännu inga intressanta funktioner. Det öppnar bara ett fönster när det aktiveras utan argument och öppnar de filer som skickas till det om det startas med argument. (Eller rättare sagt: programklassen försöker öppna filerna, men fönsterklassen som vi har härlett har ännu inte lärt sig vad den ska göra.)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8262–8317; batch 049, segment 4)</prop>
+      <tuv xml:lang="en"><seg>To handle these two cases, we override &lt;methodname&gt;signal_activate()&lt;/methodname&gt;'s default handler, which gets called when the application is launched without commandline arguments, and &lt;methodname&gt;signal_open()&lt;/methodname&gt;'s default handler, which gets called when the application is launched with commandline arguments.</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att hantera dessa två fall åsidosätter vi standardhanteraren för &lt;methodname&gt;signal_activate()&lt;/methodname&gt;, som anropas när programmet startas utan kommandoradsargument, och standardhanteraren för &lt;methodname&gt;signal_open()&lt;/methodname&gt;, som anropas när programmet startas med kommandoradsargument.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8262–8317; batch 049, segment 5)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/glibmm/classGio_1_1Application.html"&gt;Gio::Application Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/glibmm/classGio_1_1Application.html"&gt;Referens för Gio::Application&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8262–8317; batch 049, segment 6)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Application.html"&gt;Gtk::Application Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Application.html"&gt;Referens för Gtk::Application&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8262–8317; batch 049, segment 7)</prop>
+      <tuv xml:lang="en"><seg>Another important class that is part of the application support in &lt;application&gt;gtkmm&lt;/application&gt; is &lt;classname&gt;Gtk::ApplicationWindow&lt;/classname&gt;. It is typically subclassed as well. Our subclass does not do anything yet, so we will just get an empty window.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En annan viktig klass i &lt;application&gt;gtkmm&lt;/application&gt;s programstöd är &lt;classname&gt;Gtk::ApplicationWindow&lt;/classname&gt;. Även den härleds vanligtvis till en underklass. Vår underklass gör ännu ingenting, så vi får bara ett tomt fönster.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8262–8317; batch 049, segment 8)</prop>
+      <tuv xml:lang="en"><seg>As part of the initial setup of our application, we also create an icon and a desktop file. Note that @bindir@ in the desktop file needs to be replaced with the actual path to the binary before this desktop file can be used.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När vi först konfigurerar programmet skapar vi också en ikon och en skrivbordsfil. Observera att @bindir@ i skrivbordsfilen måste ersättas med den faktiska sökvägen till den körbara filen innan skrivbordsfilen kan användas.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8262–8317; batch 049, segment 9)</prop>
+      <tuv xml:lang="en"><seg>Here is what we've achieved so far:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hittills har vi åstadkommit följande:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8262–8317; batch 049, segment 10)</prop>
+      <tuv xml:lang="en"><seg>This does not look very impressive yet, but our application is already presenting itself on the session bus, it has single-instance semantics, and it accepts files as commandline arguments.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Programmet ser ännu inte särskilt imponerande ut, men det har redan registrerat sig på sessionsbussen, hanterar en enda instans och tar emot filer som kommandoradsargument.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8262–8317; batch 049, segment 11)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step1"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step1"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
   </body>
 </tmx>
