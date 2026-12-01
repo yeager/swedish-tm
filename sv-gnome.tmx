@@ -810883,5 +810883,113 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
         <tuv xml:lang="en"><seg>In the top-level Makefile.am: &lt;_:itemizedlist-1/&gt;</seg></tuv>
         <tuv xml:lang="sv"><seg>I Makefile.am på den översta nivån: &lt;_:itemizedlist-1/&gt;</seg></tuv>
       </tu>
+          <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7251)</prop>
+        <tuv xml:lang="en"><seg>Add &lt;literal&gt;po&lt;/literal&gt; to the &lt;literal&gt;SUBDIRS&lt;/literal&gt; variable. Without this, your translations won't get built and installed when you build the program</seg></tuv>
+        <tuv xml:lang="sv"><seg>Lägg till &lt;literal&gt;po&lt;/literal&gt; i variabeln &lt;literal&gt;SUBDIRS&lt;/literal&gt;. Annars byggs och installeras inte översättningarna när du bygger programmet.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7256)</prop>
+        <tuv xml:lang="en"><seg>Define &lt;literal&gt;INTLTOOL_FILES&lt;/literal&gt; as:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Definiera &lt;literal&gt;INTLTOOL_FILES&lt;/literal&gt; så här:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7263)</prop>
+        <tuv xml:lang="en"><seg>Add &lt;literal&gt;INTLTOOL_FILES&lt;/literal&gt; to the &lt;literal&gt;EXTRA_DIST&lt;/literal&gt; list of files. This ensures that when you do a &lt;command&gt;make dist&lt;/command&gt;, these files will be included in the source tarball.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Lägg till &lt;literal&gt;INTLTOOL_FILES&lt;/literal&gt; i fillistan &lt;literal&gt;EXTRA_DIST&lt;/literal&gt;. Då följer filerna med i källkodspaketet när du kör &lt;command&gt;make dist&lt;/command&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7271)</prop>
+        <tuv xml:lang="en"><seg>Update your &lt;literal&gt;DISTCLEANFILES&lt;/literal&gt;:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Uppdatera &lt;literal&gt;DISTCLEANFILES&lt;/literal&gt;:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7279)</prop>
+        <tuv xml:lang="en"><seg>Depending on the types of files that contain translatable strings, add code such as</seg></tuv>
+        <tuv xml:lang="sv"><seg>Lägg till kod som denna, beroende på vilka filtyper som innehåller översättningsbara strängar:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7290)</prop>
+        <tuv xml:lang="en"><seg>In your &lt;literal&gt;src/Makefile.am&lt;/literal&gt;, update your &lt;literal&gt;AM_CPPFLAGS&lt;/literal&gt; to add the following preprocessor macro definition:</seg></tuv>
+        <tuv xml:lang="sv"><seg>I &lt;literal&gt;src/Makefile.am&lt;/literal&gt; ska du uppdatera &lt;literal&gt;AM_CPPFLAGS&lt;/literal&gt; och lägga till följande definition av ett förprocessormakro:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7296)</prop>
+        <tuv xml:lang="en"><seg>This macro will be used when you initialize &lt;literal&gt;gettext&lt;/literal&gt; in your source code.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Makrot används när du initierar &lt;literal&gt;gettext&lt;/literal&gt; i källkoden.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7303)</prop>
+        <tuv xml:lang="en"><seg>Marking strings for translation</seg></tuv>
+        <tuv xml:lang="sv"><seg>Markera strängar för översättning</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7305)</prop>
+        <tuv xml:lang="en"><seg>String literals should be typed in the source code in English, but they should be surrounded by a call to the &lt;function&gt;gettext()&lt;/function&gt; function. These strings will be extracted for translation and the translations may be used at runtime instead of the original English strings.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Strängliteraler i källkoden ska skrivas på engelska, men omges av ett anrop till funktionen &lt;function&gt;gettext()&lt;/function&gt;. Strängarna hämtas då för översättning och den översatta texten kan användas vid körning i stället för den engelska originaltexten.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7313)</prop>
+        <tuv xml:lang="en"><seg>The &lt;application&gt;GNU gettext&lt;/application&gt; package allows you to mark strings in source code, extract those strings for translation, and use the translated strings in your application.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Paketet &lt;application&gt;GNU gettext&lt;/application&gt; låter dig markera strängar i källkoden, hämta dem för översättning och använda översättningarna i programmet.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7319)</prop>
+        <tuv xml:lang="en"><seg>However, &lt;application&gt;Glib&lt;/application&gt; defines &lt;function&gt;gettext()&lt;/function&gt; support macros which are shorter wrappers in an easy-to-use form. To use these macros, include &lt;literal&gt;&amp;lt;glibmm/i18n.h&amp;gt;&lt;/literal&gt;, and then, for example, substitute:</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;application&gt;Glib&lt;/application&gt; definierar dock stödmakron för &lt;function&gt;gettext()&lt;/function&gt; som är kortare och enklare att använda. Ta med &lt;literal&gt;&amp;lt;glibmm/i18n.h&amp;gt;&lt;/literal&gt; för att använda makrona. Ersätt sedan till exempel:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7326)</prop>
+        <tuv xml:lang="en"><seg>with:</seg></tuv>
+        <tuv xml:lang="sv"><seg>med:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7329)</prop>
+        <tuv xml:lang="en"><seg>For reference, it is possible to generate a file which contains all strings which appear in your code, even if they are not marked for translation, together with file name and line number references. To generate such a file named &lt;literal&gt;my-strings&lt;/literal&gt;, execute the following command, within the source code directory:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan också skapa en fil med alla strängar i koden, även de som inte markerats för översättning, tillsammans med filnamn och radnummer. Kör följande kommando i källkodskatalogen för att skapa en sådan fil med namnet &lt;literal&gt;my-strings&lt;/literal&gt;:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7340)</prop>
+        <tuv xml:lang="en"><seg>Finally, to let your program use the translation for the current locale, add this code to the beginning of your &lt;filename&gt;main.cc&lt;/filename&gt; file, to initialize gettext.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Lägg slutligen till den här koden i början av filen &lt;filename&gt;main.cc&lt;/filename&gt; för att initiera gettext och låta programmet använda översättningen för den aktuella lokalen.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7350)</prop>
+        <tuv xml:lang="en"><seg>How gettext works</seg></tuv>
+        <tuv xml:lang="sv"><seg>Så fungerar gettext</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7352)</prop>
+        <tuv xml:lang="en"><seg>The &lt;application&gt;intltool-update&lt;/application&gt; or &lt;application&gt;xgettext&lt;/application&gt; script extracts the strings and puts them in a &lt;filename&gt;mypackage.pot&lt;/filename&gt; file. The translators of your application create their translations by first copying this &lt;filename&gt;.pot&lt;/filename&gt; file to a &lt;filename&gt;localename.po&lt;/filename&gt; file. A locale identifies a language and an encoding for that language, including date and numerical formats. Later, when the text in your source code has changed, the &lt;application&gt;msgmerge&lt;/application&gt; or &lt;application&gt;intltool-update&lt;/application&gt; script is used to update the &lt;filename&gt;localename.po&lt;/filename&gt; files from the regenerated &lt;filename&gt;.pot&lt;/filename&gt; file.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Skriptet &lt;application&gt;intltool-update&lt;/application&gt; eller &lt;application&gt;xgettext&lt;/application&gt; hämtar strängarna och lägger dem i filen &lt;filename&gt;mypackage.pot&lt;/filename&gt;. Programmets översättare skapar översättningar genom att först kopiera filen &lt;filename&gt;.pot&lt;/filename&gt; till en fil med namnet &lt;filename&gt;localename.po&lt;/filename&gt;. En lokal identifierar ett språk och dess teckenkodning, inklusive datum- och talformat. När texten i källkoden senare ändras används skriptet &lt;application&gt;msgmerge&lt;/application&gt; eller &lt;application&gt;intltool-update&lt;/application&gt; för att uppdatera filerna &lt;filename&gt;localename.po&lt;/filename&gt; från den nya &lt;filename&gt;.pot&lt;/filename&gt;-filen.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7366)</prop>
+        <tuv xml:lang="en"><seg>At install time, the &lt;filename&gt;.po&lt;/filename&gt; files are converted to a binary format (with the extension &lt;filename&gt;.mo&lt;/filename&gt;) and placed in a system-wide directory for locale files, for example &lt;filename&gt;/usr/share/locale/&lt;/filename&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Vid installationen omvandlas &lt;filename&gt;.po&lt;/filename&gt;-filerna till binärformat med filändelsen &lt;filename&gt;.mo&lt;/filename&gt;. De placeras sedan i en systemgemensam katalog för lokalfiler, till exempel &lt;filename&gt;/usr/share/locale/&lt;/filename&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7373)</prop>
+        <tuv xml:lang="en"><seg>When the application runs, the &lt;application&gt;gettext&lt;/application&gt; library checks the system-wide directory to see if there is a &lt;filename&gt;.mo&lt;/filename&gt; file for the user's locale environment (you can set the locale with, for instance, "export LANG=de_DE.UTF-8" from a bash console). Later, when the program reaches a &lt;literal&gt;gettext&lt;/literal&gt; call, it looks for a translation of a particular string. If none is found, the original string is used.</seg></tuv>
+        <tuv xml:lang="sv"><seg>När programmet körs kontrollerar biblioteket &lt;application&gt;gettext&lt;/application&gt; den systemgemensamma katalogen efter en &lt;filename&gt;.mo&lt;/filename&gt;-fil för användarens lokal. Du kan till exempel ställa in lokalen från en Bash-terminal med kommandot "export LANG=de_DE.UTF-8". När programmet senare anropar &lt;literal&gt;gettext&lt;/literal&gt; söker det efter en översättning av den aktuella strängen. Om ingen hittas används originalsträngen.</seg></tuv>
+      </tu>
     </body>
 </tmx>
