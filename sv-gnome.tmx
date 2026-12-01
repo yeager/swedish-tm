@@ -810631,5 +810631,161 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
         <tuv xml:lang="en"><seg>To instantiate just one window, or just one of the child widgets, you can specify the name of a widget as the second parameter. For instance,</seg></tuv>
         <tuv xml:lang="sv"><seg>Om du bara vill skapa en instans av ett fönster eller en av dess underordnade widgetar kan du ange widgetens namn som den andra parametern. Till exempel:</seg></tuv>
       </tu>
+          <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6901)</prop>
+        <tuv xml:lang="en"><seg>Accessing widgets</seg></tuv>
+        <tuv xml:lang="sv"><seg>Komma åt widgetar</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6903)</prop>
+        <tuv xml:lang="en"><seg>To access a widget, for instance to show a dialog, use the &lt;methodname&gt;get_widget()&lt;/methodname&gt; method, providing the widget's name. This name should be specified in the &lt;application&gt;Cambalache&lt;/application&gt; window. If the widget could not be found, or is of the wrong type, then the pointer will be set to &lt;literal&gt;nullptr&lt;/literal&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Ange widgetens namn som argument till metoden &lt;methodname&gt;get_widget()&lt;/methodname&gt; för att komma åt widgeten, till exempel för att visa en dialogruta. Namnet ska anges i fönstret i &lt;application&gt;Cambalache&lt;/application&gt;. Om widgeten inte hittas eller har fel typ sätts pekaren till &lt;literal&gt;nullptr&lt;/literal&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6910)</prop>
+        <tuv xml:lang="en"><seg>The dialogs in this chapter are derived from &lt;classname&gt;Gtk::Window&lt;/classname&gt; because &lt;classname&gt;Gtk::Dialog&lt;/classname&gt; is deprecated since &lt;application&gt;gtkmm&lt;/application&gt; 4.10.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Dialogrutorna i det här kapitlet härleds från &lt;classname&gt;Gtk::Window&lt;/classname&gt;, eftersom &lt;classname&gt;Gtk::Dialog&lt;/classname&gt; är föråldrad sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6917)</prop>
+        <tuv xml:lang="en"><seg>&lt;classname&gt;Gtk::Builder&lt;/classname&gt; checks for a null pointer, and checks that the widget is of the expected type, and will show warnings on the command line about these.</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;classname&gt;Gtk::Builder&lt;/classname&gt; kontrollerar att pekaren inte är null och att widgeten har den förväntade typen. Om något av detta inte stämmer visas en varning på kommandoraden.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6923)</prop>
+        <tuv xml:lang="en"><seg>Remember that you are not instantiating a widget with &lt;methodname&gt;get_widget()&lt;/methodname&gt;, you are just obtaining a pointer to one that already exists. You will always receive a pointer to the same instance when you call &lt;methodname&gt;get_widget()&lt;/methodname&gt; on the same &lt;classname&gt;Gtk::Builder&lt;/classname&gt;, with the same widget name. The widgets are instantiated during &lt;methodname&gt;Gtk::Builder::create_from_file()&lt;/methodname&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Kom ihåg att &lt;methodname&gt;get_widget()&lt;/methodname&gt; inte skapar en widget, utan bara hämtar en pekare till en widget som redan finns. När du anropar &lt;methodname&gt;get_widget()&lt;/methodname&gt; på samma &lt;classname&gt;Gtk::Builder&lt;/classname&gt; med samma widgetnamn får du alltid en pekare till samma instans. Widgetarna skapas när &lt;methodname&gt;Gtk::Builder::create_from_file()&lt;/methodname&gt; anropas.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6932)</prop>
+        <tuv xml:lang="en"><seg>&lt;methodname&gt;get_widget()&lt;/methodname&gt; returns child widgets that are &lt;function&gt;manage()&lt;/function&gt;ed (see the &lt;link linkend="chapter-memory"&gt;Memory Management&lt;/link&gt; chapter), so they will be deleted when their parent container is deleted. &lt;classname&gt;Window&lt;/classname&gt;s (such as &lt;classname&gt;Dialog&lt;/classname&gt;s) cannot be managed because they have no parent container, so you must delete them at some point. The documentation of &lt;classname&gt;Gtk::Builder&lt;/classname&gt; has more to say about the memory management of different kinds of objects.</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;methodname&gt;get_widget()&lt;/methodname&gt; returnerar underordnade widgetar som hanteras med &lt;function&gt;manage()&lt;/function&gt; (se kapitlet &lt;link linkend="chapter-memory"&gt;Minneshantering&lt;/link&gt;). De tas därför bort när den överordnade behållaren tas bort. &lt;classname&gt;Window&lt;/classname&gt;-objekt (till exempel &lt;classname&gt;Dialog&lt;/classname&gt;) kan inte hanteras på det sättet eftersom de saknar en överordnad behållare. Därför måste du själv ta bort dem vid något tillfälle. Dokumentationen för &lt;classname&gt;Gtk::Builder&lt;/classname&gt; innehåller mer information om minneshantering för olika slags objekt.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6942)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Builder.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Builder.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6947)</prop>
+        <tuv xml:lang="en"><seg>This simple example shows how to load a &lt;filename class="extension"&gt;.ui&lt;/filename&gt; file at runtime and access the widgets with &lt;classname&gt;Gtk::Builder&lt;/classname&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det här enkla exemplet visar hur en &lt;filename class="extension"&gt;.ui&lt;/filename&gt;-fil läses in vid körning och hur widgetarna nås med &lt;classname&gt;Gtk::Builder&lt;/classname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6952)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/builder/basic"&gt;Source Code&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/builder/basic"&gt;Källkod&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6959)</prop>
+        <tuv xml:lang="en"><seg>Using derived widgets</seg></tuv>
+        <tuv xml:lang="sv"><seg>Använda härledda widgetar</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6961)</prop>
+        <tuv xml:lang="en"><seg>You can use &lt;application&gt;Cambalache&lt;/application&gt; and &lt;classname&gt;Gtk::Builder&lt;/classname&gt; to layout your own custom widgets derived from &lt;application&gt;gtkmm&lt;/application&gt; widget classes. This keeps your code organized and encapsulated, separating declarative presentation from business logic, avoiding having most of your source just be setting properties and packing in containers.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan använda &lt;application&gt;Cambalache&lt;/application&gt; och &lt;classname&gt;Gtk::Builder&lt;/classname&gt; för att utforma layouten för egna widgetar som härletts från &lt;application&gt;gtkmm&lt;/application&gt;-klasser. Då hålls koden organiserad och inkapslad, och den deklarativa presentationen skiljs från programmets logik. Du slipper också fylla större delen av källkoden med egenskapsinställningar och placering av widgetar i behållare.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6969)</prop>
+        <tuv xml:lang="en"><seg>Use &lt;methodname&gt;Gtk::Builder::get_widget_derived()&lt;/methodname&gt; like so:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Använd &lt;methodname&gt;Gtk::Builder::get_widget_derived()&lt;/methodname&gt; så här:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6974)</prop>
+        <tuv xml:lang="en"><seg>Your derived class must have a constructor that takes a pointer to the underlying C type, and the &lt;classname&gt;Gtk::Builder&lt;/classname&gt; instance. All relevant classes of &lt;application&gt;gtkmm&lt;/application&gt; typedef their underlying C type as &lt;classname&gt;BaseObjectType&lt;/classname&gt; (&lt;classname&gt;Gtk::Window&lt;/classname&gt; typedefs &lt;classname&gt;BaseObjectType&lt;/classname&gt; as &lt;type&gt;GtkWindow&lt;/type&gt;, for instance).</seg></tuv>
+        <tuv xml:lang="sv"><seg>Den härledda klassen måste ha en konstruktor som tar en pekare till den underliggande C-typen och en instans av &lt;classname&gt;Gtk::Builder&lt;/classname&gt;. Alla berörda klasser i &lt;application&gt;gtkmm&lt;/application&gt; definierar med typedef den underliggande C-typen som &lt;classname&gt;BaseObjectType&lt;/classname&gt;. Exempelvis använder &lt;classname&gt;Gtk::Window&lt;/classname&gt; &lt;classname&gt;BaseObjectType&lt;/classname&gt; som typedef för &lt;type&gt;GtkWindow&lt;/type&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6981)</prop>
+        <tuv xml:lang="en"><seg>You must call the base class's constructor in the initialization list, providing the C pointer. For instance,</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du måste anropa basklassens konstruktor i initieringslistan och skicka med C-pekaren. Till exempel:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6991)</prop>
+        <tuv xml:lang="en"><seg>You could then encapsulate the manipulation of the child widgets in the constructor of the derived class, maybe using &lt;methodname&gt;get_widget()&lt;/methodname&gt; or &lt;methodname&gt;get_widget_derived()&lt;/methodname&gt; again. For instance,</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan sedan kapsla in hanteringen av de underordnade widgetarna i den härledda klassens konstruktor, kanske genom att använda &lt;methodname&gt;get_widget()&lt;/methodname&gt; eller &lt;methodname&gt;get_widget_derived()&lt;/methodname&gt; igen. Till exempel:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7009)</prop>
+        <tuv xml:lang="en"><seg>It's possible to pass additional arguments from &lt;methodname&gt;get_widget_derived()&lt;/methodname&gt; to the constructor of the derived widget. For instance, this call to &lt;methodname&gt;get_widget_derived()&lt;/methodname&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan också skicka ytterligare argument från &lt;methodname&gt;get_widget_derived()&lt;/methodname&gt; till den härledda widgetens konstruktor. Exempelvis kan följande anrop av &lt;methodname&gt;get_widget_derived()&lt;/methodname&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7016)</prop>
+        <tuv xml:lang="en"><seg>can invoke this constructor</seg></tuv>
+        <tuv xml:lang="sv"><seg>anropa den här konstruktorn</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7029)</prop>
+        <tuv xml:lang="en"><seg>Gtk::Builder and Glib::Property</seg></tuv>
+        <tuv xml:lang="sv"><seg>Gtk::Builder och Glib::Property</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7031)</prop>
+        <tuv xml:lang="en"><seg>If your derived widget uses &lt;classname&gt;Glib::Property&lt;/classname&gt;, it becomes slightly more complicated. A derived widget that contains &lt;classname&gt;Glib::Property&lt;/classname&gt; members must be registered with its own name in the &lt;type&gt;GType&lt;/type&gt; system. It must be registered before any of the &lt;methodname&gt;create_from_*()&lt;/methodname&gt; or &lt;methodname&gt;add_from_*()&lt;/methodname&gt; methods are called, meaning that you may have to create an instance of your derived widget just to have its class registered. Your derived widget must have a constructor that has the parameters required by &lt;methodname&gt;get_widget_derived()&lt;/methodname&gt; and calls the &lt;classname&gt;Glib::ObjectBase&lt;/classname&gt; constructor to register the &lt;type&gt;GType&lt;/type&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Om din härledda widget använder &lt;classname&gt;Glib::Property&lt;/classname&gt; blir det lite mer komplicerat. En härledd widget med medlemmar av typen &lt;classname&gt;Glib::Property&lt;/classname&gt; måste registreras med ett eget namn i &lt;type&gt;GType&lt;/type&gt;-systemet. Registreringen måste göras innan någon av metoderna &lt;methodname&gt;create_from_*()&lt;/methodname&gt; eller &lt;methodname&gt;add_from_*()&lt;/methodname&gt; anropas. Därför kan du behöva skapa en instans av den härledda widgeten enbart för att registrera dess klass. Den härledda widgetens konstruktor måste ha de parametrar som krävs av &lt;methodname&gt;get_widget_derived()&lt;/methodname&gt; och anropa konstruktorn för &lt;classname&gt;Glib::ObjectBase&lt;/classname&gt; för att registrera &lt;type&gt;GType&lt;/type&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7051)</prop>
+        <tuv xml:lang="en"><seg>It is possible also to specify properties of derived widgets, declared in &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; using &lt;application&gt;gtkmm&lt;/application&gt;, within &lt;filename class="extension"&gt;.ui&lt;/filename&gt; files and load/set these using &lt;classname&gt;Gtk::Builder&lt;/classname&gt;. See the documentation of &lt;classname&gt;Gtk::Builder&lt;/classname&gt; for more details on how to achieve this. &lt;application&gt;Cambalache&lt;/application&gt; won’t recognize such properties as-is, but you should be able to add a few lines of hand-coded XML to the XML code generated by &lt;application&gt;Cambalache&lt;/application&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan också ange egenskaper för härledda widgetar, som deklareras i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; med &lt;application&gt;gtkmm&lt;/application&gt;, i &lt;filename class="extension"&gt;.ui&lt;/filename&gt;-filer och sedan läsa in eller ange dem med &lt;classname&gt;Gtk::Builder&lt;/classname&gt;. Se dokumentationen för &lt;classname&gt;Gtk::Builder&lt;/classname&gt; för mer information. &lt;application&gt;Cambalache&lt;/application&gt; känner inte igen sådana egenskaper direkt, men du bör kunna lägga till några rader handskriven XML i XML-koden som genereras av &lt;application&gt;Cambalache&lt;/application&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7065)</prop>
+        <tuv xml:lang="en"><seg>This example shows how to load a &lt;filename class="extension"&gt;.ui&lt;/filename&gt; file at runtime and access the widgets via derived classes.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det här exemplet visar hur du läser in en &lt;filename class="extension"&gt;.ui&lt;/filename&gt;-fil vid körning och kommer åt widgetarna via härledda klasser.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7070)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/builder/derived"&gt;Source Code&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/builder/derived"&gt;Källkod&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7079)</prop>
+        <tuv xml:lang="en"><seg>Internationalization and Localization</seg></tuv>
+        <tuv xml:lang="sv"><seg>Internationalisering och lokalisering</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7081)</prop>
+        <tuv xml:lang="en"><seg>&lt;application&gt;gtkmm&lt;/application&gt; applications can easily support multiple languages, including non-European languages such as Chinese and right-to-left languages such as Arabic. An appropriately-written and translated &lt;application&gt;gtkmm&lt;/application&gt; application will use the appropriate language at runtime based on the user's environment.</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;application&gt;gtkmm&lt;/application&gt;-program kan enkelt ha stöd för flera språk, även icke-europeiska språk som kinesiska och språk som skrivs från höger till vänster, till exempel arabiska. Ett korrekt utformat och översatt &lt;application&gt;gtkmm&lt;/application&gt;-program använder rätt språk vid körning utifrån användarens miljö.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7087)</prop>
+        <tuv xml:lang="en"><seg>You might not anticipate the need to support additional languages, but you can never rule it out. And it's easier to develop the application properly in the first place rather than retrofitting later.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kanske inte räknar med att behöva stödja fler språk, men du kan aldrig utesluta det. Det är enklare att utveckla programmet rätt från början än att anpassa det i efterhand.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7093)</prop>
+        <tuv xml:lang="en"><seg>The process of writing source code that allows for translation is called &lt;literal&gt;internationalization&lt;/literal&gt;, often abbreviated to &lt;literal&gt;i18n&lt;/literal&gt;. The &lt;literal&gt;Localization&lt;/literal&gt; process, sometimes abbreviated as &lt;literal&gt;l10n&lt;/literal&gt;, provides translated text for other languages, based on that source code.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Processen att skriva källkod så att den kan översättas kallas &lt;literal&gt;internationalisering&lt;/literal&gt;, ofta förkortat &lt;literal&gt;i18n&lt;/literal&gt;. &lt;literal&gt;Lokalisering&lt;/literal&gt;, ibland förkortat &lt;literal&gt;l10n&lt;/literal&gt;, innebär att översatt text för andra språk tas fram utifrån källkoden.</seg></tuv>
+      </tu>
     </body>
 </tmx>
