@@ -342430,7 +342430,7 @@ Använd den nya `number`-entiteten i stället.</seg>
         <seg>Error running command {command_name}, {err}</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Fel vid körning av kommando {command_name}, {err}</seg>
+        <seg>Fel när kommandot {command_name} körs: {err}</seg>
       </tuv>
     </tu>
     <tu tuid="lokalise:5502592356">
@@ -342638,7 +342638,7 @@ Ta bort de (nu obrukbara) SunWEG-integrationsposterna från din Home Assistant-k
         <seg>The authenticated user does not match the MCP Server user that needed re-authentication.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Det autentiserade användarkontot är inte samma MCP Server-konto som behöver autentiseras på nytt.</seg>
+        <seg>Den autentiserade användaren matchar inte användaren för MCP-servern som behöver autentiseras på nytt.</seg>
       </tuv>
     </tu>
     <tu tuid="lokalise:5506032115">
@@ -342938,7 +342938,7 @@ Ta bort de (nu obrukbara) SunWEG-integrationsposterna från din Home Assistant-k
         <seg>Smart</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Smart</seg>
+        <seg>Smartläge</seg>
       </tuv>
     </tu>
     <tu tuid="lokalise:5518861642">
@@ -343178,7 +343178,7 @@ Ta bort de (nu obrukbara) SunWEG-integrationsposterna från din Home Assistant-k
         <seg>Smart delay</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Smart fördröjning</seg>
+        <seg>Smart startfördröjning</seg>
       </tuv>
     </tu>
     <tu tuid="lokalise:5520273762">
@@ -781972,6 +781972,106 @@ Ange din nya API-token nedan. Du hittar den i Habitica under [**Inställningar �
       <prop type="source-revision">45570187c1096169efe67aad1dcf0890aef6f935</prop>
       <tuv xml:lang="en"><seg>Switch</seg></tuv>
       <tuv xml:lang="sv"><seg>Brytare</seg></tuv>
+    </tu>
+    <tu tuid="lokalise:5502440784">
+      <prop type="source">component::nut::exceptions::device_invalid::message</prop>
+      <prop type="lokalise-key-id">627029159</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="verification-method">Lokalise API GET readback; reviewed in current Core or against live historical Lokalise English source</prop>
+      <prop type="status">reviewed-no-change</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <tuv xml:lang="en"><seg>Unable to find a NUT device with ID {device_id}</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det gick inte att hitta en NUT-enhet med ID {device_id}</seg></tuv>
+    </tu>
+    <tu tuid="lokalise:5502904503">
+      <prop type="source">component::homeassistant_yellow::entity::update::firmware::name</prop>
+      <prop type="lokalise-key-id">627059285</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="verification-method">Lokalise API GET readback; reviewed in current Core or against live historical Lokalise English source</prop>
+      <prop type="status">reviewed-no-change</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <tuv xml:lang="en"><seg>Radio firmware</seg></tuv>
+      <tuv xml:lang="sv"><seg>Radions fasta programvara</seg></tuv>
+    </tu>
+    <tu tuid="lokalise:5506031926">
+      <prop type="source">component::mcp::config::abort::missing_credentials</prop>
+      <prop type="lokalise-key-id">627262747</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="verification-method">Lokalise API GET readback; reviewed in current Core or against live historical Lokalise English source</prop>
+      <prop type="status">reference-live-owner-verified</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <tuv xml:lang="en"><seg>The integration requires application credentials.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Integrationen kräver autentiseringsuppgifter för program.</seg></tuv>
+    </tu>
+    <tu tuid="lokalise:5506032052">
+      <prop type="source">component::mcp::config::abort::reauth_successful</prop>
+      <prop type="lokalise-key-id">627262749</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="verification-method">Lokalise API GET readback; reviewed in current Core or against live historical Lokalise English source</prop>
+      <prop type="status">reviewed-no-change</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <tuv xml:lang="en"><seg>Re-authentication was successful</seg></tuv>
+      <tuv xml:lang="sv"><seg>Återautentisering lyckades</seg></tuv>
+    </tu>
+    <tu tuid="lokalise:5520220711">
+      <prop type="source">component::smartthings::issues::deprecated_binary_fridge_door_scripts::description</prop>
+      <prop type="lokalise-key-id">628665112</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="verification-method">Lokalise API GET readback; reviewed in current Core or against live historical Lokalise English source</prop>
+      <prop type="status">reviewed-historical-lokalise-source</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">Core source path absent in 45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <tuv xml:lang="en"><seg>The refrigerator door binary sensor {entity_name} (`{entity_id}`) is deprecated and will be removed in the future. The entity is used in the following automations or scripts:
+{items}
+
+Separate entities for cooler and freezer door are available and should be used going forward. Please use them in the above automations or scripts and disable the entity to fix this issue.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den binära sensorn för kylskåpsdörren {entity_name} (`{entity_id}`) är utfasad och kommer att tas bort i framtiden. Sensorn används i följande automatiseringar eller skript:
+{items}
+
+Separata entiteter för kylskåps- och frysdörrar finns tillgängliga och bör användas framöver. Använd dem i ovanstående automatiseringar eller skript och inaktivera sensorn för att åtgärda problemet.</seg></tuv>
+    </tu>
+    <tu tuid="lokalise:5520220774">
+      <prop type="source">component::smartthings::issues::deprecated_binary_fridge_door_scripts::title</prop>
+      <prop type="lokalise-key-id">628665113</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="verification-method">Lokalise API GET readback; reviewed in current Core or against live historical Lokalise English source</prop>
+      <prop type="status">reviewed-historical-lokalise-source</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">Core source path absent in 45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <tuv xml:lang="en"><seg>Refrigerator door binary sensor deprecated</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den binära sensorn för kylskåpsdörren är utfasad</seg></tuv>
+    </tu>
+    <tu tuid="lokalise:5520220837">
+      <prop type="source">component::smartthings::issues::deprecated_binary_valve_scripts::description</prop>
+      <prop type="lokalise-key-id">628665114</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="verification-method">Lokalise API GET readback; reviewed in current Core or against live historical Lokalise English source</prop>
+      <prop type="status">reviewed-historical-lokalise-source</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">Core source path absent in 45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <tuv xml:lang="en"><seg>The valve binary sensor {entity_name} (`{entity_id}`) is deprecated and will be removed in the future. The entity is used in the following automations or scripts:
+{items}
+
+A valve entity with controls is available and should be used going forward. Please use the new valve entity in the above automations or scripts and disable the entity to fix this issue.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den binära ventilsensorn {entity_name} (`{entity_id}`) är utfasad och kommer att tas bort i framtiden. Sensorn används i följande automatiseringar eller skript:
+{items}
+
+En ventilentitet med styrfunktioner finns tillgänglig och bör användas framöver. Använd den nya ventilentiteten i ovanstående automatiseringar eller skript och inaktivera sensorn för att åtgärda problemet.</seg></tuv>
+    </tu>
+    <tu tuid="lokalise:5520220900">
+      <prop type="source">component::smartthings::issues::deprecated_binary_valve_scripts::title</prop>
+      <prop type="lokalise-key-id">628665115</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="verification-method">Lokalise API GET readback; reviewed in current Core or against live historical Lokalise English source</prop>
+      <prop type="status">reviewed-historical-lokalise-source</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">Core source path absent in 45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <tuv xml:lang="en"><seg>Valve binary sensor deprecated</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den binära ventilsensorn är utfasad</seg></tuv>
     </tu>
   </body>
 </tmx>
