@@ -809043,5 +809043,194 @@ Skicka synpunkter på översättningen till
       <tuv xml:lang="en"><seg>A virtual machine can be useful when you need to run applications that will only run on another operating system, on Microsoft Windows™ for instance. A virtual machine can also be used during software development, to test in a pristine environment.</seg></tuv>
       <tuv xml:lang="sv"><seg>En virtuell maskin är användbar när du behöver köra program som bara fungerar med ett annat operativsystem, till exempel Microsoft Windows™. Den kan också användas vid programutveckling för att testa program i en ren miljö.</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt; can be rendered by setting it as the source pattern of the Cairo context with &lt;methodname&gt;Gdk::Cairo::set_source_pixbuf()&lt;/methodname&gt;. Then draw the image with either &lt;methodname&gt;Cairo::Context::paint()&lt;/methodname&gt; (to draw the whole image), or &lt;methodname&gt;Cairo::Context::rectangle()&lt;/methodname&gt; and &lt;methodname&gt;Cairo::Context::fill()&lt;/methodname&gt; (to fill the specified rectangle). &lt;methodname&gt;set_source_pixbuf()&lt;/methodname&gt; is not a member of &lt;classname&gt;Cairo::Context&lt;/classname&gt;. It takes a &lt;classname&gt;Cairo::Context&lt;/classname&gt; as its first parameter.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan rita från ett &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt;-objekt genom att ange det som källmönster för Cairo-kontexten med &lt;methodname&gt;Gdk::Cairo::set_source_pixbuf()&lt;/methodname&gt;. Rita sedan bilden med antingen &lt;methodname&gt;Cairo::Context::paint()&lt;/methodname&gt; (för att rita hela bilden) eller &lt;methodname&gt;Cairo::Context::rectangle()&lt;/methodname&gt; och &lt;methodname&gt;Cairo::Context::fill()&lt;/methodname&gt; (för att fylla den angivna rektangeln). &lt;methodname&gt;set_source_pixbuf()&lt;/methodname&gt; är ingen medlem i &lt;classname&gt;Cairo::Context&lt;/classname&gt;. Funktionen tar en &lt;classname&gt;Cairo::Context&lt;/classname&gt; som första argument.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Here is a small bit of code to tie it all together: (Note that usually you wouldn't load the image every time in the draw signal handler! It's just shown here to keep it all together.)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Så här knyter vi ihop det hela i ett kort kodexempel: (Observera att man vanligtvis inte läser in bilden på nytt varje gång ritningssignalens hanterare körs. Bilden läses in här bara för att samla allt på ett ställe.)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Here is an example of a simple program that draws an image. The program loads the image from a resource file. See the &lt;link linkend="sec-gio-resource"&gt;Gio::Resource and glib-compile-resources&lt;/link&gt; section. Use &lt;application&gt;glib-compile-resources&lt;/application&gt; to compile the resources into a C source file that can be compiled and linked with the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; code. E.g. &lt;_:screen-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här är ett exempel på ett enkelt program som ritar en bild. Programmet läser in bilden från en resursfil. Se avsnittet &lt;link linkend="sec-gio-resource"&gt;Gio::Resource och glib-compile-resources&lt;/link&gt;. Använd &lt;application&gt;glib-compile-resources&lt;/application&gt; för att kompilera resurserna till en C-källkodsfil som kan kompileras och länkas med &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-koden. Exempel: &lt;_:screen-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>$ glib-compile-resources --target=resources.c --generate-source image.gresource.xml</seg></tuv>
+      <tuv xml:lang="sv"><seg>$ glib-compile-resources --target=resources.c --generate-source image.gresource.xml</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing Area - Image</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rityta – bild</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>external ref='figures/drawingarea_image.png' md5='4fbb9f465b7b8b209f295c44dd664d5a'</seg></tuv>
+      <tuv xml:lang="sv"><seg>external ref='figures/drawingarea_image.png' md5='4fbb9f465b7b8b209f295c44dd664d5a'</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/image"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/image"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Example Application: Creating a Clock with Cairo</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exempelprogram: skapa en klocka med Cairo</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Now that we've covered the basics of drawing with Cairo, let's try to put it all together and create a simple application that actually does something. The following example uses Cairo to create a custom &lt;classname&gt;Clock&lt;/classname&gt; widget. The clock has a second hand, a minute hand, and an hour hand, and updates itself every second.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nu när vi har gått igenom grunderna i ritning med Cairo ska vi sätta ihop delarna i ett enkelt program som gör något konkret. Exemplet nedan använder Cairo för att skapa en egen widget, &lt;classname&gt;Clock&lt;/classname&gt;. Klockan har sekund-, minut- och timvisare och uppdateras varje sekund.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>external ref='figures/cairo_clock.png' md5='fceab985fd70bec94b273f78dd481d31'</seg></tuv>
+      <tuv xml:lang="sv"><seg>external ref='figures/cairo_clock.png' md5='fceab985fd70bec94b273f78dd481d31'</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/clock"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/clock"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>As before, almost all of the interesting stuff is done in the draw function &lt;methodname&gt;on_draw()&lt;/methodname&gt;. Before we dig into the draw function, notice that the constructor for the &lt;classname&gt;Clock&lt;/classname&gt; widget connects a handler function &lt;methodname&gt;on_timeout()&lt;/methodname&gt; to a timer with a timeout period of 1000 milliseconds (1 second). This means that &lt;methodname&gt;on_timeout()&lt;/methodname&gt; will get called once per second. The sole responsibility of this function is to invalidate the window so that &lt;application&gt;gtkmm&lt;/application&gt; will be forced to redraw it.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Som tidigare görs nästan allt intressant i ritfunktionen &lt;methodname&gt;on_draw()&lt;/methodname&gt;. Innan vi går in på den kan du lägga märke till att konstruktorn för widgeten &lt;classname&gt;Clock&lt;/classname&gt; kopplar en hanterarfunktion, &lt;methodname&gt;on_timeout()&lt;/methodname&gt;, till en timer med en väntetid på 1 000 millisekunder (1 sekund). Det innebär att &lt;methodname&gt;on_timeout()&lt;/methodname&gt; anropas en gång i sekunden. Funktionens enda uppgift är att ogiltigförklara fönstret så att &lt;application&gt;gtkmm&lt;/application&gt; tvingas rita om det.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Now let's take a look at the code that performs the actual drawing. The first section of &lt;methodname&gt;on_draw()&lt;/methodname&gt; should be pretty familiar by now. This example again scales the coordinate system to be a unit square so that it's easier to draw the clock as a percentage of window size so that it will automatically scale when the window size is adjusted. Furthermore, the coordinate system is scaled over and down so that the (0, 0) coordinate is in the very center of the window.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nu ska vi titta på koden som ritar själva klockan. Den första delen av &lt;methodname&gt;on_draw()&lt;/methodname&gt; bör vara välbekant vid det här laget. Även i det här exemplet skalas koordinatsystemet till en enhetskvadrat, så att klockan blir enklare att rita som en andel av fönsterstorleken och automatiskt anpassas när fönstret ändrar storlek. Dessutom förskjuts koordinatsystemet åt höger och nedåt så att koordinaten (0, 0) hamnar mitt i fönstret.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The function &lt;methodname&gt;Cairo::Context::paint()&lt;/methodname&gt; is used here to set the background color of the window. This function takes no arguments and fills the current surface (or the clipped portion of the surface) with the source color currently active. After setting the background color of the window, we draw a circle for the clock outline, fill it with white, and then stroke the outline in black. Notice that both of these actions use the &lt;methodname&gt;_preserve&lt;/methodname&gt; variant to preserve the current path, and then this same path is clipped to make sure that our next lines don't go outside the outline of the clock.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här används funktionen &lt;methodname&gt;Cairo::Context::paint()&lt;/methodname&gt; för att ange fönstrets bakgrundsfärg. Funktionen tar inga argument och fyller den aktuella ytan (eller den del av ytan som återstår efter beskärning) med den aktiva källfärgen. När bakgrundsfärgen har angetts ritar vi en cirkel som klockans kontur, fyller den med vitt och ritar sedan konturen i svart. Lägg märke till att båda åtgärderna använder varianten &lt;methodname&gt;_preserve&lt;/methodname&gt; för att bevara den aktuella banan. Samma bana används sedan för att beskära ritområdet, så att nästa linjer håller sig innanför klockans kontur.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>After drawing the outline, we go around the clock and draw ticks for every hour, with a larger tick at 12, 3, 6, and 9. Now we're finally ready to implement the time-keeping functionality of the clock, which simply involves getting the current values for hours, minutes and seconds, and drawing the hands at the correct angles.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När konturen är ritad går vi runt urtavlan och ritar markeringar för varje timme. Markeringarna vid 12, 3, 6 och 9 är längre. Nu kan vi lägga till tidshanteringen: hämta aktuella värden för timmar, minuter och sekunder och rita visarna i rätt vinklar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;classname&gt;Gtk::DragSource&lt;/classname&gt; and &lt;classname&gt;Gtk::DropTarget&lt;/classname&gt; event controllers have methods and signals which are used for Drag and Drop.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Händelsekontrollerna &lt;classname&gt;Gtk::DragSource&lt;/classname&gt; och &lt;classname&gt;Gtk::DropTarget&lt;/classname&gt; har metoder och signaler för att dra och släppa.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Sources and Targets</seg></tuv>
+      <tuv xml:lang="sv"><seg>Källor och mål</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Things are dragged from &lt;literal&gt;sources&lt;/literal&gt; to be dropped on &lt;literal&gt;targets&lt;/literal&gt;. Each source and target has information about the data formats that it can send or receive, provided by &lt;classname&gt;Gdk::ContentFormats&lt;/classname&gt;. A drop target will only accept a dragged item if they both share a compatible format. Appropriate signals will then be emitted, telling the signal handlers which format was used.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Objekt dras från &lt;literal&gt;källor&lt;/literal&gt; och släpps på &lt;literal&gt;mål&lt;/literal&gt;. Varje källa och varje mål har information om vilka dataformat det kan skicka respektive ta emot, enligt uppgifter från &lt;classname&gt;Gdk::ContentFormats&lt;/classname&gt;. Ett släppmål godtar bara ett draget objekt om källan och målet har ett gemensamt kompatibelt format. Då skickas lämpliga signaler ut, som anger vilket format som användes.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;Gdk::ContentFormats&lt;/classname&gt; objects contain information about available &lt;type&gt;GType&lt;/type&gt;s and mime types (media types).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Objekt av typen &lt;classname&gt;Gdk::ContentFormats&lt;/classname&gt; innehåller information om tillgängliga värden av typen &lt;type&gt;GType&lt;/type&gt; och MIME-typer (medietyper).</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;Widget&lt;/classname&gt;s can be identified as sources or targets using &lt;classname&gt;Gtk::DragSource&lt;/classname&gt; and &lt;classname&gt;Gtk::DropTarget&lt;/classname&gt; event controllers.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Objekt av typen &lt;classname&gt;Widget&lt;/classname&gt; kan identifieras som källor eller mål med händelsekontrollerna &lt;classname&gt;Gtk::DragSource&lt;/classname&gt; och &lt;classname&gt;Gtk::DropTarget&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;auto source = Gtk::DragSource::create();
+m_source_widget.add_controller(source);&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;auto source = Gtk::DragSource::create();
+m_source_widget.add_controller(source);&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Some &lt;classname&gt;DragSource&lt;/classname&gt; methods: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Några metoder i &lt;classname&gt;DragSource&lt;/classname&gt;: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;void set_content(const Glib::RefPtr&amp;lt;Gdk::ContentProvider&amp;gt;&amp;amp; content)&lt;/literal&gt;: Sets a content provider on the drag source.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;void set_content(const Glib::RefPtr&amp;lt;Gdk::ContentProvider&amp;gt;&amp;amp; content)&lt;/literal&gt;: Anger en innehållsleverantör för dragkällan.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;void set_actions(Gdk::DragAction actions)&lt;/literal&gt;: Sets the actions on the drag source. For instance &lt;literal&gt;Gdk::DragAction::COPY | Gdk::DragAction::MOVE&lt;/literal&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;void set_actions(Gdk::DragAction actions)&lt;/literal&gt;: Anger vilka åtgärder dragkällan kan utföra. Till exempel &lt;literal&gt;Gdk::DragAction::COPY | Gdk::DragAction::MOVE&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;void set_icon(const Glib::RefPtr&amp;lt;const Gdk::Paintable&amp;gt;&amp;amp; paintable, int hot_x, int hot_y)&lt;/literal&gt;: Sets a paintable to use as icon during DND operations.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;void set_icon(const Glib::RefPtr&amp;lt;const Gdk::Paintable&amp;gt;&amp;amp; paintable, int hot_x, int hot_y)&lt;/literal&gt;: Anger ett ritbart objekt som ikon vid dra-och-släpp.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;auto target = Gtk::DropTarget::create(gtype, actions);
+m_target_widget.add_controller(target);&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;auto target = Gtk::DropTarget::create(gtype, actions);
+m_target_widget.add_controller(target);&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Some &lt;classname&gt;DropTarget&lt;/classname&gt; methods: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Några metoder i &lt;classname&gt;DropTarget&lt;/classname&gt;: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;void set_gtypes(const std::vector&amp;lt;GType&amp;gt;&amp;amp; types)&lt;/literal&gt;: Sets the supported types for this drop target.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;void set_gtypes(const std::vector&amp;lt;GType&amp;gt;&amp;amp; types)&lt;/literal&gt;: Anger vilka typer som släppmålet stöder.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;void set_actions(Gdk::DragAction actions)&lt;/literal&gt;: Sets the actions that this drop target supports.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;void set_actions(Gdk::DragAction actions)&lt;/literal&gt;: Anger vilka åtgärder släppmålet stöder.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;Glib::ValueBase get_value() const&lt;/literal&gt;: Gets the current drop data, as a &lt;classname&gt;Glib::Value&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;Glib::ValueBase get_value() const&lt;/literal&gt;: Hämtar aktuella släppdata som ett objekt av typen &lt;classname&gt;Glib::Value&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;void reject()&lt;/literal&gt;: Rejects the ongoing drop operation. This function should be used when delaying the decision on whether to accept a drag or not until after reading the data.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;void reject()&lt;/literal&gt;: Avvisar den pågående släppåtgärden. Använd funktionen om du vill vänta med att avgöra om ett drag ska accepteras tills data har lästs in.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>When a drop target has accepted a dragged item, certain signals will be emitted, depending on what action has been selected. For instance, the user might have held down the &lt;keycap&gt;Shift&lt;/keycap&gt; key to specify a &lt;literal&gt;move&lt;/literal&gt; rather than a &lt;literal&gt;copy&lt;/literal&gt;. Remember that the user can only select the actions which you have specified in your calls to &lt;methodname&gt;Gtk::DragSource::set_actions()&lt;/methodname&gt; and &lt;methodname&gt;Gtk::DropTarget::set_actions()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När ett släppmål har godtagit ett draget objekt skickas vissa signaler ut, beroende på vald åtgärd. Om användaren till exempel håller ned tangenten &lt;keycap&gt;Shift&lt;/keycap&gt; kan hen välja att &lt;literal&gt;flytta&lt;/literal&gt; i stället för att &lt;literal&gt;kopiera&lt;/literal&gt;. Kom ihåg att användaren bara kan välja de åtgärder som du har angett i anropen till &lt;methodname&gt;Gtk::DragSource::set_actions()&lt;/methodname&gt; och &lt;methodname&gt;Gtk::DropTarget::set_actions()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The source widget will emit these &lt;classname&gt;DragSource&lt;/classname&gt; signals: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Källwidgeten skickar ut följande &lt;classname&gt;DragSource&lt;/classname&gt;-signaler: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;drag_begin&lt;/literal&gt;: Provides a &lt;classname&gt;Gdk::Drag&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;drag_begin&lt;/literal&gt;: Ger ett objekt av typen &lt;classname&gt;Gdk::Drag&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;prepare&lt;/literal&gt;: Shall return a &lt;classname&gt;Gdk::ContentProvider&lt;/classname&gt;, with the data to use for the drag that is about to start.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;prepare&lt;/literal&gt;: Ska returnera ett objekt av typen &lt;classname&gt;Gdk::ContentProvider&lt;/classname&gt; med de data som ska användas för draget som håller på att starta.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;drag_end&lt;/literal&gt;: Provides a &lt;classname&gt;Gdk::Drag&lt;/classname&gt;, and a &lt;type&gt;bool&lt;/type&gt; that tells if the drag was performing a &lt;literal&gt;move&lt;/literal&gt; and the data should be deleted.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;drag_end&lt;/literal&gt;: Ger ett objekt av typen &lt;classname&gt;Gdk::Drag&lt;/classname&gt; och ett &lt;type&gt;bool&lt;/type&gt;-värde som anger om draget utförde en &lt;literal&gt;flytt&lt;/literal&gt; och om data ska tas bort.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;drag_cancel&lt;/literal&gt;: Emitted on the drag source when a drag has failed.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;drag_cancel&lt;/literal&gt;: Skickas ut från dragkällan när ett drag misslyckas.</seg></tuv>
+    </tu>
 </body>
 </tmx>
