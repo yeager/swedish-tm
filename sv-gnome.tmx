@@ -807693,5 +807693,185 @@ void example_widget_construct(ExampleWidget* widget, int something, const char* 
       <tuv xml:lang="en"><seg>The line join style is set using the function &lt;methodname&gt;Cairo::Context::set_line_join()&lt;/methodname&gt;.</seg></tuv>
       <tuv xml:lang="sv"><seg>Ange linjeskarvsstilen med funktionen &lt;methodname&gt;Cairo::Context::set_line_join()&lt;/methodname&gt;.</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Line ends can have different styles as well. The default style is for the line to start and stop exactly at the destination points of the line. This is called a Butt cap. The other options are Round (uses a round ending, with the center of the circle at the end point) or Square (uses a squared ending, with the center of the square at the end point). This setting is set using the function &lt;methodname&gt;Cairo::Context::set_line_cap()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Linjeändar kan också ha olika utformning. Som standard slutar linjen exakt vid ändpunkten; det kallas ett plant avslut. Alternativen är rundat avslut (med cirkelns mittpunkt vid ändpunkten) och fyrkantigt avslut (med kvadratens mittpunkt vid ändpunkten). Ange utformningen med funktionen &lt;methodname&gt;Cairo::Context::set_line_cap()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>There are other things you can customize as well, including creating dashed lines and other things. For more information, see the Cairo API documentation. Dashed lines are shown in the example in the &lt;link linkend="cairo-example-curves"&gt;Drawing Curved Lines&lt;/link&gt; section.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan anpassa fler saker, till exempel rita streckade linjer. Mer information finns i Cairos API-dokumentation. Exemplet i avsnittet &lt;link linkend="cairo-example-curves"&gt;Rita böjda linjer&lt;/link&gt; visar streckade linjer.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing thin lines</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rita tunna linjer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>If you try to draw one pixel wide lines, you may notice that the line sometimes comes up blurred and wider than it ought to be. This happens because Cairo will try to draw from the selected position, to both sides (half to each), so if you're positioned right on the intersection of the pixels, and want a one pixel wide line, Cairo will try to use half of each adjacent pixel, which isn't possible (a pixel is the smallest unit possible). This happens when the width of the line is an odd number of pixels (not just one pixel).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du ritar linjer som är en bildpunkt breda kan de bli suddiga och bredare än väntat. Cairo ritar från den angivna positionen åt båda hållen, hälften åt vardera håll. Om positionen ligger precis i skärningspunkten mellan bildpunkterna och du vill rita en linje som är en bildpunkt bred, försöker Cairo använda halva var och en av de intilliggande bildpunkterna. Det går inte eftersom en bildpunkt är minsta möjliga enhet. Det här händer vid linjebredder med ett udda antal bildpunkter, inte bara en.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The trick is to position in the middle of the pixel where you want the line to be drawn, and thus guaranteeing you get the desired results. See &lt;link xlink:href="http://cairographics.org/FAQ/#sharp_lines"&gt;Cairo FAQ&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Placera i stället linjen mitt i den bildpunkt där den ska ritas, så får du önskat resultat. Se &lt;link xlink:href="http://cairographics.org/FAQ/#sharp_lines"&gt;Cairos FAQ&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing Area - Thin Lines</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rityta – tunna linjer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/thin_lines"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/thin_lines"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing Curved Lines</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rita böjda linjer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>In addition to drawing straight lines Cairo allows you to easily draw curved lines (technically a cubic Bézier spline) using the &lt;methodname&gt;Cairo::Context::curve_to()&lt;/methodname&gt; and &lt;methodname&gt;Cairo::Context::rel_curve_to()&lt;/methodname&gt; functions. These functions take coordinates for a destination point as well as coordinates for two 'control' points. This is best explained using an example, so let's dive in.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Förutom raka linjer kan Cairo enkelt rita böjda linjer, tekniskt sett kubiska Bézierkurvor, med funktionerna &lt;methodname&gt;Cairo::Context::curve_to()&lt;/methodname&gt; och &lt;methodname&gt;Cairo::Context::rel_curve_to()&lt;/methodname&gt;. Funktionerna tar koordinater för en slutpunkt och två kontrollpunkter. Det blir tydligare med ett exempel, så nu går vi igenom ett.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>This simple application draws a curve with Cairo and displays the control points for each end of the curve.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här enkla programmet ritar en kurva med Cairo och visar kurvans kontrollpunkter.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing Area - Curve</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rityta – kurva</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/curve"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/curve"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The only difference between this example and the straight line example is in the &lt;methodname&gt;on_draw()&lt;/methodname&gt; function, but there are a few new concepts and functions introduced here, so let's examine them briefly.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den enda skillnaden mellan det här exemplet och exemplet med raka linjer finns i funktionen &lt;methodname&gt;on_draw()&lt;/methodname&gt;. Här tillkommer dock några nya begrepp och funktioner som vi går igenom kort.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>We make a call to &lt;methodname&gt;Cairo::Context::scale()&lt;/methodname&gt;, passing in the width and height of the drawing area. This scales the user-space coordinate system such that the width and height of the widget are both equal to 1.0 'units'. There's no particular reason to scale the coordinate system in this case, but sometimes it can make drawing operations easier.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vi anropar &lt;methodname&gt;Cairo::Context::scale()&lt;/methodname&gt; och skickar med ritytans bredd och höjd. Då skalas koordinatsystemet i användarutrymmet så att både widgetens bredd och höjd blir 1,0 ”enheter”. Det finns ingen särskild anledning att skala koordinatsystemet just här, men ibland blir ritningen enklare.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The call to &lt;methodname&gt;Cairo::Context::curve_to()&lt;/methodname&gt; should be fairly self-explanatory. The first pair of coordinates define the control point for the beginning of the curve. The second set of coordinates define the control point for the end of the curve, and the last set of coordinates define the destination point. To make the concept of control points a bit easier to visualize, a line has been drawn from each control point to the end-point on the curve that it is associated with. Note that these control point lines are both translucent. This is achieved with a variant of &lt;methodname&gt;set_source_rgb()&lt;/methodname&gt; called &lt;methodname&gt;set_source_rgba()&lt;/methodname&gt;. This function takes a fourth argument specifying the alpha value of the color (valid values are between 0 and 1).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anropet till &lt;methodname&gt;Cairo::Context::curve_to()&lt;/methodname&gt; är ganska självförklarande. Det första koordinatparet anger kurvans första kontrollpunkt. Det andra paret anger den andra kontrollpunkten och det sista paret anger slutpunkten. För att göra kontrollpunkterna lättare att se har vi ritat en linje från var och en av dem till motsvarande slutpunkt på kurvan. Linjerna är halvgenomskinliga. Det får vi till med en variant av &lt;methodname&gt;set_source_rgb()&lt;/methodname&gt; som heter &lt;methodname&gt;set_source_rgba()&lt;/methodname&gt;. Funktionen tar ett fjärde argument som anger färgens alfavärde, mellan 0 och 1.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The control point lines are dashed lines. These are just two possible variations. Dashed lines can be more complicated. For instance the dashes can have different lengths like in dash-dotted lines.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Linjerna till kontrollpunkterna är streckade. Det här är två möjliga varianter; streckmönster kan vara mer avancerade. Strecken kan till exempel ha olika längd, som i linjer med streck och prickar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing Arcs and Circles</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rita bågar och cirklar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>With Cairo, the same function is used to draw arcs, circles, or ellipses: &lt;methodname&gt;Cairo::Context::arc()&lt;/methodname&gt;. This function takes five arguments. The first two are the coordinates of the center point of the arc, the third argument is the radius of the arc, and the final two arguments define the start and end angle of the arc. All angles are defined in radians, so drawing a circle is the same as drawing an arc from 0 to 2 * M_PI radians. An angle of 0 is in the direction of the positive X axis (in user-space). An angle of M_PI/2 radians (90 degrees) is in the direction of the positive Y axis (in user-space). Angles increase in the direction from the positive X axis toward the positive Y axis. So with the default transformation matrix, angles increase in a clockwise direction. (Remember that the positive Y axis points downwards.)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Med Cairo används samma funktion för att rita bågar, cirklar och ellipser: &lt;methodname&gt;Cairo::Context::arc()&lt;/methodname&gt;. Funktionen tar fem argument. De två första anger bågens mittpunkt, det tredje radien och de två sista start- och slutvinkeln. Alla vinklar anges i radianer. En cirkel ritas genom att rita en båge från 0 till 2 * M_PI radianer. Vinkeln 0 pekar längs den positiva X-axeln (i användarutrymmet). Vinkeln M_PI/2 radianer (90 grader) pekar längs den positiva Y-axeln (i användarutrymmet). Vinklarna ökar från den positiva X-axeln mot den positiva Y-axeln. Med standardtransformationsmatrisen ökar de därför medurs. (Kom ihåg att den positiva Y-axeln pekar nedåt.)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>To draw an ellipse, you can scale the current transformation matrix by different amounts in the X and Y directions. For example, to draw an ellipse with center at &lt;varname&gt;x&lt;/varname&gt;, &lt;varname&gt;y&lt;/varname&gt; and size &lt;varname&gt;width&lt;/varname&gt;, &lt;varname&gt;height&lt;/varname&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skala den aktuella transformationsmatrisen olika mycket längs X- och Y-axeln om du vill rita en ellips. Rita till exempel en ellips med mittpunkten &lt;varname&gt;x&lt;/varname&gt;, &lt;varname&gt;y&lt;/varname&gt; och storleken &lt;varname&gt;width&lt;/varname&gt; gånger &lt;varname&gt;height&lt;/varname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Here's an example of a simple program that draws an arc, a circle and an ellipse into a drawing area.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här är ett enkelt program som ritar en båge, en cirkel och en ellips på en rityta.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing Area - Arcs</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rityta – bågar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/arcs"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/arcs"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>There are a couple of things to note about this example code. Again, the only real difference between this example and the previous ones is the &lt;methodname&gt;on_draw()&lt;/methodname&gt; function, so we'll limit our focus to that function. In addition, the first part of the function is nearly identical to the previous examples, so we'll skip that portion.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns några saker att uppmärksamma i det här exemplet. Den enda egentliga skillnaden mot de tidigare exemplen finns i funktionen &lt;methodname&gt;on_draw()&lt;/methodname&gt;, så vi fokuserar på den. Den första delen av funktionen är nästan identisk med de tidigare exemplen och utelämnas därför.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Note that in this case, we've expressed nearly everything in terms of the height and width of the window, including the width of the lines. Because of this, when you resize the window, everything scales with the window. Also note that there are three drawing sections in the function and each is wrapped with a &lt;methodname&gt;save()&lt;/methodname&gt;/&lt;methodname&gt;restore()&lt;/methodname&gt; pair so that we're back at a known state after each drawing.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här uttrycks nästan allt i förhållande till fönstrets höjd och bredd, även linjebredden. Därför skalas allt när fönstret ändrar storlek. Lägg också märke till att funktionen har tre ritavsnitt, vart och ett omslutet av ett par anrop till &lt;methodname&gt;save()&lt;/methodname&gt;/&lt;methodname&gt;restore()&lt;/methodname&gt;. Då återgår vi till ett känt tillstånd efter varje avsnitt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The section for drawing an arc introduces one new function, &lt;methodname&gt;close_path()&lt;/methodname&gt;. This function will in effect draw a straight line from the current point back to the first point in the path. There is a significant difference between calling &lt;methodname&gt;close_path()&lt;/methodname&gt; and manually drawing a line back to the starting point, however. If you use &lt;methodname&gt;close_path()&lt;/methodname&gt;, the lines will be nicely joined together. If you use &lt;methodname&gt;line_to()&lt;/methodname&gt; instead, the lines will end at the same point, but Cairo won't do any special joining.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Avsnittet om bågar introducerar funktionen &lt;methodname&gt;close_path()&lt;/methodname&gt;. Den drar en rak linje från den aktuella punkten tillbaka till banans första punkt. Det är skillnad mellan att anropa &lt;methodname&gt;close_path()&lt;/methodname&gt; och att själv rita en linje tillbaka till startpunkten. Med &lt;methodname&gt;close_path()&lt;/methodname&gt; fogas linjerna samman snyggt. Med &lt;methodname&gt;line_to()&lt;/methodname&gt; når linjen samma punkt, men Cairo fogar inte samman linjerna på något särskilt sätt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing counter-clockwise</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rita moturs</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The function &lt;methodname&gt;Cairo::Context::arc_negative()&lt;/methodname&gt; is exactly the same as &lt;methodname&gt;Cairo::Context::arc()&lt;/methodname&gt; but the angles go the opposite direction.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Funktionen &lt;methodname&gt;Cairo::Context::arc_negative()&lt;/methodname&gt; fungerar precis som &lt;methodname&gt;Cairo::Context::arc()&lt;/methodname&gt;, men vinklarna går åt motsatt håll.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing Text</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rita text</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing Text with Pango</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rita text med Pango</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Text is drawn via Pango Layouts. The easiest way to create a &lt;classname&gt;Pango::Layout&lt;/classname&gt; is to use &lt;methodname&gt;Gtk::Widget::create_pango_layout()&lt;/methodname&gt;. Once created, the layout can be manipulated in various ways, including changing the text, font, etc. Finally, the layout can be rendered using the &lt;methodname&gt;Pango::Layout::show_in_cairo_context()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Text ritas med Pango-layoutobjekt. Enklast skapar du ett objekt av typen &lt;classname&gt;Pango::Layout&lt;/classname&gt; med &lt;methodname&gt;Gtk::Widget::create_pango_layout()&lt;/methodname&gt;. När objektet har skapats kan du ändra bland annat text och teckensnitt. Visa sedan layouten med metoden &lt;methodname&gt;Pango::Layout::show_in_cairo_context()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Here is an example of a program that draws some text, some of it upside-down. The Printing chapter contains another &lt;link linkend="sec-printing-examples"&gt;example&lt;/link&gt; of drawing text.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här är ett exempel på ett program som ritar text, delvis upp och ned. Kapitlet Utskrift innehåller ett annat &lt;link linkend="sec-printing-examples"&gt;exempel&lt;/link&gt; på text i en ritning.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing Area - Text</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rityta – text</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/pango_text"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drawingarea/pango_text"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Drawing Images</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rita bilder</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>There is a method for drawing from a &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt; to a &lt;classname&gt;Cairo::Context&lt;/classname&gt;. A &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt; buffer is a useful wrapper around a collection of pixels, which can be read from files, and manipulated in various ways.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns en metod för att rita en &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt; i en &lt;classname&gt;Cairo::Context&lt;/classname&gt;. Ett objekt av typen &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt; är en behållare för bildpunkter som kan läsas från filer och ändras på olika sätt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Probably the most common way of creating &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt;s is to use &lt;methodname&gt;Gdk::Pixbuf::create_from_file()&lt;/methodname&gt; or &lt;methodname&gt;Gdk::Pixbuf::create_from_resource()&lt;/methodname&gt;, which can read an image file, such as a png file into a pixbuf ready for rendering.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vanligast är att skapa objekt av typen &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt; med metoden &lt;methodname&gt;Gdk::Pixbuf::create_from_file()&lt;/methodname&gt; eller &lt;methodname&gt;Gdk::Pixbuf::create_from_resource()&lt;/methodname&gt;. Metoderna kan läsa in en bildfil, till exempel en PNG-fil, till en pixbuf som är färdig att ritas.</seg></tuv>
+    </tu>
 </body>
 </tmx>
