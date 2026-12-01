@@ -804383,7 +804383,7 @@ rb3-&amp;gt;set_group(*rb1);
       <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
       <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1983)</prop>
       <tuv xml:lang="en"><seg>&lt;application&gt;gtkmm&lt;/application&gt; arranges widgets hierarchically, using &lt;emphasis&gt;containers&lt;/emphasis&gt;. A container widget contains other widgets. Most &lt;application&gt;gtkmm&lt;/application&gt; widgets are containers. Windows, Notebook tabs, and Buttons are all container widgets. There are two flavors of containers: single-child containers and multiple-child containers. Most container widgets in &lt;application&gt;gtkmm&lt;/application&gt; are single-child containers, including &lt;classname&gt;Gtk::Window&lt;/classname&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>&lt;application&gt;gtkmm&lt;/application&gt; ordnar widgetar hierarkiskt med hjälp av &lt;emphasis&gt;behållare&lt;/emphasis&gt;. En behållarwidget innehåller andra widgetar. De flesta widgetar i &lt;application&gt;gtkmm&lt;/application&gt; är behållare. Fönster, flikar i Notebook och knappar är alla behållarwidgetar. Det finns två typer av behållare: de som innehåller en underordnad widget och de som innehåller flera. De flesta behållarwidgetar i &lt;application&gt;gtkmm&lt;/application&gt;, även &lt;classname&gt;Gtk::Window&lt;/classname&gt;, innehåller bara en underordnad widget.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;application&gt;gtkmm&lt;/application&gt; ordnar widgetar hierarkiskt med hjälp av &lt;emphasis&gt;behållare&lt;/emphasis&gt;. En behållarwidget innehåller andra widgetar. De flesta widgetar i &lt;application&gt;gtkmm&lt;/application&gt; är behållare. Fönster, flikvyer och knappar är alla behållarwidgetar. Det finns två typer av behållare: de som innehåller en underordnad widget och de som innehåller flera. De flesta behållarwidgetar i &lt;application&gt;gtkmm&lt;/application&gt;, även &lt;classname&gt;Gtk::Window&lt;/classname&gt;, innehåller bara en underordnad widget.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
@@ -804463,5 +804463,203 @@ rb3-&amp;gt;set_group(*rb1);
       <tuv xml:lang="en"><seg>Adding widgets</seg></tuv>
       <tuv xml:lang="sv"><seg>Lägga till widgetar</seg></tuv>
     </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2073)</prop>
+        <tuv xml:lang="en"><seg>Per-child packing options</seg></tuv>
+        <tuv xml:lang="sv"><seg>Placeringsalternativ per widget</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2074)</prop>
+        <tuv xml:lang="en"><seg>The &lt;methodname&gt;append()&lt;/methodname&gt; method places widgets inside these containers. It will start at the top and work its way down in a &lt;classname&gt;Box&lt;/classname&gt; with vertical orientation, or pack left to right in a &lt;classname&gt;Box&lt;/classname&gt; with horizontal orientation. If it's inconvenient to add widgets in this order, use &lt;methodname&gt;insert_child_after()&lt;/methodname&gt; or &lt;methodname&gt;insert_child_at_start()&lt;/methodname&gt;. We will use &lt;methodname&gt;append()&lt;/methodname&gt; in our examples.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Metoden &lt;methodname&gt;append()&lt;/methodname&gt; placerar widgetar i dessa behållare. I en &lt;classname&gt;Box&lt;/classname&gt; med vertikal orientering börjar den högst upp och fortsätter nedåt. I en &lt;classname&gt;Box&lt;/classname&gt; med horisontell orientering placeras widgetarna från vänster till höger. Om det är opraktiskt att lägga till widgetarna i den ordningen kan du använda &lt;methodname&gt;insert_child_after()&lt;/methodname&gt; eller &lt;methodname&gt;insert_child_at_start()&lt;/methodname&gt;. I exemplen använder vi &lt;methodname&gt;append()&lt;/methodname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2084)</prop>
+        <tuv xml:lang="en"><seg>There are several options governing how widgets are to be packed, and this can be confusing at first. You can modify the packing by using &lt;methodname&gt;set_expand()&lt;/methodname&gt;, &lt;methodname&gt;set_hexpand()&lt;/methodname&gt;, &lt;methodname&gt;set_vexpand()&lt;/methodname&gt;, &lt;methodname&gt;set_halign()&lt;/methodname&gt;, &lt;methodname&gt;set_valign()&lt;/methodname&gt; and/or &lt;methodname&gt;set_margin()&lt;/methodname&gt; on the child widgets. If you have difficulties, then it is sometimes a good idea to play with the &lt;application&gt;Cambalache&lt;/application&gt; GUI designer to see what is possible. You can then use the &lt;classname&gt;Gtk::Builder&lt;/classname&gt; API to load your GUI at runtime.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det finns flera alternativ som styr hur widgetar placeras, och det kan vara förvirrande i början. Du kan ändra placeringen genom att använda &lt;methodname&gt;set_expand()&lt;/methodname&gt;, &lt;methodname&gt;set_hexpand()&lt;/methodname&gt;, &lt;methodname&gt;set_vexpand()&lt;/methodname&gt;, &lt;methodname&gt;set_halign()&lt;/methodname&gt;, &lt;methodname&gt;set_valign()&lt;/methodname&gt; och/eller &lt;methodname&gt;set_margin()&lt;/methodname&gt; på de underordnade widgetarna. Om du kör fast kan du prova det grafiska gränssnittsverktyget &lt;application&gt;Cambalache&lt;/application&gt; för att se vilka möjligheter som finns. Sedan kan du använda API:et &lt;classname&gt;Gtk::Builder&lt;/classname&gt; för att läsa in gränssnittet vid körning.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2095)</prop>
+        <tuv xml:lang="en"><seg>There are basically five different styles, as shown in this picture:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det finns i huvudsak fem olika varianter, som bilden visar:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2101)</prop>
+        <tuv xml:lang="en"><seg>Box Packing 1</seg></tuv>
+        <tuv xml:lang="sv"><seg>Widgetplacering i Box 1</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2107)</prop>
+        <tuv xml:lang="en"><seg>Each line contains one horizontal &lt;classname&gt;Box&lt;/classname&gt; with several buttons. Each of the buttons on a line is packed into the &lt;classname&gt;Box&lt;/classname&gt; with the same arguments to the &lt;methodname&gt;set_hexpand()&lt;/methodname&gt;, &lt;methodname&gt;set_halign()&lt;/methodname&gt;, &lt;methodname&gt;set_margin_start()&lt;/methodname&gt; and &lt;methodname&gt;set_margin_end()&lt;/methodname&gt; methods.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Varje rad innehåller en vågrät &lt;classname&gt;Box&lt;/classname&gt; med flera knappar. Knapparna på en rad placeras i &lt;classname&gt;Box&lt;/classname&gt; med samma argument till metoderna &lt;methodname&gt;set_hexpand()&lt;/methodname&gt;, &lt;methodname&gt;set_halign()&lt;/methodname&gt;, &lt;methodname&gt;set_margin_start()&lt;/methodname&gt; och &lt;methodname&gt;set_margin_end()&lt;/methodname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2116)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Box.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Box.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2121)</prop>
+        <tuv xml:lang="en"><seg>Per-container packing options</seg></tuv>
+        <tuv xml:lang="sv"><seg>Placeringsalternativ per behållare</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2122)</prop>
+        <tuv xml:lang="en"><seg>Here's the constructor for the &lt;classname&gt;Box&lt;/classname&gt; widget, and methods that set per-container packing options:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Här är konstruktorn för widgeten &lt;classname&gt;Box&lt;/classname&gt; och metoder som ställer in placeringsalternativ per behållare:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2129)</prop>
+        <tuv xml:lang="en"><seg>Passing &lt;literal&gt;true&lt;/literal&gt; to &lt;methodname&gt;set_homogeneous()&lt;/methodname&gt; will cause all of the contained widgets to be the same size. &lt;parameter&gt;spacing&lt;/parameter&gt; is a (minimum) number of pixels to leave between each widget.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Om du skickar &lt;literal&gt;true&lt;/literal&gt; till &lt;methodname&gt;set_homogeneous()&lt;/methodname&gt; får alla widgetar i behållaren samma storlek. &lt;parameter&gt;spacing&lt;/parameter&gt; anger det minsta avståndet, i bildpunkter, som ska finnas mellan widgetarna.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2135)</prop>
+        <tuv xml:lang="en"><seg>What's the difference between spacing (set when the box is created) and margins (set separately for each child widget)? Spacing is added between objects, and margins are added on one or more sides of a widget. The following figure should make it clearer. The shown margins are the left and right margins of each button in the row.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Vad är skillnaden mellan avstånd (som ställs in när rutan skapas) och marginaler (som ställs in separat för varje underordnad widget)? Avstånd läggs till mellan objekt, medan marginaler läggs till på en eller flera sidor av en widget. Nästa bild förtydligar skillnaden. De visade marginalerna är vänster- och högermarginalerna för varje knapp i raden.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2144)</prop>
+        <tuv xml:lang="en"><seg>Box Packing 2</seg></tuv>
+        <tuv xml:lang="sv"><seg>Widgetplacering i Box 2</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2154)</prop>
+        <tuv xml:lang="en"><seg>Gtk::Application and command-line options</seg></tuv>
+        <tuv xml:lang="sv"><seg>Gtk::Application och kommandoradsargument</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2156)</prop>
+        <tuv xml:lang="en"><seg>The following example program requires a command-line option. The source code shows two ways of handling command-line options in combination with &lt;classname&gt;Gtk::Application&lt;/classname&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Exempelprogrammet nedan kräver ett kommandoradsargument. Källkoden visar två sätt att hantera kommandoradsargument tillsammans med &lt;classname&gt;Gtk::Application&lt;/classname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2162)</prop>
+        <tuv xml:lang="en"><seg>Handle the options in &lt;function&gt;main()&lt;/function&gt; and hide them from &lt;classname&gt;Gtk::Application&lt;/classname&gt; by setting &lt;literal&gt;argc = 1&lt;/literal&gt; in the call to &lt;methodname&gt;Gtk::Application::run()&lt;/methodname&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Hantera argumenten i &lt;function&gt;main()&lt;/function&gt; och dölj dem för &lt;classname&gt;Gtk::Application&lt;/classname&gt; genom att sätta &lt;literal&gt;argc = 1&lt;/literal&gt; i anropet till &lt;methodname&gt;Gtk::Application::run()&lt;/methodname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2168)</prop>
+        <tuv xml:lang="en"><seg>Give all command-line options to &lt;methodname&gt;Gtk::Application::run()&lt;/methodname&gt; and add the flag &lt;literal&gt;Gio::Application::Flags::HANDLES_COMMAND_LINE&lt;/literal&gt; to &lt;methodname&gt;Gtk::Application::create()&lt;/methodname&gt;. Connect a signal handler to the &lt;literal&gt;command_line&lt;/literal&gt; signal, and handle the command-line options in the signal handler.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Skicka alla kommandoradsargument till &lt;methodname&gt;Gtk::Application::run()&lt;/methodname&gt; och lägg till flaggan &lt;literal&gt;Gio::Application::Flags::HANDLES_COMMAND_LINE&lt;/literal&gt; i &lt;methodname&gt;Gtk::Application::create()&lt;/methodname&gt;. Anslut en signalhanterare till signalen &lt;literal&gt;command_line&lt;/literal&gt; och hantera kommandoradsargumenten i signalhanteraren.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2175)</prop>
+        <tuv xml:lang="en"><seg>You must set the optional parameter &lt;literal&gt;after = false&lt;/literal&gt; in the call to &lt;literal&gt;signal_command_line().connect()&lt;/literal&gt;, because your signal handler must be called before the default signal handler. You must also call &lt;methodname&gt;Gio::Application::activate()&lt;/methodname&gt; in the signal handler, unless you want your application to exit without showing its main window. (&lt;classname&gt;Gio::Application&lt;/classname&gt; is a base class of &lt;classname&gt;Gtk::Application&lt;/classname&gt;.)</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du måste ange den valfria parametern &lt;literal&gt;after = false&lt;/literal&gt; i anropet till &lt;literal&gt;signal_command_line().connect()&lt;/literal&gt;, eftersom din signalhanterare måste anropas före standardsignalhanteraren. Du måste också anropa &lt;methodname&gt;Gio::Application::activate()&lt;/methodname&gt; i signalhanteraren, annars avslutas programmet utan att huvudfönstret visas. (&lt;classname&gt;Gio::Application&lt;/classname&gt; är en basklass till &lt;classname&gt;Gtk::Application&lt;/classname&gt;.)</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2189)</prop>
+        <tuv xml:lang="en"><seg>Here is the source code for the example that produced the screenshots above. When you run this example, provide a number between 1 and 3 as a command-line option, to see different packing options in use.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Här är källkoden för exemplet som skapade skärmbilderna ovan. När du kör exemplet anger du ett tal mellan 1 och 3 som kommandoradsargument för att se olika placeringsalternativ i bruk.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2192)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/box"&gt;Source Code&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/box"&gt;Källkod&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2198)</prop>
+        <tuv xml:lang="en"><seg>Grid</seg></tuv>
+        <tuv xml:lang="sv"><seg>Rutnät</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2200)</prop>
+        <tuv xml:lang="en"><seg>A &lt;classname&gt;Grid&lt;/classname&gt; dynamically lays out child widgets in rows and columns. The dimensions of the grid do not need to be specified in the constructor.</seg></tuv>
+        <tuv xml:lang="sv"><seg>En &lt;classname&gt;Grid&lt;/classname&gt; placerar dynamiskt underordnade widgetar i rader och kolumner. Rutnätets mått behöver inte anges i konstruktorn.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2205)</prop>
+        <tuv xml:lang="en"><seg>Child widgets can span multiple rows or columns, using &lt;methodname&gt;attach()&lt;/methodname&gt;, or added next to an existing widget inside the grid with &lt;methodname&gt;attach_next_to()&lt;/methodname&gt;. Individual rows and columns of the grid can be set to have uniform height or width with &lt;methodname&gt;set_row_homogeneous()&lt;/methodname&gt; and &lt;methodname&gt;set_column_homogeneous()&lt;/methodname&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Underordnade widgetar kan sträcka sig över flera rader eller kolumner med &lt;methodname&gt;attach()&lt;/methodname&gt;, eller läggas till intill en befintlig widget i rutnätet med &lt;methodname&gt;attach_next_to()&lt;/methodname&gt;. Enskilda rader och kolumner i rutnätet kan ges enhetlig höjd respektive bredd med &lt;methodname&gt;set_row_homogeneous()&lt;/methodname&gt; och &lt;methodname&gt;set_column_homogeneous()&lt;/methodname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2212)</prop>
+        <tuv xml:lang="en"><seg>You can set the &lt;emphasis&gt;margin&lt;/emphasis&gt; and &lt;emphasis&gt;expand&lt;/emphasis&gt; properties of the child &lt;classname&gt;Widget&lt;/classname&gt;s to control their spacing and their behavior when the Grid is resized.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan ställa in egenskaperna &lt;emphasis&gt;margin&lt;/emphasis&gt; och &lt;emphasis&gt;expand&lt;/emphasis&gt; för underordnade &lt;classname&gt;Widget&lt;/classname&gt; för att styra avstånden och hur de beter sig när rutnätet ändrar storlek.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2216)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Grid.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Grid.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2220)</prop>
+        <tuv xml:lang="en"><seg>This example creates a window with three buttons in a grid. The first two buttons are in the upper row, from left to right. A third button is attached underneath the first button, in a new lower row, spanning two columns.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det här exemplet skapar ett fönster med tre knappar i ett rutnät. De två första knapparna ligger i den övre raden, från vänster till höger. En tredje knapp placeras under den första knappen på en ny rad och sträcker sig över två kolumner.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2234)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/grid"&gt;Source Code&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/grid"&gt;Källkod&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2240)</prop>
+        <tuv xml:lang="en"><seg>Notebook</seg></tuv>
+        <tuv xml:lang="sv"><seg>Flikvy</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2242)</prop>
+        <tuv xml:lang="en"><seg>A &lt;classname&gt;Notebook&lt;/classname&gt; has a set of stacked &lt;literal&gt;pages&lt;/literal&gt;, each of which contains widgets. Labelled &lt;literal&gt;tabs&lt;/literal&gt; allow the user to select the pages. &lt;classname&gt;Notebook&lt;/classname&gt;s allow several sets of widgets to be placed in a small space, by only showing one page at a time. For instance, they are often used in preferences dialogs.</seg></tuv>
+        <tuv xml:lang="sv"><seg>En &lt;classname&gt;Notebook&lt;/classname&gt; innehåller en uppsättning staplade &lt;literal&gt;sidor&lt;/literal&gt;, som var och en innehåller widgetar. Märkta &lt;literal&gt;flikar&lt;/literal&gt; låter användaren välja sida. Widgetar av typen &lt;classname&gt;Notebook&lt;/classname&gt; gör det möjligt att placera flera uppsättningar widgetar på en liten yta genom att bara visa en sida åt gången. De används till exempel ofta i inställningsdialoger.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2251)</prop>
+        <tuv xml:lang="en"><seg>Use the &lt;methodname&gt;append_page()&lt;/methodname&gt;, &lt;methodname&gt;prepend_page()&lt;/methodname&gt; and &lt;methodname&gt;insert_page()&lt;/methodname&gt; methods to add tabbed pages to the &lt;literal&gt;Notebook&lt;/literal&gt;, supplying the child widget and the name for the tab.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Använd metoderna &lt;methodname&gt;append_page()&lt;/methodname&gt;, &lt;methodname&gt;prepend_page()&lt;/methodname&gt; och &lt;methodname&gt;insert_page()&lt;/methodname&gt; för att lägga till fliksidor i &lt;literal&gt;Notebook&lt;/literal&gt;. Ange den underordnade widgeten och flikens namn.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2258)</prop>
+        <tuv xml:lang="en"><seg>To discover the currently visible page, use the &lt;methodname&gt;get_current_page()&lt;/methodname&gt; method. This returns the page number, and then calling &lt;methodname&gt;get_nth_page()&lt;/methodname&gt; with that number will give you a pointer to the actual child widget.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Använd metoden &lt;methodname&gt;get_current_page()&lt;/methodname&gt; för att ta reda på vilken sida som visas. Den returnerar sidnumret. Anropa sedan &lt;methodname&gt;get_nth_page()&lt;/methodname&gt; med det numret för att få en pekare till den underordnade widgeten.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2265)</prop>
+        <tuv xml:lang="en"><seg>To programmatically change the selected page, use the &lt;methodname&gt;set_current_page()&lt;/methodname&gt; method.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Använd metoden &lt;methodname&gt;set_current_page()&lt;/methodname&gt; för att ändra vald sida programmatiskt.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2270)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Notebook.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Notebook.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:2282)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/notebook/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/notebook/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+      </tu>
   </body>
 </tmx>
