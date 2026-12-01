@@ -811621,5 +811621,95 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/multithread"&gt;Source Code&lt;/link&gt;</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/multithread"&gt;Källkod&lt;/link&gt;</seg></tuv>
     </tu>
+      <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 1)</prop>
+      <tuv xml:lang="en"><seg>Recommended Techniques</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rekommenderade tekniker</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 2)</prop>
+      <tuv xml:lang="en"><seg>This section is simply a gathering of wisdom, general style guidelines and hints for creating &lt;application&gt;gtkmm&lt;/application&gt; applications.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här avsnittet samlar råd, allmänna riktlinjer för kodstil och tips för att skapa program med &lt;application&gt;gtkmm&lt;/application&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 3)</prop>
+      <tuv xml:lang="en"><seg>Use &lt;application&gt;Meson&lt;/application&gt;! It is your friend :) It examines C and &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; files, determines how they depend on each other, and generates &lt;filename&gt;build.ninja&lt;/filename&gt; or an equivalent file so the files can be compiled in the correct order. &lt;application&gt;Meson&lt;/application&gt; permits automatic configuration of software installation, handling a large number of system quirks to increase portability.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd &lt;application&gt;Meson&lt;/application&gt;! Meson hjälper dig gärna. Det undersöker C- och &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-filer, tar reda på hur de är beroende av varandra och skapar &lt;filename&gt;build.ninja&lt;/filename&gt; eller en motsvarande fil så att filerna kan kompileras i rätt ordning. &lt;application&gt;Meson&lt;/application&gt; kan konfigurera programvaruinstallationen automatiskt och hanterar många systemspecifika egenheter för att öka portabiliteten.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 4)</prop>
+      <tuv xml:lang="en"><seg>Subclass Widgets to better organize your code. You should probably subclass your main &lt;classname&gt;Window&lt;/classname&gt; at least. Then you can make your child Widgets and signal handlers members of that class.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa underklasser av widgetar för att organisera koden bättre. Du bör åtminstone skapa en underklass av huvudfönstret &lt;classname&gt;Window&lt;/classname&gt;. Då kan du lägga de underordnade widgetarna och signalhanterarna som medlemmar i den klassen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 5)</prop>
+      <tuv xml:lang="en"><seg>Create your own signals instead of passing pointers around. Objects can communicate with each other via signals and signal handlers. This is much simpler than objects holding pointers to each other and calling each other's methods. &lt;application&gt;gtkmm&lt;/application&gt;'s classes use special versions of &lt;classname&gt;sigc::signal&lt;/classname&gt;, but you should use normal &lt;classname&gt;sigc::signal&lt;/classname&gt;s, as described in the &lt;application&gt;libsigc++&lt;/application&gt; documentation.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa egna signaler i stället för att skicka pekare mellan objekt. Objekt kan kommunicera med varandra via signaler och signalhanterare. Det är mycket enklare än att objekten håller pekare till varandra och anropar varandras metoder. Klasserna i &lt;application&gt;gtkmm&lt;/application&gt; använder särskilda versioner av &lt;classname&gt;sigc::signal&lt;/classname&gt;, men du bör använda vanliga &lt;classname&gt;sigc::signal&lt;/classname&gt;-objekt, som beskrivs i dokumentationen för &lt;application&gt;libsigc++&lt;/application&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 6)</prop>
+      <tuv xml:lang="en"><seg>Application Lifetime</seg></tuv>
+      <tuv xml:lang="sv"><seg>Programmets livslängd</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 7)</prop>
+      <tuv xml:lang="en"><seg>Most applications will have only one &lt;classname&gt;Window&lt;/classname&gt;, or only one main window. These applications can use &lt;methodname&gt;Gtk::Application::make_window_and_run(int argc, char** argv, T_Args&amp;amp;&amp;amp;... args)&lt;/methodname&gt;. It creates and shows a window. When the window is closed, &lt;methodname&gt;make_window_and_run()&lt;/methodname&gt; deletes the window and returns to the caller. This might happen when the user closes the window, or when your code decides to close the window with &lt;methodname&gt;Gtk::Window::close()&lt;/methodname&gt;. You can prevent the user from closing the window (for instance, if there are unsaved changes) by overriding &lt;methodname&gt;Gtk::Window::on_close_request()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>De flesta program har bara ett &lt;classname&gt;Window&lt;/classname&gt;, det vill säga ett enda huvudfönster. Sådana program kan använda &lt;methodname&gt;Gtk::Application::make_window_and_run(int argc, char** argv, T_Args&amp;amp;&amp;amp;... args)&lt;/methodname&gt;. Metoden skapar och visar ett fönster. När fönstret stängs tar &lt;methodname&gt;make_window_and_run()&lt;/methodname&gt; bort det och återgår till anroparen. Det kan ske när användaren stänger fönstret eller när koden stänger det med &lt;methodname&gt;Gtk::Window::close()&lt;/methodname&gt;. Du kan hindra användaren från att stänga fönstret, till exempel om det finns osparade ändringar, genom att åsidosätta &lt;methodname&gt;Gtk::Window::on_close_request()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 8)</prop>
+      <tuv xml:lang="en"><seg>Most of our examples use this technique.</seg></tuv>
+      <tuv xml:lang="sv"><seg>De flesta av våra exempel använder den här tekniken.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 9)</prop>
+      <tuv xml:lang="en"><seg>Using a &lt;application&gt;gtkmm&lt;/application&gt; widget</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använda en &lt;application&gt;gtkmm&lt;/application&gt;-widget</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 10)</prop>
+      <tuv xml:lang="en"><seg>Our examples all tend to have the same structure. They follow these steps for using a &lt;classname&gt;Widget&lt;/classname&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Våra exempel har oftast samma struktur. De följer de här stegen när en &lt;classname&gt;Widget&lt;/classname&gt; används:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 11)</prop>
+      <tuv xml:lang="en"><seg>Declare a variable of the type of &lt;classname&gt;Widget&lt;/classname&gt; you wish to use, generally as member variable of a derived container class. You could also declare a pointer to the widget type, and then create it with &lt;literal&gt;new&lt;/literal&gt; or &lt;function&gt;Gtk::make_managed()&lt;/function&gt; in your code.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Deklarera en variabel av den typ av &lt;classname&gt;Widget&lt;/classname&gt; du vill använda, vanligtvis som medlemsvariabel i en härledd behållarklass. Du kan också deklarera en pekare till widgettypen och skapa widgeten i koden med &lt;literal&gt;new&lt;/literal&gt; eller &lt;function&gt;Gtk::make_managed()&lt;/function&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 12)</prop>
+      <tuv xml:lang="en"><seg>Set the attributes of the widget. If the widget has no default constructor, then you will need to initialize the widget in the initializer list of your container class's constructor.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ställ in widgetens attribut. Om widgeten saknar standardkonstruktor måste du initiera den i initieringslistan för behållarklassens konstruktor.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 13)</prop>
+      <tuv xml:lang="en"><seg>Connect any signals you wish to use to the appropriate handlers.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anslut de signaler du vill använda till lämpliga hanterare.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 14)</prop>
+      <tuv xml:lang="en"><seg>Pack the widget into a container using the appropriate call, e.g. &lt;methodname&gt;Gtk::Box::append()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lägg till widgeten i en behållare med lämplig metod, till exempel &lt;methodname&gt;Gtk::Box::append()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8101–8187; batch 047, segment 15)</prop>
+      <tuv xml:lang="en"><seg>If you don't want all widgets to be shown, call &lt;methodname&gt;Gtk::Widget::set_visible(false)&lt;/methodname&gt; on the widgets that you don't want to show. If a container widget is hidden, all of its child widgets are also hidden, even if &lt;methodname&gt;set_visible(false)&lt;/methodname&gt; is not called on the child widgets.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte vill visa alla widgetar anropar du &lt;methodname&gt;Gtk::Widget::set_visible(false)&lt;/methodname&gt; på dem som ska döljas. När en behållarwidget döljs försvinner även alla dess underordnade widgetar ur vyn, även om &lt;methodname&gt;set_visible(false)&lt;/methodname&gt; inte anropas på dem.</seg></tuv>
+    </tu>
   </body>
 </tmx>
