@@ -811909,5 +811909,53 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step2"&gt;Source Code&lt;/link&gt;</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step2"&gt;Källkod&lt;/link&gt;</seg></tuv>
     </tu>
+      <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8376–8418; batch 051, segment 1)</prop>
+      <tuv xml:lang="en"><seg>Opening files</seg></tuv>
+      <tuv xml:lang="sv"><seg>Öppna filer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8376–8418; batch 051, segment 2)</prop>
+      <tuv xml:lang="en"><seg>In this step, we make our application show the contents of all the files that it is given on the commandline.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det här steget gör vi så att programmet visar innehållet i alla filer som anges på kommandoraden.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8376–8418; batch 051, segment 3)</prop>
+      <tuv xml:lang="en"><seg>To this end, we add a data member to our application window and keep a pointer to the &lt;classname&gt;Gtk::Stack&lt;/classname&gt; there. We get the pointer with a call to &lt;methodname&gt;Gtk::Builder::get_widget()&lt;/methodname&gt; in the application window's constructor.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Därför lägger vi till en datamedlem i programfönstret och sparar där en pekare till &lt;classname&gt;Gtk::Stack&lt;/classname&gt;. Vi hämtar pekaren genom att anropa &lt;methodname&gt;Gtk::Builder::get_widget()&lt;/methodname&gt; i programfönstrets konstruktor.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8376–8418; batch 051, segment 4)</prop>
+      <tuv xml:lang="en"><seg>Now we revisit the &lt;methodname&gt;ExampleAppWindow::open_file_view()&lt;/methodname&gt; method that is called for each commandline argument, and construct a &lt;classname&gt;Gtk::TextView&lt;/classname&gt; that we then add as a page to the stack.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nu går vi tillbaka till metoden &lt;methodname&gt;ExampleAppWindow::open_file_view()&lt;/methodname&gt;, som anropas för varje kommandoradsargument, och skapar en &lt;classname&gt;Gtk::TextView&lt;/classname&gt; som vi sedan lägger till som en sida i stacken.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8376–8418; batch 051, segment 5)</prop>
+      <tuv xml:lang="en"><seg>Lastly, we add a &lt;classname&gt;Gtk::StackSwitcher&lt;/classname&gt; to the titlebar area in the ui file, and we tell it to display information about our stack.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till sist lägger vi till en &lt;classname&gt;Gtk::StackSwitcher&lt;/classname&gt; i rubrikraden i gränssnittsfilen och anger att den ska visa information om stacken.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8376–8418; batch 051, segment 6)</prop>
+      <tuv xml:lang="en"><seg>The stack switcher gets all its information it needs to display tabs from the stack that it belongs to. Here, we are passing the label to show for each file as the last argument to the &lt;methodname&gt;Gtk::Stack::add()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Stackväxlaren hämtar all information den behöver för att visa flikar från stacken den tillhör. Här skickar vi med etiketten som ska visas för varje fil som det sista argumentet till metoden &lt;methodname&gt;Gtk::Stack::add()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8376–8418; batch 051, segment 7)</prop>
+      <tuv xml:lang="en"><seg>Our application is beginning to take shape:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Programmet börjar ta form:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8376–8418; batch 051, segment 8)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step3"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step3"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
   </body>
 </tmx>
