@@ -810258,5 +810258,114 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
         <tuv xml:lang="en"><seg>A nifty feature of Glib (one of the libraries underlying &lt;application&gt;gtkmm&lt;/application&gt;) is the ability to have it check for data on a file descriptor for you. This is especially useful for networking applications. The following method is used to do this:</seg></tuv>
         <tuv xml:lang="sv"><seg>En användbar funktion i Glib (ett av biblioteken som &lt;application&gt;gtkmm&lt;/application&gt; bygger på) är att låta biblioteket kontrollera om det finns data på en fildeskriptor. Det är särskilt användbart i nätverksprogram. Följande metod används för detta:</seg></tuv>
       </tu>
+
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6498)</prop>
+        <tuv xml:lang="en"><seg>The first argument is a slot you wish to have called when the specified event (see argument 3) occurs on the file descriptor you specify using argument two. Argument three may be one or more (using &lt;literal&gt;|&lt;/literal&gt;) of:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det första argumentet är en slot som ska anropas när den angivna händelsen (se argument 3) inträffar på fildeskriptorn som du anger med argument 2. Argument 3 kan vara ett eller flera av följande värden (kombinera dem med &lt;literal&gt;|&lt;/literal&gt;):</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6507)</prop>
+        <tuv xml:lang="en"><seg>Glib::IOCondition::IO_IN - Call your method when there is data ready for reading on your file descriptor.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Glib::IOCondition::IO_IN – anropa metoden när det finns data att läsa från fildeskriptorn.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6513)</prop>
+        <tuv xml:lang="en"><seg>Glib::IOCondition::IO_OUT - Call your method when the file descriptor is ready for writing.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Glib::IOCondition::IO_OUT – anropa metoden när fildeskriptorn är redo för skrivning.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6519)</prop>
+        <tuv xml:lang="en"><seg>Glib::IOCondition::IO_PRI - Call your method when the file descriptor has urgent data to be read.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Glib::IOCondition::IO_PRI – anropa metoden när fildeskriptorn har brådskande data att läsa.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6524)</prop>
+        <tuv xml:lang="en"><seg>Glib::IOCondition::IO_ERR - Call your method when an error has occurred on the file descriptor.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Glib::IOCondition::IO_ERR – anropa metoden när ett fel har inträffat på fildeskriptorn.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6529)</prop>
+        <tuv xml:lang="en"><seg>Glib::IOCondition::IO_HUP - Call your method when hung up (the connection has been broken usually for pipes and sockets).</seg></tuv>
+        <tuv xml:lang="sv"><seg>Glib::IOCondition::IO_HUP – anropa metoden när anslutningen har kopplats ned (oftast för rör och Unix-uttag).</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6535)</prop>
+        <tuv xml:lang="en"><seg>The return value is a &lt;classname&gt;sigc::connection&lt;/classname&gt; that may be used to stop monitoring this file descriptor using its &lt;methodname&gt;disconnect()&lt;/methodname&gt; method. The &lt;parameter&gt;slot&lt;/parameter&gt; signal handler should be declared as follows:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Returvärdet är ett objekt av typen &lt;classname&gt;sigc::connection&lt;/classname&gt;. Det kan användas för att sluta övervaka fildeskriptorn med metoden &lt;methodname&gt;disconnect()&lt;/methodname&gt;. Signalhanteraren för &lt;parameter&gt;slot&lt;/parameter&gt; ska deklareras så här:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6544)</prop>
+        <tuv xml:lang="en"><seg>where &lt;parameter&gt;condition&lt;/parameter&gt; is as specified above. As usual the slot is created with &lt;function&gt;sigc::mem_fun()&lt;/function&gt; (for a member method of an object), or &lt;function&gt;sigc::ptr_fun()&lt;/function&gt; (for a function). A lambda expression can be used, if you don't need the automatic disconnection that &lt;function&gt;sigc::mem_fun()&lt;/function&gt; provides when the object goes out of scope.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Där &lt;parameter&gt;condition&lt;/parameter&gt; är det villkor som beskrivs ovan. Som vanligt skapas en slot med &lt;function&gt;sigc::mem_fun()&lt;/function&gt; (för en medlemsmetod i ett objekt) eller &lt;function&gt;sigc::ptr_fun()&lt;/function&gt; (för en funktion). Du kan använda ett lambdauttryck om du inte behöver den automatiska frånkoppling som &lt;function&gt;sigc::mem_fun()&lt;/function&gt; ger när objektet går ur räckvidd.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6553)</prop>
+        <tuv xml:lang="en"><seg>A little example follows. To use the example just execute it from a terminal; it doesn't create a window. It will create a pipe named &lt;literal&gt;testfifo&lt;/literal&gt; in the current directory. Then start another shell and execute &lt;literal&gt;echo "Hello" &amp;gt; testfifo&lt;/literal&gt;. The example will print each line you enter until you execute &lt;literal&gt;echo "Q" &amp;gt; testfifo&lt;/literal&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Här följer ett litet exempel. Kör det från en terminal; det skapar inget fönster. Exemplet skapar ett namngivet rör som heter &lt;literal&gt;testfifo&lt;/literal&gt; i den aktuella katalogen. Öppna sedan ett annat skal och kör &lt;literal&gt;echo "Hello" &amp;gt; testfifo&lt;/literal&gt;. Exemplet skriver ut varje rad du matar in tills du kör &lt;literal&gt;echo "Q" &amp;gt; testfifo&lt;/literal&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6562)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/input/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/input/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6567)</prop>
+        <tuv xml:lang="en"><seg>Idle Functions</seg></tuv>
+        <tuv xml:lang="sv"><seg>Vilofunktioner</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6569)</prop>
+        <tuv xml:lang="en"><seg>If you want to specify a method that gets called when nothing else is happening, use the following:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Om du vill ange en metod som anropas när inget annat händer, använder du följande:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6577)</prop>
+        <tuv xml:lang="en"><seg>This causes &lt;application&gt;gtkmm&lt;/application&gt; to call the specified method whenever nothing else is happening. You can add a priority (lower numbers are higher priorities). There are two ways to remove the signal handler: calling &lt;methodname&gt;disconnect()&lt;/methodname&gt; on the &lt;classname&gt;sigc::connection&lt;/classname&gt; object, or returning &lt;literal&gt;false&lt;/literal&gt; in the signal handler, which should be declared as follows:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Detta gör att &lt;application&gt;gtkmm&lt;/application&gt; anropar den angivna metoden när inget annat händer. Du kan ange en prioritet (lägre tal innebär högre prioritet). Det finns två sätt att ta bort signalhanteraren: anropa &lt;methodname&gt;disconnect()&lt;/methodname&gt; på objektet &lt;classname&gt;sigc::connection&lt;/classname&gt; eller returnera &lt;literal&gt;false&lt;/literal&gt; från signalhanteraren, som ska deklareras så här:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6589)</prop>
+        <tuv xml:lang="en"><seg>Since this is very similar to the methods above this explanation should be sufficient to understand what's going on. However, here's a little example:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Eftersom det här liknar metoderna ovan bör förklaringen räcka för att förstå hur det fungerar. Här är ändå ett litet exempel:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6594)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/idle/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/idle/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6596)</prop>
+        <tuv xml:lang="en"><seg>This example points out the difference of idle and timeout methods a little. If you need methods that are called periodically, and speed is not very important, then you want timeout methods. If you want methods that are called as often as possible (like calculating a fractal in background), then use idle methods.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Exemplet visar i viss mån skillnaden mellan vilometoder och tidsgränsmetoder. Om du behöver metoder som anropas regelbundet och prestanda inte är så viktig, använder du tidsgränsmetoder. Om metoderna i stället ska anropas så ofta som möjligt (till exempel för att beräkna en fraktal i bakgrunden), använder du vilometoder.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6604)</prop>
+        <tuv xml:lang="en"><seg>Try executing the example and increasing the system load. The upper progress bar will increase steadily; the lower one will slow down.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Prova att köra exemplet och öka systembelastningen. Den övre förloppsindikatorn ökar stadigt, medan den nedre går långsammare.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6614)</prop>
+        <tuv xml:lang="en"><seg>Memory management</seg></tuv>
+        <tuv xml:lang="sv"><seg>Minneshantering</seg></tuv>
+      </tu>
   </body>
 </tmx>
