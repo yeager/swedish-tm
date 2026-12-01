@@ -348278,23 +348278,23 @@ Välj ett av följande alternativ för att fortsätta:
     <tu tuid="lokalise:5632628924">
       <prop type="source">component::lamarzocco::entity::number::prebrew_time_off::name</prop>
       <prop type="status">saved-and-read-back</prop>
-      <prop type="verified-date">2026-11-26</prop>
+      <prop type="verified-date">2026-12-01</prop>
       <tuv xml:lang="en">
         <seg>Prebrew off time</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Av-tid för förbryggning</seg>
+        <seg>Paus före förbryggning</seg>
       </tuv>
     </tu>
     <tu tuid="lokalise:5632628988">
       <prop type="source">component::lamarzocco::entity::number::prebrew_time_on::name</prop>
       <prop type="status">saved-and-read-back</prop>
-      <prop type="verified-date">2026-11-26</prop>
+      <prop type="verified-date">2026-12-01</prop>
       <tuv xml:lang="en">
         <seg>Prebrew on time</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>På-tid för förbryggning</seg>
+        <seg>Tid för förbryggning</seg>
       </tuv>
     </tu>
     <tu tuid="lokalise:5632629052">
@@ -348509,12 +348509,12 @@ Välj ett av följande alternativ för att fortsätta:
     <tu tuid="lokalise:5642258226">
       <prop type="source">component::homee::entity::number::wind_monitoring_state::name</prop>
       <prop type="status">saved-and-read-back</prop>
-      <prop type="verified-date">2026-11-26</prop>
+      <prop type="verified-date">2026-12-01</prop>
       <tuv xml:lang="en">
         <seg>Threshold for wind trigger</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Tröskelvärde för vindutlösning</seg>
+        <seg>Tröskelvärde för vindaktivering</seg>
       </tuv>
     </tu>
     <tu tuid="lokalise:5644634835">
@@ -349001,7 +349001,7 @@ Välj ett av följande alternativ för att fortsätta:
         <seg>Depending on whether the server is configured to support access control, some topics may be read/write protected so that only users with the correct credentials can subscribe or publish to them. To publish/subscribe to protected topics, you can provide a username and password. Home Assistant will automatically generate an access token to authenticate with ntfy.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Beroende på om servern har stöd för åtkomstkontroll kan vissa ämnen vara skrivskyddade eller lässkyddade, så att bara användare med rätt inloggningsuppgifter kan prenumerera på dem eller publicera till dem. Ange ett användarnamn och lösenord för att publicera till eller prenumerera på skyddade ämnen. Home Assistant skapar automatiskt en åtkomsttoken för autentisering mot ntfy.</seg>
+        <seg>Beroende på om servern har stöd för åtkomstkontroll kan vissa ämnen vara skriv- och/eller lässkyddade, så att bara användare med rätt inloggningsuppgifter kan prenumerera på dem eller publicera meddelanden till dem. Ange ett användarnamn och lösenord om du vill prenumerera på skyddade ämnen eller publicera meddelanden till dem. Home Assistant skapar automatiskt en åtkomsttoken för autentisering mot ntfy.</seg>
       </tuv>
     </tu>
     <tu tuid="lokalise:5656592532">
@@ -783789,6 +783789,28 @@ Om problemet kvarstår kan du läsa följande ärende i [kodförrådet för Home
       <prop type="source-revision">45570187c1096169efe67aad1dcf0890aef6f935</prop>
       <tuv xml:lang="en"><seg>Failed to set state for {entity}.</seg></tuv>
       <tuv xml:lang="sv"><seg>Kunde inte ställa in tillstånd för {entity}.</seg></tuv>
+    </tu>
+    <tu tuid="lokalise:5641058850">
+      <prop type="source">component::random::selector::sensor_device_class::options::area</prop>
+      <prop type="lokalise-key-id">638444939</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="verification-method">Lokalise API readback during row-by-row Home Assistant Core review</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <tuv xml:lang="en"><seg>Area</seg></tuv>
+      <tuv xml:lang="sv"><seg>Yta</seg></tuv>
+    </tu>
+    <tu tuid="lokalise:5656592660">
+      <prop type="source">component::ntfy::config_subentries::topic::abort::invalid_topic</prop>
+      <prop type="lokalise-key-id">639583980</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="verification-method">Lokalise API readback during row-by-row Home Assistant Core review</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <tuv xml:lang="en"><seg>Invalid topic. Only letters, numbers, underscores, or dashes allowed.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ogiltigt ämne. Endast bokstäver, siffror, understreck och bindestreck är tillåtna.</seg></tuv>
     </tu>
   </body>
 </tmx>
