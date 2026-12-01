@@ -810991,5 +810991,113 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
         <tuv xml:lang="en"><seg>When the application runs, the &lt;application&gt;gettext&lt;/application&gt; library checks the system-wide directory to see if there is a &lt;filename&gt;.mo&lt;/filename&gt; file for the user's locale environment (you can set the locale with, for instance, "export LANG=de_DE.UTF-8" from a bash console). Later, when the program reaches a &lt;literal&gt;gettext&lt;/literal&gt; call, it looks for a translation of a particular string. If none is found, the original string is used.</seg></tuv>
         <tuv xml:lang="sv"><seg>När programmet körs kontrollerar biblioteket &lt;application&gt;gettext&lt;/application&gt; den systemgemensamma katalogen efter en &lt;filename&gt;.mo&lt;/filename&gt;-fil för användarens lokal. Du kan till exempel ställa in lokalen från en Bash-terminal med kommandot "export LANG=de_DE.UTF-8". När programmet senare anropar &lt;literal&gt;gettext&lt;/literal&gt; söker det efter en översättning av den aktuella strängen. Om ingen hittas används originalsträngen.</seg></tuv>
       </tu>
+          <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7385)</prop>
+        <tuv xml:lang="en"><seg>Testing and adding translations</seg></tuv>
+        <tuv xml:lang="sv"><seg>Testa och lägga till översättningar</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7387)</prop>
+        <tuv xml:lang="en"><seg>To convince yourself that you've done well, you may wish to add a translation for a new locale. In order to do that, go to the &lt;filename&gt;po&lt;/filename&gt; subdirectory of your project and execute the following command:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Om du vill kontrollera att allt fungerar kan du lägga till en översättning för en ny lokal. Gå till projektets underkatalog &lt;filename&gt;po&lt;/filename&gt; och kör följande kommando:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7395)</prop>
+        <tuv xml:lang="en"><seg>That will create a file named &lt;filename&gt;programname.pot&lt;/filename&gt;. Now copy that file to &lt;filename&gt;languagecode.po&lt;/filename&gt;, such as &lt;filename&gt;de.po&lt;/filename&gt; or &lt;filename&gt;hu.po&lt;/filename&gt;. Also add that language code to &lt;literal&gt;LINGUAS&lt;/literal&gt;. The &lt;filename&gt;.po&lt;/filename&gt; file contains a header and a list of English strings, with space for the translated strings to be entered. Make sure you set the encoding of the &lt;filename&gt;.po&lt;/filename&gt; file to &lt;literal&gt;UTF-8&lt;/literal&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det skapar en fil med namnet &lt;filename&gt;programname.pot&lt;/filename&gt;. Kopiera den till en fil med namnet &lt;filename&gt;languagecode.po&lt;/filename&gt;, till exempel &lt;filename&gt;de.po&lt;/filename&gt; eller &lt;filename&gt;hu.po&lt;/filename&gt;. Lägg också till språkkoden i &lt;literal&gt;LINGUAS&lt;/literal&gt;. &lt;filename&gt;.po&lt;/filename&gt;-filen innehåller ett huvud och en lista med engelska strängar, med plats för översättningarna. Se till att &lt;filename&gt;.po&lt;/filename&gt;-filens teckenkodning är &lt;literal&gt;UTF-8&lt;/literal&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7408)</prop>
+        <tuv xml:lang="en"><seg>It's possible that certain strings will be marked as &lt;literal&gt;fuzzy&lt;/literal&gt; in the &lt;filename&gt;.po&lt;/filename&gt; file. These translations will not substitute the original string. To make them appear, simply remove the &lt;literal&gt;fuzzy&lt;/literal&gt; tag. A &lt;literal&gt;fuzzy&lt;/literal&gt; tag appears if a string content changed, but the location is still the same.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Vissa strängar kan vara märkta som &lt;literal&gt;fuzzy&lt;/literal&gt; i &lt;filename&gt;.po&lt;/filename&gt;-filen. Då ersätter översättningarna inte originalsträngen. Ta bort märkningen &lt;literal&gt;fuzzy&lt;/literal&gt; om du vill att de ska användas. Märkningen &lt;literal&gt;fuzzy&lt;/literal&gt; läggs till när strängens innehåll har ändrats men dess plats är densamma.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7422)</prop>
+        <tuv xml:lang="en"><seg>More information about what lies behind the internationalization and localization process is presented and demonstrated in: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>Mer information om internationalisering och lokalisering finns i följande resurser: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7428)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://wiki.gnome.org/TranslationProject/DevGuidelines"&gt; L10N Guidelines for Developers&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://wiki.gnome.org/TranslationProject/DevGuidelines"&gt; Riktlinjer för utvecklare inom L10N&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7441)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://wiki.gnome.org/TranslationProject/GitHowTo"&gt;How to use Git for GNOME translators&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://wiki.gnome.org/TranslationProject/GitHowTo"&gt;Så använder GNOME-översättare Git&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7447)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="http://www.gnu.org/software/gettext/manual/gettext.html"&gt;gettext manual&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="http://www.gnu.org/software/gettext/manual/gettext.html"&gt;Handboken för gettext&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7458)</prop>
+        <tuv xml:lang="en"><seg>Expecting UTF8</seg></tuv>
+        <tuv xml:lang="sv"><seg>Att förutsätta UTF-8</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7460)</prop>
+        <tuv xml:lang="en"><seg>A properly internationalized application will not make assumptions about the number of bytes in a character. That means that you shouldn't use pointer arithmetic to step through the characters in a string, and it means you shouldn't use &lt;classname&gt;std::string&lt;/classname&gt; or standard C functions such as &lt;function&gt;strlen()&lt;/function&gt; because they make the same assumption.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Ett korrekt internationaliserat program antar inte att ett tecken alltid består av ett visst antal byte. Använd därför inte pekararitmetik för att gå igenom tecknen i en sträng. Använd inte heller &lt;classname&gt;std::string&lt;/classname&gt; eller vanliga C-funktioner som &lt;function&gt;strlen()&lt;/function&gt;, eftersom de bygger på samma antagande.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7467)</prop>
+        <tuv xml:lang="en"><seg>However, you probably already avoid bare char* arrays and pointer arithmetic by using &lt;classname&gt;std::string&lt;/classname&gt;, so you just need to start using &lt;classname&gt;Glib::ustring&lt;/classname&gt; instead. See the &lt;link linkend="sec-basics-ustring"&gt;Basics&lt;/link&gt; chapter about &lt;classname&gt;Glib::ustring&lt;/classname&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du undviker förmodligen redan nakna char*-arrayer och pekararitmetik genom att använda &lt;classname&gt;std::string&lt;/classname&gt;. Byt då till &lt;classname&gt;Glib::ustring&lt;/classname&gt; i stället. Läs kapitlet &lt;link linkend="sec-basics-ustring"&gt;Grunderna&lt;/link&gt; om &lt;classname&gt;Glib::ustring&lt;/classname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7475)</prop>
+        <tuv xml:lang="en"><seg>Glib::ustring and std::iostreams</seg></tuv>
+        <tuv xml:lang="sv"><seg>Glib::ustring och std::iostreams</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7478)</prop>
+        <tuv xml:lang="en"><seg>Unfortunately, the integration with the standard iostreams is not completely foolproof. &lt;application&gt;gtkmm&lt;/application&gt; converts &lt;classname&gt;Glib::ustring&lt;/classname&gt;s to a locale-specific encoding (which usually is not UTF-8) if you output them to an &lt;classname&gt;ostream&lt;/classname&gt; with &lt;function&gt;operator&amp;lt;&amp;lt;&lt;/function&gt;. Likewise, retrieving &lt;classname&gt;Glib::ustring&lt;/classname&gt;s from &lt;classname&gt;istream&lt;/classname&gt; with &lt;function&gt;operator&amp;gt;&amp;gt;&lt;/function&gt; causes a conversion in the opposite direction. But this scheme breaks down if you go through a &lt;classname&gt;std::string&lt;/classname&gt;, e.g. by inputting text from a stream to a &lt;classname&gt;std::string&lt;/classname&gt; and then implicitly converting it to a &lt;classname&gt;Glib::ustring&lt;/classname&gt;. If the string contained non-ASCII characters and the current locale is not UTF-8 encoded, the result is a corrupted &lt;classname&gt;Glib::ustring&lt;/classname&gt;. You can work around this with a manual conversion. For instance, to retrieve the &lt;classname&gt;std::string&lt;/classname&gt; from a &lt;classname&gt;ostringstream&lt;/classname&gt;:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Tyvärr är integrationen med standardbibliotekets iostreams inte helt problemfri. &lt;application&gt;gtkmm&lt;/application&gt; konverterar &lt;classname&gt;Glib::ustring&lt;/classname&gt;-objekt till en lokalberoende teckenkodning (vanligtvis inte UTF-8) när de skrivs till en &lt;classname&gt;ostream&lt;/classname&gt; med &lt;function&gt;operator&amp;lt;&amp;lt;&lt;/function&gt;. På motsvarande sätt konverteras &lt;classname&gt;Glib::ustring&lt;/classname&gt;-objekt från &lt;classname&gt;istream&lt;/classname&gt; i motsatt riktning med &lt;function&gt;operator&amp;gt;&amp;gt;&lt;/function&gt;. Detta fungerar däremot inte om du går via en &lt;classname&gt;std::string&lt;/classname&gt;, till exempel genom att läsa text från en ström till en &lt;classname&gt;std::string&lt;/classname&gt; och sedan implicit konvertera den till en &lt;classname&gt;Glib::ustring&lt;/classname&gt;. Om strängen innehåller tecken utanför ASCII och den aktuella lokalen inte använder UTF-8 blir resultatet ett felaktigt &lt;classname&gt;Glib::ustring&lt;/classname&gt;-objekt. Du kan undvika det genom att konvertera manuellt. Så här hämtar du till exempel en &lt;classname&gt;std::string&lt;/classname&gt; från en &lt;classname&gt;ostringstream&lt;/classname&gt;:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7505)</prop>
+        <tuv xml:lang="en"><seg>Pitfalls</seg></tuv>
+        <tuv xml:lang="sv"><seg>Fallgropar</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7507)</prop>
+        <tuv xml:lang="en"><seg>There are a few common mistakes that you would discover eventually yourself. But this section might help you to avoid them.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det finns några vanliga misstag som du kanske upptäcker själv så småningom. Det här avsnittet kan hjälpa dig att undvika dem.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7510)</prop>
+        <tuv xml:lang="en"><seg>Same strings, different semantics</seg></tuv>
+        <tuv xml:lang="sv"><seg>Samma strängar, olika betydelser</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7512)</prop>
+        <tuv xml:lang="en"><seg>Sometimes two English strings are identical but have different meanings in different contexts, so they would probably not be identical when translated. Since the English strings are used as look-up keys, this causes problems.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Ibland är två engelska strängar identiska trots att de betyder olika saker i olika sammanhang. Då behöver de förmodligen översättas olika. Det skapar problem eftersom de engelska strängarna används som uppslagsnycklar.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7516)</prop>
+        <tuv xml:lang="en"><seg>In these cases, you should add extra characters to the strings. For instance, use &lt;literal&gt;"jumps[noun]"&lt;/literal&gt; and &lt;literal&gt;"jumps[verb]"&lt;/literal&gt; instead of just &lt;literal&gt;"jumps"&lt;/literal&gt; and strip them again outside the &lt;function&gt;gettext&lt;/function&gt; call. If you add extra characters you should also add a comment for the translators before the &lt;function&gt;gettext&lt;/function&gt; call. Such comments will be shown in the &lt;filename&gt;.po&lt;/filename&gt; files. For instance:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Lägg i sådana fall till extra tecken i strängarna. Använd till exempel &lt;literal&gt;"jumps[noun]"&lt;/literal&gt; och &lt;literal&gt;"jumps[verb]"&lt;/literal&gt; i stället för enbart &lt;literal&gt;"jumps"&lt;/literal&gt;, och ta sedan bort tilläggen utanför anropet till &lt;function&gt;gettext&lt;/function&gt;. Om du lägger till sådana tecken bör du också skriva en kommentar till översättarna före anropet till &lt;function&gt;gettext&lt;/function&gt;. Kommentarerna visas i &lt;filename&gt;.po&lt;/filename&gt;-filerna. Till exempel:</seg></tuv>
+      </tu>
     </body>
 </tmx>
