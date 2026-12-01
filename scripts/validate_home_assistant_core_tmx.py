@@ -40,6 +40,7 @@ VALID_STATUSES = {
     "source-path-follow-up",
     "reference-target-updated-and-read-back",
     "reference-live-owner-verified",
+    "locally-proposed-unsaved",
     "reviewed-historical-lokalise-source",
 }
 
