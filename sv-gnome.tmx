@@ -809232,5 +809232,204 @@ m_target_widget.add_controller(target);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>&lt;literal&gt;drag_cancel&lt;/literal&gt;: Emitted on the drag source when a drag has failed.</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;literal&gt;drag_cancel&lt;/literal&gt;: Skickas ut från dragkällan när ett drag misslyckas.</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The target widget will emit these &lt;classname&gt;DropTarget&lt;/classname&gt; signals: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Målwidgeten skickar ut följande signaler från &lt;classname&gt;DropTarget&lt;/classname&gt;: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;enter&lt;/literal&gt;: Provides coordinates. Shall return the preferred &lt;type&gt;Gdk::DragAction&lt;/type&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;enter&lt;/literal&gt;: Ger koordinater. Ska returnera önskad &lt;type&gt;Gdk::DragAction&lt;/type&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;motion&lt;/literal&gt;: Provides coordinates. Shall return the preferred &lt;type&gt;Gdk::DragAction&lt;/type&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;motion&lt;/literal&gt;: Ger koordinater. Ska returnera önskad &lt;type&gt;Gdk::DragAction&lt;/type&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;leave&lt;/literal&gt;: Emitted on the drop site when the pointer leaves the widget.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;leave&lt;/literal&gt;: Skickas ut på släppmålet när pekaren lämnar widgeten.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;accept&lt;/literal&gt;: Provides a &lt;classname&gt;Gdk::Drop&lt;/classname&gt;. You can call the &lt;methodname&gt;status()&lt;/methodname&gt; method of the &lt;classname&gt;Gdk::Drop&lt;/classname&gt; to indicate which actions will be accepted.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;accept&lt;/literal&gt;: Ger ett objekt av typen &lt;classname&gt;Gdk::Drop&lt;/classname&gt;. Du kan anropa metoden &lt;methodname&gt;status()&lt;/methodname&gt; på objektet &lt;classname&gt;Gdk::Drop&lt;/classname&gt; för att ange vilka åtgärder som godtas.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;drop&lt;/literal&gt;: Provides the data being dropped and coordinates. Shall return a &lt;type&gt;bool&lt;/type&gt; indicating whether the drop was accepted.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;drop&lt;/literal&gt;: Ger data som släpps och koordinaterna. Ska returnera ett &lt;type&gt;bool&lt;/type&gt;-värde som anger om släppet godkändes.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The following signals call only one signal handler when emitted. When you connect a handler to such a signal, your signal handler must be called before (instead of) the default handler, otherwise it won't be called. Set the &lt;literal&gt;after&lt;/literal&gt; parameter in &lt;methodname&gt;connect()&lt;/methodname&gt; to &lt;literal&gt;false&lt;/literal&gt;. &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Följande signaler anropar bara en signalhanterare när de skickas ut. När du kopplar en hanterare till en sådan signal måste den anropas före standardhanteraren (i stället för efter den), annars anropas den inte. Sätt parametern &lt;literal&gt;after&lt;/literal&gt; i &lt;methodname&gt;connect()&lt;/methodname&gt; till &lt;literal&gt;false&lt;/literal&gt;. &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;methodname&gt;Gtk::DragSource::signal_prepare()&lt;/methodname&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;methodname&gt;Gtk::DragSource::signal_prepare()&lt;/methodname&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;methodname&gt;Gtk::DropTarget::signal_enter()&lt;/methodname&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;methodname&gt;Gtk::DropTarget::signal_enter()&lt;/methodname&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;methodname&gt;Gtk::DropTarget::signal_motion()&lt;/methodname&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;methodname&gt;Gtk::DropTarget::signal_motion()&lt;/methodname&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;methodname&gt;Gtk::DropTarget::signal_accept()&lt;/methodname&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;methodname&gt;Gtk::DropTarget::signal_accept()&lt;/methodname&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;methodname&gt;Gtk::DropTarget::signal_drop()&lt;/methodname&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;methodname&gt;Gtk::DropTarget::signal_drop()&lt;/methodname&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Here is a very simple example, demonstrating a drag and drop &lt;literal&gt;Copy&lt;/literal&gt; operation:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här är ett mycket enkelt exempel på en dra-och-släpp-åtgärd av typen &lt;literal&gt;Kopiera&lt;/literal&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>external ref='figures/drag_and_drop.png' md5='c13dd8b7faa3d523444c101e42572a10'</seg></tuv>
+      <tuv xml:lang="sv"><seg>external ref='figures/drag_and_drop.png' md5='c13dd8b7faa3d523444c101e42572a10'</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drag_and_drop"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/drag_and_drop"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>There is a more complex example in examples/others/dnd.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett mer avancerat exempel finns i examples/others/dnd.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The Clipboard</seg></tuv>
+      <tuv xml:lang="sv"><seg>Urklipp</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Simple text copy-paste functionality is provided for free by widgets such as &lt;classname&gt;Gtk::Entry&lt;/classname&gt; and &lt;classname&gt;Gtk::TextView&lt;/classname&gt;, but you might need special code to deal with your own data formats. For instance, a drawing program would need special code to allow copy and paste within a view, or between documents.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Widgetar som &lt;classname&gt;Gtk::Entry&lt;/classname&gt; och &lt;classname&gt;Gtk::TextView&lt;/classname&gt; hanterar enkel kopiering och inklistring av text utan extra kod. För egna dataformat kan du däremot behöva skriva särskild kod. Ett ritprogram kan till exempel behöva sådan kod för att kopiera och klistra in inom en vy eller mellan dokument.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>You can get a clipboard instance with &lt;methodname&gt;Gtk::Widget::get_clipboard()&lt;/methodname&gt; or &lt;methodname&gt;Gdk::Display::get_clipboard()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan hämta en urklippsinstans med &lt;methodname&gt;Gtk::Widget::get_clipboard()&lt;/methodname&gt; eller &lt;methodname&gt;Gdk::Display::get_clipboard()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Your application doesn't need to wait for clipboard operations, particularly between the time when the user chooses Copy and then later chooses Paste. Many &lt;classname&gt;Gdk::Clipboard&lt;/classname&gt; methods take &lt;classname&gt;sigc::slot&lt;/classname&gt;s which specify callback methods. When &lt;classname&gt;Gdk::Clipboard&lt;/classname&gt; is ready, it will call these methods, providing the requested data.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Programmet behöver inte vänta på att en urklippsåtgärd blir klar, till exempel mellan det att användaren väljer Kopiera och senare Klistra in. Många metoder i &lt;classname&gt;Gdk::Clipboard&lt;/classname&gt; tar emot &lt;classname&gt;sigc::slot&lt;/classname&gt;-objekt som anger återanropsfunktioner. När &lt;classname&gt;Gdk::Clipboard&lt;/classname&gt; är redo anropar det funktionerna och skickar med de begärda data.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGdk_1_1Clipboard.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGdk_1_1Clipboard.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Formats</seg></tuv>
+      <tuv xml:lang="sv"><seg>Format</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Different applications contain different types of data, and they might make that data available in a variety of formats. &lt;application&gt;gtkmm&lt;/application&gt; calls these data types &lt;literal&gt;format&lt;/literal&gt;s.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Olika program hanterar olika datatyper och kan tillhandahålla dem i flera format. &lt;application&gt;gtkmm&lt;/application&gt; kallar dessa datatyper för &lt;literal&gt;format&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>For instance, &lt;application&gt;gedit&lt;/application&gt; can supply and receive the &lt;literal&gt;text/plain&lt;/literal&gt; mime type, so you can paste data into &lt;application&gt;gedit&lt;/application&gt; from any application that supplies that format. Or two different image editing applications might supply and receive a variety of image formats. As long as one application can receive one of the formats that the other supplies then you will be able to copy data from one to the other.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;application&gt;gedit&lt;/application&gt; kan till exempel både skicka och ta emot MIME-typen &lt;literal&gt;text/plain&lt;/literal&gt;. Då kan du klistra in data i &lt;application&gt;gedit&lt;/application&gt; från alla program som tillhandahåller det formatet. Två olika bildbehandlingsprogram kan också skicka och ta emot flera bildformat. Så länge det ena programmet kan ta emot ett format som det andra tillhandahåller går det att kopiera data från det ena till det andra.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Clipboard data can be in a variety of binary formats. This chapter, and the examples, assume that the data is 8-bit text. This would allow us to use an XML format for the clipboard data. However this would probably not be appropriate for binary data such as images.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Urklippsdata kan använda flera olika binärformat. I det här kapitlet och exemplen utgår vi från att data är 8-bitars text. Då skulle ett XML-format kunna användas för urklippsdata, men det passar troligen inte för binära data som bilder.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;link linkend="chapter-draganddrop"&gt;Drag and Drop&lt;/link&gt; API uses the same mechanism. You should probably use the same data formats for both Clipboard and Drag and Drop operations.</seg></tuv>
+      <tuv xml:lang="sv"><seg>API:t för &lt;link linkend="chapter-draganddrop"&gt;dra och släppa&lt;/link&gt; använder samma mekanism. Använd helst samma dataformat för både urklipp och dra-och-släpp-åtgärder.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Copy</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kopiera</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>When the user asks to copy some data, you should copy the data to the &lt;classname&gt;Clipboard&lt;/classname&gt;. For instance,</seg></tuv>
+      <tuv xml:lang="sv"><seg>När användaren vill kopiera data kopierar du dem till &lt;classname&gt;Clipboard&lt;/classname&gt;. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;void ExampleWindow::on_button_copy()
+{
+  get_clipboard()-&amp;gt;set_text("example_custom_target");
+}&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;void ExampleWindow::on_button_copy()
+{
+  get_clipboard()-&amp;gt;set_text("example_custom_target");
+}&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Paste</seg></tuv>
+      <tuv xml:lang="sv"><seg>Klistra in</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>When the user asks to paste data from the &lt;classname&gt;Clipboard&lt;/classname&gt;, you should request a specific format and provide a callback method which will be called with the actual data. For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>När användaren vill klistra in data från &lt;classname&gt;Clipboard&lt;/classname&gt; begär du ett visst format och anger en återanropsfunktion som anropas med själva data. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;void ExampleWindow::on_button_paste()
+{
+  get_clipboard()-&amp;gt;read_text_async(sigc::mem_fun(*this,
+              &amp;amp;ExampleWindow::on_clipboard_received));
+}&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;void ExampleWindow::on_button_paste()
+{
+  get_clipboard()-&amp;gt;read_text_async(sigc::mem_fun(*this,
+              &amp;amp;ExampleWindow::on_clipboard_received));
+}&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Here is an example callback method:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här är ett exempel på en återanropsfunktion:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Discovering the available formats</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ta reda på tillgängliga format</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>To find out what formats are currently available on the &lt;classname&gt;Clipboard&lt;/classname&gt; for pasting, call the &lt;methodname&gt;get_formats()&lt;/methodname&gt; method. Then call a &lt;classname&gt;Gdk::ContentFormats&lt;/classname&gt; method to find out if a format that your application supports is available.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du vill se vilka format som är tillgängliga i &lt;classname&gt;Clipboard&lt;/classname&gt; för inklistring anropar du metoden &lt;methodname&gt;get_formats()&lt;/methodname&gt;. Anropa sedan en metod i &lt;classname&gt;Gdk::ContentFormats&lt;/classname&gt; för att se om ett format som programmet stöder är tillgängligt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Simple</seg></tuv>
+      <tuv xml:lang="sv"><seg>Enkelt</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>This example allows copy and pasting of application-specific data, using the standard text format. Although this is simple, it's not ideal because it does not identify the &lt;classname&gt;Clipboard&lt;/classname&gt; data as being of a particular type.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exemplet gör det möjligt att kopiera och klistra in programspecifika data i standardtextformat. Det är enkelt, men inte idealiskt eftersom data i &lt;classname&gt;Clipboard&lt;/classname&gt; inte identifieras som en viss typ.</seg></tuv>
+    </tu>
 </body>
 </tmx>
