@@ -809843,5 +809843,420 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>&lt;varname&gt;groups&lt;/varname&gt;: A list of groups associated with this item. Groups are essentially arbitrary strings associated with a particular resource. They can be thought of as 'categories' (such as "email", "graphics", etc) or tags for the resource.</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;varname&gt;groups&lt;/varname&gt;: En lista över grupper som hör till posten. Grupperna är godtyckliga strängar som kopplas till en resurs. De kan vara kategorier, till exempel ”e-post” och ”grafik”, eller taggar.</seg></tuv>
     </tu>
-</body>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6080)</prop>
+      <tuv xml:lang="en"><seg>&lt;varname&gt;is_private&lt;/varname&gt;: Whether this resource should be visible only to applications that have registered it or not</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;varname&gt;is_private&lt;/varname&gt;: Anger om resursen bara ska vara synlig för program som har registrerat den</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6084)</prop>
+      <tuv xml:lang="en"><seg>&lt;varname&gt;mime_type&lt;/varname&gt;: The MIME type of the resource</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;varname&gt;mime_type&lt;/varname&gt;: Resursens MIME-typ</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6087)</prop>
+      <tuv xml:lang="en"><seg>In addition to adding items to the list, you can also look up items from the list and modify or remove items.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Förutom att lägga till poster kan du också söka efter dem i listan, ändra dem eller ta bort dem.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6094)</prop>
+      <tuv xml:lang="en"><seg>Looking up Items in the List of Recent Files</seg></tuv>
+      <tuv xml:lang="sv"><seg>Söka i listan över senaste filer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6095)</prop>
+      <tuv xml:lang="en"><seg>To look up recently used files, &lt;classname&gt;RecentManager&lt;/classname&gt; provides several functions. To look up a specific item by its URI, you can use the &lt;methodname&gt;lookup_item()&lt;/methodname&gt; function, which will return a &lt;classname&gt;RecentInfo&lt;/classname&gt; class. If the specified URI did not exist in the list of recent files, &lt;methodname&gt;lookup_item()&lt;/methodname&gt; throws a &lt;classname&gt;RecentManagerError&lt;/classname&gt; exception. For example:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Klassen &lt;classname&gt;RecentManager&lt;/classname&gt; innehåller flera funktioner för att söka efter filer som använts nyligen. Om du vill söka efter en viss post med dess URI använder du funktionen &lt;methodname&gt;lookup_item()&lt;/methodname&gt;, som returnerar ett objekt av typen &lt;classname&gt;RecentInfo&lt;/classname&gt;. Om URI:n inte finns i listan över senaste filer kastar &lt;methodname&gt;lookup_item()&lt;/methodname&gt; ett undantag av typen &lt;classname&gt;RecentManagerError&lt;/classname&gt;. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6117)</prop>
+      <tuv xml:lang="en"><seg>A &lt;classname&gt;RecentInfo&lt;/classname&gt; object is essentially an object containing all of the metadata about a single recently-used file. You can use this object to look up any of the properties listed &lt;link linkend="list-file-metadata"&gt;above&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett objekt av typen &lt;classname&gt;RecentInfo&lt;/classname&gt; innehåller i princip alla metadata för en enskild fil som använts nyligen. Med objektet kan du hämta egenskaperna som listas &lt;link linkend="list-file-metadata"&gt;ovan&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6123)</prop>
+      <tuv xml:lang="en"><seg>If you don't want to look for a specific URI, but instead want to get a list of all recently used items, &lt;classname&gt;RecentManager&lt;/classname&gt; provides the &lt;methodname&gt;get_items()&lt;/methodname&gt; function. The return value of this function is a &lt;classname&gt;std::vector&lt;/classname&gt; of all recently used files. The following code demonstrates how you might get a list of recently used files:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte vill söka efter en viss URI utan i stället vill hämta alla nyligen använda poster, har &lt;classname&gt;RecentManager&lt;/classname&gt; funktionen &lt;methodname&gt;get_items()&lt;/methodname&gt;. Funktionen returnerar en &lt;classname&gt;std::vector&lt;/classname&gt; med alla filer som använts nyligen. Följande kod visar hur du kan hämta listan:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6131)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;auto info_list = recent_manager-&amp;gt;get_items();&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;auto info_list = recent_manager-&amp;gt;get_items();&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6132)</prop>
+      <tuv xml:lang="en"><seg>The maximum age of items in the recently used files list can be set with &lt;methodname&gt;Gtk::Settings::property_gtk_recent_files_max_age()&lt;/methodname&gt;. Default value: 30 days.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan ange den högsta åldern för poster i listan över senaste filer med &lt;methodname&gt;Gtk::Settings::property_gtk_recent_files_max_age()&lt;/methodname&gt;. Standardvärde: 30 dagar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6140)</prop>
+      <tuv xml:lang="en"><seg>Modifying the List of Recent Files</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändra listan över senaste filer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6141)</prop>
+      <tuv xml:lang="en"><seg>There may be times when you need to modify the list of recent files. For instance, if a file is moved or renamed, you may need to update the file's location in the recent files list so that it doesn't point to an incorrect location. You can update an item's location by using &lt;methodname&gt;move_item()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ibland behöver du ändra listan över senaste filer. Om en fil till exempel flyttas eller byter namn behöver du kanske uppdatera filens plats i listan, så att den inte pekar på fel plats. Ändra filens plats med &lt;methodname&gt;move_item()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6148)</prop>
+      <tuv xml:lang="en"><seg>In addition to changing a file's URI, you can also remove items from the list, either one at a time or by clearing them all at once. The former is accomplished with &lt;methodname&gt;remove_item()&lt;/methodname&gt;, the latter with &lt;methodname&gt;purge_items()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan ändra en fils URI eller ta bort poster ur listan, en i taget eller alla på en gång. Använd &lt;methodname&gt;remove_item()&lt;/methodname&gt; för att ta bort en post och &lt;methodname&gt;purge_items()&lt;/methodname&gt; för att tömma listan.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6155)</prop>
+      <tuv xml:lang="en"><seg>The functions &lt;methodname&gt;move_item()&lt;/methodname&gt;, &lt;methodname&gt;remove_item()&lt;/methodname&gt; and &lt;methodname&gt;purge_items()&lt;/methodname&gt; have no effect on the actual files that are referred to by the URIs, they only modify the list of recent files.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Funktionerna &lt;methodname&gt;move_item()&lt;/methodname&gt;, &lt;methodname&gt;remove_item()&lt;/methodname&gt; och &lt;methodname&gt;purge_items()&lt;/methodname&gt; påverkar inte filerna som URI:erna pekar på. De ändrar bara listan över senaste filer.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6167)</prop>
+      <tuv xml:lang="en"><seg>FileChooser and FileDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>FileChooser och FileDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6169)</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;FileChooser&lt;/classname&gt; is an interface that can be implemented by widgets displaying a list of files. &lt;application&gt;gtkmm&lt;/application&gt; provides three built-in implementations for choosing recent files or other files: &lt;classname&gt;FileChooserWidget&lt;/classname&gt;, &lt;classname&gt;FileChooserDialog&lt;/classname&gt;, and &lt;classname&gt;FileChooserNative&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;FileChooser&lt;/classname&gt; är ett gränssnitt som kan implementeras av widgetar som visar en lista med filer. &lt;application&gt;gtkmm&lt;/application&gt; har tre inbyggda implementationer för att välja senaste filer eller andra filer: &lt;classname&gt;FileChooserWidget&lt;/classname&gt;, &lt;classname&gt;FileChooserDialog&lt;/classname&gt; och &lt;classname&gt;FileChooserNative&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6178)</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;FileChooserWidget&lt;/classname&gt; is a simple widget for displaying a list of recently used files or other files. &lt;classname&gt;FileChooserWidget&lt;/classname&gt; is the basic building block for &lt;classname&gt;FileChooserDialog&lt;/classname&gt;, but you can embed it into your user interface if you want to.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;FileChooserWidget&lt;/classname&gt; är en enkel widget som visar en lista över nyligen använda filer eller andra filer. &lt;classname&gt;FileChooserWidget&lt;/classname&gt; är grundkomponenten i &lt;classname&gt;FileChooserDialog&lt;/classname&gt;, men du kan också bädda in den i användargränssnittet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6185)</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;FileChooser&lt;/classname&gt; and the classes that implement it are deprecated since &lt;application&gt;gtkmm&lt;/application&gt; 4.10. They have been replaced by &lt;classname&gt;FileDialog&lt;/classname&gt;, which is available since &lt;application&gt;gtkmm&lt;/application&gt; 4.10.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Klassen &lt;classname&gt;FileChooser&lt;/classname&gt; och dess implementationer är föråldrade sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10. De har ersatts av &lt;classname&gt;FileDialog&lt;/classname&gt;, som finns sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6191)</prop>
+      <tuv xml:lang="en"><seg>Simple FileDialog example</seg></tuv>
+      <tuv xml:lang="sv"><seg>Enkelt FileDialog-exempel</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6193)</prop>
+      <tuv xml:lang="en"><seg>Shown below is a simple example of how to use the &lt;classname&gt;FileDialog&lt;/classname&gt; class in a program. This simple program has a menubar with a &lt;guimenuitem&gt;File Dialog&lt;/guimenuitem&gt; menu item. When you select this menu item, a dialog pops up showing a list of files. If you select &lt;guimenuitem&gt;Recent&lt;/guimenuitem&gt; in the sidebar, the list of recently used files is shown.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här visas ett enkelt exempel på hur klassen &lt;classname&gt;FileDialog&lt;/classname&gt; används i ett program. Programmet har en menyrad med menyobjektet &lt;guimenuitem&gt;Fildialog&lt;/guimenuitem&gt;. När du väljer menyobjektet visas en dialogruta med en fillista. Om du väljer &lt;guimenuitem&gt;Senaste&lt;/guimenuitem&gt; i sidofältet visas listan över filer som använts nyligen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6203)</prop>
+      <tuv xml:lang="en"><seg>If this is the first time you're using a program that uses the Recent Files framework, the dialog may be empty at first. Otherwise it should show the list of recently used documents registered by other applications.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om det är första gången du använder ett program med ramverket för senaste filer kan dialogrutan vara tom till en början. Annars bör den visa dokument som andra program har registrerat i listan.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6210)</prop>
+      <tuv xml:lang="en"><seg>After selecting the &lt;guimenuitem&gt;File Dialog&lt;/guimenuitem&gt; menu item and the &lt;guimenuitem&gt;Recent&lt;/guimenuitem&gt; sidebar item, you should see something similar to the following window.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När du har valt menyobjektet &lt;guimenuitem&gt;Fildialog&lt;/guimenuitem&gt; och sidofältsobjektet &lt;guimenuitem&gt;Senaste&lt;/guimenuitem&gt; bör ett fönster som liknar det här visas.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6216)</prop>
+      <tuv xml:lang="en"><seg>external ref='figures/recentfiles.png' md5='2ca280c98b5c8822ad48ca40f7ce0bb4'</seg></tuv>
+      <tuv xml:lang="sv"><seg>external ref='figures/recentfiles.png' md5='2ca280c98b5c8822ad48ca40f7ce0bb4'</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6218)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/recent_files"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/recent_files"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6219)</prop>
+      <tuv xml:lang="en"><seg>The constructor for &lt;classname&gt;ExampleWindow&lt;/classname&gt; creates the menu and the toolbar using &lt;classname&gt;Builder&lt;/classname&gt; (see &lt;xref linkend="chapter-menus-and-toolbars"/&gt; for more information). It then adds the menu and the toolbar to the window.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Konstruktorn för &lt;classname&gt;ExampleWindow&lt;/classname&gt; skapar menyn och verktygsfältet med &lt;classname&gt;Builder&lt;/classname&gt; (se &lt;xref linkend="chapter-menus-and-toolbars"/&gt; för mer information). Sedan lägger den till menyn och verktygsfältet i fönstret.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6227)</prop>
+      <tuv xml:lang="en"><seg>Filtering Files</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filtrera filer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6228)</prop>
+      <tuv xml:lang="en"><seg>For any of the &lt;classname&gt;FileChooser&lt;/classname&gt; classes, if you don't wish to display all of the items in the list of files, you can filter the list to show only those that you want. You can filter the list with the help of the &lt;classname&gt;FileFilter&lt;/classname&gt; class. This class allows you to filter files by their name (&lt;methodname&gt;add_pattern()&lt;/methodname&gt;), or their mime type (&lt;methodname&gt;add_mime_type()&lt;/methodname&gt;).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du inte vill visa alla filer i listan kan du filtrera den i vilken som helst av klasserna &lt;classname&gt;FileChooser&lt;/classname&gt;. Klassen &lt;classname&gt;FileFilter&lt;/classname&gt; kan filtrera filer efter namn med &lt;methodname&gt;add_pattern()&lt;/methodname&gt; eller efter MIME-typ med &lt;methodname&gt;add_mime_type()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6237)</prop>
+      <tuv xml:lang="en"><seg>After you've created and set up the filter to match only the items you want, you can apply a filter to a chooser widget with the &lt;methodname&gt;FileChooser::add_filter()&lt;/methodname&gt; function.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När du har skapat och konfigurerat ett filter kan du använda det på en väljarwidget med funktionen &lt;methodname&gt;FileChooser::add_filter()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6247)</prop>
+      <tuv xml:lang="en"><seg>Keyboard and Mouse Events</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tangentbords- och mushändelser</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6248)</prop>
+      <tuv xml:lang="en"><seg>Event signals differ in some ways from other signals. These differences are described in the &lt;link linkend="sec-eventsignals"&gt;Event signals&lt;/link&gt; section in the appendix. Here we will use keyboard events and mouse events to show how events can be used in a program.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Signaler för händelser skiljer sig på några sätt från andra signaler. Skillnaderna beskrivs i avsnittet &lt;link linkend="sec-eventsignals"&gt;Signaler för händelser&lt;/link&gt; i appendixet. Här används tangentbords- och mushändelser för att visa hur händelser kan användas i ett program.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6255)</prop>
+      <tuv xml:lang="en"><seg>Overview</seg></tuv>
+      <tuv xml:lang="sv"><seg>Översikt</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6257)</prop>
+      <tuv xml:lang="en"><seg>Whenever you press or release a key, an event is emitted. You can add an event controller and connect a signal handler to handle such events.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Varje gång du trycker på eller släpper en tangent skickas en händelse ut. Du kan lägga till en händelsekontroller och koppla en signalhanterare till den för att hantera sådana händelser.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6261)</prop>
+      <tuv xml:lang="en"><seg>The event signal handler will receive arguments that depend on the type of event. For key press events the arguments are (&lt;type&gt;guint&lt;/type&gt; &lt;varname&gt;keyval&lt;/varname&gt;, &lt;type&gt;guint&lt;/type&gt; &lt;varname&gt;keycode&lt;/varname&gt;, &lt;type&gt;Gdk::ModifierType&lt;/type&gt; &lt;varname&gt;state&lt;/varname&gt;). As described in the &lt;link linkend="sec-eventsignals"&gt;appendix&lt;/link&gt;, the key press event signal handler returns a &lt;type&gt;bool&lt;/type&gt; value, to indicate that the signal is fully handled (&lt;literal&gt;true&lt;/literal&gt;) or allow event propagation (&lt;literal&gt;false&lt;/literal&gt;).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Signalhanteraren för händelsen får argument som beror på händelsetypen. Vid en tangentnedtryckning är argumenten (&lt;type&gt;guint&lt;/type&gt; &lt;varname&gt;keyval&lt;/varname&gt;, &lt;type&gt;guint&lt;/type&gt; &lt;varname&gt;keycode&lt;/varname&gt;, &lt;type&gt;Gdk::ModifierType&lt;/type&gt; &lt;varname&gt;state&lt;/varname&gt;). Som beskrivs i &lt;link linkend="sec-eventsignals"&gt;appendixet&lt;/link&gt; returnerar signalhanteraren ett &lt;type&gt;bool&lt;/type&gt;-värde som anger om händelsen har hanterats helt (&lt;literal&gt;true&lt;/literal&gt;) eller om händelsen ska skickas vidare (&lt;literal&gt;false&lt;/literal&gt;).</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6270)</prop>
+      <tuv xml:lang="en"><seg>To determine which key was pressed or released, you read the value of the &lt;varname&gt;keyval&lt;/varname&gt; argument and compare it with a constant in the &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtk/tree/main/gdk/gdkkeysyms.h"&gt; &lt;filename&gt;&amp;lt;gdk/gdkkeysyms.h&amp;gt;&lt;/filename&gt;&lt;/link&gt; header file. The states of modifier keys (shift, ctrl, etc.) are available as bit-flags in &lt;varname&gt;state&lt;/varname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Läs värdet i argumentet &lt;varname&gt;keyval&lt;/varname&gt; och jämför det med en konstant i filen &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtk/tree/main/gdk/gdkkeysyms.h"&gt; &lt;filename&gt;&amp;lt;gdk/gdkkeysyms.h&amp;gt;&lt;/filename&gt;&lt;/link&gt; för att ta reda på vilken tangent som trycktes ned eller släpptes. Tillståndet för modifierartangenter, till exempel Skift och Ctrl, finns som bitflaggor i &lt;varname&gt;state&lt;/varname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6278)</prop>
+      <tuv xml:lang="en"><seg>Here's a simple example:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här är ett enkelt exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6304)</prop>
+      <tuv xml:lang="en"><seg>In this example there are three keyboard shortcuts: &lt;keycap&gt;Alt&lt;/keycap&gt;+&lt;keycap&gt;1&lt;/keycap&gt; selects the first radio button, &lt;keycap&gt;Alt&lt;/keycap&gt;+&lt;keycap&gt;2&lt;/keycap&gt; selects the second one, and the &lt;keycap&gt;Esc&lt;/keycap&gt; key closes the window.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det här exemplet finns tre tangentbordsgenvägar: &lt;keycap&gt;Alt&lt;/keycap&gt;+&lt;keycap&gt;1&lt;/keycap&gt; väljer den första alternativknappen, &lt;keycap&gt;Alt&lt;/keycap&gt;+&lt;keycap&gt;2&lt;/keycap&gt; väljer den andra och tangenten &lt;keycap&gt;Esc&lt;/keycap&gt; stänger fönstret.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6312)</prop>
+      <tuv xml:lang="en"><seg>Keyboard Events - Simple</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tangentbordshändelser – enkelt exempel</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6314)</prop>
+      <tuv xml:lang="en"><seg>external ref='figures/events_simple.png' md5='59e69135f7b646af1a9f528eba13a5df'</seg></tuv>
+      <tuv xml:lang="sv"><seg>external ref='figures/events_simple.png' md5='59e69135f7b646af1a9f528eba13a5df'</seg></tuv>
+    </tu>
+
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6318)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/events/keyboard_simple/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/events/keyboard_simple/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6323)</prop>
+        <tuv xml:lang="en"><seg>Event Propagation</seg></tuv>
+        <tuv xml:lang="sv"><seg>Händelsespridning</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6325)</prop>
+        <tuv xml:lang="en"><seg>As described in the &lt;link linkend="signal-handler-sequence"&gt;appendix&lt;/link&gt; event signals are propagated in 3 phases: &lt;_:orderedlist-1/&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>Som beskrivs i &lt;link linkend="signal-handler-sequence"&gt;appendixet&lt;/link&gt; sprids händelsesignaler i tre faser: &lt;_:orderedlist-1/&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6329)</prop>
+        <tuv xml:lang="en"><seg>Capture phase - runs from the toplevel down to the event widget.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Infångningsfasen – går från toppnivåfönstret ned till widgeten som tar emot händelsen.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6330)</prop>
+        <tuv xml:lang="en"><seg>Target phase - runs only on the event widget.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Målfasen – körs endast för widgeten som tar emot händelsen.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6331)</prop>
+        <tuv xml:lang="en"><seg>Bubble phase - runs from the event widget up to the toplevel.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Bubblingsfasen – går från widgeten som tar emot händelsen upp till toppnivåfönstret.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6334)</prop>
+        <tuv xml:lang="en"><seg>A keyboard event is first sent to the toplevel window (&lt;classname&gt;Gtk::Window&lt;/classname&gt;), where it will be checked for any keyboard shortcuts that may be set (accelerator keys and mnemonics, used for selecting menu items from the keyboard). After this (and assuming the event wasn't handled), it is propagated down until it reaches the widget which has keyboard focus. The event will then propagate up until it reaches the top-level widget, or until you stop the propagation by returning &lt;literal&gt;true&lt;/literal&gt; from an event handler.</seg></tuv>
+        <tuv xml:lang="sv"><seg>En tangentbordshändelse skickas först till toppnivåfönstret (&lt;classname&gt;Gtk::Window&lt;/classname&gt;), där eventuella tangentbordsgenvägar kontrolleras (snabbtangenter och mnemoniska tecken som används för att välja menyalternativ med tangentbordet). Om händelsen inte hanteras där sprids den nedåt tills den når widgeten med tangentbordsfokus. Sedan sprids den uppåt tills den når widgeten på toppnivån eller tills du stoppar spridningen genom att returnera &lt;literal&gt;true&lt;/literal&gt; från en händelsehanterare.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6344)</prop>
+        <tuv xml:lang="en"><seg>Notice, that after canceling an event, no other function will be called (even if it is from the same widget).</seg></tuv>
+        <tuv xml:lang="sv"><seg>Observera att när du avbryter en händelse anropas ingen annan funktion, inte ens en funktion i samma widget.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6352)</prop>
+        <tuv xml:lang="en"><seg>In this example there are 9 &lt;classname&gt;EventControllerKey&lt;/classname&gt;s, 3 in each of a &lt;classname&gt;Gtk::Window&lt;/classname&gt;, a &lt;classname&gt;Gtk::Box&lt;/classname&gt; and a &lt;classname&gt;Gtk::Label&lt;/classname&gt;. In each of the widgets there is one event controller for each propagation phase.</seg></tuv>
+        <tuv xml:lang="sv"><seg>I det här exemplet finns nio instanser av &lt;classname&gt;EventControllerKey&lt;/classname&gt;, tre i vart och ett av &lt;classname&gt;Gtk::Window&lt;/classname&gt;, &lt;classname&gt;Gtk::Box&lt;/classname&gt; och &lt;classname&gt;Gtk::Label&lt;/classname&gt;. I var och en av widgetarna finns en händelsekontroller för varje spridningsfas.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6358)</prop>
+        <tuv xml:lang="en"><seg>The purpose of this example is to show the steps the event takes when it is emitted.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Syftet med exemplet är att visa vilka steg en händelse går igenom när den skickas ut.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6361)</prop>
+        <tuv xml:lang="en"><seg>When you write in the label, a key press event will be emitted, which will go first, in the capture phase, to the toplevel window (&lt;classname&gt;Gtk::Window&lt;/classname&gt;), then down to its child, the box, then to the box's child, the label with the keyboard focus. In the target phase the event goes only to the widget with the keyboard focus (the label). In the bubble phase the event goes first to the widget with the keyboard focus (the label), then to its parent (the box), then to the box's parent (the window). If the event propagates all the way down to the label and then up to the window without being stopped, the text you're writing will appear in the &lt;classname&gt;Label&lt;/classname&gt; above the &lt;classname&gt;Label&lt;/classname&gt; you're writing in.</seg></tuv>
+        <tuv xml:lang="sv"><seg>När du skriver i etiketten skickas en tangentnedtryckningshändelse. Först går den i infångningsfasen till toppnivåfönstret (&lt;classname&gt;Gtk::Window&lt;/classname&gt;), sedan ned till dess underordnade widget, rutan, och vidare till rutans underordnade widget, etiketten med tangentbordsfokus. I målfasen skickas händelsen endast till widgeten med tangentbordsfokus (etiketten). I bubblingsfasen går händelsen först till widgeten med tangentbordsfokus (etiketten), sedan till dess överordnade widget (rutan) och vidare till rutans överordnade widget (fönstret). Om händelsen sprids hela vägen ned till etiketten och sedan upp till fönstret utan att stoppas, visas texten du skriver i etiketten &lt;classname&gt;Label&lt;/classname&gt; ovanför den &lt;classname&gt;Label&lt;/classname&gt; du skriver i.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6376)</prop>
+        <tuv xml:lang="en"><seg>Keyboard Events - Event Propagation</seg></tuv>
+        <tuv xml:lang="sv"><seg>Tangentbordshändelser – händelsespridning</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6382)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/events/keyboard_propagation/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/events/keyboard_propagation/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6387)</prop>
+        <tuv xml:lang="en"><seg>Mouse Events</seg></tuv>
+        <tuv xml:lang="sv"><seg>Mushändelser</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6389)</prop>
+        <tuv xml:lang="en"><seg>Mouse events are similar to keyboard events. There are some differences, though. &lt;_:itemizedlist-1/&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>Mushändelser liknar tangentbordshändelser, men det finns några skillnader: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6392)</prop>
+        <tuv xml:lang="en"><seg>You use &lt;classname&gt;Gtk::GestureClick&lt;/classname&gt; instead of &lt;classname&gt;Gtk::EventControllerKey&lt;/classname&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Använd &lt;classname&gt;Gtk::GestureClick&lt;/classname&gt; i stället för &lt;classname&gt;Gtk::EventControllerKey&lt;/classname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6394)</prop>
+        <tuv xml:lang="en"><seg>There are other event classes that can be used for handling mouse events, for instance &lt;classname&gt;Gtk::EventControllerMotion&lt;/classname&gt; and &lt;classname&gt;Gtk::EventControllerScroll&lt;/classname&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det finns andra händelseklasser som kan hantera mushändelser, till exempel &lt;classname&gt;Gtk::EventControllerMotion&lt;/classname&gt; och &lt;classname&gt;Gtk::EventControllerScroll&lt;/classname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6397)</prop>
+        <tuv xml:lang="en"><seg>Many signal handlers don't return a &lt;literal&gt;bool&lt;/literal&gt;. You can't stop those events from propagating.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Många signalhanterare returnerar inte en &lt;literal&gt;bool&lt;/literal&gt;. Därför kan du inte stoppa spridningen av dessa händelser.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6402)</prop>
+        <tuv xml:lang="en"><seg>The event classes that handle mouse events are also useful for handling events from touchscreens. There are also many subclasses of &lt;classname&gt;Gtk::EventController&lt;/classname&gt; which are only (or mainly) useful for touchscreens. Examples: &lt;classname&gt;Gtk::GestureRotate&lt;/classname&gt;, &lt;classname&gt;Gtk::GestureZoom&lt;/classname&gt;, &lt;classname&gt;Gtk::GestureSwipe&lt;/classname&gt;, &lt;classname&gt;Gtk::GestureLongPress&lt;/classname&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Händelseklasserna som hanterar mushändelser är också användbara för pekskärmshändelser. Det finns dessutom flera underklasser till &lt;classname&gt;Gtk::EventController&lt;/classname&gt; som bara, eller främst, är användbara för pekskärmar. Exempel: &lt;classname&gt;Gtk::GestureRotate&lt;/classname&gt;, &lt;classname&gt;Gtk::GestureZoom&lt;/classname&gt;, &lt;classname&gt;Gtk::GestureSwipe&lt;/classname&gt; och &lt;classname&gt;Gtk::GestureLongPress&lt;/classname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6411)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1EventController.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1EventController.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6415)</prop>
+        <tuv xml:lang="en"><seg>This is an expanded version of the simple keyboard events example.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det här är en utökad version av det enkla exemplet med tangentbordshändelser.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6426)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/events/mouse/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/events/mouse/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6432)</prop>
+        <tuv xml:lang="en"><seg>Timeouts, I/O and Idle Functions</seg></tuv>
+        <tuv xml:lang="sv"><seg>Tidsgränser, I/O och vilofunktioner</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6435)</prop>
+        <tuv xml:lang="en"><seg>Timeouts</seg></tuv>
+        <tuv xml:lang="sv"><seg>Tidsgränser</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6437)</prop>
+        <tuv xml:lang="en"><seg>You may be wondering how to make &lt;application&gt;gtkmm&lt;/application&gt; do useful work while it's idling along. Happily, you have several options. Using the following methods you can create a timeout method that will be called every few milliseconds.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kanske undrar hur du får &lt;application&gt;gtkmm&lt;/application&gt; att utföra arbete medan programmet väntar. Det finns flera sätt. Med metoderna nedan kan du skapa en metod som anropas med några millisekunders mellanrum.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6447)</prop>
+        <tuv xml:lang="en"><seg>The first argument is a &lt;classname&gt;slot&lt;/classname&gt; you wish to have called when the timeout occurs. The second argument is the number of milliseconds between calls to that method. You receive a &lt;classname&gt;sigc::connection&lt;/classname&gt; object that can be used to deactivate the connection using its &lt;methodname&gt;disconnect()&lt;/methodname&gt; method:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det första argumentet är en &lt;classname&gt;slot&lt;/classname&gt; som ska anropas när tidsgränsen löper ut. Det andra argumentet anger antalet millisekunder mellan anropen. Du får ett &lt;classname&gt;sigc::connection&lt;/classname&gt;-objekt som kan användas för att inaktivera anslutningen med metoden &lt;methodname&gt;disconnect()&lt;/methodname&gt;:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6458)</prop>
+        <tuv xml:lang="en"><seg>Another way of destroying the connection is your signal handler. It has to be of the type &lt;classname&gt;sigc::slot&amp;lt;bool()&amp;gt;&lt;/classname&gt;. As you see from the definition your signal handler has to return a value of the type &lt;literal&gt;bool&lt;/literal&gt;. A definition of a sample method might look like this:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan också avsluta anslutningen i signalhanteraren. Den ska vara av typen &lt;classname&gt;sigc::slot&amp;lt;bool()&amp;gt;&lt;/classname&gt;. Som du ser i definitionen måste signalhanteraren returnera ett värde av typen &lt;literal&gt;bool&lt;/literal&gt;. En exempelmetod kan se ut så här:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6469)</prop>
+        <tuv xml:lang="en"><seg>You can stop the timeout method by returning &lt;literal&gt;false&lt;/literal&gt; from your signal handler. Therefore, if you want your method to be called repeatedly, it should return &lt;literal&gt;true&lt;/literal&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du stoppar tidsgränsmetoden genom att returnera &lt;literal&gt;false&lt;/literal&gt; från signalhanteraren. Om du vill att metoden ska anropas upprepade gånger ska den därför returnera &lt;literal&gt;true&lt;/literal&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6475)</prop>
+        <tuv xml:lang="en"><seg>Here's an example of this technique:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Här är ett exempel på den här tekniken:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6479)</prop>
+        <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/timeout/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/timeout/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6484)</prop>
+        <tuv xml:lang="en"><seg>Monitoring I/O</seg></tuv>
+        <tuv xml:lang="sv"><seg>Övervaka in- och utdata</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6486)</prop>
+        <tuv xml:lang="en"><seg>A nifty feature of Glib (one of the libraries underlying &lt;application&gt;gtkmm&lt;/application&gt;) is the ability to have it check for data on a file descriptor for you. This is especially useful for networking applications. The following method is used to do this:</seg></tuv>
+        <tuv xml:lang="sv"><seg>En användbar funktion i Glib (ett av biblioteken som &lt;application&gt;gtkmm&lt;/application&gt; bygger på) är att låta biblioteket kontrollera om det finns data på en fildeskriptor. Det är särskilt användbart i nätverksprogram. Följande metod används för detta:</seg></tuv>
+      </tu>
+  </body>
 </tmx>
