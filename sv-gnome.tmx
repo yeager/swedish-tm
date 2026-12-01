@@ -810367,5 +810367,119 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
         <tuv xml:lang="en"><seg>Memory management</seg></tuv>
         <tuv xml:lang="sv"><seg>Minneshantering</seg></tuv>
       </tu>
-  </body>
+        <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6620)</prop>
+        <tuv xml:lang="en"><seg>Normal C++ memory management</seg></tuv>
+        <tuv xml:lang="sv"><seg>Vanlig minneshantering i C++</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6622)</prop>
+        <tuv xml:lang="en"><seg>&lt;application&gt;gtkmm&lt;/application&gt; allows the programmer to control the lifetime (that is, the construction and destruction) of any widget in the same manner as any other &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; object. This flexibility allows you to use &lt;literal&gt;new&lt;/literal&gt; and &lt;literal&gt;delete&lt;/literal&gt; to create and destroy objects dynamically or to use regular class members (that are destroyed automatically when the class is destroyed) or to use local instances (that are destroyed when the instance goes out of scope). This flexibility is not present in some &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; GUI toolkits, which restrict the programmer to only a subset of &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;'s memory management features.</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;application&gt;gtkmm&lt;/application&gt; låter programmeraren styra livslängden (det vill säga skapandet och förstöringen) för en widget på samma sätt som för andra &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-objekt. Flexibiliteten gör att du kan använda &lt;literal&gt;new&lt;/literal&gt; och &lt;literal&gt;delete&lt;/literal&gt; för att skapa och förstöra objekt dynamiskt, använda vanliga klassmedlemmar (som förstörs automatiskt när klassen förstörs) eller använda lokala instanser (som förstörs när de går ur räckvidd). Denna flexibilitet saknas i vissa grafiska verktygslådor för &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;, där programmeraren bara får använda en begränsad del av &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;:s funktioner för minneshantering.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6633)</prop>
+        <tuv xml:lang="en"><seg>An important difference in &lt;application&gt;gtkmm&lt;/application&gt;-4.0 vs. older versions is that a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; widgetʼs destruction no longer causes the widget to be destroyed if itʼs within a parent; in that case the C GtkWidget stays alive. If you had relied on that behavior in an older version, in &lt;application&gt;gtkmm&lt;/application&gt;-4.0 you must now remove the widget from its parent first. See &lt;link linkend="changes-gtkmm4"&gt;Changes in &lt;application&gt;gtkmm&lt;/application&gt;-4.0&lt;/link&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>En viktig skillnad mellan &lt;application&gt;gtkmm&lt;/application&gt;-4.0 och äldre versioner är att en widget i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; inte längre förstörs när C++-objektet förstörs, om widgeten fortfarande har en förälder. I så fall lever C-widgeten GtkWidget vidare. Om du förlitade dig på det beteendet i en äldre version måste du i &lt;application&gt;gtkmm&lt;/application&gt;-4.0 först ta bort widgeten från dess förälder. Se &lt;link linkend="changes-gtkmm4"&gt;Ändringar i &lt;application&gt;gtkmm&lt;/application&gt;-4.0&lt;/link&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6640)</prop>
+        <tuv xml:lang="en"><seg>Here are some examples of normal &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; memory management:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Här följer några exempel på vanlig minneshantering i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6643)</prop>
+        <tuv xml:lang="en"><seg>Class Scope widgets</seg></tuv>
+        <tuv xml:lang="sv"><seg>Widgetar som klassmedlemmar</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6644)</prop>
+        <tuv xml:lang="en"><seg>If a programmer does not need dynamic memory allocation, automatic widgets in class scope may be used. One advantage of automatic widgets in class scope is that memory management is grouped in one place. The programmer does not risk memory leaks from failing to &lt;literal&gt;delete&lt;/literal&gt; a widget.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Om programmeraren inte behöver dynamisk minnesallokering kan automatiska widgetar användas som klassmedlemmar. En fördel med det är att minneshanteringen samlas på ett ställe. Programmeraren riskerar inte minnesläckor för att ha glömt att använda &lt;literal&gt;delete&lt;/literal&gt; för en widget.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6650)</prop>
+        <tuv xml:lang="en"><seg>The primary disadvantage of using class scope widgets is revealing the class implementation rather than the class interface in the class header.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Den främsta nackdelen med att använda widgetar som klassmedlemmar är att klasshuvudet visar klassens implementation i stället för bara dess gränssnitt.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6666)</prop>
+        <tuv xml:lang="en"><seg>Function scope widgets</seg></tuv>
+        <tuv xml:lang="sv"><seg>Lokala widgetar i funktioner</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6667)</prop>
+        <tuv xml:lang="en"><seg>If a programmer does not need a class scope widget, a function scope widget may also be used. The advantages to function scope over class scope are the increased data hiding and reduced dependencies.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Om programmeraren inte behöver en widget som klassmedlem kan den i stället vara lokal i en funktion. Jämfört med klassmedlemmar ger funktionslokala widgetar bättre inkapsling och färre beroenden.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6679)</prop>
+        <tuv xml:lang="en"><seg>However, this technique is rarely useful. Most widgets can't safely be created before the application has been registered or activated. They can't safely be deleted after &lt;methodname&gt;Gtk::Application::run()&lt;/methodname&gt; or &lt;methodname&gt;Gtk::Application::make_window_and_run()&lt;/methodname&gt; returns.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Den här tekniken är dock sällan användbar. De flesta widgetar kan inte skapas på ett säkert sätt innan programmet har registrerats eller aktiverats. De kan inte heller förstöras på ett säkert sätt efter att &lt;methodname&gt;Gtk::Application::run()&lt;/methodname&gt; eller &lt;methodname&gt;Gtk::Application::make_window_and_run()&lt;/methodname&gt; har returnerat.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6689)</prop>
+        <tuv xml:lang="en"><seg>Dynamic allocation with new and delete</seg></tuv>
+        <tuv xml:lang="sv"><seg>Dynamisk allokering med new och delete</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6690)</prop>
+        <tuv xml:lang="en"><seg>Usually, the programmer will prefer to allow containers to automatically destroy their children by creating them using &lt;function&gt;Gtk::make_managed()&lt;/function&gt; (see below). This is not strictly required, as the &lt;literal&gt;new&lt;/literal&gt; and &lt;literal&gt;delete&lt;/literal&gt; operators may also be used, but modern &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; style discourages those in favor of safer models of memory management, so it is better to create widgets using &lt;function&gt;Gtk::make_managed()&lt;/function&gt; and let their parent destroy them, than to manually perform dynamic allocation.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Vanligen föredrar programmeraren att låta behållare automatiskt förstöra sina barnwidgetar genom att skapa dem med &lt;function&gt;Gtk::make_managed()&lt;/function&gt; (se nedan). Det är inte ett krav; operatorerna &lt;literal&gt;new&lt;/literal&gt; och &lt;literal&gt;delete&lt;/literal&gt; kan också användas. Men modern &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-stil avråder från dem till förmån för säkrare minneshantering. Därför är det bättre att skapa widgetar med &lt;function&gt;Gtk::make_managed()&lt;/function&gt; och låta den överordnade behållaren förstöra dem än att själv sköta den dynamiska allokeringen.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6703)</prop>
+        <tuv xml:lang="en"><seg>Here, the programmer deletes &lt;varname&gt;pButton&lt;/varname&gt; to prevent a memory leak.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Här tar programmeraren bort &lt;varname&gt;pButton&lt;/varname&gt; för att förhindra en minnesläcka.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6710)</prop>
+        <tuv xml:lang="en"><seg>Managed Widgets</seg></tuv>
+        <tuv xml:lang="sv"><seg>Hanterade widgetar</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6712)</prop>
+        <tuv xml:lang="en"><seg>Alternatively, you can let a widget's container control when the widget is destroyed. In most cases, you want a widget to last only as long as the container it is in. To delegate the management of a widget's lifetime to its container, create it with &lt;function&gt;Gtk::make_managed()&lt;/function&gt; and then pack it into its container with &lt;methodname&gt;Gtk::Box::append()&lt;/methodname&gt; or a similar method. Now the widget will be destroyed whenever its container is destroyed.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan också låta en widgets behållare bestämma när widgeten ska förstöras. I de flesta fall vill du att en widget ska finnas kvar lika länge som behållaren den ligger i. Låt behållaren hantera widgetens livslängd genom att skapa den med &lt;function&gt;Gtk::make_managed()&lt;/function&gt; och sedan lägga till den i behållaren med &lt;methodname&gt;Gtk::Box::append()&lt;/methodname&gt; eller en liknande metod. Då förstörs widgeten när behållaren förstörs.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6722)</prop>
+        <tuv xml:lang="en"><seg>Dynamic allocation with make_managed() and append()</seg></tuv>
+        <tuv xml:lang="sv"><seg>Dynamisk allokering med make_managed() och append()</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6724)</prop>
+        <tuv xml:lang="en"><seg>&lt;application&gt;gtkmm&lt;/application&gt; provides ways including the &lt;function&gt;make_managed()&lt;/function&gt; function and &lt;methodname&gt;Gtk::Box::append()&lt;/methodname&gt; method to simplify creation and destruction of widgets whose lifetime can be managed by a parent.</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;application&gt;gtkmm&lt;/application&gt; erbjuder bland annat funktionen &lt;function&gt;make_managed()&lt;/function&gt; och metoden &lt;methodname&gt;Gtk::Box::append()&lt;/methodname&gt; för att förenkla skapandet och förstöringen av widgetar vars livslängd kan hanteras av en förälder.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6730)</prop>
+        <tuv xml:lang="en"><seg>Every widget except a top-level window must be added to a parent container in order to be displayed. The &lt;function&gt;manage()&lt;/function&gt; function marks a widget so that when that widget is added to a parent container, said container becomes responsible for deleting the widget, meaning the user no longer needs to do so. The original way to create widgets whose lifetime is managed by their parent in this way was to call &lt;function&gt;manage()&lt;/function&gt;, passing in the result of a &lt;literal&gt;new&lt;/literal&gt; expression that created a dynamically allocated widget.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Alla widgetar utom fönster på toppnivå måste läggas till i en överordnad behållare för att visas. Funktionen &lt;function&gt;manage()&lt;/function&gt; markerar en widget så att den överordnade behållaren tar ansvar för att ta bort widgeten när den läggs till där. Användaren behöver då inte göra det själv. Det ursprungliga sättet att skapa widgetar vars livslängd hanteras av föräldern var att anropa &lt;function&gt;manage()&lt;/function&gt; med resultatet av ett &lt;literal&gt;new&lt;/literal&gt;-uttryck som skapade en dynamiskt allokerad widget.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6740)</prop>
+        <tuv xml:lang="en"><seg>However, usually, when you create such a widget, you will already know that its parent container should be responsible for destroying it. In addition, modern &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; style discourages use of the &lt;literal&gt;new&lt;/literal&gt; operator, which was required when passing a newly created widget to &lt;function&gt;manage()&lt;/function&gt;. Therefore, &lt;application&gt;gtkmm&lt;/application&gt; has added &lt;function&gt;make_managed()&lt;/function&gt;, which combines creation and marking with &lt;function&gt;manage()&lt;/function&gt; into a single step. This avoids you having to write &lt;literal&gt;new&lt;/literal&gt;, which is discouraged in modern &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; style, and more clearly expresses intent to create a managed widget.</seg></tuv>
+        <tuv xml:lang="sv"><seg>När du skapar en sådan widget vet du vanligtvis redan att den överordnade behållaren ska ansvara för att förstöra den. Modern &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-stil avråder dessutom från operatorn &lt;literal&gt;new&lt;/literal&gt;, som krävdes när en nyskapad widget skickades till &lt;function&gt;manage()&lt;/function&gt;. Därför har &lt;application&gt;gtkmm&lt;/application&gt; lagt till &lt;function&gt;make_managed()&lt;/function&gt;, som kombinerar skapandet av widgeten och markeringen med &lt;function&gt;manage()&lt;/function&gt; i ett enda steg. Du slipper då skriva &lt;literal&gt;new&lt;/literal&gt;, vilket avråds i modern &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-stil, och det blir tydligare att widgeten ska hanteras av sin behållare.</seg></tuv>
+      </tu>
+    </body>
 </tmx>
