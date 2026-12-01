@@ -40,6 +40,7 @@ VALID_STATUSES = {
     "source-path-follow-up",
     "reference-target-updated-and-read-back",
     "reference-live-owner-verified",
+    "reviewed-historical-lokalise-source",
 }
 
 # Older, already-reviewed TMX units used descriptive values in `status` or
