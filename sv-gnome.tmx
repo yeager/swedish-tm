@@ -811867,5 +811867,47 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step1"&gt;Source Code&lt;/link&gt;</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step1"&gt;Källkod&lt;/link&gt;</seg></tuv>
     </tu>
+      <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8322–8371; batch 050, segment 1)</prop>
+      <tuv xml:lang="en"><seg>Populating the window</seg></tuv>
+      <tuv xml:lang="sv"><seg>Fylla fönstret med innehåll</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8322–8371; batch 050, segment 2)</prop>
+      <tuv xml:lang="en"><seg>In this step, we use a &lt;classname&gt;Gtk::Builder&lt;/classname&gt; instance to associate a &lt;classname&gt;Gtk::Builder&lt;/classname&gt; ui file with our application window class.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det här steget använder vi en instans av &lt;classname&gt;Gtk::Builder&lt;/classname&gt; för att koppla en gränssnittsfil för &lt;classname&gt;Gtk::Builder&lt;/classname&gt; till programmets fönsterklass.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8322–8371; batch 050, segment 3)</prop>
+      <tuv xml:lang="en"><seg>Our simple ui file gives the window a title, and puts a &lt;classname&gt;Gtk::Stack&lt;/classname&gt; widget as the main content.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vår enkla gränssnittsfil ger fönstret en titel och placerar en &lt;classname&gt;Gtk::Stack&lt;/classname&gt;-widget som huvudinnehåll.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8322–8371; batch 050, segment 4)</prop>
+      <tuv xml:lang="en"><seg>To make use of this file in our application, we revisit our &lt;classname&gt;Gtk::ApplicationWindow&lt;/classname&gt; subclass, and call &lt;methodname&gt;Gtk::Builder::create_from_resource()&lt;/methodname&gt; and &lt;methodname&gt;Gtk::Builder::get_widget_derived()&lt;/methodname&gt; from the &lt;methodname&gt;ExampleAppWindow::create()&lt;/methodname&gt; method to get an instance of our subclassed &lt;classname&gt;Gtk::ApplicationWindow&lt;/classname&gt;. See the &lt;link linkend="sec-builder-using-derived-widgets"&gt;Using derived widgets&lt;/link&gt; section for more information about &lt;methodname&gt;get_widget_derived()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att använda filen i programmet går vi tillbaka till vår underklass av &lt;classname&gt;Gtk::ApplicationWindow&lt;/classname&gt; och anropar &lt;methodname&gt;Gtk::Builder::create_from_resource()&lt;/methodname&gt; och &lt;methodname&gt;Gtk::Builder::get_widget_derived()&lt;/methodname&gt; från metoden &lt;methodname&gt;ExampleAppWindow::create()&lt;/methodname&gt; för att skapa en instans av vår härledda &lt;classname&gt;Gtk::ApplicationWindow&lt;/classname&gt;-klass. Se avsnittet &lt;link linkend="sec-builder-using-derived-widgets"&gt;Använda härledda widgetar&lt;/link&gt; för mer information om &lt;methodname&gt;get_widget_derived()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8322–8371; batch 050, segment 5)</prop>
+      <tuv xml:lang="en"><seg>You may have noticed that we use the &lt;methodname&gt;_from_resource()&lt;/methodname&gt; variant of the method that reads the ui file. Now we need to use &lt;application&gt;GLib&lt;/application&gt;'s resource functionality to include the ui file in the binary. This is commonly done by listing all resources in a .gresource.xml file. This file has to be converted into a C source file that will be compiled and linked into the application together with the other source files. To do so, we use the &lt;application&gt;glib-compile-resources&lt;/application&gt; utility: &lt;_:screen-1/&gt; The &lt;link linkend="sec-gio-resource"&gt;Gio::Resource and glib-compile-resources&lt;/link&gt; section contains more information about resource files. If you build with Meson, use the &lt;function&gt;compile_resources()&lt;/function&gt; function in Meson's &lt;link xlink:href="https://mesonbuild.com/Gnome-module.html"&gt;GNOME module&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kanske har lagt märke till att vi använder varianten &lt;methodname&gt;_from_resource()&lt;/methodname&gt; av metoden som läser gränssnittsfilen. Nu behöver vi använda resurshanteringen i &lt;application&gt;GLib&lt;/application&gt; för att ta med gränssnittsfilen i den körbara filen. Vanligtvis listas alla resurser i en .gresource.xml-fil. Den filen måste omvandlas till en C-källfil som kompileras och länkas till programmet tillsammans med de övriga källfilerna. Till det använder vi verktyget &lt;application&gt;glib-compile-resources&lt;/application&gt;: &lt;_:screen-1/&gt; Avsnittet &lt;link linkend="sec-gio-resource"&gt;Gio::Resource och glib-compile-resources&lt;/link&gt; innehåller mer information om resursfiler. Om du bygger med Meson använder du funktionen &lt;function&gt;compile_resources()&lt;/function&gt; i &lt;link xlink:href="https://mesonbuild.com/Gnome-module.html"&gt;Mesons GNOME-modul&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8322–8371; batch 050, segment 6)</prop>
+      <tuv xml:lang="en"><seg>Our application now looks like this:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nu ser programmet ut så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8322–8371; batch 050, segment 7)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step2"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step2"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
   </body>
 </tmx>
