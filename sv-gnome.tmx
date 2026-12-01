@@ -812141,5 +812141,61 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step6"&gt;Source Code&lt;/link&gt;</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step6"&gt;Källkod&lt;/link&gt;</seg></tuv>
     </tu>
+      <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8603–8643; batch 055, segment 1)</prop>
+      <tuv xml:lang="en"><seg>Adding a side bar</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lägga till en sidopanel</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8603–8643; batch 055, segment 2)</prop>
+      <tuv xml:lang="en"><seg>As another piece of functionality, we are adding a sidebar, which demonstrates &lt;classname&gt;Gtk::Revealer&lt;/classname&gt; and &lt;classname&gt;Gtk::ListBox&lt;/classname&gt;. The new widgets are added in the &lt;filename&gt;window.ui&lt;/filename&gt; file.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Som ytterligare en funktion lägger vi till en sidopanel som visar hur &lt;classname&gt;Gtk::Revealer&lt;/classname&gt; och &lt;classname&gt;Gtk::ListBox&lt;/classname&gt; används. De nya widgetarna läggs till i filen &lt;filename&gt;window.ui&lt;/filename&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8603–8643; batch 055, segment 3)</prop>
+      <tuv xml:lang="en"><seg>The code to populate the sidebar with buttons for the words found in each file is a little too involved to go into here. But we'll look at the code to add a checkbutton for the new feature to the menu. A menu item is added to the ui file &lt;filename&gt;gears_menu.ui&lt;/filename&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Koden för att fylla sidopanelen med knappar för orden som hittas i varje fil är för omfattande för att gå igenom här. I stället tittar vi på hur en kryssruta för den nya funktionen läggs till i menyn. Menyobjektet läggs till i gränssnittsfilen &lt;filename&gt;gears_menu.ui&lt;/filename&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8603–8643; batch 055, segment 4)</prop>
+      <tuv xml:lang="en"><seg>To connect the menu item to the new &lt;literal&gt;show-words&lt;/literal&gt; setting, we use a &lt;classname&gt;Gio::Action&lt;/classname&gt; corresponding to the given &lt;classname&gt;Gio::Settings&lt;/classname&gt; key. In &lt;classname&gt;ExampleAppWindow&lt;/classname&gt;'s constructor:</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att koppla menyobjektet till den nya inställningen &lt;literal&gt;show-words&lt;/literal&gt; använder vi en &lt;classname&gt;Gio::Action&lt;/classname&gt; som motsvarar den aktuella nyckeln i &lt;classname&gt;Gio::Settings&lt;/classname&gt;. Detta görs i konstruktorn för &lt;classname&gt;ExampleAppWindow&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8603–8643; batch 055, segment 5)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;// Connect the menu to the MenuButton m_gears, and bind the show-words setting
+// to the win.show-words action and the "Words" menu item.
+// (The connection between action and menu item is specified in gears_menu.ui.)
+auto menu_builder = Gtk::Builder::create_from_resource("/org/gtkmm/exampleapp/gears_menu.ui");
+auto menu = menu_builder-&amp;gt;get_object&amp;lt;Gio::MenuModel&amp;gt;("menu");
+m_gears-&amp;gt;set_menu_model(menu);
+add_action(m_settings-&amp;gt;create_action("show-words"));
+&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;// Koppla menyn till menyknappen m_gears och bind inställningen show-words
+// till åtgärden win.show-words och menyobjektet "Ord".
+// (Kopplingen mellan åtgärden och menyobjektet anges i gears_menu.ui.)
+auto menu_builder = Gtk::Builder::create_from_resource("/org/gtkmm/exampleapp/gears_menu.ui");
+auto menu = menu_builder-&amp;gt;get_object&amp;lt;Gio::MenuModel&amp;gt;("menu");
+m_gears-&amp;gt;set_menu_model(menu);
+add_action(m_settings-&amp;gt;create_action("show-words"));
+&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8603–8643; batch 055, segment 6)</prop>
+      <tuv xml:lang="en"><seg>What our application looks like now:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Så här ser programmet ut nu:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8603–8643; batch 055, segment 7)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step7"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step7"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
   </body>
 </tmx>
