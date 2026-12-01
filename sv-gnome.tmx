@@ -803503,5 +803503,197 @@ rb3-&amp;gt;set_group(*rb1);
       <tuv xml:lang="en"><seg>Methods</seg></tuv>
       <tuv xml:lang="sv"><seg>Metoder</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1102)</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;CheckButton&lt;/classname&gt;s and &lt;classname&gt;ToggleButton&lt;/classname&gt;s are "off" when created; this means that when you first make a group of them, they will all be off. Don't forget to turn one of them on using &lt;methodname&gt;set_active()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;CheckButton&lt;/classname&gt;- och &lt;classname&gt;ToggleButton&lt;/classname&gt;-widgetar är avstängda när de skapas. När du först skapar en grupp av dem är alltså alla avstängda. Glöm inte att aktivera en av dem med metoden &lt;methodname&gt;set_active()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1108)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1RadioButton.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1RadioButton.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1114)</prop>
+      <tuv xml:lang="en"><seg>The following example demonstrates the use of grouped &lt;classname&gt;CheckButton&lt;/classname&gt;s:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Följande exempel visar hur grupperade &lt;classname&gt;CheckButton&lt;/classname&gt;-widgetar används:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1120)</prop>
+      <tuv xml:lang="en"><seg>RadioButton</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alternativknapp (RadioButton)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1126)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buttons/radiobutton"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buttons/radiobutton"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1133)</prop>
+      <tuv xml:lang="en"><seg>Range Widgets</seg></tuv>
+      <tuv xml:lang="sv"><seg>Intervallwidgetar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1135)</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;Gtk::Scale&lt;/classname&gt; inherits from &lt;classname&gt;Gtk::Range&lt;/classname&gt;. &lt;classname&gt;Gtk::Scrollbar&lt;/classname&gt; does not inherit from &lt;classname&gt;Gtk::Range&lt;/classname&gt;, but it shares much functionality with &lt;classname&gt;Gtk::Scale&lt;/classname&gt;. They both contain a "trough" and a "slider" (sometimes called a "thumbwheel" in other GUI environments). Dragging the slider with the pointer moves it within the trough, while clicking in the trough advances the slider towards the location of the click, either completely, or by a designated amount, depending on which mouse button is used. This should be familiar scrollbar behavior.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;Gtk::Scale&lt;/classname&gt; ärver från &lt;classname&gt;Gtk::Range&lt;/classname&gt;. &lt;classname&gt;Gtk::Scrollbar&lt;/classname&gt; ärver inte från &lt;classname&gt;Gtk::Range&lt;/classname&gt;, men har mycket gemensamt med &lt;classname&gt;Gtk::Scale&lt;/classname&gt;. Båda har ett spår och ett skjutreglage (som i vissa andra grafiska miljöer kallas ratt). När du drar reglaget med pekaren flyttas det längs spåret. Om du klickar på spåret flyttas reglaget mot klickpunkten, antingen hela vägen eller ett bestämt stycke, beroende på vilken musknapp du använder. Det här är ett vanligt beteende hos rullningslister.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1147)</prop>
+      <tuv xml:lang="en"><seg>As will be explained in the &lt;link linkend="chapter-adjustment"&gt;Adjustments&lt;/link&gt; section, all range widgets are associated with an &lt;classname&gt;Adjustment&lt;/classname&gt; object. To change the lower, upper, and current values used by the widget you need to use the methods of its &lt;classname&gt;Adjustment&lt;/classname&gt;, which you can get with the &lt;methodname&gt;get_adjustment()&lt;/methodname&gt; method. The range widgets' default constructors create an &lt;classname&gt;Adjustment&lt;/classname&gt; automatically, or you can specify an existing &lt;classname&gt;Adjustment&lt;/classname&gt;, maybe to share it with another widget. See the &lt;link linkend="chapter-adjustment"&gt;Adjustments&lt;/link&gt; section for further details.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Som förklaras i avsnittet &lt;link linkend="chapter-adjustment"&gt;Justeringar&lt;/link&gt; är alla intervallwidgetar kopplade till ett &lt;classname&gt;Adjustment&lt;/classname&gt;-objekt. Om du vill ändra widgetens lägsta, högsta och aktuella värde använder du metoderna för objektets &lt;classname&gt;Adjustment&lt;/classname&gt;, som du hämtar med metoden &lt;methodname&gt;get_adjustment()&lt;/methodname&gt;. Standardkonstruktorn för intervallwidgetar skapar automatiskt ett &lt;classname&gt;Adjustment&lt;/classname&gt;-objekt. Du kan också ange ett befintligt &lt;classname&gt;Adjustment&lt;/classname&gt;, till exempel för att dela det med en annan widget. Mer information finns i avsnittet &lt;link linkend="chapter-adjustment"&gt;Justeringar&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1161)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Range.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Range.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1164)</prop>
+      <tuv xml:lang="en"><seg>Scrollbar Widgets</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rullningslistwidgetar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1166)</prop>
+      <tuv xml:lang="en"><seg>These are standard scrollbars. They should be used only to scroll another widget, such as a &lt;classname&gt;Gtk::Entry&lt;/classname&gt; or a &lt;classname&gt;Gtk::Viewport&lt;/classname&gt;, though it's usually easier to use the &lt;classname&gt;Gtk::ScrolledWindow&lt;/classname&gt; widget in most cases.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här är vanliga rullningslister. Använd dem bara för att rulla innehållet i en annan widget, till exempel &lt;classname&gt;Gtk::Entry&lt;/classname&gt; eller &lt;classname&gt;Gtk::Viewport&lt;/classname&gt;. I de flesta fall är det enklare att använda widgeten &lt;classname&gt;Gtk::ScrolledWindow&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1173)</prop>
+      <tuv xml:lang="en"><seg>The orientation of a &lt;classname&gt;Gtk::Scrollbar&lt;/classname&gt; can be either horizontal or vertical.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En &lt;classname&gt;Gtk::Scrollbar&lt;/classname&gt; kan vara vågrät eller lodrät.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1178)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Scrollbar.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Scrollbar.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1183)</prop>
+      <tuv xml:lang="en"><seg>Scale Widgets</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skjutreglage</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1185)</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;Gtk::Scale&lt;/classname&gt; widgets (or "sliders") allow the user to visually select and manipulate a value within a specific range. You might use one, for instance, to adjust the magnification level on a zoomed preview of a picture, or to control the brightness of a colour, or to specify the number of minutes of inactivity before a screensaver takes over the screen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Med widgetar av typen &lt;classname&gt;Gtk::Scale&lt;/classname&gt; (skjutreglage) kan användaren välja ett värde inom ett visst intervall och ändra det visuellt. Du kan till exempel använda ett för att ändra förstoringsnivån i en förhandsvisning av en bild, ställa in ljusstyrkan eller ange hur många inaktiva minuter som ska gå innan skärmsläckaren tar över skärmen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1194)</prop>
+      <tuv xml:lang="en"><seg>As with &lt;classname&gt;Scrollbar&lt;/classname&gt;s, the orientation can be either horizontal or vertical. The default constructor creates an &lt;classname&gt;Adjustment&lt;/classname&gt; with all of its values set to &lt;literal&gt;0.0&lt;/literal&gt;. This isn't useful so you will need to set some &lt;classname&gt;Adjustment&lt;/classname&gt; details to get meaningful behavior.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Precis som för &lt;classname&gt;Scrollbar&lt;/classname&gt;-widgetar kan orienteringen vara vågrät eller lodrät. Standardkonstruktorn skapar ett &lt;classname&gt;Adjustment&lt;/classname&gt;-objekt med alla värden satta till &lt;literal&gt;0.0&lt;/literal&gt;. Det är inte användbart, så du måste ange några egenskaper för &lt;classname&gt;Adjustment&lt;/classname&gt; för att widgeten ska fungera meningsfullt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1203)</prop>
+      <tuv xml:lang="en"><seg>Useful methods</seg></tuv>
+      <tuv xml:lang="sv"><seg>Användbara metoder</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1205)</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;Scale&lt;/classname&gt; widgets can display their current value as a number next to the trough. By default they show the value, but you can change this with the &lt;methodname&gt;set_draw_value()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Widgetar av typen &lt;classname&gt;Scale&lt;/classname&gt; kan visa det aktuella värdet som en siffra bredvid spåret. Värdet visas som standard, men du kan ändra detta med metoden &lt;methodname&gt;set_draw_value()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1211)</prop>
+      <tuv xml:lang="en"><seg>The value displayed by a scale widget is rounded to one decimal point by default, as is the &lt;literal&gt;value&lt;/literal&gt; field in its &lt;classname&gt;Gtk::Adjustment&lt;/classname&gt;. You can change this with the &lt;methodname&gt;set_digits()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Som standard avrundas värdet som visas i ett skalreglage till en decimal, liksom fältet &lt;literal&gt;value&lt;/literal&gt; i dess &lt;classname&gt;Gtk::Adjustment&lt;/classname&gt;. Du kan ändra detta med metoden &lt;methodname&gt;set_digits()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1218)</prop>
+      <tuv xml:lang="en"><seg>Also, the value can be drawn in different positions relative to the trough, specified by the &lt;methodname&gt;set_value_pos()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Värdet kan också visas på olika platser i förhållande till spåret. Ange platsen med metoden &lt;methodname&gt;set_value_pos()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1223)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Scale.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Scale.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1231)</prop>
+      <tuv xml:lang="en"><seg>This example displays a window with three range widgets all connected to the same adjustment, along with a couple of controls for adjusting some of the parameters mentioned above and in the section on adjustments, so you can see how they affect the way these widgets work for the user.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här exemplet visar ett fönster med tre intervallwidgetar som alla är kopplade till samma justeringsobjekt. Där finns även ett par kontroller för att ändra några av parametrarna som nämnts ovan och i avsnittet om justeringar. På så sätt kan du se hur parametrarna påverkar widgetarnas beteende för användaren.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1246)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/range_widgets"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/range_widgets"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1253)</prop>
+      <tuv xml:lang="en"><seg>Miscellaneous Widgets</seg></tuv>
+      <tuv xml:lang="sv"><seg>Diverse widgetar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1256)</prop>
+      <tuv xml:lang="en"><seg>Label</seg></tuv>
+      <tuv xml:lang="sv"><seg>Etikett (Label)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1258)</prop>
+      <tuv xml:lang="en"><seg>Labels are the main method of placing non-editable text in windows, for instance to place a title next to an &lt;classname&gt;Entry&lt;/classname&gt; widget. You can specify the text in the constructor, or later with the &lt;methodname&gt;set_text()&lt;/methodname&gt; or &lt;methodname&gt;set_markup()&lt;/methodname&gt; methods.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Etiketter är det vanligaste sättet att visa text som inte kan redigeras i fönster, till exempel en rubrik bredvid en widget av typen &lt;classname&gt;Entry&lt;/classname&gt;. Du kan ange texten i konstruktorn eller senare med metoderna &lt;methodname&gt;set_text()&lt;/methodname&gt; eller &lt;methodname&gt;set_markup()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1265)</prop>
+      <tuv xml:lang="en"><seg>The width of the label will be adjusted automatically. You can produce multi-line labels by putting line breaks ("\n") in the label string.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Etikettens bredd anpassas automatiskt. Om du lägger in radbrytningar (”\n”) i etikettsträngen kan du skapa etiketter med flera rader.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1269)</prop>
+      <tuv xml:lang="en"><seg>The label text can be justified using the &lt;methodname&gt;set_justify()&lt;/methodname&gt; method. The widget is also capable of word-wrapping, which can be activated with &lt;methodname&gt;set_wrap()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan justera texten i etiketten med metoden &lt;methodname&gt;set_justify()&lt;/methodname&gt;. Widgeten kan också radbryta text vid ordgränser; aktivera det med metoden &lt;methodname&gt;set_wrap()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1275)</prop>
+      <tuv xml:lang="en"><seg>Gtk::Label supports some simple formatting, for instance allowing you to make some text bold, colored, or larger. You can do this by providing a string to &lt;methodname&gt;set_markup()&lt;/methodname&gt;, using the &lt;link xlink:href="https://docs.gtk.org/Pango/pango_markup.html"&gt;Pango Markup syntax&lt;/link&gt;. For instance, &lt;code&gt; &amp;lt;b&amp;gt;bold text&amp;lt;/b&amp;gt; and &amp;lt;s&amp;gt;strikethrough text&amp;lt;/s&amp;gt; &lt;/code&gt; .</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gtk::Label stöder enkel formatering, till exempel fet, färgad eller större text. Ange en sträng till metoden &lt;methodname&gt;set_markup()&lt;/methodname&gt; med syntaxen &lt;link xlink:href="https://docs.gtk.org/Pango/pango_markup.html"&gt;Pango Markup&lt;/link&gt;. Till exempel: &lt;code&gt; &amp;lt;b&amp;gt;bold text&amp;lt;/b&amp;gt; and &amp;lt;s&amp;gt;strikethrough text&amp;lt;/s&amp;gt; &lt;/code&gt; .</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1284)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Label.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Label.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1288)</prop>
+      <tuv xml:lang="en"><seg>Below is a short example to illustrate these functions. This example makes use of the Frame widget to better demonstrate the label styles. (The Frame widget is explained in the &lt;link linkend="sec-frame"&gt;Frame&lt;/link&gt; section.) It is possible that the first character in &lt;literal&gt;m_Label_Normal&lt;/literal&gt; is shown underlined only when you press the &lt;keycap&gt;Alt&lt;/keycap&gt; key.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nedan visas ett kort exempel på de här funktionerna. Det använder widgeten Frame för att tydligare visa etiketternas olika format. (Widgeten Frame beskrivs i avsnittet &lt;link linkend="sec-frame"&gt;Frame&lt;/link&gt;.) Det första tecknet i &lt;literal&gt;m_Label_Normal&lt;/literal&gt; kan visas understruket först när du trycker på tangenten &lt;keycap&gt;Alt&lt;/keycap&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1303)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/label"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/label"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
   </body>
 </tmx>
