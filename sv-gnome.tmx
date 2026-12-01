@@ -803695,5 +803695,197 @@ rb3-&amp;gt;set_group(*rb1);
       <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/label"&gt;Source Code&lt;/link&gt;</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/label"&gt;Källkod&lt;/link&gt;</seg></tuv>
     </tu>
+      <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1310)</prop>
+      <tuv xml:lang="en"><seg>Entry</seg></tuv>
+      <tuv xml:lang="sv"><seg>Inmatningsfält</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1313)</prop>
+      <tuv xml:lang="en"><seg>Simple Use</seg></tuv>
+      <tuv xml:lang="sv"><seg>Enkel användning</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1315)</prop>
+      <tuv xml:lang="en"><seg>Entry widgets allow the user to enter text. You can change the contents with the &lt;methodname&gt;set_text()&lt;/methodname&gt; method, and read the current contents with the &lt;methodname&gt;get_text()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Widgetar av typen Entry låter användaren skriva text. Innehållet kan ändras med metoden &lt;methodname&gt;set_text()&lt;/methodname&gt; och läsas med metoden &lt;methodname&gt;get_text()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1320)</prop>
+      <tuv xml:lang="en"><seg>Occasionally you might want to make an &lt;classname&gt;Entry&lt;/classname&gt; widget read-only. This can be done by passing &lt;literal&gt;false&lt;/literal&gt; to the &lt;methodname&gt;set_editable()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ibland vill du kanske göra en widget av typen &lt;classname&gt;Entry&lt;/classname&gt; skrivskyddad. Det gör du genom att skicka &lt;literal&gt;false&lt;/literal&gt; till metoden &lt;methodname&gt;set_editable()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1326)</prop>
+      <tuv xml:lang="en"><seg>For the input of passwords, passphrases and other information you don&#x27;t want echoed on the screen, calling &lt;methodname&gt;set_visibility()&lt;/methodname&gt; with &lt;literal&gt;false&lt;/literal&gt; will cause the text to be hidden.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När lösenord, lösenfraser eller annan information som inte ska visas på skärmen matas in, döljs texten om du anropar &lt;methodname&gt;set_visibility()&lt;/methodname&gt; med &lt;literal&gt;false&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1332)</prop>
+      <tuv xml:lang="en"><seg>You might want to be notified whenever the user types in a text entry widget. &lt;classname&gt;Gtk::Entry&lt;/classname&gt; provides two signals, &lt;literal&gt;activate&lt;/literal&gt; (since &lt;application&gt;gtkmm&lt;/application&gt; 4.8) and &lt;literal&gt;changed&lt;/literal&gt;, for this purpose. &lt;literal&gt;activate&lt;/literal&gt; is emitted when the user presses the &lt;keycap&gt;Enter&lt;/keycap&gt; key in a text-entry widget; &lt;literal&gt;changed&lt;/literal&gt; is emitted when the text in the widget changes. You can use these, for instance, to validate or filter the text the user types. Moving the keyboard focus to another widget may also signal that the user has finished entering text. The &lt;literal&gt;leave&lt;/literal&gt; signal in a &lt;classname&gt;Gtk::EventControllerFocus&lt;/classname&gt; can notify you when that happens. The &lt;link linkend=&quot;sec-comboboxentry&quot;&gt;ComboBox with an Entry&lt;/link&gt; section contains example programs that use these signals.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kanske vill få en avisering varje gång användaren skriver i en textruta. &lt;classname&gt;Gtk::Entry&lt;/classname&gt; har två signaler för detta: &lt;literal&gt;activate&lt;/literal&gt; (från och med &lt;application&gt;gtkmm&lt;/application&gt; 4.8) och &lt;literal&gt;changed&lt;/literal&gt;. Signalen &lt;literal&gt;activate&lt;/literal&gt; skickas när användaren trycker på tangenten &lt;keycap&gt;Enter&lt;/keycap&gt; i en textruta, och &lt;literal&gt;changed&lt;/literal&gt; skickas när texten i widgeten ändras. Du kan till exempel använda signalerna för att validera eller filtrera texten som användaren skriver. När tangentbordsfokus flyttas till en annan widget kan det också betyda att användaren har slutat skriva. Signalen &lt;literal&gt;leave&lt;/literal&gt; i &lt;classname&gt;Gtk::EventControllerFocus&lt;/classname&gt; kan meddela dig när det sker. Avsnittet &lt;link linkend=&quot;sec-comboboxentry&quot;&gt;Kombinationsruta med inmatningsfält&lt;/link&gt; innehåller exempelprogram som använder dessa signaler.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1346)</prop>
+      <tuv xml:lang="en"><seg>If you pass &lt;literal&gt;true&lt;/literal&gt; to the &lt;methodname&gt;set_activates_default()&lt;/methodname&gt; method, pressing &lt;keycap&gt;Enter&lt;/keycap&gt; in the &lt;classname&gt;Gtk::Entry&lt;/classname&gt; will activate the default widget for the window containing the &lt;classname&gt;Gtk::Entry&lt;/classname&gt;. This is especially useful in dialog boxes. The default widget is usually one of the dialog buttons, which e.g. will close the dialog box. To set a widget as the default widget, use &lt;methodname&gt;Gtk::Window::set_default_widget()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du skickar &lt;literal&gt;true&lt;/literal&gt; till metoden &lt;methodname&gt;set_activates_default()&lt;/methodname&gt; aktiverar ett tryck på &lt;keycap&gt;Enter&lt;/keycap&gt; i widgeten &lt;classname&gt;Gtk::Entry&lt;/classname&gt; standardwidgeten för fönstret som innehåller &lt;classname&gt;Gtk::Entry&lt;/classname&gt;. Det är särskilt användbart i dialogrutor, där standardwidgeten oftast är en knapp som stänger dialogrutan. Ange en widget som standard med &lt;methodname&gt;Gtk::Window::set_default_widget()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1355)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href=&quot;https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Entry.html&quot;&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href=&quot;https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1Entry.html&quot;&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1358)</prop>
+      <tuv xml:lang="en"><seg>Simple Entry Example</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exempel på enkelt inmatningsfält</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1359)</prop>
+      <tuv xml:lang="en"><seg>This example uses &lt;classname&gt;Gtk::Entry&lt;/classname&gt;. It also has two &lt;classname&gt;CheckButton&lt;/classname&gt;s, with which you can toggle the editable and visible flags.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det här exemplet används &lt;classname&gt;Gtk::Entry&lt;/classname&gt;. Det innehåller också två widgetar av typen &lt;classname&gt;CheckButton&lt;/classname&gt;, som du kan använda för att ändra om texten går att redigera och visas.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1372)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href=&quot;https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/entry/simple&quot;&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href=&quot;https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/entry/simple&quot;&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1379)</prop>
+      <tuv xml:lang="en"><seg>Entry Completion</seg></tuv>
+      <tuv xml:lang="sv"><seg>Komplettering av inmatningsfält</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1381)</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;Gtk::EntryCompletion&lt;/classname&gt; is deprecated since &lt;application&gt;gtkmm&lt;/application&gt; 4.10. There is no replacement in &lt;application&gt;gtkmm&lt;/application&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;Gtk::EntryCompletion&lt;/classname&gt; är föråldrad sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10. Det finns ingen ersättare i &lt;application&gt;gtkmm&lt;/application&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1385)</prop>
+      <tuv xml:lang="en"><seg>An &lt;classname&gt;Entry&lt;/classname&gt; widget can offer a drop-down list of pre-existing choices based on the first few characters typed by the user. For instance, a search dialog could suggest text from previous searches.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En widget av typen &lt;classname&gt;Entry&lt;/classname&gt; kan visa en listruta med befintliga alternativ som väljs utifrån de första tecken som användaren skriver. En sökdialog kan till exempel föreslå text från tidigare sökningar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1390)</prop>
+      <tuv xml:lang="en"><seg>To enable this functionality, you must create an &lt;classname&gt;EntryCompletion&lt;/classname&gt; object, and provide it to the &lt;classname&gt;Entry&lt;/classname&gt; widget via the &lt;methodname&gt;set_completion()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att aktivera funktionen skapar du ett objekt av typen &lt;classname&gt;EntryCompletion&lt;/classname&gt; och kopplar det till widgeten &lt;classname&gt;Entry&lt;/classname&gt; med metoden &lt;methodname&gt;set_completion()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1395)</prop>
+      <tuv xml:lang="en"><seg>The &lt;classname&gt;EntryCompletion&lt;/classname&gt; may use a &lt;classname&gt;TreeModel&lt;/classname&gt; containing possible entries, specified with &lt;methodname&gt;set_model()&lt;/methodname&gt;. You should then call &lt;methodname&gt;set_text_column()&lt;/methodname&gt; to specify which of your model columns should be used to match possible text entries.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;EntryCompletion&lt;/classname&gt; kan använda en &lt;classname&gt;TreeModel&lt;/classname&gt; med möjliga inmatningar, som anges med &lt;methodname&gt;set_model()&lt;/methodname&gt;. Anropa sedan &lt;methodname&gt;set_text_column()&lt;/methodname&gt; för att ange vilken kolumn i modellen som ska användas för att matcha textinmatningar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1401)</prop>
+      <tuv xml:lang="en"><seg>Alternatively, if a complete list of possible entries would be too large or too inconvenient to generate, a callback slot may instead be specified with &lt;methodname&gt;set_match_func()&lt;/methodname&gt;. This is also useful if you wish to match on a part of the string other than the start.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om det blir för omfattande eller opraktiskt att skapa en fullständig lista med möjliga inmatningar kan du i stället ange en återanropsfunktion med &lt;methodname&gt;set_match_func()&lt;/methodname&gt;. Det är också användbart om du vill matcha en annan del av strängen än början.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1407)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href=&quot;https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1EntryCompletion.html&quot;&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href=&quot;https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1EntryCompletion.html&quot;&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1410)</prop>
+      <tuv xml:lang="en"><seg>Entry Completion Example</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exempel på komplettering av inmatningsfält</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1411)</prop>
+      <tuv xml:lang="en"><seg>This example creates a &lt;classname&gt;Gtk::EntryCompletion&lt;/classname&gt; and associates it with a &lt;classname&gt;Gtk::Entry&lt;/classname&gt; widget. The completion uses a &lt;classname&gt;Gtk::TreeModel&lt;/classname&gt; of possible entries, and some additional actions.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det här exemplet skapas ett objekt av typen &lt;classname&gt;Gtk::EntryCompletion&lt;/classname&gt; och kopplas till en widget av typen &lt;classname&gt;Gtk::Entry&lt;/classname&gt;. Kompletteringen använder en &lt;classname&gt;Gtk::TreeModel&lt;/classname&gt; med möjliga inmatningar och några ytterligare åtgärder.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1425)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href=&quot;https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/entry/completion&quot;&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href=&quot;https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/entry/completion&quot;&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1431)</prop>
+      <tuv xml:lang="en"><seg>Entry Icons</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ikoner i inmatningsfält</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1433)</prop>
+      <tuv xml:lang="en"><seg>An &lt;classname&gt;Entry&lt;/classname&gt; widget can show an icon at the start or end of the text area. The icon can be specified by methods such as &lt;methodname&gt;set_icon_from_paintable()&lt;/methodname&gt; or &lt;methodname&gt;set_icon_from_icon_name()&lt;/methodname&gt;. An application can respond to the user pressing the icon by handling the &lt;methodname&gt;signal_icon_press&lt;/methodname&gt; signal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En widget av typen &lt;classname&gt;Entry&lt;/classname&gt; kan visa en ikon i början eller slutet av textområdet. Ikonen kan anges med metoder som &lt;methodname&gt;set_icon_from_paintable()&lt;/methodname&gt; eller &lt;methodname&gt;set_icon_from_icon_name()&lt;/methodname&gt;. Programmet kan reagera när användaren trycker på ikonen genom att hantera signalen &lt;methodname&gt;signal_icon_press&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1441)</prop>
+      <tuv xml:lang="en"><seg>Entry Icon Example</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exempel på ikon i inmatningsfält</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1442)</prop>
+      <tuv xml:lang="en"><seg>This example shows a &lt;classname&gt;Gtk::Entry&lt;/classname&gt; widget with a named search icon, and prints text to the terminal when the icon is pressed.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det här exemplet visas en widget av typen &lt;classname&gt;Gtk::Entry&lt;/classname&gt; med en sökikon som anges med namn. Text skrivs ut i terminalen när användaren trycker på ikonen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1448)</prop>
+      <tuv xml:lang="en"><seg>Entry with Icon</seg></tuv>
+      <tuv xml:lang="sv"><seg>Inmatningsfält med ikon</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1454)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href=&quot;https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/entry/icon&quot;&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href=&quot;https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/entry/icon&quot;&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1460)</prop>
+      <tuv xml:lang="en"><seg>Entry Progress</seg></tuv>
+      <tuv xml:lang="sv"><seg>Förloppsindikator i inmatningsfält</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1462)</prop>
+      <tuv xml:lang="en"><seg>An &lt;classname&gt;Entry&lt;/classname&gt; widget can show a progress bar inside the text area, under the entered text. The progress bar will be shown if the &lt;methodname&gt;set_progress_fraction()&lt;/methodname&gt; or &lt;methodname&gt;set_progress_pulse_step()&lt;/methodname&gt; methods are called.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En widget av typen &lt;classname&gt;Entry&lt;/classname&gt; kan visa en förloppsindikator i textområdet, under den inmatade texten. Indikatorn visas om metoden &lt;methodname&gt;set_progress_fraction()&lt;/methodname&gt; eller &lt;methodname&gt;set_progress_pulse_step()&lt;/methodname&gt; anropas.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1468)</prop>
+      <tuv xml:lang="en"><seg>Entry Progress Example</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exempel på förloppsindikator i inmatningsfält</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1469)</prop>
+      <tuv xml:lang="en"><seg>This example shows a &lt;classname&gt;Gtk::Entry&lt;/classname&gt; widget with a progress bar.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det här exemplet visas en widget av typen &lt;classname&gt;Gtk::Entry&lt;/classname&gt; med en förloppsindikator.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:1475)</prop>
+      <tuv xml:lang="en"><seg>Entry with Progress Bar</seg></tuv>
+      <tuv xml:lang="sv"><seg>Inmatningsfält med förloppsindikator</seg></tuv>
+    </tu>
   </body>
 </tmx>
