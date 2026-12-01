@@ -811387,5 +811387,113 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
         <tuv xml:lang="en"><seg>Some &lt;application&gt;GTK&lt;/application&gt; functions, if called at all, must be called from the class init function. Some other &lt;application&gt;GTK&lt;/application&gt; functions, if called, must be called from the instance init function. If your custom widget must call any of those functions, you can derive a class from &lt;classname&gt;Glib::ExtraClassInit&lt;/classname&gt; and derive your custom class from that class. The &lt;link linkend="custom-css-name-example"&gt;custom CSS name example&lt;/link&gt; shows how that's done.</seg></tuv>
         <tuv xml:lang="sv"><seg>Vissa funktioner i &lt;application&gt;GTK&lt;/application&gt; måste anropas från klassens initieringsfunktion. Andra funktioner i &lt;application&gt;GTK&lt;/application&gt; ska anropas från instansens initieringsfunktion när de används. Om din anpassade widget behöver någon av dessa funktioner kan du härleda en klass från &lt;classname&gt;Glib::ExtraClassInit&lt;/classname&gt; och sedan härleda widgetklassen från den. Exemplet &lt;link linkend="custom-css-name-example"&gt;Exempel på anpassat CSS-namn&lt;/link&gt; visar hur det går till.</seg></tuv>
       </tu>
-    </body>
+        <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 1)</prop>
+      <tuv xml:lang="en"><seg>This example implements a widget which draws Penrose triangles.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det här exemplet implementeras en widget som ritar Penrose-trianglar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 2)</prop>
+      <tuv xml:lang="en"><seg>Custom Widget</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anpassad widget</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 3)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/custom/custom_widget/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/custom/custom_widget/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 4)</prop>
+      <tuv xml:lang="en"><seg>Custom CSS Names</seg></tuv>
+      <tuv xml:lang="sv"><seg>Egna CSS-namn</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 5)</prop>
+      <tuv xml:lang="en"><seg>Many aspects of the look of widgets are controlled by CSS (Cascading Style Sheet) files. With CSS files you can choose color, font, line thickness, etc. If you give some widgets their own names or their own CSS classes, you can define CSS rules that apply only to those widgets, for instance certain buttons, without affecting other similar widgets.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Många delar av widgetarnas utseende styrs av CSS-filer (Cascading Style Sheets). Med CSS-filer kan du välja färg, typsnitt, linjetjocklek med mera. Om du ger vissa widgetar egna namn eller CSS-klasser kan du definiera CSS-regler som bara gäller för dessa widgetar, till exempel vissa knappar, utan att påverka andra liknande widgetar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 6)</prop>
+      <tuv xml:lang="en"><seg>CSS Node Name, Widget Name, CSS Class Name</seg></tuv>
+      <tuv xml:lang="sv"><seg>CSS-nodnamn, widgetnamn och CSS-klassnamn</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 7)</prop>
+      <tuv xml:lang="en"><seg>&lt;methodname&gt;gtk_widget_class_set_css_name()&lt;/methodname&gt; can only be called from the class init function. It sets the CSS node name of all instances of a class (a GType). See the &lt;link linkend="custom-init-functions"&gt; Class Init and Instance Init Functions&lt;/link&gt; section.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;methodname&gt;gtk_widget_class_set_css_name()&lt;/methodname&gt; kan bara anropas från klassens initieringsfunktion. Den anger CSS-nodnamnet för alla instanser av en klass (en GType). Se avsnittet &lt;link linkend="custom-init-functions"&gt;initieringsfunktioner för klass och instans&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 8)</prop>
+      <tuv xml:lang="en"><seg>&lt;methodname&gt;Gtk::Widget::set_name()&lt;/methodname&gt; can be called from a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; constructor. It sets the name of a widget instance.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;methodname&gt;Gtk::Widget::set_name()&lt;/methodname&gt; kan anropas från en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-konstruktor. Den anger namnet på en widgetinstans.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 9)</prop>
+      <tuv xml:lang="en"><seg>&lt;methodname&gt;Gtk::Widget::add_class_name()&lt;/methodname&gt; can be called from a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; constructor. It adds the name of a CSS class, used by a widget instance.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;methodname&gt;Gtk::Widget::add_class_name()&lt;/methodname&gt; kan anropas från en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-konstruktor. Den lägger till namnet på en CSS-klass som används av en widgetinstans.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 10)</prop>
+      <tuv xml:lang="en"><seg>There are three ways of referring from a widget to data in a CSS file: &lt;_:itemizedlist-1/&gt; The following example shows a button with its own CSS node name, a label with a widget name and a label that uses its own CSS class.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns tre sätt att hänvisa från en widget till data i en CSS-fil: &lt;_:itemizedlist-1/&gt; I följande exempel visas en knapp med ett eget CSS-nodnamn, en etikett med ett widgetnamn och en etikett som använder en egen CSS-klass.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 11)</prop>
+      <tuv xml:lang="en"><seg>Custom Style Information</seg></tuv>
+      <tuv xml:lang="sv"><seg>Egen stilinformation</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 12)</prop>
+      <tuv xml:lang="en"><seg>To add a style sheet to an application, use one of the &lt;methodname&gt;Gtk::CssProvider::load_from_*()&lt;/methodname&gt; methods. Then add it with &lt;methodname&gt;Gtk::StyleProvider::add_provider_for_display()&lt;/methodname&gt; (available since &lt;application&gt;gtkmm&lt;/application&gt; 4.10) or &lt;methodname&gt;Gtk::StyleContext::add_provider_for_display()&lt;/methodname&gt;. &lt;classname&gt;Gtk::StyleContext&lt;/classname&gt; also contains methods to read some style information, but this class is deprecated since &lt;application&gt;gtkmm&lt;/application&gt; 4.10.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du vill lägga till en stilmall i ett program använder du någon av metoderna &lt;methodname&gt;Gtk::CssProvider::load_from_*()&lt;/methodname&gt;. Lägg sedan till den med &lt;methodname&gt;Gtk::StyleProvider::add_provider_for_display()&lt;/methodname&gt; (tillgänglig sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10) eller &lt;methodname&gt;Gtk::StyleContext::add_provider_for_display()&lt;/methodname&gt;. &lt;classname&gt;Gtk::StyleContext&lt;/classname&gt; innehåller också metoder för att läsa viss stilinformation, men klassen är föråldrad sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.10.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 13)</prop>
+      <tuv xml:lang="en"><seg>CSS files are described in the documentation of GTK.</seg></tuv>
+      <tuv xml:lang="sv"><seg>CSS-filer beskrivs i GTK:s dokumentation.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 14)</prop>
+      <tuv xml:lang="en"><seg>This example implements a button and two labels with custom style information.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det här exemplet implementeras en knapp och två etiketter med egen stilinformation.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 15)</prop>
+      <tuv xml:lang="en"><seg>Custom CSS Name</seg></tuv>
+      <tuv xml:lang="sv"><seg>Eget CSS-namn</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 16)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/custom/custom_css_name/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/custom/custom_css_name/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 17)</prop>
+      <tuv xml:lang="en"><seg>Multi-threaded programs</seg></tuv>
+      <tuv xml:lang="sv"><seg>Flertrådade program</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7780–7847; batch 044, segment 18)</prop>
+      <tuv xml:lang="en"><seg>The constraints</seg></tuv>
+      <tuv xml:lang="sv"><seg>Begränsningarna</seg></tuv>
+    </tu>
+  </body>
 </tmx>
