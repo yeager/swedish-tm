@@ -802669,5 +802669,253 @@ m_box.append(m_Button2);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/glibmm/classGlib_1_1ustring.html"&gt;Reference&lt;/link&gt;</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/glibmm/classGlib_1_1ustring.html"&gt;Referens&lt;/link&gt;</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:531)</prop>
+      <tuv xml:lang="en"><seg>See the &lt;link linkend="chapter-internationalization"&gt;Internationalization&lt;/link&gt; section for information about providing the UTF-8 string literals.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Se avsnittet &lt;link linkend="chapter-internationalization"&gt;Internationalisering&lt;/link&gt; om hur du tillhandahåller UTF-8-strängliteraler.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:536)</prop>
+      <tuv xml:lang="en"><seg>Mixing C and C++ APIs</seg></tuv>
+      <tuv xml:lang="sv"><seg>Blanda C- och C++-API:er</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:538)</prop>
+      <tuv xml:lang="en"><seg>You can use C APIs which do not yet have convenient &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; interfaces. It is generally not a problem to use C APIs from &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;, and &lt;application&gt;gtkmm&lt;/application&gt; helps by providing access to the underlying C object, and providing an easy way to create a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; wrapper object from a C object, provided that the C API is also based on the &lt;classname&gt;GObject&lt;/classname&gt; system.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan använda C-API:er som ännu saknar smidiga &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-gränssnitt. Det brukar inte vara något problem att använda C-API:er från &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;. &lt;application&gt;gtkmm&lt;/application&gt; ger åtkomst till det underliggande C-objektet och ett enkelt sätt att skapa ett &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-bindningsobjekt utifrån ett C-objekt, förutsatt att C-API:t också bygger på systemet &lt;classname&gt;GObject&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:544)</prop>
+      <tuv xml:lang="en"><seg>To use a &lt;application&gt;gtkmm&lt;/application&gt; instance with a C function that requires a C &lt;classname&gt;GObject&lt;/classname&gt; instance, use the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; instance’s &lt;function&gt;gobj()&lt;/function&gt; function to obtain a pointer to the underlying C instance. For example:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du vill använda en instans från &lt;application&gt;gtkmm&lt;/application&gt; med en C-funktion som kräver en C-instans av &lt;classname&gt;GObject&lt;/classname&gt; använder du funktionen &lt;function&gt;gobj()&lt;/function&gt; på &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-instansen för att hämta en pekare till den underliggande C-instansen. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:549)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;Gtk::Button button("example");
+gtk_button_do_something_that_gtkmm_cannot(button.gobj());
+&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;Gtk::Button button("example");
+gtk_button_do_something_that_gtkmm_cannot(button.gobj());
+&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:553)</prop>
+      <tuv xml:lang="en"><seg>To obtain a &lt;application&gt;gtkmm&lt;/application&gt; instance from a C &lt;classname&gt;GObject&lt;/classname&gt; instance, use one of the many overloaded &lt;function&gt;Glib::wrap()&lt;/function&gt; functions. The C instance’s reference count is not incremented, unless you set the optional &lt;parameter&gt;take_copy&lt;/parameter&gt; argument to &lt;literal&gt;true&lt;/literal&gt;. For example:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du vill skapa en instans från &lt;application&gt;gtkmm&lt;/application&gt; utifrån en C-instans av &lt;classname&gt;GObject&lt;/classname&gt; använder du någon av de många överlagrade funktionerna &lt;function&gt;Glib::wrap()&lt;/function&gt;. C-instansens referensräknare ökas inte, såvida du inte anger det valfria argumentet &lt;parameter&gt;take_copy&lt;/parameter&gt; som &lt;literal&gt;true&lt;/literal&gt;. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:559)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;GtkButton* cbutton = get_a_button();
+Gtk::Button* button = Glib::wrap(cbutton);
+button-&amp;gt;set_label("Now I speak C++ too!");
+&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;GtkButton* cbutton = get_a_button();
+Gtk::Button* button = Glib::wrap(cbutton);
+button-&amp;gt;set_label("Now I speak C++ too!");
+&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:565)</prop>
+      <tuv xml:lang="en"><seg>it's a widget or other class that inherits from &lt;classname&gt;Gtk::Object&lt;/classname&gt;, and</seg></tuv>
+      <tuv xml:lang="sv"><seg>det är en widget eller en annan klass som ärver från &lt;classname&gt;Gtk::Object&lt;/classname&gt;, och</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:566)</prop>
+      <tuv xml:lang="en"><seg>the C instance has a floating reference when the wrapper is created, and</seg></tuv>
+      <tuv xml:lang="sv"><seg>C-instansen har en flytande referens när bindningsobjektet skapas, och</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:567)</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;Gtk::manage()&lt;/function&gt; has not been called on it (which includes if it was created with &lt;function&gt;Gtk::make_managed()&lt;/function&gt;), or</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;Gtk::manage()&lt;/function&gt; har inte anropats för den (vilket även gäller om den skapades med &lt;function&gt;Gtk::make_managed()&lt;/function&gt;), eller</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:568)</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;Gtk::manage()&lt;/function&gt; was called on it, but it was never added to a parent.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;Gtk::manage()&lt;/function&gt; anropades för den, men den lades aldrig till i en överordnad widget.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:563)</prop>
+      <tuv xml:lang="en"><seg>The &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; wrapper shall be explicitly deleted if &lt;_:itemizedlist-1/&gt; &lt;function&gt;Glib::wrap()&lt;/function&gt; binds the C and &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; instances to each other. Don't delete the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; instance before you want the C instance to die.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-instansen måste raderas uttryckligen om &lt;_:itemizedlist-1/&gt; &lt;function&gt;Glib::wrap()&lt;/function&gt; binder samman C- och &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-instanserna. Radera inte &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-instansen förrän du vill att C-instansen ska förstöras.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:573)</prop>
+      <tuv xml:lang="en"><seg>In all other cases the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; instance is automatically deleted when the last reference to the C instance is dropped. This includes all &lt;function&gt;Glib::wrap()&lt;/function&gt; overloads that return a &lt;classname&gt;Glib::RefPtr&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I alla andra fall tas &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-instansen bort automatiskt när den sista referensen till C-instansen släpps. Det gäller även alla överlagrade &lt;function&gt;Glib::wrap()&lt;/function&gt;-funktioner som returnerar en &lt;classname&gt;Glib::RefPtr&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:580)</prop>
+      <tuv xml:lang="en"><seg>Hello World in &lt;application&gt;gtkmm&lt;/application&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hello World med &lt;application&gt;gtkmm&lt;/application&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:582)</prop>
+      <tuv xml:lang="en"><seg>We've now learned enough to look at a real example. In accordance with an ancient tradition of computer science, we now introduce Hello World, a la &lt;application&gt;gtkmm&lt;/application&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nu har vi lärt oss tillräckligt för att titta på ett verkligt exempel. Enligt en gammal tradition inom datavetenskapen presenterar vi nu Hello World på &lt;application&gt;gtkmm&lt;/application&gt;-vis:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:587)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/helloworld"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/helloworld"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:589)</prop>
+      <tuv xml:lang="en"><seg>Try to compile and run it before going on. You should see something like this:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Prova att kompilera och köra programmet innan du fortsätter. Du bör se något i den här stilen:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:594)</prop>
+      <tuv xml:lang="en"><seg>Hello World</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hello World</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:600)</prop>
+      <tuv xml:lang="en"><seg>Pretty thrilling, eh? Let's examine the code. First, the &lt;classname&gt;HelloWorld&lt;/classname&gt; class:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ganska häftigt, eller hur? Vi tittar närmare på koden. Först klassen &lt;classname&gt;HelloWorld&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:605)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;class HelloWorld : public Gtk::Window
+{
+public:
+  HelloWorld();
+  ~HelloWorld() override;
+
+protected:
+  //Signal handlers:
+  void on_button_clicked();
+
+  //Member widgets:
+  Gtk::Button m_button;
+};&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;class HelloWorld : public Gtk::Window
+{
+public:
+  HelloWorld();
+  ~HelloWorld() override;
+
+protected:
+  //Signal handlers:
+  void on_button_clicked();
+
+  //Member widgets:
+  Gtk::Button m_button;
+};&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:619)</prop>
+      <tuv xml:lang="en"><seg>This class implements the "Hello World" window. It's derived from &lt;classname&gt;Gtk::Window&lt;/classname&gt;, and has a single &lt;classname&gt;Gtk::Button&lt;/classname&gt; as a member. We've chosen to use the constructor to do all of the initialization work for the window, including setting up the signals. Here it is, with the comments omitted:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Klassen implementerar fönstret ”Hello World”. Den är härledd från &lt;classname&gt;Gtk::Window&lt;/classname&gt; och har en enda &lt;classname&gt;Gtk::Button&lt;/classname&gt; som medlemsvariabel. Vi använder konstruktorn för att initiera fönstret, bland annat genom att koppla signalerna. Här är konstruktorn utan kommentarer:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:628)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;HelloWorld::HelloWorld()
+: m_button("Hello World")
+{
+  m_button.set_margin(10);
+  m_button.signal_clicked().connect(sigc::mem_fun(*this,
+    &amp;amp;HelloWorld::on_button_clicked));
+  set_child(m_button);
+}&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;HelloWorld::HelloWorld()
+: m_button("Hello World")
+{
+  m_button.set_margin(10);
+  m_button.signal_clicked().connect(sigc::mem_fun(*this,
+    &amp;amp;HelloWorld::on_button_clicked));
+  set_child(m_button);
+}&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:637)</prop>
+      <tuv xml:lang="en"><seg>Notice that we've used an initializer statement to give the &lt;literal&gt;m_button&lt;/literal&gt; object the label "Hello World".</seg></tuv>
+      <tuv xml:lang="sv"><seg>Observera att vi använde en initieringssats för att ge objektet &lt;literal&gt;m_button&lt;/literal&gt; etiketten ”Hello World”.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:642)</prop>
+      <tuv xml:lang="en"><seg>Next we call the Button's &lt;methodname&gt;set_margin()&lt;/methodname&gt; method. This sets the amount of space around the button.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sedan anropar vi metoden &lt;methodname&gt;set_margin()&lt;/methodname&gt; för knappen. Den anger hur mycket utrymme som ska finnas runt knappen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:647)</prop>
+      <tuv xml:lang="en"><seg>We then hook up a signal handler to &lt;literal&gt;m_button&lt;/literal&gt;'s &lt;literal&gt;clicked&lt;/literal&gt; signal. This prints our friendly greeting to &lt;literal&gt;stdout&lt;/literal&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Därefter kopplar vi en signalhanterare till signalen &lt;literal&gt;clicked&lt;/literal&gt; för &lt;literal&gt;m_button&lt;/literal&gt;. Den skriver vår vänliga hälsning till &lt;literal&gt;stdout&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:652)</prop>
+      <tuv xml:lang="en"><seg>Next, we use the Window's &lt;methodname&gt;set_child()&lt;/methodname&gt; method to put &lt;literal&gt;m_button&lt;/literal&gt; in the Window. The &lt;methodname&gt;set_child()&lt;/methodname&gt; method places the Widget in the Window.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sedan använder vi fönstrets metod &lt;methodname&gt;set_child()&lt;/methodname&gt; för att lägga in &lt;literal&gt;m_button&lt;/literal&gt; i fönstret. Metoden &lt;methodname&gt;set_child()&lt;/methodname&gt; placerar widgeten i fönstret.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:658)</prop>
+      <tuv xml:lang="en"><seg>Now let's look at our program's &lt;function&gt;main()&lt;/function&gt; function. Here it is, without comments:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nu tittar vi på funktionen &lt;function&gt;main()&lt;/function&gt; i programmet. Här är den utan kommentarer:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:663)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;int main(int argc, char* argv[])
+{
+  auto app = Gtk::Application::create("org.gtkmm.example");
+  return app-&amp;gt;make_window_and_run&amp;lt;HelloWorld&amp;gt;(argc, argv);
+}&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;int main(int argc, char* argv[])
+{
+  auto app = Gtk::Application::create("org.gtkmm.example");
+  return app-&amp;gt;make_window_and_run&amp;lt;HelloWorld&amp;gt;(argc, argv);
+}&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:669)</prop>
+      <tuv xml:lang="en"><seg>First we instantiate an object stored in a &lt;classname&gt;Glib::RefPtr&lt;/classname&gt; smartpointer called &lt;literal&gt;app&lt;/literal&gt;. This is of type &lt;classname&gt;Gtk::Application&lt;/classname&gt;. Every &lt;application&gt;gtkmm&lt;/application&gt; program must have one of these.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Först instansierar vi ett objekt av typen &lt;classname&gt;Gtk::Application&lt;/classname&gt;, som lagras i en smartpekare av typen &lt;classname&gt;Glib::RefPtr&lt;/classname&gt; och kallas &lt;literal&gt;app&lt;/literal&gt;. Alla program med &lt;application&gt;gtkmm&lt;/application&gt; måste ha ett sådant objekt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:674)</prop>
+      <tuv xml:lang="en"><seg>Next we call &lt;methodname&gt;make_window_and_run()&lt;/methodname&gt; which creates an object of our &lt;classname&gt;HelloWorld&lt;/classname&gt; class, shows that Window and starts the &lt;application&gt;gtkmm&lt;/application&gt; &lt;emphasis&gt;event loop&lt;/emphasis&gt;. During the event loop &lt;application&gt;gtkmm&lt;/application&gt; idles, waiting for actions from the user, and responding appropriately. When the user closes the Window, &lt;methodname&gt;make_window_and_run()&lt;/methodname&gt; will return, causing our &lt;function&gt;main()&lt;/function&gt; function to return. The application will then finish.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Därefter anropar vi &lt;methodname&gt;make_window_and_run()&lt;/methodname&gt;, som skapar ett objekt av klassen &lt;classname&gt;HelloWorld&lt;/classname&gt;, visar fönstret och startar &lt;application&gt;gtkmm&lt;/application&gt;s &lt;emphasis&gt;händelseloop&lt;/emphasis&gt;. Under händelseloopen väntar &lt;application&gt;gtkmm&lt;/application&gt; på åtgärder från användaren och reagerar på dem. När användaren stänger fönstret returnerar &lt;methodname&gt;make_window_and_run()&lt;/methodname&gt;, vilket gör att funktionen &lt;function&gt;main()&lt;/function&gt; returnerar. Programmet avslutas då.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:683)</prop>
+      <tuv xml:lang="en"><seg>Like the simple example we showed earlier, this Hello World program does not use the command-line parameters.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Precis som det enkla exempel vi visade tidigare använder det här Hello World-programmet inte kommandoradsparametrarna.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:692)</prop>
+      <tuv xml:lang="en"><seg>Changes in &lt;application&gt;gtkmm&lt;/application&gt; 3</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändringar i &lt;application&gt;gtkmm&lt;/application&gt; 3</seg></tuv>
+    </tu>
   </body>
 </tmx>
