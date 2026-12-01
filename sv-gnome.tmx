@@ -809616,5 +809616,232 @@ m_target_widget.add_controller(target);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>Finally, check the status. For instance,</seg></tuv>
       <tuv xml:lang="sv"><seg>Kontrollera till sist statusen. Till exempel:</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Export to PDF</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exportera till PDF</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The 'Print to file' option is available in the print dialog, without the need for extra implementation. However, it is sometimes useful to generate a pdf file directly from code. For instance,</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alternativet ”Skriv ut till fil” finns i utskriftsdialogrutan och kräver ingen egen implementation. Ibland kan det ändå vara användbart att skapa en PDF-fil direkt från koden. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Extending the print dialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utöka utskriftsdialogrutan</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>You may add a custom tab to the print dialog: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan lägga till en egen flik i utskriftsdialogrutan: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Set the title of the tab via &lt;methodname&gt;PrintOperation::set_custom_tab_label()&lt;/methodname&gt;, create a new widget and return it from the &lt;literal&gt;create_custom_widget&lt;/literal&gt; signal handler. You'll probably want this to be a container widget, packed with some others.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ange flikens namn med &lt;methodname&gt;PrintOperation::set_custom_tab_label()&lt;/methodname&gt;, skapa en ny widget och returnera den från signalhanteraren för &lt;literal&gt;create_custom_widget&lt;/literal&gt;. En behållarwidget som innehåller andra widgetar passar troligen bäst.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Get the data from the widgets in the &lt;literal&gt;custom_widget_apply&lt;/literal&gt; signal handler.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hämta data från widgetarna i signalhanteraren för &lt;literal&gt;custom_widget_apply&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Although the &lt;literal&gt;custom_widget_apply&lt;/literal&gt; signal provides the widget you previously created, to simplify things you can keep the widgets you expect to contain some user input as class members. For example, let's say you have a &lt;classname&gt;Gtk::Entry&lt;/classname&gt; called &lt;literal&gt;m_Entry&lt;/literal&gt; as a member of your &lt;classname&gt;CustomPrintOperation&lt;/classname&gt; class:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Signalhanteraren för &lt;literal&gt;custom_widget_apply&lt;/literal&gt; får den widget som du skapade tidigare. För att förenkla koden kan du i stället spara widgetarna som klassmedlemmar om de ska innehålla indata från användaren. Anta till exempel att du har en &lt;classname&gt;Gtk::Entry&lt;/classname&gt; som klassmedlem med namnet &lt;literal&gt;m_Entry&lt;/literal&gt; i klassen &lt;classname&gt;CustomPrintOperation&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;Gtk::Widget* CustomPrintOperation::on_create_custom_widget()
+{
+  set_custom_tab_label("My custom tab");
+
+  auto hbox = new Gtk::Box(Gtk::Orientation::HORIZONTAL, 8);
+  hbox-&amp;gt;set_margin(6);
+
+  auto label = Gtk::make_managed&amp;lt;Gtk::Label&amp;gt;("Enter some text: ");
+  hbox-&amp;gt;append(*label);
+
+  hbox-&amp;gt;append(m_Entry);
+
+  return hbox;
+}
+
+void CustomPrintOperation::on_custom_widget_apply(Gtk::Widget* /* widget */)
+{
+  auto user_input = m_Entry.get_text();
+  //...
+}
+&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;Gtk::Widget* CustomPrintOperation::on_create_custom_widget()
+{
+  set_custom_tab_label("My custom tab");
+
+  auto hbox = new Gtk::Box(Gtk::Orientation::HORIZONTAL, 8);
+  hbox-&amp;gt;set_margin(6);
+
+  auto label = Gtk::make_managed&amp;lt;Gtk::Label&amp;gt;("Enter some text: ");
+  hbox-&amp;gt;append(*label);
+
+  hbox-&amp;gt;append(m_Entry);
+
+  return hbox;
+}
+
+void CustomPrintOperation::on_custom_widget_apply(Gtk::Widget* /* widget */)
+{
+  auto user_input = m_Entry.get_text();
+  //...
+}
+&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The example in examples/book/printing/advanced demonstrates this.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här visas i det avancerade exemplet i examples/book/printing/advanced.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Preview</seg></tuv>
+      <tuv xml:lang="sv"><seg>Förhandsgranskning</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The native GTK print dialog has a preview button, but you may also start a preview directly from an application:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den inbyggda utskriftsdialogrutan i GTK har en knapp för förhandsgranskning, men programmet kan också starta en förhandsgranskning direkt:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>On Unix, the default preview handler uses an external viewer program. On Windows, the native preview dialog will be shown. If necessary you may override this behavior and provide a custom preview dialog. See the example located in /examples/book/printing/advanced.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I Unix används ett externt visningsprogram som standard för förhandsgranskning. I Windows visas den inbyggda dialogrutan för förhandsgranskning. Om det behövs kan du ändra beteendet och tillhandahålla en egen förhandsgranskningsdialogruta. Se exemplet i /examples/book/printing/advanced.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>PrintDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>PrintDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Since &lt;application&gt;gtkmm&lt;/application&gt; 4.14 &lt;classname&gt;Gtk::PrintDialog&lt;/classname&gt; is an alternative to &lt;classname&gt;Gtk::PrintOperation&lt;/classname&gt;. &lt;classname&gt;PrintDialog&lt;/classname&gt; uses the same &lt;classname&gt;PageSetup&lt;/classname&gt; and &lt;classname&gt;PrintSettings&lt;/classname&gt; classes as &lt;classname&gt;PrintOperation&lt;/classname&gt;. The rendering with Cairo and Pango is also similar.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sedan &lt;application&gt;gtkmm&lt;/application&gt; 4.14 finns &lt;classname&gt;Gtk::PrintDialog&lt;/classname&gt; som ett alternativ till &lt;classname&gt;Gtk::PrintOperation&lt;/classname&gt;. &lt;classname&gt;PrintDialog&lt;/classname&gt; använder samma klasser &lt;classname&gt;PageSetup&lt;/classname&gt; och &lt;classname&gt;PrintSettings&lt;/classname&gt; som &lt;classname&gt;PrintOperation&lt;/classname&gt;. Cairo- och Pango-renderingen fungerar på liknande sätt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The following example demonstrates how to print some input from a user interface using &lt;classname&gt;PrintOperation&lt;/classname&gt;. It shows how to implement &lt;literal&gt;on_begin_print&lt;/literal&gt; and &lt;literal&gt;on_draw_page&lt;/literal&gt;, as well as how to track print status and update the print settings.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Följande exempel visar hur du skriver ut indata från ett användargränssnitt med &lt;classname&gt;PrintOperation&lt;/classname&gt;. Det visar hur du implementerar &lt;literal&gt;on_begin_print&lt;/literal&gt; och &lt;literal&gt;on_draw_page&lt;/literal&gt;, följer utskriftsstatusen och uppdaterar utskriftsinställningarna.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Printing - Simple</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utskrift – enkelt exempel</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>external ref='figures/printing_simple.png' md5='8e7f72103094230cafcd912cb6b34277'</seg></tuv>
+      <tuv xml:lang="sv"><seg>external ref='figures/printing_simple.png' md5='8e7f72103094230cafcd912cb6b34277'</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/printing/simple/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/printing/simple/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The following example demonstrates how to print some input from a user interface using &lt;classname&gt;PrintDialog&lt;/classname&gt;. The user interface is similar to the previous example.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Följande exempel visar hur du skriver ut indata från ett användargränssnitt med &lt;classname&gt;PrintDialog&lt;/classname&gt;. Användargränssnittet liknar det i föregående exempel.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Printing - PrintDialog</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utskrift – PrintDialog</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>external ref='figures/printing_printdialog.png' md5='131a217e90587b80335c230cace02a57'</seg></tuv>
+      <tuv xml:lang="sv"><seg>external ref='figures/printing_printdialog.png' md5='131a217e90587b80335c230cace02a57'</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/printing/print_dialog/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/printing/print_dialog/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Recently Used Documents</seg></tuv>
+      <tuv xml:lang="sv"><seg>Senast använda dokument</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;application&gt;gtkmm&lt;/application&gt; provides an easy way to manage recently used documents. This functionality is implemented in the &lt;classname&gt;Gtk::RecentManager&lt;/classname&gt; class.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;application&gt;gtkmm&lt;/application&gt; har en enkel funktion för att hantera senast använda dokument. Funktionen implementeras av klassen &lt;classname&gt;Gtk::RecentManager&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Each item in the list of recently used files is identified by its URI, and can have associated metadata. The metadata can be used to specify how the file should be displayed, a description of the file, its mime type, which application registered it, whether it's private to the registering application, and several other things.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Varje post i listan över senast använda filer identifieras med sin URI och kan ha metadata. Metadata kan ange hur filen ska visas, innehålla en beskrivning och MIME-typ, ange vilket program som registrerade filen samt om den är privat för det programmet. Det finns också andra metadatafält.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>RecentManager</seg></tuv>
+      <tuv xml:lang="sv"><seg>RecentManager</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;classname&gt;RecentManager&lt;/classname&gt; acts as a database of recently used files. You use this class to register new files, remove files from the list, or look up recently used files. There is one list of recently used files per user.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;classname&gt;RecentManager&lt;/classname&gt; fungerar som en databas över senast använda filer. Använd klassen för att registrera nya filer, ta bort filer från listan eller söka efter filer som använts nyligen. Varje användare har en egen lista över senast använda filer.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>You can create a new &lt;classname&gt;RecentManager&lt;/classname&gt;, but you'll most likely just want to use the default one. You can get a reference to the default &lt;classname&gt;RecentManager&lt;/classname&gt; with &lt;methodname&gt;get_default()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan skapa en ny &lt;classname&gt;RecentManager&lt;/classname&gt;, men oftast vill du använda standardinstansen. Hämta en referens till standardinstansen &lt;classname&gt;RecentManager&lt;/classname&gt; med &lt;methodname&gt;get_default()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Adding Items to the List of Recent Files</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lägg till objekt i listan över senaste filer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>To add a new file to the list of recent documents, in the simplest case, you only need to provide the URI. For example:</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det enklaste fallet behöver du bara ange URI:n när du lägger till en fil i listan över senaste dokument. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;auto recent_manager = Gtk::RecentManager::get_default();
+recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;auto recent_manager = Gtk::RecentManager::get_default();
+recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>If you want to register a file with metadata, you can pass a &lt;classname&gt;RecentManager::Data&lt;/classname&gt; parameter to &lt;methodname&gt;add_item()&lt;/methodname&gt;. The metadata that can be set on a particular file item is as follows:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du vill registrera en fil med metadata kan du skicka en parameter av typen &lt;classname&gt;RecentManager::Data&lt;/classname&gt; till &lt;methodname&gt;add_item()&lt;/methodname&gt;. Följande metadata kan anges för en filpost:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;varname&gt;app_exec&lt;/varname&gt;: The command line to be used to launch this resource. This string may contain the "f" and "u" escape characters which will be expanded to the resource file path and URI respectively</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;varname&gt;app_exec&lt;/varname&gt;: Kommandoraden som används för att starta resursen. Strängen kan innehålla escape-tecknen ”f” och ”u”, som ersätts med sökvägen respektive URI:n till resursfilen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;varname&gt;app_name&lt;/varname&gt;: The name of the application that registered the resource</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;varname&gt;app_name&lt;/varname&gt;: Namnet på programmet som registrerade resursen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;varname&gt;description&lt;/varname&gt;: A short description of the resource as a UTF-8 encoded string</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;varname&gt;description&lt;/varname&gt;: En kort beskrivning av resursen kodad i UTF-8</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;varname&gt;display_name&lt;/varname&gt;: The name of the resource to be used for display as a UTF-8 encoded string</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;varname&gt;display_name&lt;/varname&gt;: Resursens visningsnamn, kodat i UTF-8</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;varname&gt;groups&lt;/varname&gt;: A list of groups associated with this item. Groups are essentially arbitrary strings associated with a particular resource. They can be thought of as 'categories' (such as "email", "graphics", etc) or tags for the resource.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;varname&gt;groups&lt;/varname&gt;: En lista över grupper som hör till posten. Grupperna är godtyckliga strängar som kopplas till en resurs. De kan vara kategorier, till exempel ”e-post” och ”grafik”, eller taggar.</seg></tuv>
+    </tu>
 </body>
 </tmx>
