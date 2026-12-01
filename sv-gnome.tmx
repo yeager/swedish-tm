@@ -809431,5 +809431,190 @@ m_target_widget.add_controller(target);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>This example allows copy and pasting of application-specific data, using the standard text format. Although this is simple, it's not ideal because it does not identify the &lt;classname&gt;Clipboard&lt;/classname&gt; data as being of a particular type.</seg></tuv>
       <tuv xml:lang="sv"><seg>Exemplet gör det möjligt att kopiera och klistra in programspecifika data i standardtextformat. Det är enkelt, men inte idealiskt eftersom data i &lt;classname&gt;Clipboard&lt;/classname&gt; inte identifieras som en viss typ.</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Clipboard - Simple</seg></tuv>
+      <tuv xml:lang="sv"><seg>Urklipp – enkelt exempel</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>external ref='figures/clipboard_simple.png' md5='9eab8350b743743e1571f1d245aea35c'</seg></tuv>
+      <tuv xml:lang="sv"><seg>external ref='figures/clipboard_simple.png' md5='9eab8350b743743e1571f1d245aea35c'</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/clipboard/simple/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/clipboard/simple/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Ideal</seg></tuv>
+      <tuv xml:lang="sv"><seg>Idealiskt exempel</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>This is like the simple example, but it &lt;_:orderedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här liknar det enkla exemplet, men &lt;_:orderedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Defines a custom clipboard target, though the format is still text.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Definierar ett eget mål för urklippet, men formatet är fortfarande text.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>It uses the &lt;methodname&gt;Gdk::ContentFormats::signal_changed()&lt;/methodname&gt; signal and disables the Paste button if it can't use anything on the clipboard.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exemplet använder signalen &lt;methodname&gt;Gdk::ContentFormats::signal_changed()&lt;/methodname&gt; och inaktiverar knappen Klistra in om det inte går att använda något i urklippet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Clipboard - Ideal</seg></tuv>
+      <tuv xml:lang="sv"><seg>Urklipp – idealiskt exempel</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>external ref='figures/clipboard_ideal.png' md5='8f284904600e27efa06d39f0741acc2d'</seg></tuv>
+      <tuv xml:lang="sv"><seg>external ref='figures/clipboard_ideal.png' md5='8f284904600e27efa06d39f0741acc2d'</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/clipboard/ideal/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/clipboard/ideal/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Printing</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utskrift</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>At the application development level, &lt;application&gt;gtkmm&lt;/application&gt;'s printing API provides dialogs that are consistent across applications and allows use of Cairo's common drawing API, with Pango-driven text rendering. In the implementation of this common API, platform-specific backends and printer-specific drivers are used.</seg></tuv>
+      <tuv xml:lang="sv"><seg>På programutvecklingsnivå tillhandahåller &lt;application&gt;gtkmm&lt;/application&gt;s utskrifts-API dialogrutor som fungerar på samma sätt i olika program. Det gör också att programmen kan använda Cairos gemensamma rit-API och Pango-baserad textrendering. Den gemensamma API-implementationen använder plattformsspecifika bakändar och skrivarspecifika drivrutiner.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>PrintOperation</seg></tuv>
+      <tuv xml:lang="sv"><seg>PrintOperation</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The primary object is &lt;classname&gt;Gtk::PrintOperation&lt;/classname&gt;, allocated for each print operation. To handle page drawing connect to its signals, or inherit from it and override the default virtual signal handlers. &lt;classname&gt;PrintOperation&lt;/classname&gt; automatically handles all the settings affecting the print loop.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Huvudobjektet är &lt;classname&gt;Gtk::PrintOperation&lt;/classname&gt;, som skapas för varje utskriftsåtgärd. Koppla signaler till objektet för att hantera sidritningen, eller skapa en underklass och åsidosätt standardhanterarna för de virtuella signalerna. &lt;classname&gt;PrintOperation&lt;/classname&gt; hanterar automatiskt alla inställningar som påverkar utskriftsloopen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;methodname&gt;PrintOperation::run()&lt;/methodname&gt; method starts the print loop, during which various signals are emitted: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Metoden &lt;methodname&gt;PrintOperation::run()&lt;/methodname&gt; startar utskriftsloopen. Under den skickas flera signaler ut: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;begin_print&lt;/literal&gt;: You must handle this signal, because this is where you create and set up a &lt;classname&gt;Pango::Layout&lt;/classname&gt; using the provided &lt;classname&gt;Gtk::PrintContext&lt;/classname&gt;, and break up your printing output into pages.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;begin_print&lt;/literal&gt;: Du måste hantera den här signalen. Här skapar och konfigurerar du en &lt;classname&gt;Pango::Layout&lt;/classname&gt; med den angivna &lt;classname&gt;Gtk::PrintContext&lt;/classname&gt; och delar upp utskriften på sidor.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;paginate&lt;/literal&gt;: Pagination is potentially slow so if you need to monitor it you can call the &lt;methodname&gt;PrintOperation::set_show_progress()&lt;/methodname&gt; method and handle this signal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;paginate&lt;/literal&gt;: Sidindelning kan ta lång tid. Om du behöver följa förloppet kan du anropa metoden &lt;methodname&gt;PrintOperation::set_show_progress()&lt;/methodname&gt; och hantera den här signalen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>For each page that needs to be rendered, the following signals are emitted: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>För varje sida som ska renderas skickas följande signaler ut: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;request_page_setup&lt;/literal&gt;: Provides a &lt;classname&gt;PrintContext&lt;/classname&gt;, page number and &lt;classname&gt;Gtk::PageSetup&lt;/classname&gt;. Handle this signal if you need to modify page setup on a per-page basis.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;request_page_setup&lt;/literal&gt;: Ger en &lt;classname&gt;PrintContext&lt;/classname&gt;, ett sidnummer och en &lt;classname&gt;Gtk::PageSetup&lt;/classname&gt;. Hantera signalen om du behöver ändra sidinställningarna för en viss sida.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;draw_page&lt;/literal&gt;: You must handle this signal, which provides a &lt;classname&gt;PrintContext&lt;/classname&gt; and a page number. The &lt;classname&gt;PrintContext&lt;/classname&gt; should be used to create a &lt;classname&gt;Cairo::Context&lt;/classname&gt; into which the provided page should be drawn. To render text, iterate over the &lt;classname&gt;Pango::Layout&lt;/classname&gt; you created in the &lt;literal&gt;begin_print&lt;/literal&gt; handler.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;draw_page&lt;/literal&gt;: Du måste hantera signalen. Den ger en &lt;classname&gt;PrintContext&lt;/classname&gt; och ett sidnummer. Använd &lt;classname&gt;PrintContext&lt;/classname&gt; för att skapa en &lt;classname&gt;Cairo::Context&lt;/classname&gt; som den angivna sidan kan ritas på. Om du vill rendera text går du igenom den &lt;classname&gt;Pango::Layout&lt;/classname&gt; som skapades i hanteraren för &lt;literal&gt;begin_print&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;end_print&lt;/literal&gt;: A handler for it is a safe place to free any resources related to a &lt;classname&gt;PrintOperation&lt;/classname&gt;. If you have your custom class that inherits from &lt;classname&gt;PrintOperation&lt;/classname&gt;, it is naturally simpler to do it in the destructor.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;end_print&lt;/literal&gt;: Hanteraren för signalen är en lämplig plats för att frigöra resurser som hör till en &lt;classname&gt;PrintOperation&lt;/classname&gt;. Om du har en egen klass som ärver från &lt;classname&gt;PrintOperation&lt;/classname&gt; är det enklare att frigöra dem i destruktorn.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;done&lt;/literal&gt;: This signal is emitted when printing is finished, meaning when the print data is spooled. Note that the provided &lt;literal&gt;Gtk::PrintOperation::Result&lt;/literal&gt; may indicate that an error occurred. In any case you probably want to notify the user about the final status.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;done&lt;/literal&gt;: Skickas ut när utskriften är klar, det vill säga när utskriftsdata har skickats till utskriftskön. Observera att objektet &lt;literal&gt;Gtk::PrintOperation::Result&lt;/literal&gt; kan ange att ett fel har inträffat. Oavsett resultat vill du förmodligen meddela användaren om slutstatusen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;status_changed&lt;/literal&gt;: Emitted whenever a print job's status changes, until it is finished. Call the &lt;methodname&gt;PrintOperation::set_track_print_status()&lt;/methodname&gt; method to monitor the job status after spooling. To see the status, use &lt;methodname&gt;get_status()&lt;/methodname&gt; or &lt;methodname&gt;get_status_string()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;status_changed&lt;/literal&gt;: Skickas ut varje gång utskriftsjobbets status ändras, fram till dess att jobbet är klart. Anropa metoden &lt;methodname&gt;PrintOperation::set_track_print_status()&lt;/methodname&gt; om du vill följa jobbets status efter att data har skickats till utskriftskön. Hämta statusen med &lt;methodname&gt;get_status()&lt;/methodname&gt; eller &lt;methodname&gt;get_status_string()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1PrintOperation.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1PrintOperation.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Page setup</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sidinställningar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The &lt;classname&gt;PrintOperation&lt;/classname&gt; class has a method called &lt;methodname&gt;set_default_page_setup()&lt;/methodname&gt; which selects the default paper size, orientation and margins. To show a page setup dialog from your application, use the &lt;methodname&gt;Gtk::run_page_setup_dialog()&lt;/methodname&gt; method, which returns a &lt;classname&gt;Gtk::PageSetup&lt;/classname&gt; object with the chosen settings. Use this object to update a &lt;classname&gt;PrintOperation&lt;/classname&gt; and to access the selected &lt;classname&gt;Gtk::PaperSize&lt;/classname&gt;, &lt;literal&gt;Gtk::PageOrientation&lt;/literal&gt; and printer-specific margins.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Klassen &lt;classname&gt;PrintOperation&lt;/classname&gt; har metoden &lt;methodname&gt;set_default_page_setup()&lt;/methodname&gt; för att välja standardformat på papperet, orientering och marginaler. Om du vill visa en dialogruta för sidinställningar använder du metoden &lt;methodname&gt;Gtk::run_page_setup_dialog()&lt;/methodname&gt;. Den returnerar ett objekt av typen &lt;classname&gt;Gtk::PageSetup&lt;/classname&gt; med de valda inställningarna. Använd objektet för att uppdatera en &lt;classname&gt;PrintOperation&lt;/classname&gt; och komma åt den valda &lt;classname&gt;Gtk::PaperSize&lt;/classname&gt;, &lt;literal&gt;Gtk::PageOrientation&lt;/literal&gt; och de skrivarspecifika marginalerna.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>You should save the chosen &lt;classname&gt;Gtk::PageSetup&lt;/classname&gt; so you can use it again if the page setup dialog is shown again.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Spara den valda &lt;classname&gt;Gtk::PageSetup&lt;/classname&gt; så att du kan återanvända den om dialogrutan för sidinställningar visas igen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1PageSetup.html"&gt;Reference&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/gtkmm/classGtk_1_1PageSetup.html"&gt;Referens&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>The Cairo coordinate system, in the &lt;literal&gt;draw_page&lt;/literal&gt; handler, is automatically rotated to the current page orientation. It is normally within the printer margins, but you can change that via the &lt;methodname&gt;PrintOperation::set_use_full_page()&lt;/methodname&gt; method. The default measurement unit is device pixels. To select other units, use the &lt;methodname&gt;PrintOperation::set_unit()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Koordinatsystemet i Cairo roteras automatiskt till den aktuella sidorienteringen i hanteraren för &lt;literal&gt;draw_page&lt;/literal&gt;. Det ligger vanligtvis innanför skrivarmarginalerna, men du kan ändra det med metoden &lt;methodname&gt;PrintOperation::set_use_full_page()&lt;/methodname&gt;. Standardenheten är enhetspixlar. Välj andra enheter med metoden &lt;methodname&gt;PrintOperation::set_unit()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Rendering text</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rendera text</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Text rendering is done using Pango. The &lt;classname&gt;Pango::Layout&lt;/classname&gt; object for printing should be created by calling the &lt;methodname&gt;PrintContext::create_pango_layout()&lt;/methodname&gt; method. The &lt;classname&gt;PrintContext&lt;/classname&gt; object also provides the page metrics, via &lt;methodname&gt;get_width()&lt;/methodname&gt; and &lt;methodname&gt;get_height()&lt;/methodname&gt;. The number of pages can be set with &lt;methodname&gt;PrintOperation::set_n_pages()&lt;/methodname&gt;. To actually render the Pango text in &lt;literal&gt;on_draw_page&lt;/literal&gt;, get a &lt;classname&gt;Cairo::Context&lt;/classname&gt; with &lt;methodname&gt;PrintContext::get_cairo_context()&lt;/methodname&gt; and show the &lt;classname&gt;Pango::LayoutLine&lt;/classname&gt;s that appear within the requested page number.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Text renderas med Pango. Skapa objektet &lt;classname&gt;Pango::Layout&lt;/classname&gt; för utskriften genom att anropa metoden &lt;methodname&gt;PrintContext::create_pango_layout()&lt;/methodname&gt;. Objektet &lt;classname&gt;PrintContext&lt;/classname&gt; ger också sidmåtten via metoderna &lt;methodname&gt;get_width()&lt;/methodname&gt; och &lt;methodname&gt;get_height()&lt;/methodname&gt;. Ange antalet sidor med &lt;methodname&gt;PrintOperation::set_n_pages()&lt;/methodname&gt;. Om du vill rendera Pango-text i &lt;literal&gt;on_draw_page&lt;/literal&gt; hämtar du en &lt;classname&gt;Cairo::Context&lt;/classname&gt; med &lt;methodname&gt;PrintContext::get_cairo_context()&lt;/methodname&gt; och visar de &lt;classname&gt;Pango::LayoutLine&lt;/classname&gt;-objekt som förekommer på den sida som har begärts.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>See &lt;link linkend="sec-printing-examples-simple"&gt;an example&lt;/link&gt; of exactly how this can be done.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Se &lt;link linkend="sec-printing-examples-simple"&gt;ett exempel&lt;/link&gt; på hur du gör detta.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Asynchronous operations</seg></tuv>
+      <tuv xml:lang="sv"><seg>Asynkrona åtgärder</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>By default, &lt;methodname&gt;PrintOperation::run()&lt;/methodname&gt; returns when a print operation is completed. If you need to run a non-blocking print operation, call &lt;methodname&gt;PrintOperation::set_allow_async()&lt;/methodname&gt;. Note that &lt;methodname&gt;set_allow_async()&lt;/methodname&gt; is not supported on all platforms, however the &lt;literal&gt;done&lt;/literal&gt; signal will still be emitted.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Som standard returnerar &lt;methodname&gt;PrintOperation::run()&lt;/methodname&gt; när utskriften är klar. Om du vill köra utskriften utan att blockera anropar du &lt;methodname&gt;PrintOperation::set_allow_async()&lt;/methodname&gt;. Metoden &lt;methodname&gt;set_allow_async()&lt;/methodname&gt; stöds inte på alla plattformar, men signalen &lt;literal&gt;done&lt;/literal&gt; skickas ändå ut.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>&lt;methodname&gt;run()&lt;/methodname&gt; may return &lt;literal&gt;PrintOperation::Result::IN_PROGRESS&lt;/literal&gt;. To track status and handle the result or error you need to implement signal handlers for the &lt;literal&gt;done&lt;/literal&gt; and &lt;literal&gt;status_changed&lt;/literal&gt; signals:</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;methodname&gt;run()&lt;/methodname&gt; kan returnera &lt;literal&gt;PrintOperation::Result::IN_PROGRESS&lt;/literal&gt;. Om du vill följa förloppet och hantera resultat eller fel måste du implementera signalhanterare för signalerna &lt;literal&gt;done&lt;/literal&gt; och &lt;literal&gt;status_changed&lt;/literal&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Second, check for an error and connect to the &lt;literal&gt;status_changed&lt;/literal&gt; signal. For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollera sedan om ett fel har inträffat och koppla till signalen &lt;literal&gt;status_changed&lt;/literal&gt;. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <tuv xml:lang="en"><seg>Finally, check the status. For instance,</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollera till sist statusen. Till exempel:</seg></tuv>
+    </tu>
 </body>
 </tmx>
