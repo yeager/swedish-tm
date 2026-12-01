@@ -811099,5 +811099,119 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
         <tuv xml:lang="en"><seg>In these cases, you should add extra characters to the strings. For instance, use &lt;literal&gt;"jumps[noun]"&lt;/literal&gt; and &lt;literal&gt;"jumps[verb]"&lt;/literal&gt; instead of just &lt;literal&gt;"jumps"&lt;/literal&gt; and strip them again outside the &lt;function&gt;gettext&lt;/function&gt; call. If you add extra characters you should also add a comment for the translators before the &lt;function&gt;gettext&lt;/function&gt; call. Such comments will be shown in the &lt;filename&gt;.po&lt;/filename&gt; files. For instance:</seg></tuv>
         <tuv xml:lang="sv"><seg>Lägg i sådana fall till extra tecken i strängarna. Använd till exempel &lt;literal&gt;"jumps[noun]"&lt;/literal&gt; och &lt;literal&gt;"jumps[verb]"&lt;/literal&gt; i stället för enbart &lt;literal&gt;"jumps"&lt;/literal&gt;, och ta sedan bort tilläggen utanför anropet till &lt;function&gt;gettext&lt;/function&gt;. Om du lägger till sådana tecken bör du också skriva en kommentar till översättarna före anropet till &lt;function&gt;gettext&lt;/function&gt;. Kommentarerna visas i &lt;filename&gt;.po&lt;/filename&gt;-filerna. Till exempel:</seg></tuv>
       </tu>
+          <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7529)</prop>
+        <tuv xml:lang="en"><seg>If you use &lt;application&gt;Glib&lt;/application&gt;'s support macros, it's easier. Use &lt;function&gt;C_()&lt;/function&gt; instead of &lt;function&gt;_()&lt;/function&gt;. For instance:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det blir enklare om du använder &lt;application&gt;Glib&lt;/application&gt;s stödmakron. Använd &lt;function&gt;C_()&lt;/function&gt; i stället för &lt;function&gt;_()&lt;/function&gt;. Till exempel:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7538)</prop>
+        <tuv xml:lang="en"><seg>Composition of strings</seg></tuv>
+        <tuv xml:lang="sv"><seg>Sätta samman strängar</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7540)</prop>
+        <tuv xml:lang="en"><seg>C programmers use &lt;function&gt;sprintf()&lt;/function&gt; to compose and concatenate strings. &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; favors streams, but unfortunately, this approach makes translation difficult, because each fragment of text is translated separately, without allowing the translators to rearrange them according to the grammar of the language.</seg></tuv>
+        <tuv xml:lang="sv"><seg>C-programmerare använder &lt;function&gt;sprintf()&lt;/function&gt; för att sätta samman strängar. I &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; används oftare strömmar, men det gör översättningen svårare eftersom varje textdel översätts separat. Översättarna kan då inte ändra ordningen så att den passar språkets grammatik.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7547)</prop>
+        <tuv xml:lang="en"><seg>For instance, this code would be problematic:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Den här koden skulle till exempel vara problematisk:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7554)</prop>
+        <tuv xml:lang="en"><seg>So you should either avoid this situation or use &lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/glibmm/classGlib_1_1ustring.html"&gt;&lt;function&gt;Glib::ustring::compose()&lt;/function&gt;&lt;/link&gt; which supports syntax such as:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Undvik därför den här situationen eller använd &lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/glibmm/classGlib_1_1ustring.html"&gt;&lt;function&gt;Glib::ustring::compose()&lt;/function&gt;&lt;/link&gt;, som har stöd för en syntax som denna:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7566)</prop>
+        <tuv xml:lang="en"><seg>Assuming the displayed size of strings</seg></tuv>
+        <tuv xml:lang="sv"><seg>Räkna med att översatta strängar tar större plats</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7568)</prop>
+        <tuv xml:lang="en"><seg>You never know how much space a string will take on screen when translated. It might very possibly be twice the size of the original English string. Luckily, most &lt;application&gt;gtkmm&lt;/application&gt; widgets will expand at runtime to the required size.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan inte veta hur mycket plats en översatt sträng tar på skärmen. Den kan mycket väl bli dubbelt så lång som den engelska originalsträngen. Som tur är anpassar sig de flesta &lt;application&gt;gtkmm&lt;/application&gt;-widgetar till den storlek som behövs vid körning.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7572)</prop>
+        <tuv xml:lang="en"><seg>Unusual words</seg></tuv>
+        <tuv xml:lang="sv"><seg>Ovanliga ord</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7574)</prop>
+        <tuv xml:lang="en"><seg>You should avoid cryptic abbreviations, slang, or jargon. They are usually difficult to translate, and are often difficult for even native speakers to understand.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Undvik kryptiska förkortningar, slang och jargong. De är oftast svåra att översätta och kan vara svåra att förstå även för personer som har språket som modersmål.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7580)</prop>
+        <tuv xml:lang="en"><seg>Using non-ASCII characters in strings</seg></tuv>
+        <tuv xml:lang="sv"><seg>Använda tecken utanför ASCII i strängar</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7582)</prop>
+        <tuv xml:lang="en"><seg>Currently, &lt;application&gt;gettext&lt;/application&gt; does not support non-ASCII characters (i.e. any characters with a code above 127) in source code. For instance, you cannot use the copyright sign (©).</seg></tuv>
+        <tuv xml:lang="sv"><seg>För närvarande har &lt;application&gt;gettext&lt;/application&gt; inte stöd för tecken utanför ASCII (det vill säga tecken med kodvärden över 127) i källkoden. Du kan till exempel inte använda copyrighttecknet (©).</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7588)</prop>
+        <tuv xml:lang="en"><seg>To work around this, you could write a comment in the source code just before the string, telling the translators to use the special character if it is available in their languages. For English, you could then make an American English &lt;filename&gt;en_US.po&lt;/filename&gt; translation which used that special character.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan komma runt det genom att skriva en kommentar i källkoden före strängen och be översättarna använda specialtecknet om det finns i deras språk. För engelska kan du då skapa en amerikansk engelsköversättning i filen &lt;filename&gt;en_US.po&lt;/filename&gt; som använder specialtecknet.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7596)</prop>
+        <tuv xml:lang="en"><seg>Getting help with translations</seg></tuv>
+        <tuv xml:lang="sv"><seg>Få hjälp med översättningar</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7598)</prop>
+        <tuv xml:lang="en"><seg>If your program is free software, there is a whole &lt;literal&gt;GNOME&lt;/literal&gt; subproject devoted to helping you make translations, the &lt;link xlink:href="https://wiki.gnome.org/TranslationProject/"&gt;&lt;literal&gt;GNOME&lt;/literal&gt; Translation Project&lt;/link&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Om programmet är fri programvara finns det ett helt underprojekt inom &lt;literal&gt;GNOME&lt;/literal&gt; som hjälper till med översättning: &lt;link xlink:href="https://wiki.gnome.org/TranslationProject/"&gt;&lt;literal&gt;GNOME&lt;/literal&gt;s översättningsprojekt&lt;/link&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7603)</prop>
+        <tuv xml:lang="en"><seg>The way it works is that you upload your source code to a git repository where translators can access it, then file an &lt;link xlink:href="https://gitlab.gnome.org/Infrastructure/damned-lies/-/issues"&gt; issue to the damned-lies project&lt;/link&gt; and ask to have your program added to the &lt;link xlink:href="http://l10n.gnome.org/module/"&gt;list of modules to translate&lt;/link&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du laddar upp källkoden till ett git-arkiv som översättarna kommer åt. Skapa sedan ett &lt;link xlink:href="https://gitlab.gnome.org/Infrastructure/damned-lies/-/issues"&gt;ärende i projektet damned-lies&lt;/link&gt; och be att programmet läggs till i &lt;link xlink:href="http://l10n.gnome.org/module/"&gt;listan över moduler som kan översättas&lt;/link&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7609)</prop>
+        <tuv xml:lang="en"><seg>Then you make sure you update the file &lt;filename&gt;POTFILES.in&lt;/filename&gt; in the &lt;filename&gt;po/&lt;/filename&gt; subdirectory (&lt;command&gt;intltool-update -m&lt;/command&gt; can help with this) so that the translators always access updated &lt;filename&gt;myprogram.pot&lt;/filename&gt; files, and simply freeze the strings at least a couple of days before you make a new release. Depending on the number of strings your program contains and how popular it is, the translations will then start to tick in as &lt;filename&gt;.po&lt;/filename&gt; files.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Se sedan till att uppdatera filen &lt;filename&gt;POTFILES.in&lt;/filename&gt; i underkatalogen &lt;filename&gt;po/&lt;/filename&gt; (&lt;command&gt;intltool-update -m&lt;/command&gt; kan hjälpa till). Då får översättarna alltid tillgång till uppdaterade &lt;filename&gt;myprogram.pot&lt;/filename&gt;-filer. Frys strängarna minst ett par dagar före en ny version släpps. Beroende på hur många strängar programmet innehåller och hur populärt det är börjar översättningarna sedan komma in som &lt;filename&gt;.po&lt;/filename&gt;-filer.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7621)</prop>
+        <tuv xml:lang="en"><seg>Note that most language teams only consist of 1-3 persons, so if your program contains a lot of strings, it might last a while before anyone has the time to look at it. Also, most translators do not want to waste their time (translating is a very time-consuming task) so if they do not assess your project as being really serious (in the sense that it is polished and being maintained) they may decide to spend their time on some other project.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Tänk på att de flesta språkgrupper bara består av en till tre personer. Om programmet innehåller många strängar kan det därför dröja innan någon hinner granska det. Översättare vill inte heller lägga sin tid på ett projekt som inte verkar seriöst – det vill säga välpolerat och underhållet – eftersom översättning tar mycket tid. De kan då välja att arbeta med ett annat projekt.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7634)</prop>
+        <tuv xml:lang="en"><seg>Here is a simple example with translatable strings in &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; code. It shows what you can do if you don't use autotools or &lt;application&gt;meson&lt;/application&gt;. It is also an example of using the &lt;classname&gt;Gtk::TextView&lt;/classname&gt; widget.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Här är ett enkelt exempel på översättningsbara strängar i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-kod. Det visar vad du kan göra om du inte använder autotools eller &lt;application&gt;meson&lt;/application&gt;. Exemplet visar också hur widgeten &lt;classname&gt;Gtk::TextView&lt;/classname&gt; används.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:7638)</prop>
+        <tuv xml:lang="en"><seg>This program can set the locale, if it's specified in a configuration file. This is not normal behavior. Most programs accept the locale that the user has selected, for instance with an environment variable.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det här programmet kan ställa in lokalen om den anges i en konfigurationsfil. Det är ovanligt; de flesta program använder den lokal som användaren valt, till exempel med en miljövariabel.</seg></tuv>
+      </tu>
     </body>
 </tmx>
