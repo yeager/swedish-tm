@@ -810481,5 +810481,155 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
         <tuv xml:lang="en"><seg>However, usually, when you create such a widget, you will already know that its parent container should be responsible for destroying it. In addition, modern &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; style discourages use of the &lt;literal&gt;new&lt;/literal&gt; operator, which was required when passing a newly created widget to &lt;function&gt;manage()&lt;/function&gt;. Therefore, &lt;application&gt;gtkmm&lt;/application&gt; has added &lt;function&gt;make_managed()&lt;/function&gt;, which combines creation and marking with &lt;function&gt;manage()&lt;/function&gt; into a single step. This avoids you having to write &lt;literal&gt;new&lt;/literal&gt;, which is discouraged in modern &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; style, and more clearly expresses intent to create a managed widget.</seg></tuv>
         <tuv xml:lang="sv"><seg>När du skapar en sådan widget vet du vanligtvis redan att den överordnade behållaren ska ansvara för att förstöra den. Modern &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-stil avråder dessutom från operatorn &lt;literal&gt;new&lt;/literal&gt;, som krävdes när en nyskapad widget skickades till &lt;function&gt;manage()&lt;/function&gt;. Därför har &lt;application&gt;gtkmm&lt;/application&gt; lagt till &lt;function&gt;make_managed()&lt;/function&gt;, som kombinerar skapandet av widgeten och markeringen med &lt;function&gt;manage()&lt;/function&gt; i ett enda steg. Du slipper då skriva &lt;literal&gt;new&lt;/literal&gt;, vilket avråds i modern &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-stil, och det blir tydligare att widgeten ska hanteras av sin behållare.</seg></tuv>
       </tu>
+          <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6757)</prop>
+        <tuv xml:lang="en"><seg>Now, when objects of type &lt;classname&gt;MyContainer&lt;/classname&gt; are destroyed, the button will also be deleted. It is no longer necessary to delete &lt;varname&gt;pButton&lt;/varname&gt; to free the button's memory; its deletion has been delegated to the &lt;classname&gt;MyContainer&lt;/classname&gt; object.</seg></tuv>
+        <tuv xml:lang="sv"><seg>När objekt av typen &lt;classname&gt;MyContainer&lt;/classname&gt; förstörs tas knappen också bort. Du behöver inte längre ta bort &lt;varname&gt;pButton&lt;/varname&gt; för att frigöra knappens minne; ansvaret för det har överlåtits till objektet &lt;classname&gt;MyContainer&lt;/classname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6764)</prop>
+        <tuv xml:lang="en"><seg>If you never added the widget to any parent container, it's your responsibility to delete it. If you add it to a container widget, and later remove it (for instance with &lt;methodname&gt;Gtk::Box::remove()&lt;/methodname&gt;), it's deleted by the container.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Om du aldrig har lagt till widgeten i någon överordnad behållare ansvarar du själv för att ta bort den. Om du lägger till den i en behållarwidget och senare tar bort den (till exempel med &lt;methodname&gt;Gtk::Box::remove()&lt;/methodname&gt;) tas den bort av behållaren.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6771)</prop>
+        <tuv xml:lang="en"><seg>Of course, a top-level container will not be added to another container. The programmer is responsible for destroying the top-level container using one of the traditional &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; techniques. Or you can let &lt;methodname&gt;Gtk::Application::make_window_and_run()&lt;/methodname&gt; create a top-level window and delete it when it's closed.</seg></tuv>
+        <tuv xml:lang="sv"><seg>En behållare på toppnivå läggs förstås inte till i en annan behållare. Programmeraren ansvarar för att förstöra behållaren på toppnivå med någon av de traditionella teknikerna i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;. Du kan också låta &lt;methodname&gt;Gtk::Application::make_window_and_run()&lt;/methodname&gt; skapa ett fönster på toppnivå och ta bort det när det stängs.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6783)</prop>
+        <tuv xml:lang="en"><seg>Shared resources</seg></tuv>
+        <tuv xml:lang="sv"><seg>Delade resurser</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6785)</prop>
+        <tuv xml:lang="en"><seg>Some objects, such as &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt;s and &lt;classname&gt;Pango::Font&lt;/classname&gt;s, are obtained from a shared store. Therefore you cannot instantiate your own instances. These classes typically inherit from &lt;classname&gt;Glib::Object&lt;/classname&gt;. Rather than requiring you to reference and unreference these objects, &lt;application&gt;gtkmm&lt;/application&gt; uses the &lt;classname&gt;Glib::RefPtr&amp;lt;&amp;gt;&lt;/classname&gt; smartpointer. Cairomm has its own smartpointer, &lt;classname&gt;Cairo::RefPtr&amp;lt;&amp;gt;&lt;/classname&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Vissa objekt, till exempel &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt; och &lt;classname&gt;Pango::Font&lt;/classname&gt;, hämtas från en gemensam lagring. Därför kan du inte skapa egna instanser. Dessa klasser ärver vanligtvis från &lt;classname&gt;Glib::Object&lt;/classname&gt;. I stället för att du ska behöva hantera objektreferenser använder &lt;application&gt;gtkmm&lt;/application&gt; den smarta pekaren &lt;classname&gt;Glib::RefPtr&amp;lt;&amp;gt;&lt;/classname&gt;. Cairomm har en egen smartpekare: &lt;classname&gt;Cairo::RefPtr&amp;lt;&amp;gt;&lt;/classname&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6795)</prop>
+        <tuv xml:lang="en"><seg>Objects such as &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt; can only be instantiated with a &lt;methodname&gt;create()&lt;/methodname&gt; function. For instance,</seg></tuv>
+        <tuv xml:lang="sv"><seg>Objekt som &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt; kan bara skapas med funktionen &lt;methodname&gt;create()&lt;/methodname&gt;. Till exempel:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6802)</prop>
+        <tuv xml:lang="en"><seg>You have no way of getting a bare &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt;. In the example, &lt;varname&gt;pixbuf&lt;/varname&gt; is a smart pointer, so you can do this, much like a normal pointer:</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan inte få ett &lt;classname&gt;Gdk::Pixbuf&lt;/classname&gt;-objekt utan smartpekare. I exemplet är &lt;varname&gt;pixbuf&lt;/varname&gt; en smartpekare, så du kan göra så här, ungefär som med en vanlig pekare:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6814)</prop>
+        <tuv xml:lang="en"><seg>When &lt;varname&gt;pixbuf&lt;/varname&gt; goes out of scope an &lt;methodname&gt;unref()&lt;/methodname&gt; will happen in the background and you don't need to worry about it anymore. There's no &lt;literal&gt;new&lt;/literal&gt; so there's no &lt;literal&gt;delete&lt;/literal&gt;.</seg></tuv>
+        <tuv xml:lang="sv"><seg>När &lt;varname&gt;pixbuf&lt;/varname&gt; går ur räckvidd anropas &lt;methodname&gt;unref()&lt;/methodname&gt; automatiskt i bakgrunden, så du behöver inte tänka mer på det. Det används inget &lt;literal&gt;new&lt;/literal&gt;, och därför behövs inget &lt;literal&gt;delete&lt;/literal&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6820)</prop>
+        <tuv xml:lang="en"><seg>If you copy a &lt;classname&gt;RefPtr&lt;/classname&gt;, for instance</seg></tuv>
+        <tuv xml:lang="sv"><seg>Om du kopierar en &lt;classname&gt;RefPtr&lt;/classname&gt;, till exempel</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6824)</prop>
+        <tuv xml:lang="en"><seg>or if you pass it as a method argument or a return type, then &lt;classname&gt;RefPtr&lt;/classname&gt; will do any necessary referencing to ensure that the instance will not be destroyed until the last &lt;classname&gt;RefPtr&lt;/classname&gt; has gone out of scope.</seg></tuv>
+        <tuv xml:lang="sv"><seg>eller skickar den som metodargument eller returvärde, hanterar &lt;classname&gt;RefPtr&lt;/classname&gt; de objektreferenser som behövs. Då förstörs inte instansen förrän den sista &lt;classname&gt;RefPtr&lt;/classname&gt; har gått ur räckvidd.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6829)</prop>
+        <tuv xml:lang="en"><seg>See the &lt;link linkend="chapter-refptr"&gt;appendix&lt;/link&gt; for detailed information about RefPtr.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Läs &lt;link linkend="chapter-refptr"&gt;bilagan&lt;/link&gt; för mer information om RefPtr.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6834)</prop>
+        <tuv xml:lang="en"><seg>Bjarne Stroustrup, "The C++ Programming Language" Fourth Edition - section 34.3</seg></tuv>
+        <tuv xml:lang="sv"><seg>Bjarne Stroustrup, ”The C++ Programming Language”, fjärde upplagan, avsnitt 34.3</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6837)</prop>
+        <tuv xml:lang="en"><seg>Nicolai M. Josuttis, "The C++ Standard Library" - section 4.2</seg></tuv>
+        <tuv xml:lang="sv"><seg>Nicolai M. Josuttis, ”The C++ Standard Library”, avsnitt 4.2</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6830)</prop>
+        <tuv xml:lang="en"><seg>If you wish to learn more about smartpointers, you might look in these books: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>Om du vill lära dig mer om smarta pekare kan du läsa någon av följande böcker: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6850)</prop>
+        <tuv xml:lang="en"><seg>Although you can use &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; code to instantiate and arrange widgets, this can soon become tedious and repetitive. And it requires a recompilation to show changes. The &lt;link xlink:href="https://gitlab.gnome.org/jpu/cambalache"&gt;Cambalache&lt;/link&gt; application allows you to layout widgets on screen and then save an XML description of the arrangement. Your application can then use the &lt;application&gt;Gtk::Builder&lt;/application&gt; API to load that XML file at runtime and obtain a pointer to specifically named widget instances.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du kan skapa och placera ut widgetar med kod i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;, men arbetet blir snart enformigt och upprepande. Dessutom måste programmet kompileras om för att ändringarna ska synas. Med programmet &lt;link xlink:href="https://gitlab.gnome.org/jpu/cambalache"&gt;Cambalache&lt;/link&gt; kan du placera ut widgetar på skärmen och sedan spara en XML-beskrivning av layouten. Programmet kan därefter använda API:t &lt;application&gt;Gtk::Builder&lt;/application&gt; för att läsa in XML-filen vid körning och hämta pekare till widgetar med angivna namn.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6863)</prop>
+        <tuv xml:lang="en"><seg>Less C++ code is required.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Det behövs mindre C++-kod.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6864)</prop>
+        <tuv xml:lang="en"><seg>UI changes can be seen more quickly, so UIs are able to improve.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Ändringar i användargränssnittet syns snabbare, så gränssnitten kan förbättras.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6865)</prop>
+        <tuv xml:lang="en"><seg>Designers without programming skills can create and edit UIs.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Även designers utan programmeringskunskaper kan skapa och redigera användargränssnitt.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6860)</prop>
+        <tuv xml:lang="en"><seg>This has the following advantages: &lt;_:orderedlist-1/&gt;</seg></tuv>
+        <tuv xml:lang="sv"><seg>Detta har följande fördelar: &lt;_:orderedlist-1/&gt;</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6869)</prop>
+        <tuv xml:lang="en"><seg>You still need &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; code to deal with User Interface changes triggered by user actions, but using &lt;application&gt;Gtk::Builder&lt;/application&gt; for the widget layout allows you to focus on implementing that functionality.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Du behöver fortfarande kod i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; för att hantera ändringar i användargränssnittet som utlöses av användaråtgärder. Men om du använder &lt;application&gt;Gtk::Builder&lt;/application&gt; för widgetarnas layout kan du fokusera på att implementera den funktionaliteten.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6875)</prop>
+        <tuv xml:lang="en"><seg>&lt;application&gt;Cambalache&lt;/application&gt; replaces the &lt;application&gt;Glade&lt;/application&gt; application. &lt;application&gt;Glade&lt;/application&gt; can generate XML files to be used with gtk3/&lt;application&gt;gtkmm&lt;/application&gt;3, but it does not support gtk4/&lt;application&gt;gtkmm&lt;/application&gt;4.</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;application&gt;Cambalache&lt;/application&gt; ersätter programmet &lt;application&gt;Glade&lt;/application&gt;. &lt;application&gt;Glade&lt;/application&gt; kan skapa XML-filer för gtk3/&lt;application&gt;gtkmm&lt;/application&gt;3, men har inte stöd för gtk4/&lt;application&gt;gtkmm&lt;/application&gt;4.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6882)</prop>
+        <tuv xml:lang="en"><seg>Loading the .ui file</seg></tuv>
+        <tuv xml:lang="sv"><seg>Läsa in .ui-filen</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6884)</prop>
+        <tuv xml:lang="en"><seg>&lt;classname&gt;Gtk::Builder&lt;/classname&gt; must be used via a &lt;classname&gt;Glib::RefPtr&lt;/classname&gt;. Like all such classes, you need to use a &lt;methodname&gt;create()&lt;/methodname&gt; method to instantiate it. For instance,</seg></tuv>
+        <tuv xml:lang="sv"><seg>&lt;classname&gt;Gtk::Builder&lt;/classname&gt; måste användas via en &lt;classname&gt;Glib::RefPtr&lt;/classname&gt;. Precis som för andra sådana klasser måste du använda metoden &lt;methodname&gt;create()&lt;/methodname&gt; för att skapa en instans. Till exempel:</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6890)</prop>
+        <tuv xml:lang="en"><seg>This will instantiate the windows defined in the &lt;filename class="extension"&gt;.ui&lt;/filename&gt; file.</seg></tuv>
+        <tuv xml:lang="sv"><seg>Detta skapar instanser av fönstren som definieras i filen &lt;filename class="extension"&gt;.ui&lt;/filename&gt;.</seg></tuv>
+      </tu>
+      <tu>
+        <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+        <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:6893)</prop>
+        <tuv xml:lang="en"><seg>To instantiate just one window, or just one of the child widgets, you can specify the name of a widget as the second parameter. For instance,</seg></tuv>
+        <tuv xml:lang="sv"><seg>Om du bara vill skapa en instans av ett fönster eller en av dess underordnade widgetar kan du ange widgetens namn som den andra parametern. Till exempel:</seg></tuv>
+      </tu>
     </body>
 </tmx>
