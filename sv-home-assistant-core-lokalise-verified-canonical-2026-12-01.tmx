@@ -966771,5 +966771,57 @@ Ersätt den här åtgärden och justera dina automatiseringar och skript.</seg>
         <seg>Användning av den utfasade åtgärden `bluesound.set_sleep_timer` har upptäckts.</seg>
       </tuv>
     </tu>
+
+    <tu tuid="lokalise:5765946183">
+      <prop type="source">component::miele::entity::sensor::plate::state:::110</prop>
+      <prop type="lokalise-key-id">648251976</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="current-source-key">component::miele::entity::sensor::plate::state::plate_step_warm</prop>
+      <prop type="verification-method">Lokalise API GET readback; legacy Miele numeric state mapped through current Home Assistant Core PlatePowerStep enum and current canonical Miele key</prop>
+      <prop type="status">reviewed-historical-lokalise-source</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <prop type="review-note">Råvärde 110 maps to the current Miele plate_step_warm state; corrected Swedish “Uppvärmning” to the verified live owner “Varmhållning”.</prop>
+      <tuv xml:lang="en">
+      <seg>Warming</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+      <seg>Varmhållning</seg>
+      </tuv>
+      </tu>
+    <tu tuid="lokalise:5765946887">
+      <prop type="source">component::miele::entity::sensor::plate::state:::217</prop>
+      <prop type="lokalise-key-id">648251987</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="current-source-key">component::miele::entity::sensor::plate::state::plate_step_boost_2</prop>
+      <prop type="verification-method">Lokalise API GET readback; legacy Miele numeric state mapped through current Home Assistant Core PlatePowerStep enum and current canonical Miele key</prop>
+      <prop type="status">reviewed-historical-lokalise-source</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <prop type="review-note">Core PlatePowerStep maps raw value 217 to plate_step_boost_2 (“Boost 2”); old key-reference alias had dropped the distinguishing 2.</prop>
+      <tuv xml:lang="en">
+      <seg>[%key:component::miele::entity::sensor::plate::state::117%]</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+      <seg>Boost 2</seg>
+      </tuv>
+      </tu>
+    <tu tuid="lokalise:5765946951">
+      <prop type="source">component::miele::entity::sensor::plate::state:::220</prop>
+      <prop type="lokalise-key-id">648251988</prop>
+      <prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop>
+      <prop type="current-source-key">component::miele::entity::sensor::plate::state::plate_step_warm</prop>
+      <prop type="verification-method">Lokalise API GET readback; legacy Miele numeric state mapped through current Home Assistant Core PlatePowerStep enum and current canonical Miele key</prop>
+      <prop type="status">reviewed-historical-lokalise-source</prop>
+      <prop type="verified-date">2026-12-01</prop>
+      <prop type="source-revision">45570187c1096169efe67aad1dcf0890aef6f935</prop>
+      <prop type="review-note">Raw value 220 maps to the current Miele plate_step_warm state; corrected historical alias using the verified live owner “Varmhållning”.</prop>
+      <tuv xml:lang="en">
+      <seg>[%key:component::miele::entity::sensor::plate::state::110%]</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+      <seg>Varmhållning</seg>
+      </tuv>
+      </tu>
   </body>
 </tmx>
