@@ -812065,5 +812065,81 @@ recent_manager-&amp;gt;add_item(uri);&lt;/code&gt;</seg></tuv>
       <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step5"&gt;Source Code&lt;/link&gt;</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step5"&gt;Källkod&lt;/link&gt;</seg></tuv>
     </tu>
+      <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8550–8598; batch 054, segment 1)</prop>
+      <tuv xml:lang="en"><seg>Adding a search bar</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lägga till ett sökfält</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8550–8598; batch 054, segment 2)</prop>
+      <tuv xml:lang="en"><seg>We continue to flesh out the functionality of our application. For now, we add search. &lt;application&gt;gtkmm&lt;/application&gt; supports this with &lt;classname&gt;Gtk::SearchEntry&lt;/classname&gt; and &lt;classname&gt;Gtk::SearchBar&lt;/classname&gt;. The search bar is a widget that can slide in from the top to present a search entry.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vi fortsätter att bygga ut programmets funktioner. Nu lägger vi till sökning. &lt;application&gt;gtkmm&lt;/application&gt; stöder detta med &lt;classname&gt;Gtk::SearchEntry&lt;/classname&gt; och &lt;classname&gt;Gtk::SearchBar&lt;/classname&gt;. Sökfältet är en widget som kan glida in uppifrån och visa en sökruta.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8550–8598; batch 054, segment 3)</prop>
+      <tuv xml:lang="en"><seg>We add a toggle button to the header bar, which can be used to slide out the search bar below the header bar. The new widgets are added in the &lt;filename&gt;window.ui&lt;/filename&gt; file.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vi lägger till en växlingsknapp i rubrikraden som kan visa sökfältet under rubrikraden. De nya widgetarna läggs till i filen &lt;filename&gt;window.ui&lt;/filename&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8550–8598; batch 054, segment 4)</prop>
+      <tuv xml:lang="en"><seg>Implementing the search needs quite a few code changes that we are not going to completely go over here. The central piece of the search implementation is a signal handler that listens for text changes in the search entry, shown here without error handling.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sökfunktionen kräver en hel del kodändringar som vi inte går igenom i detalj här. Den centrala delen är en signalhanterare som lyssnar efter textändringar i sökrutan. Här visas den utan felhantering.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8550–8598; batch 054, segment 5)</prop>
+      <tuv xml:lang="en"><seg>&lt;code&gt;void ExampleAppWindow::on_search_text_changed()
+{
+  const auto text = m_searchentry-&amp;gt;get_text();
+  auto tab = dynamic_cast&amp;lt;Gtk::ScrolledWindow*&amp;gt;(m_stack-&amp;gt;get_visible_child());
+  auto view = dynamic_cast&amp;lt;Gtk::TextView*&amp;gt;(tab-&amp;gt;get_child());
+
+  // Very simple-minded search implementation.
+  auto buffer = view-&amp;gt;get_buffer();
+  Gtk::TextIter match_start;
+  Gtk::TextIter match_end;
+  if (buffer-&amp;gt;begin().forward_search(text, Gtk::TextSearchFlags::CASE_INSENSITIVE,
+      match_start, match_end))
+  {
+    buffer-&amp;gt;select_range(match_start, match_end);
+    view-&amp;gt;scroll_to(match_start);
+  }
+}
+&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;code&gt;void ExampleAppWindow::on_search_text_changed()
+{
+  const auto text = m_searchentry-&amp;gt;get_text();
+  auto tab = dynamic_cast&amp;lt;Gtk::ScrolledWindow*&amp;gt;(m_stack-&amp;gt;get_visible_child());
+  auto view = dynamic_cast&amp;lt;Gtk::TextView*&amp;gt;(tab-&amp;gt;get_child());
+
+  // Mycket enkel sökimplementering.
+  auto buffer = view-&amp;gt;get_buffer();
+  Gtk::TextIter match_start;
+  Gtk::TextIter match_end;
+  if (buffer-&amp;gt;begin().forward_search(text, Gtk::TextSearchFlags::CASE_INSENSITIVE,
+      match_start, match_end))
+  {
+    buffer-&amp;gt;select_range(match_start, match_end);
+    view-&amp;gt;scroll_to(match_start);
+  }
+}
+&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8550–8598; batch 054, segment 6)</prop>
+      <tuv xml:lang="en"><seg>With the search bar, our application now looks like this:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Med sökfältet ser programmet nu ut så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8550–8598; batch 054, segment 7)</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step6"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/buildapp/step6"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
   </body>
 </tmx>
