@@ -41,25 +41,22 @@ VALID_STATUSES = {
     "reference-target-updated-and-read-back",
     "reference-live-owner-verified",
     "locally-proposed-unsaved",
-    "reviewed-historical-lokalise-source",
 }
 
 # Older, already-reviewed TMX units used descriptive values in `status` or
 # `review-status`. Keep their provenance intact while validating them using
 # the current normalized status vocabulary.
 STATUS_ALIASES = {
-    # Historical status vocabulary already present in published canonical HA TMX files.
-    # Normalize only during validation; preserve the original evidence in TMX.
-    "live-value-revalidated": "revalidated-prior-review",
-    "existing-value-live-revalidated": "revalidated-prior-review",
     "current-source-verified": "verified-existing",
     "historical-source-verified": "revalidated-prior-review",
     "reviewed-historical-lokalise-source": "source-path-follow-up",
     "historical-source-unresolved": "source-path-follow-up",
     "source-follow-up": "source-path-follow-up",
     "legacy-source-alias-verified": "reference-live-owner-verified",
-    "saved-and-read-back-related-source-owner": "reference-target-updated-and-read-back",
     "mapped-source-updated": "saved-and-read-back",
+    "live-value-revalidated": "revalidated-prior-review",
+    "existing-value-live-revalidated": "revalidated-prior-review",
+    "saved-and-read-back-related-source-owner": "reference-target-updated-and-read-back",
 }
 LEGACY_REVIEW_STATUSES = {
     "reviewed in Lokalise; API source/readback checked": "revalidated-prior-review",
@@ -131,6 +128,8 @@ def validate(path: Path, *, require_lokalise_ids: bool = False) -> Counter:
             raise ValueError(
                 f"{tuid}: expected one of {', '.join(sorted(VALID_STATUSES))} statuses"
             )
+        if status == "locally-proposed-unsaved" and not unit.findtext("prop[@type='review-note']"):
+            raise ValueError(f"{tuid}: local unsaved proposal requires an explicit review-note")
         if len(variants) != 2 or languages != {"en", "sv"}:
             raise ValueError(f"{tuid}: expected one en and one sv segment")
         if any(item.find("seg") is None for item in variants):
@@ -145,7 +144,9 @@ def validate(path: Path, *, require_lokalise_ids: bool = False) -> Counter:
             translations["en"]
         ) != runtime_placeholders(translations["sv"]):
             raise ValueError(f"{tuid}: runtime-placeholder mismatch")
-        if tuid.startswith("lokalise:"):
+        if status == "locally-proposed-unsaved":
+            styles["local-proposal-unsaved"] += 1
+        elif tuid.startswith("lokalise:"):
             if not tuid.removeprefix("lokalise:").isdigit():
                 raise ValueError(f"{tuid}: invalid Lokalise translation ID")
             styles["lokalise-id"] += 1
