@@ -983412,5 +983412,214 @@ Du kan länka ditt Plex-konto genom att logga in via plex.tv, vilket automatiskt
     <tu tuid="lokalise:4543609855"><prop type="source">component::sensor::issues::state_class_removed::title</prop><prop type="review-report">https://github.com/yeager/translations/tree/main/Home-Assistant/Lokalise/2026-12-02-reviewed-core-uncovered-0362-next-120</prop><prop type="core-source-key">component::sensor::issues::state_class_removed::title</prop><prop type="lokalise-key-id">539885576</prop><prop type="lokalise-translation-id">4543609855</prop><prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop><prop type="verification-method">Lokalise live API read; current Core source/context/reference review; placeholders checked</prop><prop type="status">reviewed-no-change</prop><prop type="verified-date">2026-12-02</prop><prop type="source-revision">00db2678f915838201aa13d5d2df879b032e4dbb</prop><prop type="review-history">2026-12-02 batch 0362: current Core source/context and live Lokalise value reviewed; placeholders checked.</prop><tuv xml:lang="en"><seg>{statistic_id} no longer has a state class</seg></tuv><tuv xml:lang="sv"><seg>{statistic_id} har inte längre en tillståndsklass</seg></tuv></tu>
     <tu tuid="lokalise:4530338287"><prop type="source">component::sensor::issues::units_changed::title</prop><prop type="review-report">https://github.com/yeager/translations/tree/main/Home-Assistant/Lokalise/2026-12-02-reviewed-core-uncovered-0362-next-120</prop><prop type="core-source-key">component::sensor::issues::units_changed::title</prop><prop type="lokalise-key-id">538279367</prop><prop type="lokalise-translation-id">4530338287</prop><prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop><prop type="verification-method">Lokalise live API read; current Core source/context/reference review; placeholders checked</prop><prop type="status">reviewed-no-change</prop><prop type="verified-date">2026-12-02</prop><prop type="source-revision">00db2678f915838201aa13d5d2df879b032e4dbb</prop><prop type="review-history">2026-12-02 batch 0362: current Core source/context and live Lokalise value reviewed; placeholders checked.</prop><tuv xml:lang="en"><seg>The unit of {statistic_id} has changed</seg></tuv><tuv xml:lang="sv"><seg>Måttenheten för {statistic_id} har ändrats</seg></tuv></tu>
     <tu tuid="lokalise:3351249112"><prop type="source">component::valve::title</prop><prop type="review-report">https://github.com/yeager/translations/tree/main/Home-Assistant/Lokalise/2026-12-02-reviewed-core-uncovered-0362-next-120</prop><prop type="core-source-key">component::valve::title</prop><prop type="lokalise-key-id">418759306</prop><prop type="lokalise-translation-id">3351249112</prop><prop type="lokalise-project-id">130246255a974bd3b5e8a1.51616605</prop><prop type="verification-method">Lokalise live API read; current Core source/context/reference review; placeholders checked</prop><prop type="status">reference-live-owner-verified</prop><prop type="verified-date">2026-12-02</prop><prop type="source-revision">00db2678f915838201aa13d5d2df879b032e4dbb</prop><prop type="review-history">2026-12-02 batch 0362: live Core reference target; English and Swedish values checked against current Lokalise owner.</prop><tuv xml:lang="en"><seg>Valve</seg></tuv><tuv xml:lang="sv"><seg>Ventil</seg></tuv></tu>
-</body>
+    <tu tuid="component::nmbs::exceptions::station_not_found::message">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>Station {station} is not available in the NMBS station list</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stationen {station} finns inte i NMBS stationslista.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::energy::issues::entity_unexpected_unit_fixed_cost::description">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The following entities do not have an expected unit of measurement. Use {currency}, or {currency} per period of the fixed cost, such as {currency}/day for a daily fixed cost:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Följande entiteter har en oväntad måttenhet. Använd {currency} eller {currency} per period för den fasta kostnaden, till exempel {currency}/dag för en daglig fast kostnad:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::energy::issues::entity_unexpected_unit_fixed_cost::title">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>[%key:component::energy::issues::entity_unexpected_unit_energy::title%]</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Oväntad måttenhet</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::nintendo_parental_controls::exceptions::add_bonus_time_failed::message">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>Nintendo did not add the bonus time (status: {status}).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Nintendo kunde inte lägga till bonustiden (status: {status}).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::whirlpool::exceptions::cook_mode_change_while_cooking::message">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The cook mode cannot be changed while the oven is cooking. Stop the current cook first.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tillagningsläget kan inte ändras medan ugnen är igång. Stoppa den pågående tillagningen först.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::dwd_weather_warnings::config::step::user::data_description::region_device_tracker">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>A device tracker with Latitude and Longitude attributes.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En enhetsspårare med attributen latitud och longitud.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::dwd_weather_warnings::config::step::user::data_description::region_identifier">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The ID or name of the region to monitor.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>ID:t eller namnet på regionen som ska övervakas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::ipp::config::abort::tls_certificate">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The printer&#x27;s certificate could not be verified.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skrivarens certifikat kunde inte verifieras.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::ipp::config::abort::tls_error">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The secure (TLS) connection to the printer failed.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den säkra (TLS-)anslutningen till skrivaren misslyckades.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::ipp::config::abort::tls_not_offered">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The printer did not answer with TLS on the discovered port.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skrivaren svarade inte med TLS på den upptäckta porten.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::ipp::config::abort::tls_unsupported">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The printer rejected the secure connection. It may not support any of the TLS versions or cipher suites that Home Assistant offers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skrivaren avvisade den säkra anslutningen. Den kanske inte stöder någon av TLS-versionerna eller krypteringssviterna som Home Assistant erbjuder.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::ipp::config::error::tls_certificate">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The printer&#x27;s certificate could not be verified. If the printer uses a self-signed certificate, uncheck the option to verify the SSL certificate.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skrivarens certifikat kunde inte verifieras. Om skrivaren använder ett självsignerat certifikat avmarkerar du alternativet för att verifiera SSL-certifikatet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::ipp::config::error::tls_error">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The secure (TLS) connection to the printer failed.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den säkra (TLS-)anslutningen till skrivaren misslyckades.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::ipp::config::error::tls_not_offered">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The printer did not answer with TLS on this port. Uncheck the SSL/TLS option, or check the port.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skrivaren svarade inte med TLS på den här porten. Avmarkera alternativet SSL/TLS eller kontrollera porten.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::ipp::config::error::tls_unsupported">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The printer rejected the secure connection. It may not support any of the TLS versions or cipher suites that Home Assistant offers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skrivaren avvisade den säkra anslutningen. Den kanske inte stöder någon av TLS-versionerna eller krypteringssviterna som Home Assistant erbjuder.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::miele::entity::sensor::program_id::state::wash2dry">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>Wash2Dry</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Wash2Dry</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::skoda::entity::sensor::charging_state::state::charging_error">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>Charging error</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Laddningsfel</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::collection_image::config::step::user::data::name">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>[%key:common::config_flow::data::name%]</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Namn</seg>
+      </tuv>
+    </tu>
+    <tu tuid="component::collection_image::config::step::user::data_description::name">
+      <prop type="source">https://github.com/home-assistant/core/tree/dev/homeassistant/components</prop>
+      <prop type="status">saved-and-read-back</prop>
+      <prop type="verified-date">2026-12-02</prop>
+      <tuv xml:lang="en">
+        <seg>The name of the image entity.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Namnet på bildentiteten.</seg>
+      </tuv>
+    </tu>
+  </body>
 </tmx>
