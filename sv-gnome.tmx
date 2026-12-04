@@ -1640112,5 +1640112,180 @@ _IGNORE_PROPERTY(C-egenskapsnamn 1, C-egenskapsnamn 2, osv.)&lt;/function&gt;</s
       <tuv xml:lang="en"><seg>For example, in &lt;filename&gt;rectangle.hg&lt;/filename&gt;:</seg></tuv>
       <tuv xml:lang="sv"><seg>Till exempel i &lt;filename&gt;rectangle.hg&lt;/filename&gt;:</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Use these macros to automatically provide getters and setters for a data member that is a pointer type. For the getter function, it will create two methods, one const and one non-const.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd de här makrona för att automatiskt skapa hämtnings- och tilldelningsmetoder för en datamedlem av pekartyp. Hämtningsmetoden skapar två metoder: en const-metod och en icke-const-metod.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_MEMBER_GET_PTR(C++ name, C name, C++ type, C type)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_MEMBER_GET_PTR(C++-namn, C-namn, C++-typ, C-typ)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_MEMBER_SET_PTR(C++ name, C name, C++ type, C type)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_MEMBER_SET_PTR(C++-namn, C-namn, C++-typ, C-typ)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For example, for &lt;classname&gt;Pango::Analysis&lt;/classname&gt; in &lt;filename&gt;item.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett exempel för &lt;classname&gt;Pango::Analysis&lt;/classname&gt; i &lt;filename&gt;item.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Use these macros to provide getters and setters for a data member that is a &lt;classname&gt;GObject&lt;/classname&gt; type that must be referenced before being returned.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd de här makrona för att skapa hämtnings- och tilldelningsmetoder för en datamedlem av typen &lt;classname&gt;GObject&lt;/classname&gt;, som måste få en referens innan den returneras.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_MEMBER_GET_GOBJECT(C++ name, C name, C++ type, C type)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_MEMBER_GET_GOBJECT(C++-namn, C-namn, C++-typ, C-typ)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_MEMBER_SET_GOBJECT(C++ name, C name, C++ type, C type)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_MEMBER_SET_GOBJECT(C++-namn, C-namn, C++-typ, C-typ)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For example, in Pangomm, &lt;filename&gt;layoutline.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett exempel i Pangomm, i &lt;filename&gt;layoutline.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>gmmproc Parameter Processing</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hantering av parametrar i gmmproc</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;command&gt;gmmproc&lt;/command&gt; allows processing the parameters in a method signature for the macros that process method signatures (like &lt;function&gt;_WRAP_METHOD()&lt;/function&gt;, &lt;function&gt;_WRAP_CTOR()&lt;/function&gt; and &lt;function&gt;_WRAP_CREATE()&lt;/function&gt;) in a variety of ways:</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;command&gt;gmmproc&lt;/command&gt; kan hantera parametrarna i en metodsignatur på flera olika sätt för makron som hanterar metodsignaturer, till exempel &lt;function&gt;_WRAP_METHOD()&lt;/function&gt;, &lt;function&gt;_WRAP_CTOR()&lt;/function&gt; och &lt;function&gt;_WRAP_CREATE()&lt;/function&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Parameter Reordering</seg></tuv>
+      <tuv xml:lang="sv"><seg>Omordning av parametrar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For all the macros that process method signatures, it is possible to specify a different order for the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; parameters than the existing order in the C function, virtual function or signal. For example, say that the following C function were being wrapped as a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method for the &lt;classname&gt;Gtk::Widget&lt;/classname&gt; class:</seg></tuv>
+      <tuv xml:lang="sv"><seg>För alla makron som hanterar metodsignaturer går det att ange en annan ordning för parametrarna i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; än den befintliga ordningen i C-funktionen, den virtuella funktionen eller signalen. Anta till exempel att följande C-funktion ska omslutas som en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metod för klassen &lt;classname&gt;Gtk::Widget&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>However, changing the order of the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method's two parameters is necessary. Something like the following would wrap the function as a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method with a different order for the two parameters:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det är dock nödvändigt att ändra ordningen på de två parametrarna i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metoden. Följande kod skulle omsluta funktionen som en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metod med omvänd parameterordning:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The &lt;literal&gt;{c_param_name}&lt;/literal&gt; following the method parameter names tells &lt;command&gt;gmmproc&lt;/command&gt; to map the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; parameter to the specified C parameter within the &lt;literal&gt;{}&lt;/literal&gt;. Since the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; parameter names correspond to the C ones, the above could be re-written as:</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;{c_param_name}&lt;/literal&gt; efter metodparameternamnen anger för &lt;command&gt;gmmproc&lt;/command&gt; att parametern i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; ska kopplas till den angivna C-parametern inom &lt;literal&gt;{}&lt;/literal&gt;. Eftersom parameternamnen i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; motsvarar C-parametrarna kan exemplet ovan skrivas om så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Please note that when reordering parameters for a &lt;function&gt;_WRAP_SIGNAL()&lt;/function&gt; method signature, the C parameter names would always be &lt;literal&gt;p0&lt;/literal&gt;, &lt;literal&gt;p1&lt;/literal&gt;, etc. because the &lt;filename&gt;generate_extra_defs&lt;/filename&gt; utility uses those parameter names no matter what the C API's parameter names may be. It's how the utility is written presently.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Observera att vid omordning av parametrar i en metodsignatur för &lt;function&gt;_WRAP_SIGNAL()&lt;/function&gt; ska C-parametrarna alltid heta &lt;literal&gt;p0&lt;/literal&gt;, &lt;literal&gt;p1&lt;/literal&gt; och så vidare. Verktyget &lt;filename&gt;generate_extra_defs&lt;/filename&gt; använder dessa parameternamn oavsett vilka namn C-API:t har. Så fungerar verktyget för närvarande.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Optional Parameter Processing</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hantering av valfria parametrar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For all macros processing method signatures except &lt;function&gt;_WRAP_SIGNAL()&lt;/function&gt; and &lt;function&gt;_WRAP_VFUNC()&lt;/function&gt; it is also possible to make the parameters optional so that extra &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; methods are generated without the specified optional parameter. For example, say that the following &lt;function&gt;*_new()&lt;/function&gt; function were being wrapped as a constructor in the &lt;classname&gt;Gtk::ToolButton&lt;/classname&gt; class:</seg></tuv>
+      <tuv xml:lang="sv"><seg>För alla makron som hanterar metodsignaturer, utom &lt;function&gt;_WRAP_SIGNAL()&lt;/function&gt; och &lt;function&gt;_WRAP_VFUNC()&lt;/function&gt;, går det även att göra parametrar valfria. Då genereras extra &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metoder utan den angivna valfria parametern. Anta till exempel att följande &lt;function&gt;*_new()&lt;/function&gt;-funktion omsluts som en konstruktor i klassen &lt;classname&gt;Gtk::ToolButton&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Also, say that the C API allowed NULL for the function's &lt;parameter&gt;label&lt;/parameter&gt; parameter so that that parameter is optional. It would be possible to have &lt;command&gt;gmmproc&lt;/command&gt; generate the original constructor (with all the parameters) along with an additional constructor without that optional parameter by appending a &lt;literal&gt;{?}&lt;/literal&gt; to the parameter name like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anta också att C-API:t tillåter NULL för funktionens parameter &lt;parameter&gt;label&lt;/parameter&gt;, vilket gör parametern valfri. Du kan låta &lt;command&gt;gmmproc&lt;/command&gt; generera den ursprungliga konstruktorn med alla parametrar och dessutom en konstruktor utan den valfria parametern genom att lägga till &lt;literal&gt;{?}&lt;/literal&gt; efter parameternamnet:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>In this case, two constructors would be generated: One with the optional parameter and one without it.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I det här fallet genereras två konstruktorer: en med den valfria parametern och en utan den.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Output Parameter Processing</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hantering av utparametrar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>With &lt;function&gt;_WRAP_METHOD()&lt;/function&gt; it is also possible for the return of the wrapped C function (if it has one) to be placed in an output parameter of the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method instead of having the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method also return a value like the C function does. To do that, simply include the output parameter in the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method parameter list appending a &lt;literal&gt;{OUT}&lt;/literal&gt; to the output parameter name. For example, if &lt;function&gt;gtk_widget_get_request_mode()&lt;/function&gt; is declared as the following:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Med &lt;function&gt;_WRAP_METHOD()&lt;/function&gt; går det att placera returvärdet från den omslutna C-funktionen, om den har ett, i en utparameter för &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metoden. Då returnerar &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metoden inte själv ett värde, till skillnad från C-funktionen. Lägg till utparametern i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metodens parameterlista och skriv &lt;literal&gt;{OUT}&lt;/literal&gt; efter utparameterns namn. Om &lt;function&gt;gtk_widget_get_request_mode()&lt;/function&gt; till exempel deklareras så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>And having the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method set an output parameter is desired instead of returning a &lt;type&gt;SizeRequestMode&lt;/type&gt;, something like the following could be used:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du vill att &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metoden ska tilldela en utparameter i stället för att returnera en &lt;type&gt;SizeRequestMode&lt;/type&gt; kan du använda något i stil med följande:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The &lt;literal&gt;{OUT}&lt;/literal&gt; appended to the name of the &lt;parameter&gt;mode&lt;/parameter&gt; output parameter tells &lt;command&gt;gmmproc&lt;/command&gt; to place the return of the C function in that output parameter. In this case, however, a necessary initialization macro like the following would also have to be specified:</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;{OUT}&lt;/literal&gt; efter namnet på utparametern &lt;parameter&gt;mode&lt;/parameter&gt; anger för &lt;command&gt;gmmproc&lt;/command&gt; att C-funktionens returvärde ska placeras i den utparametern. I det här fallet måste du också ange ett initieringsmakro, till exempel följande:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Which could also be written as:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det kan också skrivas så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_WRAP_METHOD()&lt;/function&gt; also supports setting &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; output parameters from C output parameters if the C function being wrapped has any. Suppose, for example, that we want to wrap the following C function that returns a value in its C output parameter &lt;parameter&gt;out_mime_type&lt;/parameter&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_WRAP_METHOD()&lt;/function&gt; stöder även att utparametrar i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; får värden från C-utparametrar, om den omslutna C-funktionen har sådana. Anta till exempel att vi vill omsluta följande C-funktion, som returnerar ett värde i sin utparameter &lt;parameter&gt;out_mime_type&lt;/parameter&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>To have &lt;command&gt;gmmproc&lt;/command&gt; place the value returned in the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; &lt;parameter&gt;out_mime_type&lt;/parameter&gt; output parameter, something like the following &lt;function&gt;_WRAP_METHOD()&lt;/function&gt; macro could be used:</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att låta &lt;command&gt;gmmproc&lt;/command&gt; placera det returnerade värdet i utparametern för &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metoden &lt;parameter&gt;out_mime_type&lt;/parameter&gt; kan du använda ett &lt;function&gt;_WRAP_METHOD()&lt;/function&gt;-makro i stil med följande:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The &lt;literal&gt;{&amp;gt;&amp;gt;}&lt;/literal&gt; following the &lt;parameter&gt;out_mime_type&lt;/parameter&gt; parameter name indicates that the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; output parameter should be set from the value returned in the C parameter from the C function. &lt;command&gt;gmmproc&lt;/command&gt; will generate a declaration of a temporary variable in which to store the value of the C output parameter and a statement that sets the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; output parameter from the temporary variable. In this case it may be necessary to have an &lt;function&gt;_INITIALIZATION()&lt;/function&gt; describing how to set a &lt;classname&gt;Glib::ustring&amp;amp;&lt;/classname&gt; from a &lt;classname&gt;const char**&lt;/classname&gt; such as the following:</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;{&amp;gt;&amp;gt;}&lt;/literal&gt; efter parameternamnet &lt;parameter&gt;out_mime_type&lt;/parameter&gt; anger att utparametern i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; ska få värdet från C-funktionens C-utparameter. &lt;command&gt;gmmproc&lt;/command&gt; genererar en deklaration av en tillfällig variabel som lagrar värdet från C-utparametern och en sats som anger utparametern i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; utifrån den tillfälliga variabeln. I det här fallet kan det behövas ett &lt;function&gt;_INITIALIZATION()&lt;/function&gt;-makro som beskriver hur en &lt;classname&gt;Glib::ustring&amp;amp;&lt;/classname&gt; skapas från en &lt;classname&gt;const char**&lt;/classname&gt;, till exempel följande:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>String Parameter Processing</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hantering av strängparametrar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>A string-valued input parameter in a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method is usually a &lt;type&gt;const Glib::ustring&amp;amp;&lt;/type&gt; or a &lt;type&gt;const std::string&amp;amp;&lt;/type&gt;. In C code it's a &lt;type&gt;const gchar*&lt;/type&gt;. When an empty string is converted to &lt;type&gt;const gchar*&lt;/type&gt;, it can be converted either to &lt;literal&gt;nullptr&lt;/literal&gt; or to a pointer to an empty string (with &lt;methodname&gt;c_str()&lt;/methodname&gt;). Some parameters in some C functions accept a &lt;literal&gt;nullptr&lt;/literal&gt;, and interpret it in a special way. Other parameters must not be &lt;literal&gt;nullptr&lt;/literal&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En strängparameter i en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metod är vanligtvis av typen &lt;type&gt;const Glib::ustring&amp;amp;&lt;/type&gt; eller &lt;type&gt;const std::string&amp;amp;&lt;/type&gt;. I C-kod är typen &lt;type&gt;const gchar*&lt;/type&gt;. När en tom sträng konverteras till &lt;type&gt;const gchar*&lt;/type&gt; kan den bli antingen &lt;literal&gt;nullptr&lt;/literal&gt; eller en pekare till en tom sträng, med &lt;methodname&gt;c_str()&lt;/methodname&gt;. Vissa parametrar i C-funktioner accepterar &lt;literal&gt;nullptr&lt;/literal&gt; och tolkar det på ett särskilt sätt. Andra parametrar får inte vara &lt;literal&gt;nullptr&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>for mandatory parameters (with or without default values): empty string to empty string,</seg></tuv>
+      <tuv xml:lang="sv"><seg>för obligatoriska parametrar, med eller utan standardvärden: tom sträng konverteras till tom sträng,</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>for optional parameters (with appended &lt;literal&gt;{?}&lt;/literal&gt;): empty string to &lt;literal&gt;nullptr&lt;/literal&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>för valfria parametrar, där &lt;literal&gt;{?}&lt;/literal&gt; har lagts till: tom sträng konverteras till &lt;literal&gt;nullptr&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The default conversion in &lt;function&gt;_WRAP_METHOD()&lt;/function&gt; and similar macros is &lt;_:itemizedlist-1/&gt; If the default conversion is not the best conversion, append &lt;literal&gt;{NULL}&lt;/literal&gt; to a mandatory parameter or &lt;literal&gt;{?!NULL}&lt;/literal&gt; to an optional parameter (&lt;literal&gt;!NULL&lt;/literal&gt; = not &lt;literal&gt;NULL&lt;/literal&gt;). If you append both a C parameter name and &lt;literal&gt;NULL&lt;/literal&gt;, separate them with a space: &lt;literal&gt;{c_param_name NULL}&lt;/literal&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Standardkonverteringen i &lt;function&gt;_WRAP_METHOD()&lt;/function&gt; och liknande makron är &lt;_:itemizedlist-1/&gt; Om standardkonverteringen inte passar kan du lägga till &lt;literal&gt;{NULL}&lt;/literal&gt; efter en obligatorisk parameter eller &lt;literal&gt;{?!NULL}&lt;/literal&gt; efter en valfri parameter (&lt;literal&gt;!NULL&lt;/literal&gt; betyder ”inte &lt;literal&gt;NULL&lt;/literal&gt;”). Om du lägger till både ett C-parameternamn och &lt;literal&gt;NULL&lt;/literal&gt; ska du skilja dem åt med ett blanksteg: &lt;literal&gt;{c_param_name NULL}&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Basic Types</seg></tuv>
+      <tuv xml:lang="sv"><seg>Grundtyper</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Some of the basic types that are used in C APIs have better alternatives in &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;. For example, there's no need for a &lt;type&gt;gboolean&lt;/type&gt; type since &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; has &lt;type&gt;bool&lt;/type&gt;. The following list shows some commonly-used types in C APIs and what you might convert them to in a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; wrapper library.</seg></tuv>
+      <tuv xml:lang="sv"><seg>För vissa grundtyper i C-API:er finns bättre alternativ i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;. Exempelvis behövs inte typen &lt;type&gt;gboolean&lt;/type&gt;, eftersom &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; har typen &lt;type&gt;bool&lt;/type&gt;. Listan visar några vanliga typer i C-API:er och vad de kan konverteras till i ett omslagsbibliotek för &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>C type</seg></tuv>
+      <tuv xml:lang="sv"><seg>C-typ</seg></tuv>
+    </tu>
 </body>
 </tmx>
