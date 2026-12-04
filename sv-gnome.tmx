@@ -1639318,5 +1639318,165 @@ En giltig Dia-fil anger minst ett lager.</seg></tuv>
       <tuv xml:lang="en"><seg>&lt;command&gt;mmgir&lt;/command&gt; can generate all the &lt;filename&gt;.defs&lt;/filename&gt; files. For instance,</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;command&gt;mmgir&lt;/command&gt; kan generera alla &lt;filename&gt;.defs&lt;/filename&gt;-filer. Till exempel:</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The .hg and .ccg files</seg></tuv>
+      <tuv xml:lang="sv"><seg>.hg- och .ccg-filerna</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The .hg and .ccg source files are very much like .h and .cc &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; source files, but they contain extra macros, such as &lt;function&gt;_CLASS_GOBJECT()&lt;/function&gt; and &lt;function&gt;_WRAP_METHOD()&lt;/function&gt;, from which &lt;command&gt;gmmproc&lt;/command&gt; generates appropriate &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; source code, usually at the same position in the header. Any additional &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; source code will be copied verbatim into the corresponding .h or .cc file.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Källfilerna .hg och .ccg liknar mycket .h- och .cc-filer i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;, men innehåller extra makron, till exempel &lt;function&gt;_CLASS_GOBJECT()&lt;/function&gt; och &lt;function&gt;_WRAP_METHOD()&lt;/function&gt;. Utifrån dessa genererar &lt;command&gt;gmmproc&lt;/command&gt; lämplig &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-källkod, vanligtvis på motsvarande plats i headerfilen. Eventuell ytterligare &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-källkod kopieras ordagrant till motsvarande .h- eller .cc-fil.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>A .hg file will typically include some headers and then declare a class, using some macros to add API or behavior to this class. For instance, &lt;application&gt;gtkmm&lt;/application&gt;'s &lt;filename&gt;button.hg&lt;/filename&gt; looks roughly like this:</seg></tuv>
+      <tuv xml:lang="sv"><seg>En .hg-fil innehåller vanligtvis några headerfiler och deklarerar sedan en klass med hjälp av makron som lägger till API eller beteende i klassen. Till exempel ser &lt;application&gt;gtkmm&lt;/application&gt;s fil &lt;filename&gt;button.hg&lt;/filename&gt; ungefär ut så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Specifies the destination directory for generated sources, and the name of the main .defs file that &lt;command&gt;gmmproc&lt;/command&gt; should parse.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger målkatalogen för genererade källfiler och namnet på huvudfilen .defs som &lt;command&gt;gmmproc&lt;/command&gt; ska tolka.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Tells &lt;command&gt;gmmproc&lt;/command&gt; to include a header in the generated &lt;filename&gt;private/button_p.h&lt;/filename&gt; file.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger att &lt;command&gt;gmmproc&lt;/command&gt; ska inkludera en headerfil i den genererade filen &lt;filename&gt;private/button_p.h&lt;/filename&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Tells &lt;command&gt;gmmproc&lt;/command&gt; to add some typedefs, constructors, and standard methods to this class, as appropriate when wrapping a widget.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Talar om för &lt;command&gt;gmmproc&lt;/command&gt; att lägga till typdefinitioner, konstruktorer och standardmetoder i klassen, sådana som behövs när en widget omsluts.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Tells &lt;command&gt;gmmproc&lt;/command&gt; to add initialization code for the interface.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Talar om för &lt;command&gt;gmmproc&lt;/command&gt; att lägga till initieringskod för gränssnittet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Adds a default constructor.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lägger till en standardkonstruktor.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Add methods to wrap parts of the C API.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lägger till metoder som omsluter delar av C-API:et.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The macros in this example do the following: &lt;_:variablelist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Makrona i det här exemplet gör följande: &lt;_:variablelist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The .h and .cc files will be generated from the .hg and .ccg files by processing them with &lt;command&gt;gmmproc&lt;/command&gt; like so, though this happens automatically when using the above build structure:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filerna .h och .cc genereras från filerna .hg och .ccg genom att bearbeta dem med &lt;command&gt;gmmproc&lt;/command&gt;, ungefär så här. När byggstrukturen ovan används sker detta automatiskt:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Notice that we provided &lt;command&gt;gmmproc&lt;/command&gt; with the path to the .m4 convert files, the path to the .defs file, the name of a .hg file, the source directory, and the destination directory.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Observera att vi angav sökvägen till konverteringsfilerna .m4, sökvägen till .defs-filen, namnet på en .hg-fil samt käll- och målkatalogen för &lt;command&gt;gmmproc&lt;/command&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>You should avoid including the C header from your &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; header, to avoid polluting the global namespace, and to avoid exporting unnecessary public API. But you will need to include the necessary C headers from your .ccg file.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Undvik att inkludera C-headern i din &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-header. Då slipper du förorena det globala namnområdet och exportera ett onödigt publikt API. Däremot behöver du inkludera nödvändiga C-headerfiler i din .ccg-fil.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The macros are explained in more detail in the following sections.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Makrona förklaras mer ingående i följande avsnitt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>m4 Conversions</seg></tuv>
+      <tuv xml:lang="sv"><seg>m4-konverteringar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The macros that you use in the .hg and .ccg files often need to know how to convert a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; type to a C type, or vice-versa. &lt;command&gt;gmmproc&lt;/command&gt; takes this information from an .m4 file in your &lt;literal&gt;tools/m4/&lt;/literal&gt; or &lt;literal&gt;codegen/m4/&lt;/literal&gt; directory. This allows it to call a C function in the implementation of your &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method, passing the appropriate parameters to that C function. For instance, this tells &lt;command&gt;gmmproc&lt;/command&gt; how to convert a &lt;classname&gt;GtkTreeView&lt;/classname&gt; pointer to a &lt;classname&gt;Gtk::TreeView&lt;/classname&gt; pointer:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Makrona i .hg- och .ccg-filerna behöver ofta veta hur en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-typ ska konverteras till en C-typ eller omvänt. &lt;command&gt;gmmproc&lt;/command&gt; hämtar informationen från en .m4-fil i katalogen &lt;literal&gt;tools/m4/&lt;/literal&gt; eller &lt;literal&gt;codegen/m4/&lt;/literal&gt;. Då kan det anropa en C-funktion från implementationen av din &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metod och skicka rätt parametrar till C-funktionen. Följande exempel talar om för &lt;command&gt;gmmproc&lt;/command&gt; hur en pekare av typen &lt;classname&gt;GtkTreeView&lt;/classname&gt; konverteras till en pekare av typen &lt;classname&gt;Gtk::TreeView&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;$3&lt;/literal&gt; will be replaced by the parameter name when this conversion is used by &lt;command&gt;gmmproc&lt;/command&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;$3&lt;/literal&gt; ersätts med parameternamnet när konverteringen används av &lt;command&gt;gmmproc&lt;/command&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Some extra macros make this easier and consistent. Look in &lt;application&gt;gtkmm&lt;/application&gt;'s .m4 files for examples. For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns extra makron som gör det enklare och mer konsekvent. Titta i &lt;application&gt;gtkmm&lt;/application&gt;s .m4-filer för exempel. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>m4 Initializations</seg></tuv>
+      <tuv xml:lang="sv"><seg>m4-initieringar</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Often when wrapping methods, it is desirable to store the return of the C function in what is called an output parameter. In this case, the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method returns &lt;type&gt;void&lt;/type&gt; but an output parameter in which to store the value of the C function is included in the argument list of the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method. &lt;command&gt;gmmproc&lt;/command&gt; allows such functionality, but appropriate initialization macros must be included to tell &lt;command&gt;gmmproc&lt;/command&gt; how to initialize the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; parameter from the return of the C function.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När metoder omsluts vill man ofta spara returvärdet från C-funktionen i det som kallas en utparameter. Då returnerar &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metoden &lt;type&gt;void&lt;/type&gt;, men en utparameter som lagrar värdet från C-funktionen ingår i argumentlistan för &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metoden. &lt;command&gt;gmmproc&lt;/command&gt; stöder detta, men du måste lägga till lämpliga initieringsmakron som talar om för &lt;command&gt;gmmproc&lt;/command&gt; hur &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-parametern ska initieras från returvärdet i C-funktionen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For example, if there was a C function that returned a &lt;type&gt;GtkWidget*&lt;/type&gt; and for some reason, instead of having the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method also return the widget, it was desirable to have the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method place the widget in a specified output parameter, an initialization macro such as the following would be necessary:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anta till exempel att en C-funktion returnerar en &lt;type&gt;GtkWidget*&lt;/type&gt;. Om man av någon anledning vill att metoden i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; placerar widgeten i en angiven utparameter i stället för att metoden i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; också returnerar den, behövs ett initieringsmakro som följande:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;literal&gt;$3&lt;/literal&gt; will be replaced by the output parameter name of the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method and &lt;literal&gt;$4&lt;/literal&gt; will be replaced by the return of the C function when this initialization is used by &lt;command&gt;gmmproc&lt;/command&gt;. For convenience, &lt;literal&gt;$1&lt;/literal&gt; will also be replaced by the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; type without the ampersand (&amp;amp;) and &lt;literal&gt;$2&lt;/literal&gt; will be replaced by the C type.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;literal&gt;$3&lt;/literal&gt; ersätts med namnet på utparametern i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metoden och &lt;literal&gt;$4&lt;/literal&gt; med returvärdet från C-funktionen när initieringen används av &lt;command&gt;gmmproc&lt;/command&gt;. För enkelhets skull ersätts även &lt;literal&gt;$1&lt;/literal&gt; med &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-typen utan et-tecknet (&amp;amp;) och &lt;literal&gt;$2&lt;/literal&gt; med C-typen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Class macros</seg></tuv>
+      <tuv xml:lang="sv"><seg>Klassmakron</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The class macro declares the class itself and its relationship with the underlying C type. It generates some internal constructors, the member &lt;varname&gt;gobject_&lt;/varname&gt;, typedefs, the &lt;function&gt;gobj()&lt;/function&gt; accessors, type registration, and the &lt;function&gt;Glib::wrap()&lt;/function&gt; method, among other things.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Klassmakrot deklarerar själva klassen och dess förhållande till den underliggande C-typen. Det genererar bland annat interna konstruktorer, medlemsvariabeln &lt;varname&gt;gobject_&lt;/varname&gt;, typdefinitioner, åtkomstmetoderna &lt;function&gt;gobj()&lt;/function&gt;, typregistrering och metoden &lt;function&gt;Glib::wrap()&lt;/function&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Other macros, such as &lt;function&gt;_WRAP_METHOD()&lt;/function&gt; and &lt;function&gt;_WRAP_SIGNAL()&lt;/function&gt; may only be used after a call to a &lt;function&gt;_CLASS_*&lt;/function&gt; macro.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Andra makron, till exempel &lt;function&gt;_WRAP_METHOD()&lt;/function&gt; och &lt;function&gt;_WRAP_SIGNAL()&lt;/function&gt;, får bara användas efter ett anrop till ett &lt;function&gt;_CLASS_*&lt;/function&gt;-makro.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Most class macros take an optional argument, &lt;parameter&gt;declaration prefix&lt;/parameter&gt;. It's typically used for a C preprocessor macro defined as &lt;literal&gt;__declspec(dllexport)&lt;/literal&gt; or &lt;literal&gt;__declspec(dllimport)&lt;/literal&gt; when building with MSVC on Windows, defined as an empty string otherwise.</seg></tuv>
+      <tuv xml:lang="sv"><seg>De flesta klassmakron har ett valfritt argument: &lt;parameter&gt;deklarationsprefix&lt;/parameter&gt;. Det används vanligtvis för ett C-preprocessormakro som &lt;literal&gt;__declspec(dllexport)&lt;/literal&gt; eller &lt;literal&gt;__declspec(dllimport)&lt;/literal&gt; vid byggning med MSVC på Windows. Annars är det en tom sträng.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro declares a wrapper for a type that is derived from &lt;classname&gt;GObject&lt;/classname&gt;, but whose wrapper is not derived from &lt;classname&gt;Gtk::Object&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Makrot deklarerar ett omslag för en typ som är härledd från &lt;classname&gt;GObject&lt;/classname&gt;, men vars omslag inte är härlett från &lt;classname&gt;Gtk::Object&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;parameter&gt;real C class&lt;/parameter&gt; and &lt;parameter&gt;real C base class&lt;/parameter&gt; are optional. They are seldom used. For instance, from &lt;filename&gt;adjustment.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;parameter&gt;real C class&lt;/parameter&gt; och &lt;parameter&gt;real C base class&lt;/parameter&gt; är valfria och används sällan. Till exempel i filen &lt;filename&gt;adjustment.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro declares a wrapper for a type whose wrapper is derived from &lt;classname&gt;Gtk::Object&lt;/classname&gt;, such as a widget or dialog.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Makrot deklarerar ett omslag för en typ vars omslag är härlett från &lt;classname&gt;Gtk::Object&lt;/classname&gt;, till exempel en widget eller dialogruta.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;parameter&gt;real C class&lt;/parameter&gt; and &lt;parameter&gt;real C base class&lt;/parameter&gt; are optional. They are seldom used. For instance, from &lt;filename&gt;button.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Parametrarna &lt;parameter&gt;real C class&lt;/parameter&gt; och &lt;parameter&gt;real C base class&lt;/parameter&gt; är valfria och används sällan. Till exempel i filen &lt;filename&gt;button.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>You will typically use this macro when the class already derives from &lt;classname&gt;Gtk::Object&lt;/classname&gt;. For instance, you will use it when wrapping a GTK Widget, because &lt;classname&gt;Gtk::Widget&lt;/classname&gt; derives from &lt;classname&gt;Gtk::Object&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vanligtvis använder du makrot när klassen redan är härledd från &lt;classname&gt;Gtk::Object&lt;/classname&gt;. Det gäller till exempel när en GTK-widget omsluts, eftersom &lt;classname&gt;Gtk::Widget&lt;/classname&gt; är härledd från &lt;classname&gt;Gtk::Object&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>You might also derive non-widget classes from &lt;classname&gt;Gtk::Object&lt;/classname&gt; so they can be used without &lt;classname&gt;Glib::RefPtr&lt;/classname&gt;. For instance, they could then be instantiated with &lt;function&gt;Gtk::make_managed()&lt;/function&gt; or on the stack as a member variable. This is convenient, but you should use this only when you are sure that true reference-counting is not needed. We consider it useful for widgets.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan också härleda klasser som inte är widgetar från &lt;classname&gt;Gtk::Object&lt;/classname&gt; så att de kan användas utan &lt;classname&gt;Glib::RefPtr&lt;/classname&gt;. Då kan de till exempel instansieras med &lt;function&gt;Gtk::make_managed()&lt;/function&gt; eller som medlemsvariabel på stacken. Det är praktiskt, men gör det bara när du vet att referensräkning inte behövs. Vi tycker att det är användbart för widgetar.</seg></tuv>
+    </tu>
 </body>
 </tmx>
