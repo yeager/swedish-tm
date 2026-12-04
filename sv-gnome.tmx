@@ -1639133,5 +1639133,190 @@ En giltig Dia-fil anger minst ett lager.</seg></tuv>
       <tuv xml:lang="en"><seg>&lt;filename&gt;skeleton/meson.build&lt;/filename&gt;: Perhaps not much to change here more than the global name substitutions.</seg></tuv>
       <tuv xml:lang="sv"><seg>&lt;filename&gt;skeleton/meson.build&lt;/filename&gt;: Här behöver du kanske inte ändra mycket utöver de globala namnbytena.</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>If we have more .defs and docs.xml files, we add them here.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om vi har fler .defs-filer och docs.xml-filer lägger vi till dem här.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>We must mention all of our &lt;filename&gt;.hg&lt;/filename&gt; and &lt;filename&gt;.ccg&lt;/filename&gt; files here.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vi måste ange alla våra &lt;filename&gt;.hg&lt;/filename&gt;- och &lt;filename&gt;.ccg&lt;/filename&gt;-filer här.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Any additional hand-written &lt;filename&gt;.h&lt;/filename&gt; and &lt;filename&gt;.cc&lt;/filename&gt; source files go here.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här anger vi eventuella ytterligare handskrivna &lt;filename&gt;.h&lt;/filename&gt;- och &lt;filename&gt;.cc&lt;/filename&gt;-källfiler.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Next we must adapt the other &lt;filename&gt;meson.build&lt;/filename&gt; files: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sedan behöver vi anpassa de övriga &lt;filename&gt;meson.build&lt;/filename&gt;-filerna: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Creating .hg and .ccg files</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa .hg- och .ccg-filer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>We should now create our first &lt;filename&gt;.hg&lt;/filename&gt; and &lt;filename&gt;.ccg&lt;/filename&gt; files, to wrap one of the objects in the C library. One pair of example source files already exists: &lt;filename&gt;skeleton.ccg&lt;/filename&gt; and &lt;filename&gt;skeleton.hg&lt;/filename&gt;. Create copies of these files as necessary.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nu ska vi skapa våra första &lt;filename&gt;.hg&lt;/filename&gt;- och &lt;filename&gt;.ccg&lt;/filename&gt;-filer för att omsluta ett av objekten i C-biblioteket. Det finns redan ett par exempelkällfiler: &lt;filename&gt;skeleton.ccg&lt;/filename&gt; och &lt;filename&gt;skeleton.hg&lt;/filename&gt;. Skapa kopior av dessa filer efter behov.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>In the &lt;link linkend="sec-wrapping-hg-files"&gt;.hg and .ccg files&lt;/link&gt; section you can learn about the syntax used in these files.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I avsnittet &lt;link linkend="sec-wrapping-hg-files"&gt;.hg- och .ccg-filer&lt;/link&gt; får du lära dig syntaxen som används i dessa filer.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Generating the .defs files</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa .defs-filerna</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>objects (GObjects, widgets, interfaces, boxed-types and plain structs)</seg></tuv>
+      <tuv xml:lang="sv"><seg>objekt (GObject, widgetar, gränssnitt, boxade typer och vanliga strukturer)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>functions</seg></tuv>
+      <tuv xml:lang="sv"><seg>funktioner</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>enums</seg></tuv>
+      <tuv xml:lang="sv"><seg>uppräkningstyper</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>signals</seg></tuv>
+      <tuv xml:lang="sv"><seg>signaler</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>properties</seg></tuv>
+      <tuv xml:lang="sv"><seg>egenskaper</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>vfuncs</seg></tuv>
+      <tuv xml:lang="sv"><seg>virtuella funktioner</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The &lt;filename&gt;.defs&lt;/filename&gt; files are text files, in a lisp format, that describe the API of a C library, including its &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filerna &lt;filename&gt;.defs&lt;/filename&gt; är textfiler i Lisp-format som beskriver API:et för ett C-bibliotek, inklusive följande: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Includes the other files.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Inkluderar de övriga filerna.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Objects and functions.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Objekt och funktioner.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Enumerations.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Uppräkningstyper.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Signals and properties.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Signaler och egenskaper.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>vfuncs (function pointer member fields in structs), written by hand.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Virtuella funktioner (funktionspekare i strukturernas medlemsfält), skrivs för hand.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>We split these &lt;filename&gt;.defs&lt;/filename&gt; files into separate files. For instance, in the &lt;filename&gt;gtk/src&lt;/filename&gt; directory of the &lt;application&gt;gtkmm&lt;/application&gt; sources, you will find these files: &lt;_:variablelist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vi delar upp &lt;filename&gt;.defs&lt;/filename&gt;-filerna i separata filer. I katalogen &lt;filename&gt;gtk/src&lt;/filename&gt; i &lt;application&gt;gtkmm&lt;/application&gt;-källkoden finns till exempel följande filer: &lt;_:variablelist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The &lt;filename&gt;skeletonmm/tools/generate_defs_and_docs.sh&lt;/filename&gt; script generates all &lt;filename&gt;.defs&lt;/filename&gt; files and the &lt;filename&gt;*_docs.xml&lt;/filename&gt; file, described in the &lt;link linkend="sec-wrapping-documentation"&gt;Documentation&lt;/link&gt; section.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skriptet &lt;filename&gt;skeletonmm/tools/generate_defs_and_docs.sh&lt;/filename&gt; genererar alla &lt;filename&gt;.defs&lt;/filename&gt;-filer och filen &lt;filename&gt;*_docs.xml&lt;/filename&gt;, som beskrivs i avsnittet &lt;link linkend="sec-wrapping-documentation"&gt;Dokumentation&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>If the wrapped C library uses &lt;link xlink:href="https://gi.readthedocs.io"&gt;GObject-introspection&lt;/link&gt; and generates a GIR file, you can alternatively copy and adapt the &lt;filename&gt;skeletonmm/tools/generate_from_gir.sh&lt;/filename&gt; script, which also generates all &lt;filename&gt;.defs&lt;/filename&gt; files and the &lt;filename&gt;*_docs.xml&lt;/filename&gt; file.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om C-biblioteket som omsluts använder &lt;link xlink:href="https://gi.readthedocs.io"&gt;GObject-introspection&lt;/link&gt; och genererar en GIR-fil kan du i stället kopiera och anpassa skriptet &lt;filename&gt;skeletonmm/tools/generate_from_gir.sh&lt;/filename&gt;. Det genererar också alla &lt;filename&gt;.defs&lt;/filename&gt;-filer och filen &lt;filename&gt;*_docs.xml&lt;/filename&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Generating .defs without a GIR file</seg></tuv>
+      <tuv xml:lang="sv"><seg>Generera .defs utan en GIR-fil</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Generating the methods .defs</seg></tuv>
+      <tuv xml:lang="sv"><seg>Generera .defs-filen för metoder</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This &lt;filename&gt;.defs&lt;/filename&gt; file describes objects and their functions. It is generated by the &lt;command&gt;h2def.py&lt;/command&gt; script which you can find in glibmm's &lt;filename&gt;tools/defs_gen&lt;/filename&gt; directory. For instance,</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den här &lt;filename&gt;.defs&lt;/filename&gt;-filen beskriver objekt och deras funktioner. Den genereras av skriptet &lt;command&gt;h2def.py&lt;/command&gt;, som finns i katalogen &lt;filename&gt;tools/defs_gen&lt;/filename&gt; för glibmm. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Generating the enums .defs</seg></tuv>
+      <tuv xml:lang="sv"><seg>Generera .defs-filen för uppräkningstyper</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This &lt;filename&gt;.defs&lt;/filename&gt; file describes enum types and their possible values. It is generated by the &lt;filename&gt;enumextract.py&lt;/filename&gt; script which you can also find in glibmm's &lt;filename&gt;tools/defs_gen&lt;/filename&gt; directory. For instance,</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den här &lt;filename&gt;.defs&lt;/filename&gt;-filen beskriver uppräkningstyper och deras möjliga värden. Den genereras av skriptet &lt;filename&gt;enumextract.py&lt;/filename&gt;, som också finns i katalogen &lt;filename&gt;tools/defs_gen&lt;/filename&gt; för glibmm. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Generating the signals and properties .defs</seg></tuv>
+      <tuv xml:lang="sv"><seg>Generera .defs-filen för signaler och egenskaper</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This &lt;filename&gt;.defs&lt;/filename&gt; file describes signals and properties. It is generated by the special &lt;filename&gt;generate_extra_defs&lt;/filename&gt; utility that is in every wrapping project, such as &lt;filename&gt;gtkmm/tools/extra_defs_gen/&lt;/filename&gt;. For instance</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den här &lt;filename&gt;.defs&lt;/filename&gt;-filen beskriver signaler och egenskaper. Den genereras av det särskilda verktyget &lt;filename&gt;generate_extra_defs&lt;/filename&gt;, som finns i varje omslagsprojekt, till exempel i &lt;filename&gt;gtkmm/tools/extra_defs_gen/&lt;/filename&gt;. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>You must edit the source code of your own &lt;filename&gt;generate_extra_defs&lt;/filename&gt; tool in order to generate the &lt;filename&gt;.defs&lt;/filename&gt; for the GObject C types that you wish to wrap. In the skeleton source tree, the source file is named &lt;filename&gt;tools/extra_defs_gen/generate_defs_skeleton.cc&lt;/filename&gt;. If not done so already, the file should be renamed, with the basename of your new binding substituted for the &lt;varname&gt;skeleton&lt;/varname&gt; placeholder. The &lt;filename&gt;tools/extra_defs_gen/meson.build&lt;/filename&gt; file should also mention the new source filename.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du måste redigera källkoden för ditt eget verktyg &lt;filename&gt;generate_extra_defs&lt;/filename&gt; så att det genererar &lt;filename&gt;.defs&lt;/filename&gt;-poster för de GObject-baserade C-typer som du vill omsluta. I skelettets källkodsträd heter källfilen &lt;filename&gt;tools/extra_defs_gen/generate_defs_skeleton.cc&lt;/filename&gt;. Om det inte redan är gjort byter du namn på filen och ersätter platshållaren &lt;varname&gt;skeleton&lt;/varname&gt; med basnamnet för din nya bindning. Filen &lt;filename&gt;tools/extra_defs_gen/meson.build&lt;/filename&gt; ska också ange det nya källfilnamnet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Then edit the &lt;filename&gt;.cc&lt;/filename&gt; file to specify the correct types. For instance, your &lt;function&gt;main()&lt;/function&gt; function might look like this:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Redigera sedan &lt;filename&gt;.cc&lt;/filename&gt;-filen och ange rätt typer. Din funktion &lt;function&gt;main()&lt;/function&gt; kan till exempel se ut så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Writing the vfuncs .defs</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skriva .defs-filen för virtuella funktioner</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This &lt;filename&gt;.defs&lt;/filename&gt; file describes virtual functions (vfuncs). It must be written by hand. There is the skeleton file &lt;filename&gt;skeleton/src/skeleton_vfunc.defs&lt;/filename&gt; to start from. You can also look at &lt;application&gt;gtkmm&lt;/application&gt;'s &lt;filename&gt;gtk/src/gtk_vfuncs.defs&lt;/filename&gt; file.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den här &lt;filename&gt;.defs&lt;/filename&gt;-filen beskriver virtuella funktioner (vfuncs). Den måste skrivas för hand. Börja med skelettfilen &lt;filename&gt;skeleton/src/skeleton_vfunc.defs&lt;/filename&gt;. Du kan också titta på filen i &lt;application&gt;gtkmm&lt;/application&gt;: &lt;filename&gt;gtk/src/gtk_vfuncs.defs&lt;/filename&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Generating .defs from a GIR file</seg></tuv>
+      <tuv xml:lang="sv"><seg>Generera .defs från en GIR-fil</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Glibmm since version 2.88.1 contains the &lt;command&gt;mmgir&lt;/command&gt; tool. This is a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; program. To use it, build glibmm with &lt;command&gt;meson&lt;/command&gt; with the &lt;literal&gt;-Dbuild-mmgir=true&lt;/literal&gt; option.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sedan version 2.88.1 innehåller Glibmm verktyget &lt;command&gt;mmgir&lt;/command&gt;. Det är ett &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-program. Om du vill använda det bygger du glibmm med &lt;command&gt;meson&lt;/command&gt; och alternativet &lt;literal&gt;-Dbuild-mmgir=true&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;command&gt;mmgir&lt;/command&gt; can generate all the &lt;filename&gt;.defs&lt;/filename&gt; files. For instance,</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;command&gt;mmgir&lt;/command&gt; kan generera alla &lt;filename&gt;.defs&lt;/filename&gt;-filer. Till exempel:</seg></tuv>
+    </tu>
 </body>
 </tmx>
