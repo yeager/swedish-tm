@@ -1638763,5 +1638763,155 @@ En giltig Dia-fil anger minst ett lager.</seg></tuv>
       <tuv xml:lang="en"><seg>To see where the exception is thrown, you can use the &lt;application&gt;gdb&lt;/application&gt; command &lt;userinput&gt;catch throw&lt;/userinput&gt;.</seg></tuv>
       <tuv xml:lang="sv"><seg>Om du vill se var undantaget kastas kan du använda kommandot &lt;application&gt;gdb&lt;/application&gt; &lt;userinput&gt;catch throw&lt;/userinput&gt;.</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>If there are many caught exceptions before the interesting uncaught one, this method can be tedious. It can be automated with the following &lt;application&gt;gdb&lt;/application&gt; commands.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om det finns många fångade undantag före det intressanta ohanterade undantaget kan den här metoden vara omständlig. Den kan automatiseras med följande kommandon i &lt;application&gt;gdb&lt;/application&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>These commands will print a backtrace from each &lt;code&gt;throw&lt;/code&gt; and continue. The backtrace from the last (or possibly the last but one) &lt;code&gt;throw&lt;/code&gt; before the program stops, is the interesting one.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Dessa kommandon skriver ut ett stackspår för varje &lt;code&gt;throw&lt;/code&gt; och fortsätter sedan. Stackspåret från det sista (eller möjligen näst sista) &lt;code&gt;throw&lt;/code&gt; innan programmet stannar är den intressanta.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Creating your own signals</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa egna signaler</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Now that you've seen signals and signal handlers in &lt;application&gt;gtkmm&lt;/application&gt;, you might like to use the same technique to allow interaction between your own classes. That's actually very simple by using the &lt;application&gt;libsigc++&lt;/application&gt; library directly.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nu när du har sett signaler och signalhanterare i &lt;application&gt;gtkmm&lt;/application&gt; kan du kanske vilja använda samma metod för att låta dina egna klasser samverka. Det gör du enkelt direkt med biblioteket &lt;application&gt;libsigc++&lt;/application&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This isn't purely a &lt;application&gt;gtkmm&lt;/application&gt; or GUI issue. &lt;application&gt;gtkmm&lt;/application&gt; uses &lt;application&gt;libsigc++&lt;/application&gt; to implement its proxy wrappers for the &lt;application&gt;GTK&lt;/application&gt; signal system, but for new, non-GTK signals, you can create pure &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; signals, using the &lt;classname&gt;sigc::signal&amp;lt;&amp;gt;&lt;/classname&gt; template.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här handlar inte enbart om &lt;application&gt;gtkmm&lt;/application&gt; eller grafiska gränssnitt. &lt;application&gt;gtkmm&lt;/application&gt; använder &lt;application&gt;libsigc++&lt;/application&gt; för sina proxyomslag kring &lt;application&gt;GTK&lt;/application&gt;:s signalsystem, men för nya signaler som inte hör till GTK kan du skapa rena &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-signaler med mallen &lt;classname&gt;sigc::signal&amp;lt;&amp;gt;&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, to create a signal that sends 2 parameters, a &lt;type&gt;bool&lt;/type&gt; and an &lt;type&gt;int&lt;/type&gt;, just declare a &lt;classname&gt;sigc::signal&lt;/classname&gt;, like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du till exempel vill skapa en signal som skickar två parametrar, en &lt;type&gt;bool&lt;/type&gt; och en &lt;type&gt;int&lt;/type&gt;, deklarerar du helt enkelt en &lt;classname&gt;sigc::signal&lt;/classname&gt;, så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>You could just declare that signal as a public member variable, but some people find that distasteful and prefer to make it available via an accessor method, like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan deklarera signalen som en offentlig medlemsvariabel, men en del tycker att det är olämpligt och föredrar att göra den tillgänglig via en åtkomstmetod, så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>You can then connect to the signal using the same syntax used when connecting to &lt;application&gt;gtkmm&lt;/application&gt; signals. For instance,</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sedan kan du ansluta till signalen med samma syntax som när du ansluter till &lt;application&gt;gtkmm&lt;/application&gt;-signaler. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This is a full working example that defines and uses custom signals.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här är ett fullständigt exempel som definierar och använder egna signaler.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/signals/custom/"&gt;Source Code&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm-documentation/tree/master/examples/book/signals/custom/"&gt;Källkod&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Comparison with other signalling systems</seg></tuv>
+      <tuv xml:lang="sv"><seg>Jämförelse med andra signaleringssystem</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>(An aside: &lt;application&gt;GTK&lt;/application&gt; calls this scheme "signalling"; the sharp-eyed reader with GUI toolkit experience will note that this same design is often seen under the name of "broadcaster-listener" (e.g., in Metrowerks' PowerPlant framework for the Macintosh). It works in much the same way: one sets up &lt;literal&gt;broadcasters&lt;/literal&gt;, and then connects &lt;literal&gt;listeners&lt;/literal&gt; to them; the broadcaster keeps a list of the objects listening to it, and when someone gives the broadcaster a message, it calls all of its objects in its list with the message. In &lt;application&gt;gtkmm&lt;/application&gt;, signal objects play the role of broadcasters, and slots play the role of listeners - sort of. More on this later.)</seg></tuv>
+      <tuv xml:lang="sv"><seg>(En utvikning: &lt;application&gt;GTK&lt;/application&gt; kallar detta upplägg ”signalering”. Läsare som känner till grafiska verktygspaket kommer att känna igen samma konstruktion under namnet ”sändare–lyssnare” (till exempel i Metrowerks PowerPlant-ramverk för Macintosh). Den fungerar på ungefär samma sätt: man skapar &lt;literal&gt;sändare&lt;/literal&gt; och ansluter sedan &lt;literal&gt;lyssnare&lt;/literal&gt; till dem. Sändaren håller en lista över objekt som lyssnar på den. När någon skickar ett meddelande till sändaren anropar den alla objekt i listan med meddelandet. I &lt;application&gt;gtkmm&lt;/application&gt; fungerar signalobjekt ungefär som sändare och slotar som lyssnare. Mer om detta senare.)</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;application&gt;gtkmm&lt;/application&gt; signal handlers are strongly-typed, whereas &lt;application&gt;GTK&lt;/application&gt; C code allows you to connect a callback with the wrong number and type of arguments, leading to a segfault at runtime. And, unlike &lt;application&gt;Qt&lt;/application&gt;, &lt;application&gt;gtkmm&lt;/application&gt; achieves this without modifying the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; language.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;application&gt;gtkmm&lt;/application&gt;-signalhanterare är starkt typade, medan C-kod i &lt;application&gt;GTK&lt;/application&gt; låter dig ansluta ett återanrop med fel antal argument eller fel argumenttyper, vilket kan leda till ett segmenteringsfel vid körning. Till skillnad från &lt;application&gt;Qt&lt;/application&gt; klarar &lt;application&gt;gtkmm&lt;/application&gt; detta utan att ändra språket &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Re. Overriding signal handlers: You can do this in the straight-C world of GTK too; that's what GTK's object system is for. But in GTK, you have to go through some complicated procedures to get object-oriented features like inheritance and overloading. In &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;, it's simple, since those features are supported in the language itself; you can let the compiler do the dirty work.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om att åsidosätta signalhanterare: Det går även i vanlig C-kod för GTK; det är vad GTK:s objektsystem är till för. Men i GTK måste du gå igenom en del komplicerade steg för att få objektorienterade funktioner som arv och överlagring. I &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; är det enkelt, eftersom språket stöder funktionerna. Du kan låta kompilatorn göra grovjobbet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This is one of the places where the beauty of &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; really comes out. One wouldn't think of subclassing a GTK widget simply to override its action method; it's just too much trouble. In GTK, you almost always use signals to get things done, unless you're writing a new widget. But because overriding methods is so easy in &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;, it's entirely practical - and sensible - to subclass a button for that purpose.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här märks verkligen styrkan i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;. Man skulle knappast härleda en GTK-widget enbart för att åsidosätta dess åtgärdsmetod; det är alldeles för omständligt. I GTK använder man nästan alltid signaler för att utföra saker, såvida man inte skriver en ny widget. Men eftersom det är enkelt att åsidosätta metoder i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; är det både praktiskt och rimligt att härleda en knapp för det ändamålet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;application&gt;gtkmm&lt;/application&gt; and Win32</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;application&gt;gtkmm&lt;/application&gt; och Win32</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>One of the major advantages of &lt;application&gt;gtkmm&lt;/application&gt; is that it is crossplatform. &lt;application&gt;gtkmm&lt;/application&gt; programs written on other platforms such as GNU/Linux can generally be transferred to Windows (and vice versa) with few modifications to the source.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En av de stora fördelarna med &lt;application&gt;gtkmm&lt;/application&gt; är att det är plattformsoberoende. &lt;application&gt;gtkmm&lt;/application&gt;-program som skrivs på andra plattformar, till exempel GNU/Linux, kan i allmänhet flyttas till Windows och omvänt med få ändringar i källkoden.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;application&gt;gtkmm&lt;/application&gt; currently works with the &lt;link xlink:href="http://mingw.org/"&gt;MinGW/GCC compiler&lt;/link&gt; with a compiler version that supports &lt;phrase role="nowrap"&gt;C++17&lt;/phrase&gt;, such as gcc 7 or later. It also works with Microsoft Visual &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; 2017 15.7.x or later (including the freely available express/community editions) on the Windows platform. There is an &lt;link xlink:href="https://download.gnome.org/binaries/win32/gtkmm"&gt;installer&lt;/link&gt; available for &lt;application&gt;gtkmm&lt;/application&gt; on Microsoft Windows, but as of this writing (December 2024) it only contains an installer for gtkmm2. Please be aware that although normally it is fine to mix builds done with Visual Studio 2017 and 2019, please do not do so when building &lt;application&gt;gtkmm&lt;/application&gt; with its -mm dependencies.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;application&gt;gtkmm&lt;/application&gt; fungerar för närvarande med kompilatorn &lt;link xlink:href="http://mingw.org/"&gt;MinGW/GCC&lt;/link&gt;, i en version som stöder &lt;phrase role="nowrap"&gt;C++17&lt;/phrase&gt;, till exempel gcc 7 eller senare. Det fungerar också med Microsoft Visual &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; 2017 15.7.x eller senare (även de kostnadsfria Express-/Community-utgåvorna) på Windows. Det finns ett &lt;link xlink:href="https://download.gnome.org/binaries/win32/gtkmm"&gt;installationsprogram&lt;/link&gt; för &lt;application&gt;gtkmm&lt;/application&gt; på Microsoft Windows, men när detta skrivs (december 2024) innehåller det bara ett installationsprogram för gtkmm2. Tänk på att även om det vanligtvis går bra att blanda byggen gjorda med Visual Studio 2017 och 2019, bör du inte göra det när du bygger &lt;application&gt;gtkmm&lt;/application&gt; med dess -mm-beroenden.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>There are README files, describing how to build &lt;application&gt;gtkmm&lt;/application&gt; and its dependencies on Windows:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här finns README-filer som beskriver hur du bygger &lt;application&gt;gtkmm&lt;/application&gt; och dess beroenden på Windows:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>libsigc++: &lt;link xlink:href="https://github.com/libsigcplusplus/libsigcplusplus/blob/master/MSVC_NMake/MSVC-Builds.md"&gt;MSVC_NMake/MSVC-Builds.md&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>libsigc++: &lt;link xlink:href="https://github.com/libsigcplusplus/libsigcplusplus/blob/master/MSVC_NMake/MSVC-Builds.md"&gt;MSVC_NMake/MSVC-Builds.md&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>glibmm: &lt;link xlink:href="https://gitlab.gnome.org/GNOME/glibmm/tree/master/README.win32.md"&gt;README.win32.md&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>glibmm: &lt;link xlink:href="https://gitlab.gnome.org/GNOME/glibmm/tree/master/README.win32.md"&gt;README.win32.md&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>cairomm: &lt;link xlink:href="https://gitlab.freedesktop.org/cairo/cairomm/-/blob/master/MSVC_NMake/MSVC-Builds.md"&gt;MSVC_NMake/MSVC-Builds.md&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>cairomm: &lt;link xlink:href="https://gitlab.freedesktop.org/cairo/cairomm/-/blob/master/MSVC_NMake/MSVC-Builds.md"&gt;MSVC_NMake/MSVC-Builds.md&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>pangomm: &lt;link xlink:href="https://gitlab.gnome.org/GNOME/pangomm/tree/master/README.win32.md"&gt;README.win32.md&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>pangomm: &lt;link xlink:href="https://gitlab.gnome.org/GNOME/pangomm/tree/master/README.win32.md"&gt;README.win32.md&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>gtkmm: &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm/tree/master/README.win32.md"&gt;README.win32.md&lt;/link&gt;, &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm/tree/master/MSVC_NMake/README"&gt;MSVC_NMake/README&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>gtkmm: &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm/tree/master/README.win32.md"&gt;README.win32.md&lt;/link&gt;, &lt;link xlink:href="https://gitlab.gnome.org/GNOME/gtkmm/tree/master/MSVC_NMake/README"&gt;MSVC_NMake/README&lt;/link&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Working with gtkmm's Source Code</seg></tuv>
+      <tuv xml:lang="sv"><seg>Arbeta med gtkmm:s källkod</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>If you are interested in helping out with the development of &lt;application&gt;gtkmm&lt;/application&gt;, or fixing a bug in &lt;application&gt;gtkmm&lt;/application&gt;, you'll probably need to build the development version of &lt;application&gt;gtkmm&lt;/application&gt;. However, you should not install a development version over your stable version. Instead, you should install it alongside your existing &lt;application&gt;gtkmm&lt;/application&gt; installation, in a separate path.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du vill bidra till utvecklingen av &lt;application&gt;gtkmm&lt;/application&gt; eller rätta ett fel i &lt;application&gt;gtkmm&lt;/application&gt; behöver du troligen bygga utvecklingsversionen av &lt;application&gt;gtkmm&lt;/application&gt;. Installera dock inte utvecklingsversionen ovanpå den stabila versionen. Installera den i stället parallellt med din befintliga &lt;application&gt;gtkmm&lt;/application&gt;-installation, i en separat sökväg.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The easiest way to do this is using &lt;link xlink:href="https://wiki.gnome.org/Projects/Jhbuild"&gt;jhbuild&lt;/link&gt;. &lt;application&gt;jhbuild&lt;/application&gt; is a program that makes building GNOME software much easier by calculating dependencies and building things in the correct order. This section will give a brief explanation of how to set up &lt;application&gt;jhbuild&lt;/application&gt; to build and install &lt;application&gt;gtkmm&lt;/application&gt; from the source repository (git). For up-to-date information on &lt;application&gt;jhbuild&lt;/application&gt;, please refer to the &lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/jhbuild/"&gt;jhbuild manual&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det enklaste sättet är att använda &lt;link xlink:href="https://wiki.gnome.org/Projects/Jhbuild"&gt;jhbuild&lt;/link&gt;. &lt;application&gt;jhbuild&lt;/application&gt; underlättar byggandet av GNOME-program genom att beräkna beroenden och bygga dem i rätt ordning. I det här avsnittet förklarar vi kort hur du ställer in &lt;application&gt;jhbuild&lt;/application&gt; för att bygga och installera &lt;application&gt;gtkmm&lt;/application&gt; från källkodsförrådet (git). Aktuell information om &lt;application&gt;jhbuild&lt;/application&gt; finns i &lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/jhbuild/"&gt;jhbuild-handboken&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Note that to build &lt;application&gt;gtkmm&lt;/application&gt; from git, you'll often need to build many of its dependencies from git as well. &lt;application&gt;jhbuild&lt;/application&gt; makes this easier than it would normally be, but it will take quite a while to build and install them all. You will probably encounter build problems, though these will usually be corrected quickly if you report them.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tänk på att du ofta behöver bygga många av dess beroenden från git för att kunna bygga &lt;application&gt;gtkmm&lt;/application&gt; från git. &lt;application&gt;jhbuild&lt;/application&gt; gör det enklare än det annars skulle vara, men det tar ändå ganska lång tid att bygga och installera allt. Du kommer sannolikt att stöta på byggproblem, men de brukar åtgärdas snabbt om du rapporterar dem.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;application&gt;gnome-build-meta&lt;/application&gt; is an alternative to &lt;application&gt;jhbuild&lt;/application&gt;. It is described at the &lt;link xlink:href="https://wiki.gnome.org/Newcomers/BuildSystemComponent"&gt;Building system components&lt;/link&gt; wiki page, but here we concentrate on &lt;application&gt;jhbuild&lt;/application&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;application&gt;gnome-build-meta&lt;/application&gt; är ett alternativ till &lt;application&gt;jhbuild&lt;/application&gt;. Det beskrivs på wikisidan &lt;link xlink:href="https://wiki.gnome.org/Newcomers/BuildSystemComponent"&gt;Bygga systemkomponenter&lt;/link&gt;, men här fokuserar vi på &lt;application&gt;jhbuild&lt;/application&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>You can see that the exception was thrown from &lt;filename&gt;without_signal.cc&lt;/filename&gt;, line 6 (&lt;code&gt;throw "Something";&lt;/code&gt;).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du ser att undantaget kastades från filen &lt;filename&gt;without_signal.cc&lt;/filename&gt;, rad 6 (&lt;code&gt;throw "Something";&lt;/code&gt;).</seg></tuv>
+    </tu>
 </body>
 </tmx>
