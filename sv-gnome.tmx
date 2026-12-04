@@ -1638393,5 +1638393,245 @@ En giltig Dia-fil anger minst ett lager.</seg></tuv>
       <tuv xml:lang="en"><seg>You can cast &lt;classname&gt;RefPtr&lt;/classname&gt;s to base types, just like normal pointers.</seg></tuv>
       <tuv xml:lang="sv"><seg>Du kan typkonvertera &lt;classname&gt;RefPtr&lt;/classname&gt;-objekt till bastyper, precis som vanliga pekare.</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8853)</prop>
+      <tuv xml:lang="en"><seg>This means that any method which takes a &lt;type&gt;const Glib::RefPtr&amp;lt;BaseType&amp;gt;&amp;amp;&lt;/type&gt; argument can also take a &lt;type&gt;const Glib::RefPtr&amp;lt;DerivedType&amp;gt;&amp;amp;&lt;/type&gt;. The cast is implicit, just as it would be for a normal pointer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det innebär att alla metoder som tar ett argument av typen &lt;type&gt;const Glib::RefPtr&amp;lt;BaseType&amp;gt;&amp;amp;&lt;/type&gt; också kan ta ett argument av typen &lt;type&gt;const Glib::RefPtr&amp;lt;DerivedType&amp;gt;&amp;amp;&lt;/type&gt;. Typkonverteringen sker implicit, precis som för en vanlig pekare.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8857)</prop>
+      <tuv xml:lang="en"><seg>You can also cast to a derived type, but the syntax is a little different than with a normal pointer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan också typkonvertera till en härledd typ, men syntaxen skiljer sig lite från den för en vanlig pekare.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8866)</prop>
+      <tuv xml:lang="en"><seg>Checking for nullptr</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontroll av nullptr</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8867)</prop>
+      <tuv xml:lang="en"><seg>Just like normal pointers, you can check whether a &lt;classname&gt;RefPtr&lt;/classname&gt; points to anything.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Precis som med vanliga pekare kan du kontrollera om en &lt;classname&gt;RefPtr&lt;/classname&gt; pekar på något.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8878)</prop>
+      <tuv xml:lang="en"><seg>But unlike normal pointers, &lt;classname&gt;RefPtr&lt;/classname&gt;s are automatically initialized to &lt;literal&gt;nullptr&lt;/literal&gt; so you don't need to remember to do that yourself.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till skillnad från vanliga pekare initieras &lt;classname&gt;RefPtr&lt;/classname&gt; automatiskt till &lt;literal&gt;nullptr&lt;/literal&gt;, så du behöver inte komma ihåg att göra det själv.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8885)</prop>
+      <tuv xml:lang="en"><seg>Constness</seg></tuv>
+      <tuv xml:lang="sv"><seg>const-kvalificering</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8886)</prop>
+      <tuv xml:lang="en"><seg>The use of the &lt;literal&gt;const&lt;/literal&gt; keyword in &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; is not always clear. You might not realize that &lt;type&gt;const Something*&lt;/type&gt; declares a pointer to a &lt;type&gt;const Something&lt;/type&gt;. The pointer can be changed, but not the &lt;type&gt;Something&lt;/type&gt; that it points to.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Användningen av nyckelordet &lt;literal&gt;const&lt;/literal&gt; i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; är inte alltid självklar. Det är lätt att förbise att &lt;type&gt;const Something*&lt;/type&gt; deklarerar en pekare till ett &lt;type&gt;const Something&lt;/type&gt;-objekt. Pekaren kan ändras, men objektet &lt;type&gt;Something&lt;/type&gt; som den pekar på kan det inte.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8892)</prop>
+      <tuv xml:lang="en"><seg>Therefore, the &lt;classname&gt;RefPtr&lt;/classname&gt; equivalent of &lt;type&gt;Something*&lt;/type&gt; for a method parameter is &lt;type&gt;const Glib::RefPtr&amp;lt;Something&amp;gt;&amp;amp;&lt;/type&gt;, and the equivalent of &lt;type&gt;const Something*&lt;/type&gt; is &lt;type&gt;const Glib::RefPtr&amp;lt;const Something&amp;gt;&amp;amp;&lt;/type&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Därför är &lt;classname&gt;RefPtr&lt;/classname&gt;-motsvarigheten till &lt;type&gt;Something*&lt;/type&gt; som metodparameter &lt;type&gt;const Glib::RefPtr&amp;lt;Something&amp;gt;&amp;amp;&lt;/type&gt;, medan &lt;type&gt;const Glib::RefPtr&amp;lt;const Something&amp;gt;&amp;amp;&lt;/type&gt; motsvarar &lt;type&gt;const Something*&lt;/type&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8899)</prop>
+      <tuv xml:lang="en"><seg>The &lt;literal&gt;const ... &amp;amp;&lt;/literal&gt; around both is just for efficiency, like using &lt;classname&gt;const std::string&amp;amp;&lt;/classname&gt; instead of &lt;classname&gt;std::string&lt;/classname&gt; for a method parameter to avoid unnecessary copying.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I båda fallen används &lt;literal&gt;const ... &amp;amp;&lt;/literal&gt; bara av effektivitetsskäl, ungefär som när man använder &lt;classname&gt;const std::string&amp;amp;&lt;/classname&gt; i stället för &lt;classname&gt;std::string&lt;/classname&gt; som metodparameter för att undvika onödig kopiering.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8913)</prop>
+      <tuv xml:lang="en"><seg>Connecting signal handlers</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ansluta signalhanterare</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8915)</prop>
+      <tuv xml:lang="en"><seg>&lt;application&gt;gtkmm&lt;/application&gt; widget classes have signal accessor methods, such as &lt;methodname&gt;Gtk::Button::signal_clicked()&lt;/methodname&gt;, which allow you to connect your signal handler. Thanks to the flexibility of &lt;application&gt;libsigc++&lt;/application&gt;, the callback library used by &lt;application&gt;gtkmm&lt;/application&gt;, the signal handler can be almost any kind of function, but you will probably want to use a class method. Among &lt;application&gt;GTK&lt;/application&gt; C coders, these signal handlers are often named callbacks.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Widgetklasser i &lt;application&gt;gtkmm&lt;/application&gt; har metoder för att komma åt signaler, till exempel &lt;methodname&gt;Gtk::Button::signal_clicked()&lt;/methodname&gt;, så att du kan ansluta en signalhanterare. Tack vare flexibiliteten hos &lt;application&gt;libsigc++&lt;/application&gt;, biblioteket för återanrop som används av &lt;application&gt;gtkmm&lt;/application&gt;, kan signalhanteraren vara nästan vilken typ av funktion som helst, men oftast vill du använda en klassmetod. C-programmerare som arbetar med &lt;application&gt;GTK&lt;/application&gt; kallar ofta sådana signalhanterare för återanropsfunktioner.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8925)</prop>
+      <tuv xml:lang="en"><seg>Here's an example of a signal handler being connected to a signal:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här är ett exempel på hur en signalhanterare ansluts till en signal:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8949)</prop>
+      <tuv xml:lang="en"><seg>There's rather a lot to think about in this (non-functional) code. First let's identify the parties involved:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns en hel del att hålla reda på i den här (icke-fungerande) koden. Först tittar vi på vilka delar som är inblandade:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8957)</prop>
+      <tuv xml:lang="en"><seg>The signal handler is &lt;methodname&gt;on_button_clicked()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Signalhanteraren är &lt;methodname&gt;on_button_clicked()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8963)</prop>
+      <tuv xml:lang="en"><seg>We're hooking it up to the &lt;classname&gt;Gtk::Button&lt;/classname&gt; object called &lt;varname&gt;button&lt;/varname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vi kopplar den till objektet &lt;classname&gt;Gtk::Button&lt;/classname&gt; som heter &lt;varname&gt;button&lt;/varname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8970)</prop>
+      <tuv xml:lang="en"><seg>When the Button emits its &lt;literal&gt;clicked&lt;/literal&gt; signal, &lt;methodname&gt;on_button_clicked()&lt;/methodname&gt; will be called.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När knappen avger signalen &lt;literal&gt;clicked&lt;/literal&gt; anropas &lt;methodname&gt;on_button_clicked()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8978)</prop>
+      <tuv xml:lang="en"><seg>Now let's look at the connection again:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nu tittar vi på anslutningen igen:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8987)</prop>
+      <tuv xml:lang="en"><seg>Note that we don't pass a pointer to &lt;methodname&gt;on_button_clicked()&lt;/methodname&gt; directly to the signal's &lt;methodname&gt;connect()&lt;/methodname&gt; method. Instead, we call &lt;function&gt;sigc::ptr_fun()&lt;/function&gt;, and pass the result to &lt;methodname&gt;connect()&lt;/methodname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Observera att vi inte skickar en pekare till &lt;methodname&gt;on_button_clicked()&lt;/methodname&gt; direkt till signalens metod &lt;methodname&gt;connect()&lt;/methodname&gt;. I stället anropar vi &lt;function&gt;sigc::ptr_fun()&lt;/function&gt; och skickar resultatet till &lt;methodname&gt;connect()&lt;/methodname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:8994)</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;sigc::ptr_fun()&lt;/function&gt; generates a &lt;classname&gt;sigc::slot&lt;/classname&gt;. A slot is an object which looks and feels like a function, but is actually an object. These are also known as function objects, or functors. &lt;function&gt;sigc::ptr_fun()&lt;/function&gt; generates a slot for a standalone function or static method. &lt;function&gt;sigc::mem_fun()&lt;/function&gt; generates a slot for a member method of a particular instance.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;sigc::ptr_fun()&lt;/function&gt; skapar en &lt;classname&gt;sigc::slot&lt;/classname&gt;. En slot är ett objekt som ser ut och fungerar som en funktion, men i själva verket är ett objekt. Sådana objekt kallas också funktionsobjekt eller funktorer. &lt;function&gt;sigc::ptr_fun()&lt;/function&gt; skapar en slot för en fristående funktion eller en statisk metod. &lt;function&gt;sigc::mem_fun()&lt;/function&gt; skapar en slot för en medlemsmetod i en viss instans.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9003)</prop>
+      <tuv xml:lang="en"><seg>A &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; lambda expression is a functor which can be implicitly converted to a &lt;classname&gt;sigc::slot&lt;/classname&gt; in the call to &lt;methodname&gt;connect()&lt;/methodname&gt;. A lambda expression can be used instead of &lt;function&gt;sigc::ptr_fun()&lt;/function&gt;. It's also possible to use a lambda expression instead of &lt;function&gt;sigc::mem_fun()&lt;/function&gt;, but then you won't get automatic disconnection of the signal handler when a &lt;classname&gt;sigc::trackable&lt;/classname&gt;-derived object goes out of scope.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-lambdauttryck är ett funktionsobjekt som implicit kan konverteras till en &lt;classname&gt;sigc::slot&lt;/classname&gt; vid anropet till &lt;methodname&gt;connect()&lt;/methodname&gt;. Ett lambdauttryck kan användas i stället för &lt;function&gt;sigc::ptr_fun()&lt;/function&gt;. Du kan också använda ett lambdauttryck i stället för &lt;function&gt;sigc::mem_fun()&lt;/function&gt;, men då kopplas signalhanteraren inte automatiskt bort när ett objekt som ärver från &lt;classname&gt;sigc::trackable&lt;/classname&gt; går ur räckvidd.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9012)</prop>
+      <tuv xml:lang="en"><seg>Here's a slightly larger example of slots in action:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här är ett något större exempel på hur slotar används:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9038)</prop>
+      <tuv xml:lang="en"><seg>The first call to &lt;methodname&gt;connect()&lt;/methodname&gt; is just like the one we saw last time; nothing new here.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det första anropet till &lt;methodname&gt;connect()&lt;/methodname&gt; är precis som det vi såg senast; inget nytt här.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9041)</prop>
+      <tuv xml:lang="en"><seg>The next is more interesting. &lt;function&gt;sigc::mem_fun()&lt;/function&gt; is called with two arguments. The first argument is &lt;parameter&gt;*this&lt;/parameter&gt;, which is the object that our new slot will be pointing at. The second argument is a pointer to one of its methods. This particular version of &lt;function&gt;sigc::mem_fun()&lt;/function&gt; creates a slot which will, when "called", call the pointed-to method of the specified object.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nästa anrop är mer intressant. &lt;function&gt;sigc::mem_fun()&lt;/function&gt; anropas med två argument. Det första är &lt;parameter&gt;*this&lt;/parameter&gt;, det vill säga objektet som den nya sloten ska peka på. Det andra är en pekare till en av objektets metoder. Den här varianten av &lt;function&gt;sigc::mem_fun()&lt;/function&gt; skapar en slot som, när den ”anropas”, anropar den utpekade metoden för det angivna objektet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9050)</prop>
+      <tuv xml:lang="en"><seg>Another thing to note about this example is that we made the call to &lt;methodname&gt;connect()&lt;/methodname&gt; twice for the same signal object. This is perfectly fine - when the button is clicked, both signal handlers will be called.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lägg också märke till att vi anropar &lt;methodname&gt;connect()&lt;/methodname&gt; två gånger för samma signalobjekt. Det fungerar utmärkt: när du klickar på knappen anropas båda signalhanterarna.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9057)</prop>
+      <tuv xml:lang="en"><seg>We just told you that the button's &lt;literal&gt;clicked&lt;/literal&gt; signal is expecting to call a method with no arguments. All signals have requirements like this - you can't hook a function with two arguments to a signal expecting none (unless you use an adapter, such as &lt;function&gt;sigc::bind()&lt;/function&gt;, of course). Therefore, it's important to know what type of signal handler you'll be expected to connect to a given signal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vi sa nyss att knappens signal &lt;literal&gt;clicked&lt;/literal&gt; ska anropa en metod utan argument. Alla signaler har liknande krav: du kan inte koppla en funktion med två argument till en signal som inte väntar sig några (om du inte använder en adapter, till exempel &lt;function&gt;sigc::bind()&lt;/function&gt;). Därför är det viktigt att veta vilken typ av signalhanterare som kan anslutas till en viss signal.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9069)</prop>
+      <tuv xml:lang="en"><seg>Writing signal handlers</seg></tuv>
+      <tuv xml:lang="sv"><seg>Implementera signalhanterare</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9071)</prop>
+      <tuv xml:lang="en"><seg>To find out what type of signal handler you can connect to a signal, you can look it up in the reference documentation or the header file. Here's an example of a signal declaration you might see in the &lt;application&gt;gtkmm&lt;/application&gt; headers:</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att ta reda på vilken typ av signalhanterare som kan anslutas till en signal kan du slå upp den i referensdokumentationen eller i huvudfilen. Här är ett exempel på en signaldeklaration som du kan hitta i &lt;application&gt;gtkmm&lt;/application&gt;-huvudfilerna:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9080)</prop>
+      <tuv xml:lang="en"><seg>Other than the signal's name (&lt;literal&gt;focus&lt;/literal&gt;), the template arguments are important to note here. The first argument, &lt;type&gt;bool&lt;/type&gt;, is the type that the signal handler should return; and the type within parentheses, &lt;type&gt;Gtk::DirectionType&lt;/type&gt;, is the type of this signal's first, and only, argument. By looking at the reference documentation, you can see the names of the arguments too.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utöver signalens namn (&lt;literal&gt;focus&lt;/literal&gt;) är mallargumenten viktiga. Det första argumentet, &lt;type&gt;bool&lt;/type&gt;, anger returtypen för signalhanteraren. Typen inom parenteserna, &lt;type&gt;Gtk::DirectionType&lt;/type&gt;, är signalens enda argumenttyp. I referensdokumentationen kan du också se argumentnamnen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9089)</prop>
+      <tuv xml:lang="en"><seg>The same principles apply for signals which have more arguments. Here's one with three (taken from &lt;filename&gt;&amp;lt;gtkmm/textbuffer.h&amp;gt;&lt;/filename&gt;):</seg></tuv>
+      <tuv xml:lang="sv"><seg>Samma princip gäller signaler med fler argument. Här är en med tre argument (hämtad från &lt;filename&gt;&amp;lt;gtkmm/textbuffer.h&amp;gt;&lt;/filename&gt;):</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9097)</prop>
+      <tuv xml:lang="en"><seg>It follows the same form. The first type is &lt;type&gt;void&lt;/type&gt;, so that should be our signal handler's return type. The following three types are the argument types, in order. Our signal handler's prototype could look like this:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det följer samma form. Den första typen är &lt;type&gt;void&lt;/type&gt;, vilket bör vara signalhanterarens returtyp. De följande tre typerna anger argumenttyperna i ordning. Signalhanteraren skulle kunna deklareras så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9109)</prop>
+      <tuv xml:lang="en"><seg>Disconnecting signal handlers</seg></tuv>
+      <tuv xml:lang="sv"><seg>Koppla från signalhanterare</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9111)</prop>
+      <tuv xml:lang="en"><seg>Let's take another look at a Signal's &lt;literal&gt;connect&lt;/literal&gt; method:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vi tittar en gång till på en signals metod &lt;literal&gt;connect&lt;/literal&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9118)</prop>
+      <tuv xml:lang="en"><seg>The returned &lt;classname&gt;sigc::connection&lt;/classname&gt; can be used to control the connection. By keeping a connection object you can disconnect its associated signal handler using the &lt;methodname&gt;sigc::connection::disconnect()&lt;/methodname&gt; method.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returvärdet &lt;classname&gt;sigc::connection&lt;/classname&gt; kan användas för att styra anslutningen. Om du sparar ett anslutningsobjekt kan du med metoden &lt;methodname&gt;sigc::connection::disconnect()&lt;/methodname&gt; koppla från den signalhanterare som hör till objektet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9126)</prop>
+      <tuv xml:lang="en"><seg>Overriding default signal handlers</seg></tuv>
+      <tuv xml:lang="sv"><seg>Åsidosätta standardhanterare för signaler</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9128)</prop>
+      <tuv xml:lang="en"><seg>So far we've told you to perform actions in response to button-presses and the like by handling signals. That's certainly a good way to do things, but it's not the only way.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hittills har vi visat hur du kan utföra åtgärder som svar på knapptryckningar och liknande genom att hantera signaler. Det är ett bra sätt att arbeta, men inte det enda.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9135)</prop>
+      <tuv xml:lang="en"><seg>Instead of laboriously connecting signal handlers to signals, you can simply make a new class which inherits from a widget - say, a Button - and then override the default signal handler, such as Button::on_clicked(). This can be a lot simpler than hooking up signal handlers for everything.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I stället för att omständligt ansluta signalhanterare till signaler kan du skapa en ny klass som ärver från en widget, till exempel en Button, och sedan åsidosätta dess standardhanterare för signaler, till exempel Button::on_clicked(). Det kan vara mycket enklare än att ansluta signalhanterare överallt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9142)</prop>
+      <tuv xml:lang="en"><seg>Subclassing isn't always the best way to accomplish things. It is only useful when you want the widget to handle its own signal by itself. If you want some other class to handle the signal then you'll need to connect a separate handler. This is even more true if you want several objects to handle the same signal, or if you want one signal handler to respond to the same signal from different objects.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Att skapa en underklass är inte alltid det bästa sättet. Det är användbart när du vill att widgeten själv ska hantera sin signal. Om du vill att en annan klass ska hantera signalen måste du ansluta en separat signalhanterare. Det gäller särskilt om flera objekt ska hantera samma signal, eller om en signalhanterare ska svara på samma signal från flera olika objekt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9147)</prop>
+      <tuv xml:lang="en"><seg>&lt;application&gt;gtkmm&lt;/application&gt; classes are designed with overriding in mind; they contain virtual member methods specifically intended to be overridden.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;application&gt;gtkmm&lt;/application&gt;-klasser är utformade för att kunna utökas genom åsidosättning. De innehåller virtuella medlemsmetoder som uttryckligen är avsedda att åsidosättas.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9152)</prop>
+      <tuv xml:lang="en"><seg>Let's look at an example of overriding:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vi tittar på ett exempel på åsidosättning:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/gtkmm-documentation/master/tutorial</prop>
+      <prop type="context">GNOME catalog: gtkmm-documentation/master/tutorial (C/index-in.docbook:9173)</prop>
+      <tuv xml:lang="en"><seg>Here we define a new class called &lt;classname&gt;OverriddenButton&lt;/classname&gt;, which inherits from &lt;classname&gt;Gtk::Button&lt;/classname&gt;. The only thing we change is the &lt;methodname&gt;on_clicked()&lt;/methodname&gt; method, which is called whenever &lt;classname&gt;Gtk::Button&lt;/classname&gt; emits the &lt;literal&gt;clicked&lt;/literal&gt; signal. This method prints "Hello World" to &lt;literal&gt;stdout&lt;/literal&gt;, and then calls the original, overridden method, to let &lt;classname&gt;Gtk::Button&lt;/classname&gt; do what it would have done had we not overridden.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här definierar vi en ny klass, &lt;classname&gt;OverriddenButton&lt;/classname&gt;, som ärver från &lt;classname&gt;Gtk::Button&lt;/classname&gt;. Det enda vi ändrar är metoden &lt;methodname&gt;on_clicked()&lt;/methodname&gt;, som anropas varje gång &lt;classname&gt;Gtk::Button&lt;/classname&gt; avger signalen &lt;literal&gt;clicked&lt;/literal&gt;. Metoden skriver ut ”Hello World” till &lt;literal&gt;stdout&lt;/literal&gt; och anropar sedan den ursprungliga implementationen, så att &lt;classname&gt;Gtk::Button&lt;/classname&gt; gör det den skulle ha gjort om vi inte hade åsidosatt metoden.</seg></tuv>
+    </tu>
 </body>
 </tmx>
