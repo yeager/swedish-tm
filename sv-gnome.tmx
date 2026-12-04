@@ -1638913,5 +1638913,225 @@ En giltig Dia-fil anger minst ett lager.</seg></tuv>
       <tuv xml:lang="en"><seg>You can see that the exception was thrown from &lt;filename&gt;without_signal.cc&lt;/filename&gt;, line 6 (&lt;code&gt;throw "Something";&lt;/code&gt;).</seg></tuv>
       <tuv xml:lang="sv"><seg>Du ser att undantaget kastades från filen &lt;filename&gt;without_signal.cc&lt;/filename&gt;, rad 6 (&lt;code&gt;throw "Something";&lt;/code&gt;).</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Setting up jhbuild</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ställa in jhbuild</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>To set up &lt;application&gt;jhbuild&lt;/application&gt;, follow the basic installation instructions from the &lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/jhbuild/"&gt;jhbuild manual&lt;/link&gt;. After you have installed &lt;application&gt;jhbuild&lt;/application&gt;, you should copy the sample &lt;application&gt;jhbuild&lt;/application&gt; configuration file into your home directory by executing the following command from the &lt;application&gt;jhbuild&lt;/application&gt; directory: &lt;_:screen-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att ställa in &lt;application&gt;jhbuild&lt;/application&gt; följer du grundinstruktionerna för installation i &lt;link xlink:href="https://gnome.pages.gitlab.gnome.org/jhbuild/"&gt;jhbuild-handboken&lt;/link&gt;. När du har installerat &lt;application&gt;jhbuild&lt;/application&gt; kopierar du exempelfilen för &lt;application&gt;jhbuild&lt;/application&gt;-konfigurationen till din hemkatalog genom att köra följande kommando från katalogen för &lt;application&gt;jhbuild&lt;/application&gt;: &lt;_:screen-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The &lt;application&gt;gtkmm&lt;/application&gt; module is defined in the &lt;filename&gt;gnome-suites-core-deps-latest.modules&lt;/filename&gt; moduleset. So edit your &lt;filename&gt;jhbuildrc&lt;/filename&gt; file and set your moduleset setting like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Modulen &lt;application&gt;gtkmm&lt;/application&gt; definieras i modulsamlingen &lt;filename&gt;gnome-suites-core-deps-latest.modules&lt;/filename&gt;. Redigera därför filen &lt;filename&gt;jhbuildrc&lt;/filename&gt; och ange modulsamlingen så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>After setting the correct moduleset, you need to tell &lt;application&gt;jhbuild&lt;/application&gt; which module or modules to build. To build &lt;application&gt;gtkmm&lt;/application&gt; and all of its dependencies, set &lt;varname&gt;modules&lt;/varname&gt; like so:</seg></tuv>
+      <tuv xml:lang="sv"><seg>När du har angett rätt modulsamling behöver du tala om för &lt;application&gt;jhbuild&lt;/application&gt; vilken eller vilka moduler som ska byggas. För att bygga &lt;application&gt;gtkmm&lt;/application&gt; och alla dess beroenden anger du &lt;varname&gt;modules&lt;/varname&gt; så här:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>You can build several modules by setting the &lt;varname&gt;modules&lt;/varname&gt; variable to a meta-package, e.g. &lt;literal&gt;meta-gnome-core&lt;/literal&gt;, or listing more than one module name. The &lt;varname&gt;modules&lt;/varname&gt; variable specifies which modules will be built when you don't explicitly specify anything on the command line. You can always build a different moduleset later by specifying it on the commandline (e.g. &lt;command&gt;jhbuild build gtkmm&lt;/command&gt;).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan bygga flera moduler genom att ange ett metapaket för variabeln &lt;varname&gt;modules&lt;/varname&gt;, till exempel &lt;literal&gt;meta-gnome-core&lt;/literal&gt;, eller genom att ange flera modulnamn. Variabeln &lt;varname&gt;modules&lt;/varname&gt; anger vilka moduler som byggs när du inte uttryckligen anger något på kommandoraden. Du kan alltid bygga en annan modulsamling senare genom att ange den på kommandoraden (till exempel &lt;command&gt;jhbuild build gtkmm&lt;/command&gt;).</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Setting a prefix</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ange installationsprefix</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>By default, &lt;application&gt;jhbuild&lt;/application&gt;'s configuration is configured to install all software built with &lt;application&gt;jhbuild&lt;/application&gt; under the &lt;filename&gt;~/jhbuild/install&lt;/filename&gt; prefix. You can choose a different prefix, but it is recommended that you keep this prefix different from other software that you've installed (don't set it to &lt;filename&gt;/usr&lt;/filename&gt;!) If you've followed the jhbuild instructions then this prefix belongs to your user, so you don't need to run jhbuild as &lt;literal&gt;root&lt;/literal&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Som standard är &lt;application&gt;jhbuild&lt;/application&gt; konfigurerat att installera all programvara som byggs med &lt;application&gt;jhbuild&lt;/application&gt; under prefixet &lt;filename&gt;~/jhbuild/install&lt;/filename&gt;. Du kan välja ett annat prefix, men vi rekommenderar att du håller det åtskilt från annan programvara som du har installerat (ange inte &lt;filename&gt;/usr&lt;/filename&gt;!). Om du har följt jhbuild-instruktionerna tillhör prefixet ditt användarkonto, så du behöver inte köra jhbuild som &lt;literal&gt;root&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>You should also set &lt;varname&gt;buildroot&lt;/varname&gt; in &lt;filename&gt;jhbuildrc&lt;/filename&gt;. &lt;application&gt;jhbuild&lt;/application&gt; builds &lt;application&gt;gtkmm&lt;/application&gt; and many of its dependencies with Meson. Meson does not allow building in the source tree. &lt;application&gt;jhbuild&lt;/application&gt;'s default action is to build in a &lt;filename&gt;build&lt;/filename&gt; directory directly below the source root directory. Some modules have a &lt;filename&gt;build&lt;/filename&gt; directory with files used when building with Autotools. Those files can be destroyed if you let &lt;application&gt;jhbuild&lt;/application&gt; build in that directory.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du bör också ange &lt;varname&gt;buildroot&lt;/varname&gt; i &lt;filename&gt;jhbuildrc&lt;/filename&gt;. &lt;application&gt;jhbuild&lt;/application&gt; bygger &lt;application&gt;gtkmm&lt;/application&gt; och många av dess beroenden med Meson. Meson tillåter inte att projektet byggs i källkodsträdet. Som standard bygger &lt;application&gt;jhbuild&lt;/application&gt; i en katalog med namnet &lt;filename&gt;build&lt;/filename&gt; direkt under källkodens rotkatalog. Vissa moduler har en katalog med namnet &lt;filename&gt;build&lt;/filename&gt; som innehåller filer för byggning med Autotools. Dessa filer kan förstöras om du låter &lt;application&gt;jhbuild&lt;/application&gt; bygga i den katalogen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>When you downloaded &lt;application&gt;jhbuild&lt;/application&gt; from the git repository, you got a number of &lt;filename&gt;.modules&lt;/filename&gt; files, specifying dependencies between modules. By default &lt;application&gt;jhbuild&lt;/application&gt; does not use the downloaded versions of these files, but reads the latest versions in the git repository. This is usually what you want. If you don't want it, use the &lt;varname&gt;use_local_modulesets&lt;/varname&gt; variable in &lt;filename&gt;jhbuildrc&lt;/filename&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När du hämtade &lt;application&gt;jhbuild&lt;/application&gt; från git-förrådet fick du ett antal &lt;filename&gt;.modules&lt;/filename&gt;-filer som anger beroenden mellan moduler. Som standard använder &lt;application&gt;jhbuild&lt;/application&gt; inte de hämtade versionerna av filerna, utan läser de senaste versionerna från git-förrådet. Det är vanligtvis vad du vill. Om du inte vill det använder du variabeln &lt;varname&gt;use_local_modulesets&lt;/varname&gt; i &lt;filename&gt;jhbuildrc&lt;/filename&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Installing and Using the git version of &lt;application&gt;gtkmm&lt;/application&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Installera och använda git-versionen av &lt;application&gt;gtkmm&lt;/application&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Once you've configured &lt;application&gt;jhbuild&lt;/application&gt; as described above, building &lt;application&gt;gtkmm&lt;/application&gt; should be relatively straightforward. The first time you run &lt;application&gt;jhbuild&lt;/application&gt;, you should run the following sequence of commands to ensure that &lt;application&gt;jhbuild&lt;/application&gt; has the required tools and verify that it is set up correctly: &lt;_:screen-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>När du har konfigurerat &lt;application&gt;jhbuild&lt;/application&gt; enligt beskrivningen ovan bör det vara ganska enkelt att bygga &lt;application&gt;gtkmm&lt;/application&gt;. Första gången du kör &lt;application&gt;jhbuild&lt;/application&gt; bör du köra följande kommandon i ordning för att säkerställa att &lt;application&gt;jhbuild&lt;/application&gt; har de verktyg som krävs och för att kontrollera att det är rätt inställt: &lt;_:screen-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Installing &lt;application&gt;gtkmm&lt;/application&gt; with &lt;application&gt;jhbuild&lt;/application&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Installera &lt;application&gt;gtkmm&lt;/application&gt; med &lt;application&gt;jhbuild&lt;/application&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>If everything worked correctly, you should be able to build &lt;application&gt;gtkmm&lt;/application&gt; and all of its dependencies from git by executing &lt;command&gt;jhbuild build&lt;/command&gt; (or, if you didn't specify &lt;application&gt;gtkmm&lt;/application&gt; in the &lt;varname&gt;modules&lt;/varname&gt; variable, with the command &lt;command&gt;jhbuild build gtkmm&lt;/command&gt;).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om allt fungerade som det skulle kan du bygga &lt;application&gt;gtkmm&lt;/application&gt; och alla dess beroenden från git genom att köra &lt;command&gt;jhbuild build&lt;/command&gt; (eller, om du inte angav &lt;application&gt;gtkmm&lt;/application&gt; i variabeln &lt;varname&gt;modules&lt;/varname&gt;, kommandot &lt;command&gt;jhbuild build gtkmm&lt;/command&gt;).</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This command will build and install a series of modules and will probably take quite a long time the first time through. After the first time, however, it should go quite a bit faster since it only needs to rebuild files that changed since the last build. Alternatively, after you've built and installed &lt;application&gt;gtkmm&lt;/application&gt; the first time, you can rebuild &lt;application&gt;gtkmm&lt;/application&gt; by itself (without rebuilding all of its dependencies) with the command &lt;command&gt;jhbuild buildone gtkmm&lt;/command&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här kommandot bygger och installerar flera moduler och tar troligen ganska lång tid första gången. Senare går det betydligt snabbare eftersom bara filer som har ändrats sedan den senaste byggningen behöver byggas om. När du har byggt och installerat &lt;application&gt;gtkmm&lt;/application&gt; första gången kan du i stället bygga om enbart &lt;application&gt;gtkmm&lt;/application&gt;, utan att bygga om alla beroenden, med kommandot &lt;command&gt;jhbuild buildone gtkmm&lt;/command&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Using the git version of &lt;application&gt;gtkmm&lt;/application&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använda git-versionen av &lt;application&gt;gtkmm&lt;/application&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>After you've installed the git version of &lt;application&gt;gtkmm&lt;/application&gt;, you're ready to start using and experimenting with it. In order to use the new version of &lt;application&gt;gtkmm&lt;/application&gt; you've just installed, you need to set some environment variables so that your &lt;filename&gt;configure&lt;/filename&gt; or &lt;filename&gt;meson.build&lt;/filename&gt; script knows where to find the new libraries. Fortunately, &lt;application&gt;jhbuild&lt;/application&gt; offers an easy solution to this problem. Executing the command &lt;command&gt;jhbuild shell&lt;/command&gt; will start a new shell with all of the correct environment variables set. Now if you re-configure and build your project just as you usually do, it should link against the newly installed libraries. To return to your previous environment, simply exit the &lt;application&gt;jhbuild&lt;/application&gt; shell.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När du har installerat git-versionen av &lt;application&gt;gtkmm&lt;/application&gt; kan du börja använda den och experimentera med den. För att använda den nya versionen av &lt;application&gt;gtkmm&lt;/application&gt; behöver du ange några miljövariabler så att skriptet &lt;filename&gt;configure&lt;/filename&gt; eller filen &lt;filename&gt;meson.build&lt;/filename&gt; hittar de nya biblioteken. &lt;application&gt;jhbuild&lt;/application&gt; erbjuder en enkel lösning: kör kommandot &lt;command&gt;jhbuild shell&lt;/command&gt; för att starta ett nytt skal med rätt miljövariabler. Om du sedan konfigurerar om och bygger projektet som vanligt bör det länkas mot de nya biblioteken. Avsluta &lt;application&gt;jhbuild&lt;/application&gt;-skalet för att återgå till den tidigare miljön.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Once you've built your software, you'll need to run your program within the jhbuild environment as well. To do this, you can again use the &lt;command&gt;jhbuild shell&lt;/command&gt; command to start a new shell with the &lt;application&gt;jhbuild&lt;/application&gt; environment set up. Alternatively, you can execute a one-off command in the &lt;application&gt;jhbuild&lt;/application&gt; environment using the following command: &lt;command&gt;jhbuild run command-name&lt;/command&gt;. In this case, the command will be run with the correct environment variables set, but will return to your previous environment after the program exits.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När du har byggt programvaran behöver du också köra programmet i jhbuild-miljön. Kör kommandot &lt;command&gt;jhbuild shell&lt;/command&gt; igen för att starta ett nytt skal med &lt;application&gt;jhbuild&lt;/application&gt;-miljön konfigurerad. Du kan också köra ett enstaka kommando i &lt;application&gt;jhbuild&lt;/application&gt;-miljön med kommandot: &lt;command&gt;jhbuild run command-name&lt;/command&gt;. I så fall körs kommandot med rätt miljövariabler, men du återgår till den tidigare miljön när programmet avslutas.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Wrapping C Libraries with gmmproc</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa omslag för C-bibliotek med gmmproc</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;application&gt;gtkmm&lt;/application&gt; uses the &lt;command&gt;gmmproc&lt;/command&gt; tool to generate most of its source code, using .defs files that define the APIs of &lt;classname&gt;GObject&lt;/classname&gt;-based libraries. So it's quite easy to create additional gtkmm-style wrappers of other glib/GObject-based libraries.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;application&gt;gtkmm&lt;/application&gt; använder verktyget &lt;command&gt;gmmproc&lt;/command&gt; för att generera större delen av sin källkod med hjälp av .defs-filer, som beskriver API:erna för bibliotek som bygger på &lt;classname&gt;GObject&lt;/classname&gt;. Det gör det ganska enkelt att skapa fler omslag i gtkmm-stil för andra glib-/GObject-baserade bibliotek.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This involves a variety of tools, some of them crufty, but at least they work, and has been used successfully by several projects.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det kräver flera olika verktyg. En del är föråldrade och klumpiga, men de fungerar och har använts framgångsrikt av flera projekt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The build structure</seg></tuv>
+      <tuv xml:lang="sv"><seg>Byggstrukturen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Generation of the source code for a gtkmm-style wrapper API requires use of tools such as &lt;command&gt;gmmproc&lt;/command&gt; and &lt;filename&gt;generate_wrap_init.pl&lt;/filename&gt;, which are included in &lt;application&gt;glibmm&lt;/application&gt;. In theory you could write your own build files to use these appropriately, but a much better option is to make use of the build infrastructure provided by the &lt;application&gt;mm-common&lt;/application&gt; module. To get started, it helps a lot to pick an existing binding module as an example to look at.</seg></tuv>
+      <tuv xml:lang="sv"><seg>För att generera källkod till ett omslag i gtkmm-stil behövs verktyg som &lt;command&gt;gmmproc&lt;/command&gt; och &lt;filename&gt;generate_wrap_init.pl&lt;/filename&gt;, som ingår i &lt;application&gt;glibmm&lt;/application&gt;. I teorin kan du skriva egna byggfiler för att använda verktygen, men det är mycket bättre att använda bygginfrastrukturen i modulen &lt;application&gt;mm-common&lt;/application&gt;. Börja gärna med att studera en befintlig bindningsmodul som exempel.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, let's pretend that we are wrapping a C library called libsomething. It provides a &lt;classname&gt;GObject&lt;/classname&gt;-based API with types named, for instance, &lt;classname&gt;SomeWidget&lt;/classname&gt; and &lt;classname&gt;SomeStuff&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anta till exempel att vi omsluter ett C-bibliotek som heter libsomething. Det tillhandahåller ett API baserat på &lt;classname&gt;GObject&lt;/classname&gt; med typer som till exempel &lt;classname&gt;SomeWidget&lt;/classname&gt; och &lt;classname&gt;SomeStuff&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Copying the skeleton project</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kopiera projektmallen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Typically our wrapper library would be called libsomethingmm. We can start by copying the &lt;link xlink:href="https://gitlab.gnome.org/GNOME/mm-common/tree/master/skeletonmm"&gt; skeleton source tree&lt;/link&gt; from the &lt;application&gt;mm-common&lt;/application&gt; module. Starting with &lt;application&gt;mm-common&lt;/application&gt; 1.0.0 this skeleton application is built with the &lt;link xlink:href="https://mesonbuild.com/"&gt;Meson build system&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vårt omslagsbibliotek skulle vanligtvis heta libsomethingmm. Vi kan börja med att kopiera &lt;link xlink:href="https://gitlab.gnome.org/GNOME/mm-common/tree/master/skeletonmm"&gt;skelettets källkodsträd&lt;/link&gt; från modulen &lt;application&gt;mm-common&lt;/application&gt;. Från och med &lt;application&gt;mm-common&lt;/application&gt; 1.0.0 byggs den här skelettappen med byggsystemet &lt;link xlink:href="https://mesonbuild.com/"&gt;Meson&lt;/link&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;filename&gt;libsomethingmm&lt;/filename&gt;: The top-level directory.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;filename&gt;libsomethingmm&lt;/filename&gt;: Katalogen på toppnivå.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;filename&gt;libsomething&lt;/filename&gt;: Contains the main include file and the pkg-config .pc file.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;filename&gt;libsomething&lt;/filename&gt;: Innehåller huvudfilen som ska inkluderas och pkg-config-filen .pc.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;filename&gt;src&lt;/filename&gt;: Contains .hg and .ccg source files.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;filename&gt;src&lt;/filename&gt;: Innehåller källkodsfilerna .hg och .ccg.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;filename&gt;libsomethingmm&lt;/filename&gt;: Contains hand-written .h and .cc files.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;filename&gt;libsomethingmm&lt;/filename&gt;: Innehåller handskrivna .h- och .cc-filer.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This provides a directory structure for the source .hg and .ccg files and the hand-written .h and .cc files, with &lt;filename&gt;meson.build&lt;/filename&gt; files that can specify the various files in use, in terms of Meson variables. The directory structure usually looks like this, after we have renamed the directories appropriately: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det ger en katalogstruktur för .hg- och .ccg-källfilerna och de handskrivna .h- och .cc-filerna, med &lt;filename&gt;meson.build&lt;/filename&gt;-filer som kan ange vilka filer som används med Meson-variabler. När vi har döpt om katalogerna brukar strukturen se ut så här: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>As well as renaming the directories, we should rename some of the source files. For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Förutom katalogerna behöver vi också byta namn på en del källkodsfiler. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>A number of the skeleton files must still be filled in with project-specific content later.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Flera av skelettfilerna behöver fortfarande fyllas med projektspecifikt innehåll senare.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Note that files ending in &lt;filename&gt;.in&lt;/filename&gt; will be used to generate files with the same name but without the &lt;filename&gt;.in&lt;/filename&gt; suffix, by replacing some variables with actual values during the configure stage.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Filer som slutar på &lt;filename&gt;.in&lt;/filename&gt; används för att skapa filer med samma namn utan suffixet &lt;filename&gt;.in&lt;/filename&gt;. Under konfigureringsfasen ersätts vissa variabler med faktiska värden.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Generated files are saved in the build tree, which is separated from the source tree when &lt;command&gt;meson&lt;/command&gt; and &lt;command&gt;ninja&lt;/command&gt; are used.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Genererade filer sparas i byggträdet, som hålls åtskilt från källkodsträdet när &lt;command&gt;meson&lt;/command&gt; och &lt;command&gt;ninja&lt;/command&gt; används.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Modifying build files</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ändra byggfiler</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Now we edit the files to adapt them to our needs. You might prefer to use a multiple-file search-replace utility for this, such as &lt;command&gt;regexxer&lt;/command&gt;. Note that nearly all of the files provided with the skeleton source tree contain placeholder text. Thus, the substitutions should be performed globally, and not be limited to the Meson files.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Nu redigerar vi filerna så att de passar våra behov. Du kan använda ett verktyg som söker och ersätter text i flera filer, till exempel &lt;command&gt;regexxer&lt;/command&gt;. Tänk på att nästan alla filer i skelettets källkodsträd innehåller platshållartext. Ersättningarna bör därför göras i alla filer och inte bara i Meson-filerna.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>All mentions of &lt;varname&gt;skeleton&lt;/varname&gt; should be replaced by the correct name of the C library you are wrapping, such as "something" or "libsomething". In the same manner, all instances of &lt;varname&gt;SKELETON&lt;/varname&gt; should be replaced by "SOMETHING" or "LIBSOMETHING", and all occurrences of &lt;varname&gt;Skeleton&lt;/varname&gt; changed to "Something".</seg></tuv>
+      <tuv xml:lang="sv"><seg>Byt ut alla förekomster av &lt;varname&gt;skeleton&lt;/varname&gt; mot rätt namn på C-biblioteket som omsluts, till exempel ”something” eller ”libsomething”. Byt på samma sätt alla förekomster av &lt;varname&gt;SKELETON&lt;/varname&gt; mot ”SOMETHING” eller ”LIBSOMETHING”, och alla förekomster av &lt;varname&gt;Skeleton&lt;/varname&gt; mot ”Something”.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Likewise, replace all instances of &lt;varname&gt;Joe Hacker&lt;/varname&gt; by the name of the intended copyright holder, which is probably you. Do the same for the &lt;varname&gt;joe@example.com&lt;/varname&gt; email address.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Byt också ut alla förekomster av &lt;varname&gt;Joe Hacker&lt;/varname&gt; mot namnet på den avsedda upphovsrättsinnehavaren, troligen ditt eget. Gör samma sak med e-postadressen &lt;varname&gt;joe@exempel.se&lt;/varname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>meson.build in the top-level directory</seg></tuv>
+      <tuv xml:lang="sv"><seg>meson.build i toppnivåkatalogen</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>It is common for binding modules to track the version number of the library they are wrapping. So, for instance, if the C library is at version 1.23.4, then the initial version of the binding module would be 1.23.0. However, avoid starting with an even minor version number as that usually indicates a stable release.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det är vanligt att bindningsmoduler följer versionsnumret för biblioteket de omsluter. Om C-biblioteket till exempel har version 1.23.4 kan bindningsmodulens första version vara 1.23.0. Undvik dock att börja med ett jämnt delversionsnummer, eftersom det vanligtvis markerar en stabil utgåva.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>In the &lt;function&gt;project()&lt;/function&gt; function, change the license and the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; version, if necessary.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I funktionen &lt;function&gt;project()&lt;/function&gt; ändrar du licensen och versionen av språket &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;, om det behövs.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>You probably need to add more required modules than &lt;application&gt;glibmm&lt;/application&gt; and &lt;application&gt;skeleton&lt;/application&gt; (&lt;application&gt;libsomething&lt;/application&gt;).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du behöver förmodligen lägga till fler obligatoriska moduler än &lt;application&gt;glibmm&lt;/application&gt; och &lt;application&gt;skeleton&lt;/application&gt; (&lt;application&gt;libsomething&lt;/application&gt;).</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Other meson.build files</seg></tuv>
+      <tuv xml:lang="sv"><seg>Övriga meson.build-filer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;filename&gt;skeleton/meson.build&lt;/filename&gt;: Perhaps not much to change here more than the global name substitutions.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;filename&gt;skeleton/meson.build&lt;/filename&gt;: Här behöver du kanske inte ändra mycket utöver de globala namnbytena.</seg></tuv>
+    </tu>
 </body>
 </tmx>
