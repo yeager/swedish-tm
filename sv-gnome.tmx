@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <tmx version="1.4">
-  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261204T050350Z">
+  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261204T051649Z">
     <note>Swedish GNOME Translation Memory</note>
   </header>
   <body>
@@ -1639936,6 +1639936,181 @@ _IGNORE_PROPERTY(C-egenskapsnamn 1, C-egenskapsnamn 2, osv.)&lt;/function&gt;</s
       <prop type="project">gnome:gtkmm-documentation</prop>
       <tuv xml:lang="en"><seg>Do not generate a definition of the vfunc in the &lt;filename&gt;.cc&lt;/filename&gt; file. Use this when you must generate the vfunc by hand.</seg></tuv>
       <tuv xml:lang="sv"><seg>Generera ingen definition av den virtuella funktionen i &lt;filename&gt;.cc&lt;/filename&gt;-filen. Använd detta när du måste skriva funktionen för hand.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Do not generate a C callback function for the vfunc. Use this when you must generate the callback function by hand.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Generera ingen C-återanropsfunktion för den virtuella funktionen. Använd detta när du måste skriva återanropsfunktionen för hand.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>return_value &amp;lt;value&amp;gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>return_value &amp;lt;värde&amp;gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Defines a non-default return value.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger ett icke-standardiserat returvärde.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>err_return_value &amp;lt;value&amp;gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>err_return_value &amp;lt;värde&amp;gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Defines a non-default return value, used only if the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; &lt;function&gt;something_vfunc()&lt;/function&gt; function throws an exception which is propagated to the C callback function. If return_value is specified, but err_return_value is not, then return_value is used also when an exception is propagated.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger ett icke-standardiserat returvärde som endast används om funktionen &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; &lt;function&gt;something_vfunc()&lt;/function&gt; kastar ett undantag som förs vidare till C-återanropsfunktionen. Om return_value anges utan err_return_value används return_value även när ett undantag förs vidare.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>A rule to which there may be exceptions: If the virtual C function returns a pointer to an object derived from &lt;classname&gt;GObject&lt;/classname&gt;, i.e. a reference-counted object, then the virtual &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; function shall return a &lt;classname&gt;Glib::RefPtr&amp;lt;&amp;gt;&lt;/classname&gt; object. One of the extra arguments &lt;parameter&gt;refreturn&lt;/parameter&gt; or &lt;parameter&gt;refreturn_ctype&lt;/parameter&gt; is required.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En regel som kan ha undantag: Om den virtuella C-funktionen returnerar en pekare till ett objekt som härleds från &lt;classname&gt;GObject&lt;/classname&gt;, det vill säga ett objekt med referensräkning, ska den virtuella &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-funktionen returnera ett objekt av typen &lt;classname&gt;Glib::RefPtr&amp;lt;&amp;gt;&lt;/classname&gt;. Ett av de extra argumenten &lt;parameter&gt;refreturn&lt;/parameter&gt; eller &lt;parameter&gt;refreturn_ctype&lt;/parameter&gt; krävs.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Other macros</seg></tuv>
+      <tuv xml:lang="sv"><seg>Andra makron</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro generates initialization code for the interface.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot genererar initieringskod för gränssnittet.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_IMPLEMENTS_INTERFACE(C++ interface name)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_IMPLEMENTS_INTERFACE(C++-gränssnittsnamn)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, from &lt;filename&gt;grid.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;grid.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>There is one optional extra argument: &lt;_:variablelist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns ytterligare ett valfritt argument: &lt;_:variablelist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro generates a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; enum to wrap a C enum. You must specify the desired &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; name and the name of the underlying C enum.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot genererar en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-uppräkningstyp som omsluter en C-uppräkningstyp. Du måste ange önskat &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-namn och namnet på den underliggande C-uppräkningstypen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, from &lt;filename&gt;enums.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;enums.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Use this option, if the enum is not a &lt;classname&gt;GType&lt;/classname&gt;. This is the case when there is no &lt;function&gt;*_get_type()&lt;/function&gt; function for the C enum, but be careful that you don't just need to include an extra header for that function. You should also file a bug against the C API, because all enums should be registered as GTypes.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd det här alternativet om uppräkningstypen inte är en &lt;classname&gt;GType&lt;/classname&gt;. Så är fallet när det inte finns någon &lt;function&gt;*_get_type()&lt;/function&gt;-funktion för C-uppräkningstypen. Kontrollera dock att du inte bara behöver ta med ytterligare en headerfil för funktionen. Du bör också rapportera ett fel i C-API:t, eftersom alla uppräkningar ska registreras som GTypes.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>If you specify &lt;literal&gt;NO_GTYPE&lt;/literal&gt;, don't use that enum as the type in _WRAP_PROPERTY. It would cause a runtime error, when the generated &lt;methodname&gt;property_*()&lt;/methodname&gt; method is called.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du anger &lt;literal&gt;NO_GTYPE&lt;/literal&gt; ska du inte använda den uppräkningstypen som typ i _WRAP_PROPERTY. Det skulle orsaka ett körningsfel när den genererade metoden &lt;methodname&gt;property_*()&lt;/methodname&gt; anropas.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For example, from &lt;filename&gt;icontheme.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;icontheme.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>gtype_func &amp;lt;function_name&amp;gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>gtype_func &amp;lt;funktionsnamn&amp;gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Specifies the name of the &lt;function&gt;*_get_type()&lt;/function&gt; function for the C enum. Use this parameter if &lt;command&gt;gmmproc&lt;/command&gt; can't deduce the correct function name from the name of the C enum type.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger namnet på funktionen &lt;function&gt;*_get_type()&lt;/function&gt; för C-uppräkningstypen. Använd den här parametern om &lt;command&gt;gmmproc&lt;/command&gt; inte kan härleda rätt funktionsnamn från namnet på C-uppräkningstypen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For example, from &lt;filename&gt;dbusproxy.hg&lt;/filename&gt; in glibmm:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;dbusproxy.hg&lt;/filename&gt; i glibmm:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>"Convertible to int." Generates a plain enum (not an enum class) within a class. Such an enum is scoped like an enum class, but unlike an enum class, it can be implicitly converted to &lt;type&gt;int&lt;/type&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>”Konverterbar till int.” Genererar en vanlig uppräkningstyp (inte en enum class) i en klass. En sådan uppräkningstyp har samma räckvidd som en enum class, men kan till skillnad från en sådan konverteras implicit till &lt;type&gt;int&lt;/type&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For example, from &lt;filename&gt;dialog.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;dialog.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>s#&amp;lt;from&amp;gt;#&amp;lt;to&amp;gt;#</seg></tuv>
+      <tuv xml:lang="sv"><seg>s#&amp;lt;från&amp;gt;#&amp;lt;till&amp;gt;#</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Substitutes (part of) the name of one or more enum constants. You can add any number of substitutions.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ersätter (en del av) namnet på en eller flera uppräkningskonstanter. Du kan lägga till valfritt antal ersättningar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For example, from &lt;filename&gt;toplevel.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;toplevel.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>decl_prefix &amp;lt;declaration_prefix&amp;gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>decl_prefix &amp;lt;deklarationsprefix&amp;gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Typically used for a C preprocessor macro defined as &lt;literal&gt;__declspec(dllexport)&lt;/literal&gt; or &lt;literal&gt;__declspec(dllimport)&lt;/literal&gt; when building with MSVC on Windows, defined as an empty string otherwise.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Används vanligtvis för ett C-förprocessormakro som definieras som &lt;literal&gt;__declspec(dllexport)&lt;/literal&gt; eller &lt;literal&gt;__declspec(dllimport)&lt;/literal&gt; vid byggen med MSVC i Windows. I andra fall definieras det som en tom sträng.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro just generates a Doxygen documentation block for the enum. This is useful for enums that can't be wrapped with &lt;function&gt;_WRAP_ENUM()&lt;/function&gt; because they are complexly defined (maybe using C macros) but including the generated enum documentation is still desired. It is used with the same syntax as &lt;function&gt;_WRAP_ENUM()&lt;/function&gt; and also processes the same options (though NO_GTYPE, gtype_func &amp;lt;function_name&amp;gt; and CONV_TO_INT are ignored because they make no difference when just generating the enum's documentation).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot genererar bara ett Doxygen-dokumentationsblock för uppräkningstypen. Det är användbart för uppräkningstyper som inte kan omslutas med &lt;function&gt;_WRAP_ENUM()&lt;/function&gt; eftersom de har en komplex definition (kanske med C-makron), men där den genererade dokumentationen ändå behövs. Makrot använder samma syntax som &lt;function&gt;_WRAP_ENUM()&lt;/function&gt; och hanterar även samma alternativ. NO_GTYPE, gtype_func &amp;lt;funktionsnamn&amp;gt; och CONV_TO_INT ignoreras eftersom de saknar betydelse när endast dokumentationen för uppräkningen genereras.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro generates a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; exception class, derived from &lt;classname&gt;Glib::Error&lt;/classname&gt;, with a &lt;type&gt;Code&lt;/type&gt; enum and a &lt;methodname&gt;code()&lt;/methodname&gt; method. You must specify the desired &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; name, the name of the corresponding C enum, and the prefix for the C enum values.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot genererar en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-undantagsklass som härleds från &lt;classname&gt;Glib::Error&lt;/classname&gt;, med en &lt;type&gt;Code&lt;/type&gt;-uppräkningstyp och en metod &lt;methodname&gt;code()&lt;/methodname&gt;. Du måste ange önskat &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-namn, namnet på motsvarande C-uppräkningstyp och prefixet för C-uppräkningstypens värden.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This exception can then be thrown by methods which are generated from _WRAP_METHOD() with the errthrow option.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Undantaget kan sedan kastas av metoder som genereras med _WRAP_METHOD() och alternativet errthrow.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, from &lt;filename&gt;pixbuf.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;pixbuf.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>_WRAP_GERROR() accepts the same optional arguments as _WRAP_ENUM() (though CONV_TO_INT is ignored because all exception class enums are plain enums within a class).</seg></tuv>
+      <tuv xml:lang="sv"><seg>_WRAP_GERROR() godtar samma valfria argument som _WRAP_ENUM(). CONV_TO_INT ignoreras eftersom uppräkningstyperna i undantagsklasser är vanliga uppräkningstyper i en klass.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Use these macros if you're wrapping a simple struct or boxed type that provides direct access to its data members, to create getters and setters for the data members.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd dessa makron när du omsluter en enkel struktur eller boxad typ som ger direkt åtkomst till sina datamedlemmar. Då skapas hämtnings- och tilldelningsmetoder för datamedlemmarna.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_MEMBER_GET(C++ name, C name, C++ type, C type)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_MEMBER_GET(C++-namn, C-namn, C++-typ, C-typ)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_MEMBER_SET(C++ name, C name, C++ type, C type)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_MEMBER_SET(C++-namn, C-namn, C++-typ, C-typ)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For example, in &lt;filename&gt;rectangle.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel i &lt;filename&gt;rectangle.hg&lt;/filename&gt;:</seg></tuv>
     </tu>
 </body>
 </tmx>
