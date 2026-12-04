@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <tmx version="1.4">
-  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261204T011543Z">
+  <header creationtool="GNOME local review" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX" creationdate="20261204T050350Z">
     <note>Swedish GNOME Translation Memory</note>
   </header>
   <body>
@@ -1639772,6 +1639772,170 @@ En giltig Dia-fil anger minst ett lager.</seg></tuv>
       <prop type="project">gnome:gtkmm-documentation</prop>
       <tuv xml:lang="en"><seg>Selecting which &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; types should be used is also important when wrapping C API. Though it's usually obvious what &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; types should be used in the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method, here are some hints: &lt;_:itemizedlist-1/&gt;</seg></tuv>
       <tuv xml:lang="sv"><seg>Det är också viktigt att välja vilka &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-typer som ska användas när C-API:t omsluts. Det brukar vara uppenbart vilka &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-typer som ska användas i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metoden, men här följer några råd: &lt;_:itemizedlist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro is like &lt;function&gt;_WRAP_METHOD()&lt;/function&gt;, but it generates only the documentation for a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method that wraps a C function. Use this when you must hand-code the method, but you want to use the documentation that would be generated if the method was generated.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot liknar &lt;function&gt;_WRAP_METHOD()&lt;/function&gt;, men genererar bara dokumentationen för en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metod som omsluter en C-funktion. Använd det när du måste skriva metoden för hand men ändå vill använda dokumentationen som skulle ha genererats om metoden hade genererats automatiskt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_WRAP_METHOD_DOCS_ONLY(C function name)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_WRAP_METHOD_DOCS_ONLY(C-funktionsnamn)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, from &lt;filename&gt;recentinfo.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;recentinfo.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Excludes documentation of the last GError** parameter of the C function. The optional "&amp;lt;exceptions&amp;gt;" is a comma-separated list of exceptions that can be thrown. It determines which @throws Doxygen commands are added to the documentation. Default value is &lt;classname&gt;Glib::Error&lt;/classname&gt;. If you want a comma in the description of an exception, precede it by a backslash. Example: &lt;code&gt;errthrow "Glib::OptionError Hello\, world, Glib::ConvertError"&lt;/code&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utelämnar dokumentationen av den sista GError**-parametern i C-funktionen. Det valfria "&amp;lt;undantag&amp;gt;" är en kommaseparerad lista över undantag som kan kastas. Listan avgör vilka @throws-kommandon i Doxygen som läggs till i dokumentationen. Standardvärdet är &lt;classname&gt;Glib::Error&lt;/classname&gt;. Om du vill ha ett kommatecken i undantagets beskrivning sätter du ett omvänt snedstreck före kommatecknet. Exempel: &lt;code&gt;errthrow "Glib::OptionError Hello\, world, Glib::ConvertError"&lt;/code&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Don't include a @return Doxygen command in the documentation. Useful if the wrapped C function returns a value, but the corresponding &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method returns &lt;type&gt;void&lt;/type&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ta inte med något @return-kommando i Doxygen-dokumentationen. Det är användbart om den omslutna C-funktionen returnerar ett värde, men motsvarande &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metod har returtypen &lt;type&gt;void&lt;/type&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;command&gt;gmmproc&lt;/command&gt; will warn you on stdout about functions, signals, properties and child properties that you have forgotten to wrap, helping to ensure that you are wrapping the complete API. But if you don't want to wrap some functions, signals, properties or child properties, or if you chose to hand-code some methods then you can use the _IGNORE(), _IGNORE_SIGNAL() or _IGNORE_PROPERTY() macro to make &lt;command&gt;gmmproc&lt;/command&gt; stop complaining.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;command&gt;gmmproc&lt;/command&gt; skriver varningar till stdout om funktioner, signaler, egenskaper och egenskaper för underordnade objekt som du har glömt att omsluta. Det hjälper dig att kontrollera att hela API:t omsluts. Om du inte vill omsluta vissa funktioner, signaler, egenskaper eller egenskaper för underordnade objekt, eller om du har valt att skriva vissa metoder för hand, kan du använda makrot _IGNORE(), _IGNORE_SIGNAL() eller _IGNORE_PROPERTY() för att få &lt;command&gt;gmmproc&lt;/command&gt; att sluta varna.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_IGNORE(C function name 1, C function name 2, etc)
+_IGNORE_SIGNAL(C signal name 1, C signal name 2, etc)
+_IGNORE_PROPERTY(C property name 1, C property name 2, etc)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_IGNORE(C-funktionsnamn 1, C-funktionsnamn 2, osv.)
+_IGNORE_SIGNAL(C-signalnamn 1, C-signalnamn 2, osv.)
+_IGNORE_PROPERTY(C-egenskapsnamn 1, C-egenskapsnamn 2, osv.)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, from &lt;filename&gt;flowbox.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;flowbox.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro generates the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; libsigc++-style signal to wrap a C GObject signal. It actually generates a public accessor method, such as &lt;function&gt;signal_clicked()&lt;/function&gt;, which returns a proxy object. &lt;command&gt;gmmproc&lt;/command&gt; uses the .defs file to discover the C parameter types and the .m4 convert files to discover appropriate type conversions.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot genererar en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-signal enligt libsigc++-stil som omsluter en GObject-signal i C. I praktiken genererar det en publik åtkomstmetod, till exempel &lt;function&gt;signal_clicked()&lt;/function&gt;, som returnerar ett proxyobjekt. &lt;command&gt;gmmproc&lt;/command&gt; använder .defs-filen för att hitta C-parametrarnas typer och .m4-konverteringsfilerna för att hitta lämpliga typkonverteringar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_WRAP_SIGNAL( C++ signal handler signature, C signal name)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_WRAP_SIGNAL( C++-signatur för signalhanterare, C-signalnamn)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, from &lt;filename&gt;button.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;button.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Signals usually have function pointers in the GTK struct, with a corresponding enum value and a &lt;function&gt;g_signal_new()&lt;/function&gt; in the .c file.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Signaler har vanligtvis funktionspekare i GTK-strukturen, tillsammans med ett motsvarande uppräkningsvärde och ett anrop till &lt;function&gt;g_signal_new()&lt;/function&gt; i .c-filen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Do not generate an &lt;function&gt;on_something()&lt;/function&gt; virtual method to allow easy overriding of the default signal handler. Use this when adding a signal with a default signal handler would break the ABI by increasing the size of the class's virtual function table, and when adding a signal without a public C default handler.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Generera inte någon virtuell metod &lt;function&gt;on_something()&lt;/function&gt; som gör det enkelt att åsidosätta signalens standardhanterare. Använd detta när en signal med standardhanterare skulle bryta ABI:t genom att öka storleken på klassens virtuella funktionstabell, och när du lägger till en signal utan en publik standardhanterare i C.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Generate a declaration of the &lt;function&gt;on_something()&lt;/function&gt; virtual method in the &lt;filename&gt;.h&lt;/filename&gt; file, but do not generate a definition in the &lt;filename&gt;.cc&lt;/filename&gt; file. Use this when you must generate the definition by hand.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Generera en deklaration av den virtuella metoden &lt;function&gt;on_something()&lt;/function&gt; i &lt;filename&gt;.h&lt;/filename&gt;-filen, men ingen definition i &lt;filename&gt;.cc&lt;/filename&gt;-filen. Använd detta när du måste skriva definitionen för hand.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Do not generate a C callback function for the signal. Use this when you must generate the callback function by hand.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Generera ingen C-återanropsfunktion för signalen. Använd detta när du måste skriva återanropsfunktionen för hand.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Do an extra &lt;function&gt;reference()&lt;/function&gt; on the return value of the &lt;function&gt;on_something()&lt;/function&gt; virtual method, in case the C function does not provide a reference.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anropa &lt;function&gt;reference()&lt;/function&gt; en extra gång på returvärdet från den virtuella metoden &lt;function&gt;on_something()&lt;/function&gt; om C-funktionen inte tillhandahåller en referens.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>exception_handler &amp;lt;method_name&amp;gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>exception_handler &amp;lt;metodnamn&amp;gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Allows to use custom exception handler instead of default one. Exception might be rethrown by user-defined handler, and it will be caught by default handler.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gör det möjligt att använda en anpassad undantagshanterare i stället för standardhanteraren. Undantaget kan kastas på nytt av den användardefinierade hanteraren och fångas av standardhanteraren.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>detail_name &amp;lt;parameter_name&amp;gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>detail_name &amp;lt;parameternamn&amp;gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Adds a &lt;type&gt;const Glib::ustring&amp;amp;&lt;/type&gt; parameter to the &lt;methodname&gt;signal_something()&lt;/methodname&gt; method. Use it, if the signal accepts a detailed signal name, i.e. if the underlying C code registers the signal with the &lt;literal&gt;G_SIGNAL_DETAILED&lt;/literal&gt; flag.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Lägger till en parameter av typen &lt;type&gt;const Glib::ustring&amp;amp;&lt;/type&gt; i metoden &lt;methodname&gt;signal_something()&lt;/methodname&gt;. Använd alternativet om signalen godtar ett detaljerat signalnamn, det vill säga om den underliggande C-koden registrerar signalen med flaggan &lt;literal&gt;G_SIGNAL_DETAILED&lt;/literal&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Used in conjunction with the &lt;literal&gt;detail_name&lt;/literal&gt; option to generate two &lt;methodname&gt;signal_something()&lt;/methodname&gt; methods, one without a parameter and one with a parameter without a default value. With only the &lt;literal&gt;detail_name&lt;/literal&gt; option one method is generated, with a parameter with default value. Use the &lt;literal&gt;two_signal_methods&lt;/literal&gt; option, if it's necessary in order to preserve ABI.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Används tillsammans med alternativet &lt;literal&gt;detail_name&lt;/literal&gt; för att generera två metoder &lt;methodname&gt;signal_something()&lt;/methodname&gt;: en utan parameter och en med parameter utan standardvärde. Om bara alternativet &lt;literal&gt;detail_name&lt;/literal&gt; används genereras en metod med en parameter som har ett standardvärde. Använd alternativet &lt;literal&gt;two_signal_methods&lt;/literal&gt; när det behövs för att bevara ABI:t.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro generates the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method to wrap a C GObject property. You must specify the property name and the wanted &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; type for the property. &lt;command&gt;gmmproc&lt;/command&gt; uses the .defs file to discover the C type and the .m4 convert files to discover appropriate type conversions.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot genererar en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metod som omsluter en C-egenskap hos ett GObject-objekt. Du måste ange egenskapens namn och önskad &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-typ. &lt;command&gt;gmmproc&lt;/command&gt; använder .defs-filen för att hitta C-typen och .m4-konverteringsfilerna för att hitta lämpliga typkonverteringar.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_WRAP_PROPERTY(C property name, C++ type)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_WRAP_PROPERTY(C-egenskapsnamn, C++-typ)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro generates the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; method to wrap a virtual C function.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot genererar en &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-metod som omsluter en virtuell C-funktion.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>&lt;function&gt;_WRAP_VFUNC( C++ method signature, C function name)&lt;/function&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;function&gt;_WRAP_VFUNC( C++-metodsignatur, C-funktionsnamn)&lt;/function&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, from &lt;filename&gt;widget.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;widget.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The C function (e.g. &lt;function&gt;get_request_mode&lt;/function&gt;) is described more fully in the &lt;filename&gt;*_vfuncs.defs&lt;/filename&gt; file, and the &lt;filename&gt;convert*.m4&lt;/filename&gt; files contain the necessary conversion from the &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; parameter type to the C parameter type. Conversions can also be written in the .hg file. Virtual functions often require special conversions that are best kept local to the .hg file where they are used.</seg></tuv>
+      <tuv xml:lang="sv"><seg>C-funktionen (t.ex. &lt;function&gt;get_request_mode&lt;/function&gt;) beskrivs mer ingående i filen &lt;filename&gt;*_vfuncs.defs&lt;/filename&gt;, och filerna &lt;filename&gt;convert*.m4&lt;/filename&gt; innehåller den konvertering som behövs från parametertypen i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; till parametertypen i C. Du kan också skriva konverteringar i .hg-filen. Virtuella funktioner kräver ofta särskilda konverteringar som passar bäst i den .hg-fil där de används.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Do an extra &lt;function&gt;reference()&lt;/function&gt; on the return value of the &lt;function&gt;something_vfunc()&lt;/function&gt; function, in case the virtual C function does not provide a reference.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anropa &lt;function&gt;reference()&lt;/function&gt; en extra gång på returvärdet från funktionen &lt;function&gt;something_vfunc()&lt;/function&gt; om den virtuella C-funktionen inte tillhandahåller en referens.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Do an extra &lt;function&gt;reference()&lt;/function&gt; on the return value of an overridden &lt;function&gt;something_vfunc()&lt;/function&gt; function in the C callback function, in case the calling C function expects it to provide a reference.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anropa &lt;function&gt;reference()&lt;/function&gt; en extra gång på returvärdet från den åsidosatta &lt;function&gt;something_vfunc()&lt;/function&gt; i C-återanropsfunktionen, om den anropande C-funktionen förväntar sig att få en referens.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Keep a copy of the return value in the C callback function, in case the calling C function does not expect to get its own reference.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Behåll en kopia av returvärdet i C-återanropsfunktionen om den anropande C-funktionen inte förväntar sig att få en egen referens.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Use the last GError** parameter of the C virtual function (if there is one) to throw an exception.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd den sista GError**-parametern i den virtuella C-funktionen, om den har en, för att kasta ett undantag.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Do not generate a definition of the vfunc in the &lt;filename&gt;.cc&lt;/filename&gt; file. Use this when you must generate the vfunc by hand.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Generera ingen definition av den virtuella funktionen i &lt;filename&gt;.cc&lt;/filename&gt;-filen. Använd detta när du måste skriva funktionen för hand.</seg></tuv>
     </tu>
 </body>
 </tmx>
