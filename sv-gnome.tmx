@@ -1639478,5 +1639478,130 @@ En giltig Dia-fil anger minst ett lager.</seg></tuv>
       <tuv xml:lang="en"><seg>You might also derive non-widget classes from &lt;classname&gt;Gtk::Object&lt;/classname&gt; so they can be used without &lt;classname&gt;Glib::RefPtr&lt;/classname&gt;. For instance, they could then be instantiated with &lt;function&gt;Gtk::make_managed()&lt;/function&gt; or on the stack as a member variable. This is convenient, but you should use this only when you are sure that true reference-counting is not needed. We consider it useful for widgets.</seg></tuv>
       <tuv xml:lang="sv"><seg>Du kan också härleda klasser som inte är widgetar från &lt;classname&gt;Gtk::Object&lt;/classname&gt; så att de kan användas utan &lt;classname&gt;Glib::RefPtr&lt;/classname&gt;. Då kan de till exempel instansieras med &lt;function&gt;Gtk::make_managed()&lt;/function&gt; eller som medlemsvariabel på stacken. Det är praktiskt, men gör det bara när du vet att referensräkning inte behövs. Vi tycker att det är användbart för widgetar.</seg></tuv>
     </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro declares a wrapper for a non-&lt;classname&gt;GObject&lt;/classname&gt; struct, registered with &lt;function&gt;g_boxed_type_register_static()&lt;/function&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Makrot deklarerar ett omslag för en struktur som inte härleds från &lt;classname&gt;GObject&lt;/classname&gt; och som registreras med &lt;function&gt;g_boxed_type_register_static()&lt;/function&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, from &lt;classname&gt;Gdk::RGBA&lt;/classname&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel för &lt;classname&gt;Gdk::RGBA&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro declares a wrapper for a simple assignable struct such as &lt;classname&gt;GdkRectangle&lt;/classname&gt;. It is similar to &lt;function&gt;_CLASS_BOXEDTYPE&lt;/function&gt;, but the C struct is not allocated dynamically.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot deklarerar ett omslag för en enkel, tilldelningsbar struktur som &lt;classname&gt;GdkRectangle&lt;/classname&gt;. Det liknar &lt;function&gt;_CLASS_BOXEDTYPE&lt;/function&gt;, men C-strukturen allokeras inte dynamiskt.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, for &lt;classname&gt;Gdk::Rectangle&lt;/classname&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel för &lt;classname&gt;Gdk::Rectangle&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro declares a wrapper for an opaque struct that has copy and free functions. The new, copy and free functions will be used to instantiate the default constructor, copy constructor and destructor.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot deklarerar ett omslag för en ogenomskinlig struktur med funktioner för kopiering och frigöring. Funktionerna för att skapa, kopiera och frigöra används av standardkonstruktorn, kopieringskonstruktorn och destruktorn.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, from &lt;classname&gt;Glib::VariantType&lt;/classname&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel för &lt;classname&gt;Glib::VariantType&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro declares a wrapper for a reference-counted opaque struct. The &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; wrapper cannot be directly instantiated and can only be used with &lt;classname&gt;Glib::RefPtr&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot deklarerar ett omslag för en referensräknad, ogenomskinlig struktur. &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt;-omslaget kan inte instansieras direkt och får bara användas med &lt;classname&gt;Glib::RefPtr&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, for &lt;classname&gt;Gtk::CssSection&lt;/classname&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel för &lt;classname&gt;Gtk::CssSection&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro can be used to wrap structs which don't fit into any specialized category.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot kan användas för strukturer som inte passar någon specialiserad kategori.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Note: No &lt;parameter&gt;declaration prefix&lt;/parameter&gt; argument. For instance, for &lt;classname&gt;Gdk::TimeCoord&lt;/classname&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Obs! Det finns inget argument för &lt;parameter&gt;deklarationsprefix&lt;/parameter&gt;. Till exempel för &lt;classname&gt;Gdk::TimeCoord&lt;/classname&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro declares a wrapper for a type that is derived from &lt;classname&gt;GTypeInterface&lt;/classname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot deklarerar ett omslag för en typ som är härledd från &lt;classname&gt;GTypeInterface&lt;/classname&gt;.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>For instance, from &lt;filename&gt;celleditable.hg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel från &lt;filename&gt;celleditable.hg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Two extra optional parameters were once added, for the case that the interface derives from another interface, which was believed to be the case when the GInterface has another GInterface as a prerequisite. This is a misunderstanding, though. When GInterface A has GInterface B as a prerequisite, it means that every class that implements A shall also implement B. For instance, from &lt;filename&gt;loadableicon.hg&lt;/filename&gt; in glibmm-2.4:</seg></tuv>
+      <tuv xml:lang="sv"><seg>Två extra valfria parametrar lades tidigare till för fall där gränssnittet ärver från ett annat gränssnitt, eftersom man trodde att en GInterface med ett annat GInterface som förutsättning var ett sådant fall. Det är dock en missuppfattning: om GInterface A har GInterface B som förutsättning måste varje klass som implementerar A också implementera B. Till exempel i &lt;filename&gt;loadableicon.hg&lt;/filename&gt; i glibmm-2.4:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Constructor macros</seg></tuv>
+      <tuv xml:lang="sv"><seg>Konstruktormakron</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>The &lt;function&gt;_CTOR_DEFAULT()&lt;/function&gt; and &lt;function&gt;_WRAP_CTOR()&lt;/function&gt; macros add constructors, wrapping the specified &lt;function&gt;*_new()&lt;/function&gt; C functions. These macros assume that the C object has properties with the same names as the function parameters, as is usually the case, so that it can supply the parameters directly to a &lt;function&gt;g_object_new()&lt;/function&gt; call. These constructors never actually call the &lt;function&gt;*_new()&lt;/function&gt; C functions, because &lt;application&gt;gtkmm&lt;/application&gt; must actually instantiate derived GTypes, and the &lt;function&gt;*_new()&lt;/function&gt; C functions are meant only as convenience functions for C programmers.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Makrona &lt;function&gt;_CTOR_DEFAULT()&lt;/function&gt; och &lt;function&gt;_WRAP_CTOR()&lt;/function&gt; lägger till konstruktorer som omsluter angivna C-funktioner &lt;function&gt;*_new()&lt;/function&gt;. De förutsätter att C-objektets egenskaper har samma namn som funktionsparametrarna, vilket vanligtvis stämmer, så att parametrarna kan skickas direkt till anropet &lt;function&gt;g_object_new()&lt;/function&gt;. Konstruktorerna anropar aldrig C-funktionerna &lt;function&gt;*_new()&lt;/function&gt;, eftersom &lt;application&gt;gtkmm&lt;/application&gt; måste instansiera härledda GType-typer och C-funktionerna &lt;function&gt;*_new()&lt;/function&gt; bara är bekvämlighetsfunktioner för C-programmerare.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>When using &lt;function&gt;_CLASS_GOBJECT()&lt;/function&gt;, the constructors should be protected (rather than public) and each constructor should have a corresponding &lt;function&gt;_WRAP_CREATE()&lt;/function&gt; in the public section. This prevents the class from being instantiated without using a &lt;classname&gt;RefPtr&lt;/classname&gt;. For instance:</seg></tuv>
+      <tuv xml:lang="sv"><seg>När &lt;function&gt;_CLASS_GOBJECT()&lt;/function&gt; används ska konstruktorerna vara skyddade i stället för publika, och varje konstruktor ska ha en motsvarande &lt;function&gt;_WRAP_CREATE()&lt;/function&gt; i den publika delen. Då kan klassen inte instansieras utan en &lt;classname&gt;RefPtr&lt;/classname&gt;. Till exempel:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro creates a default constructor with no arguments.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot skapar en standardkonstruktor utan argument.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This macro creates a constructor with arguments, equivalent to a &lt;function&gt;*_new()&lt;/function&gt; C function. It won't actually call the &lt;function&gt;*_new()&lt;/function&gt; function, but will simply create an equivalent constructor with the same argument types. It takes a &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; constructor signature, and a C function name.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här makrot skapar en konstruktor med argument, motsvarande en C-funktion &lt;function&gt;*_new()&lt;/function&gt;. Det anropar inte C-funktionen &lt;function&gt;*_new()&lt;/function&gt;, utan skapar bara en motsvarande konstruktor med samma argumenttyper. Makrot tar en konstruktorsignatur i &lt;phrase role="nowrap"&gt;C++&lt;/phrase&gt; och ett C-funktionsnamn.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>This tells &lt;command&gt;gmmproc&lt;/command&gt; that the C &lt;function&gt;*_new()&lt;/function&gt; has a final &lt;type&gt;GError**&lt;/type&gt; parameter which should be ignored.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Talar om för &lt;command&gt;gmmproc&lt;/command&gt; att C-funktionen &lt;function&gt;*_new()&lt;/function&gt; har en sista parameter av typen &lt;type&gt;GError**&lt;/type&gt; som ska ignoreras.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>It also takes an optional extra argument: &lt;_:variablelist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det tar också ett extra valfritt argument: &lt;_:variablelist-1/&gt;</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Hand-coding constructors</seg></tuv>
+      <tuv xml:lang="sv"><seg>Handskrivna konstruktorer</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>When a constructor must be partly hand written because, for instance, the &lt;function&gt;*_new()&lt;/function&gt; C function's parameters do not correspond directly to object properties, or because the &lt;function&gt;*_new()&lt;/function&gt; C function does more than call &lt;function&gt;g_object_new()&lt;/function&gt;, the &lt;function&gt;_CONSTRUCT()&lt;/function&gt; macro may be used in the .ccg file to save some work. The &lt;function&gt;_CONSTRUCT&lt;/function&gt; macro takes a series of property names and values. For instance, from &lt;filename&gt;button.ccg&lt;/filename&gt;:</seg></tuv>
+      <tuv xml:lang="sv"><seg>När en konstruktor delvis måste skrivas för hand, till exempel för att parametrarna i C-funktionen &lt;function&gt;*_new()&lt;/function&gt; inte motsvarar objektets egenskaper direkt eller för att &lt;function&gt;*_new()&lt;/function&gt; gör mer än att anropa &lt;function&gt;g_object_new()&lt;/function&gt;, kan makrot &lt;function&gt;_CONSTRUCT()&lt;/function&gt; användas i .ccg-filen för att förenkla arbetet. Makrot &lt;function&gt;_CONSTRUCT&lt;/function&gt; tar en serie egenskapsnamn och värden. Till exempel i &lt;filename&gt;button.ccg&lt;/filename&gt;:</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Macros that suppress generation of some code</seg></tuv>
+      <tuv xml:lang="sv"><seg>Makron som hindrar kodgenerering</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Some macros suppress the generation of some code when they are used after a &lt;function&gt;_CLASS_*&lt;/function&gt; macro. Some suppress the definition in the generated .cc file, others suppress both the declaration in the .h file and the definition in the .cc file.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vissa makron hindrar kod från att genereras när de används efter ett &lt;function&gt;_CLASS_*&lt;/function&gt;-makro. Vissa hindrar definitionen i den genererade .cc-filen, medan andra hindrar både deklarationen i .h-filen och definitionen i .cc-filen.</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:gtkmm-documentation</prop>
+      <tuv xml:lang="en"><seg>Suppresses declaration and definition of default constructor in &lt;function&gt;_CLASS_BOXEDTYPE&lt;/function&gt;, &lt;function&gt;_CLASS_BOXEDTYPE_STATIC&lt;/function&gt; and &lt;function&gt;_CLASS_OPAQUE_COPYABLE&lt;/function&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hindrar att standardkonstruktorn deklareras och definieras i &lt;function&gt;_CLASS_BOXEDTYPE&lt;/function&gt;, &lt;function&gt;_CLASS_BOXEDTYPE_STATIC&lt;/function&gt; och &lt;function&gt;_CLASS_OPAQUE_COPYABLE&lt;/function&gt;.</seg></tuv>
+    </tu>
 </body>
 </tmx>
