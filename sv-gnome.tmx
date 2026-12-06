@@ -901192,7 +901192,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Calculate the kth compound matrix of A.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna den k:e compound-matrisen av A.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna A:s sammansatta matris av ordning k.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901207,7 +901207,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Count the number of zero columns in a matrix. For example, once you column-reduce a matrix, you can use this to find the nullity. See &lt;link linkend="gel-function-cref"&gt;&lt;function&gt;cref&lt;/function&gt;&lt;/link&gt; and &lt;link linkend="gel-function-Nullity"&gt;&lt;function&gt;Nullity&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Räkna antalet nollkolumner i en matris. Till exempel då du kolumnreducerat en matris kan du använda detta för att hitta nulliteten. Se &lt;link linkend="gel-function-cref"&gt;&lt;function&gt;cref&lt;/function&gt;&lt;/link&gt; och &lt;link linkend="gel-function-Nullity"&gt;&lt;function&gt;Nullity&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Räkna antalet kolumner som bara innehåller nollor i en matris. När du till exempel har kolumnreducerat en matris kan du använda funktionen för att bestämma nollrummets dimension. Se &lt;link linkend="gel-function-cref"&gt;&lt;function&gt;cref&lt;/function&gt;&lt;/link&gt; och &lt;link linkend="gel-function-Nullity"&gt;&lt;function&gt;Nullity&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901217,12 +901217,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>DeleteColumn (M,col)</seg></tuv>
-      <tuv xml:lang="sv"><seg>DeleteColumn (M,kol)</seg></tuv>
+      <tuv xml:lang="sv"><seg>DeleteColumn (M,kolumn)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Delete a column of a matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ta bort en kolumn i en matris.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ta bort en kolumn ur en matris.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901237,7 +901237,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Delete a row of a matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ta bort en rad i en matris.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ta bort en rad ur en matris.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901252,7 +901252,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Gets the diagonal entries of a matrix as a column vector.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämtar diagonalposterna i en matris som en kolumnvektor.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar matrisens diagonalelement som en kolumnvektor.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901272,7 +901272,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the dot product of two vectors. The vectors must be of the same size. No conjugates are taken so this is a bilinear form even if working over the complex numbers; This is the bilinear scalar product not the sesquilinear scalar product. See &lt;link linkend="gel-function-HermitianProduct"&gt;HermitianProduct&lt;/link&gt; for the standard sesquilinear inner product.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta skalärprodukten av två vektorer. Vektorerna måste vara av samma storlek. Inga konjugat tas så detta är en bilinjär form även om vi arbetar över de komplexa talen; detta är den bilinjära skalärprodukten, inte den seskvilinjära skalärprodukten. Se &lt;link linkend="gel-function-HermitianProduct"&gt;HermitianProduct&lt;/link&gt; för den vanliga seskvilinjära inre produkten.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna skalärprodukten av två vektorer. De måste ha samma storlek. Ingen komplexkonjugering görs, så produkten är bilinjär även för komplexa vektorer. Det här är en bilinjär skalärprodukt, inte en seskvilinjär skalärprodukt. Se &lt;link linkend="gel-function-HermitianProduct"&gt;HermitianProduct&lt;/link&gt; för den vanliga seskvilinjära inre produkten.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901292,7 +901292,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Expands a matrix just like we do on unquoted matrix input. That is we expand any internal matrices as blocks. This is a way to construct matrices out of smaller ones and this is normally done automatically on input unless the matrix is quoted.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Expanderar en matris precis som vi gör med ociterade matrisindata. Det vill säga vi expanderar alla interna matriser som block. Detta är ett sätt att konstruera matriser från mindre matriser och detta görs vanligen automatiskt vid inmatning om inte matrisen är citerad.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Expanderar en matris på samma sätt som när en inmatad matris inte har citerats. Det innebär att eventuella matriser inuti den expanderas till block. På så sätt kan du bygga matriser av mindre matriser. Detta sker normalt automatiskt vid inmatning, om inte matrisen har citerats.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901312,7 +901312,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the Hermitian product of two vectors. The vectors must be of the same size. This is a sesquilinear form using the identity matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta den hermiteska produkten av två vektorer. Vektorerna måste vara av samma storlek. Detta är en seskvilinjär form som använder identitetsmatrisen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna den hermiteska produkten av två vektorer. De måste ha samma storlek. Produkten är en seskvilinjär form med identitetsmatrisen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
