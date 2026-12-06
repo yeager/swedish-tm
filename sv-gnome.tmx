@@ -896563,7 +896563,7 @@ t=&amp;amp;f;
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>References are best explained by an example: &lt;_:programlisting-1/&gt; now &lt;varname&gt;a&lt;/varname&gt; contains 2. You can also reference functions: &lt;_:programlisting-2/&gt; gives us 4.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Referenser förklaras bäst med ett exempel: &lt;_:programlisting-1/&gt; nu innehåller &lt;varname&gt;a&lt;/varname&gt; 2. Du kan också referera till funktioner: &lt;_:programlisting-2/&gt; ger oss 4.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Referenser förklaras bäst med ett exempel: &lt;_:programlisting-1/&gt; Då innehåller &lt;varname&gt;a&lt;/varname&gt; värdet 2. Du kan också skapa en referens till en funktion: &lt;_:programlisting-2/&gt; ger värdet 4.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896581,7 +896581,7 @@ g();
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The first time a variable is referenced, it is created in the current context unless it exists. So if we make a function that sets the variable to 2, such as &lt;userinput&gt;function f(k) = (*k=2)&lt;/userinput&gt;, then the call &lt;userinput&gt;f(&amp;amp;n)&lt;/userinput&gt; will declare a new variable &lt;varname&gt;n&lt;/varname&gt; then the function &lt;function&gt;f&lt;/function&gt; will run and set it to 2. So there is no need to write something like &lt;userinput&gt;n=0;f(&amp;amp;n)&lt;/userinput&gt;. A new variable in the current context is created even if a variable exists in a higher context, such as in the global context. So for example after &lt;_:programlisting-1/&gt; the variable &lt;varname&gt;n&lt;/varname&gt; is still 3 and not 2. That is because inside &lt;function&gt;g&lt;/function&gt;, when &lt;varname&gt;n&lt;/varname&gt; is referenced, it is a new variable in the context of &lt;function&gt;g&lt;/function&gt;. The function &lt;function&gt;f&lt;/function&gt; then sets this &lt;varname&gt;n&lt;/varname&gt; to 2, and then 2 is printed, but the &lt;varname&gt;n&lt;/varname&gt; in the global context is not touched. So we can use references to get values out of functions and we do not need to explicitly declare them, nor do we have to worry about messing up global variables that the user might be using for something else.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Den första gång en variabel refereras skapas den i den aktuella kontexten om den inte finns. Så om vi gör en funktion som sätter variabeln till 2, som &lt;userinput&gt;function f(k) = (*k=2)&lt;/userinput&gt;, så kommer anropet &lt;userinput&gt;f(&amp;amp;n)&lt;/userinput&gt; deklarera en ny variabel &lt;varname&gt;n&lt;/varname&gt;, sedan kommer funktionen &lt;function&gt;f&lt;/function&gt; köras och sätta den till 2. Så det finns inget behov att skriva något som &lt;userinput&gt;n=0;f(&amp;amp;n)&lt;/userinput&gt;. En ny variabel i aktuell kontext skapas även om en variabel finns i en högre kontext, som i den globala kontexten. Så till exempel är efter &lt;_:programlisting-1/&gt; variabeln &lt;varname&gt;n&lt;/varname&gt; fortfarande 3 och inte 2. Detta är för att inuti &lt;function&gt;g&lt;/function&gt;, när &lt;varname&gt;n&lt;/varname&gt; refereras, är det en ny variabel i kontexten för &lt;function&gt;g&lt;/function&gt;. Funktionen &lt;function&gt;f&lt;/function&gt; sätter sedan detta &lt;varname&gt;n&lt;/varname&gt; till 2, och sedan skrivs 2 ut, men &lt;varname&gt;n&lt;/varname&gt; i den globala kontexten rörs inte. Så vi kan använda referenser för att få värden ur funktioner och vi behöver inte deklarera dem explicit, och inte heller behöver vi oroa oss för att röra till globala variabler som användaren kanske använder till något annat.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När en variabel refereras för första gången skapas den i den aktuella kontexten, om den inte redan finns där. Om vi till exempel definierar funktionen &lt;userinput&gt;function f(k) = (*k=2)&lt;/userinput&gt; som sätter variabeln till 2, skapar anropet &lt;userinput&gt;f(&amp;amp;n)&lt;/userinput&gt; variabeln &lt;varname&gt;n&lt;/varname&gt; och kör sedan funktionen &lt;function&gt;f&lt;/function&gt;, som sätter variabeln till 2. Därför behöver vi inte skriva något i stil med &lt;userinput&gt;n=0;f(&amp;amp;n)&lt;/userinput&gt;. En ny variabel skapas i den aktuella kontexten även om det finns en variabel med samma namn i en högre kontext, till exempel den globala. Efter &lt;_:programlisting-1/&gt; har variabeln &lt;varname&gt;n&lt;/varname&gt; alltså fortfarande värdet 3, inte 2. Det beror på att när &lt;function&gt;g&lt;/function&gt; refererar till &lt;varname&gt;n&lt;/varname&gt;, skapas variabeln på nytt i &lt;function&gt;g&lt;/function&gt;s kontext. Sedan sätter &lt;function&gt;f&lt;/function&gt; &lt;varname&gt;n&lt;/varname&gt; till 2, och värdet 2 skrivs ut. Den globala variabeln &lt;varname&gt;n&lt;/varname&gt; påverkas inte. Med referenser kan vi alltså hämta värden från funktioner utan att uttryckligen deklarera variablerna. Vi riskerar inte heller att ändra globala variabler som användaren kan behöva till något annat.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896596,12 +896596,12 @@ g();
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Identifier. Here we would be setting the variable of name &lt;varname&gt;a&lt;/varname&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Identifierare. Här skulle vi ställa in variabeln med namn &lt;varname&gt;a&lt;/varname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Identifierare. Här skulle vi tilldela variabeln &lt;varname&gt;a&lt;/varname&gt; ett värde.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Dereference of an identifier. This will set whatever variable &lt;varname&gt;a&lt;/varname&gt; points to.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Dereferering av en identifierare. Detta kommer ställa in den variabel som &lt;varname&gt;a&lt;/varname&gt; pekar på.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Dereferering av en identifierare. Detta ändrar värdet på variabeln som &lt;varname&gt;a&lt;/varname&gt; pekar på.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896611,12 +896611,12 @@ g();
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>A region of a matrix. Here the region is specified normally as with the regular @() operator, and can be a single entry, or an entire region of the matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>En matrisregion. Här specificeras regionen som vanligt med den vanliga @()-operatorn, och kan vara en ensam post, eller en hel region av matrisen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En del av en matris. Regionen anges på vanligt sätt med @()-operatorn. Den kan omfatta en enskild post eller ett helt område i matrisen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>An lvalue is the left hand side of an assignment. In other words, an lvalue is what you assign something to. Valid lvalues are: &lt;_:variablelist-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ett l-värde är vänsterledet i en tilldelning. Med andra ord är ett l-värde det som tilldelas ett värde. Giltiga l-värden är: &lt;_:variablelist-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ett l-värde är vänsterledet i en tilldelning. Med andra ord är l-värdet det som du tilldelar ett värde. Giltiga l-värden är: &lt;_:variablelist-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896634,12 +896634,12 @@ a@(4:8,3) := [1,2,3,4,5]'
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Examples: &lt;_:programlisting-1/&gt; Note that both &lt;literal&gt;:=&lt;/literal&gt; and &lt;literal&gt;=&lt;/literal&gt; can be used interchangeably. Except if the assignment appears in a condition. It is thus always safer to just use &lt;literal&gt;:=&lt;/literal&gt; when you mean assignment, and &lt;literal&gt;==&lt;/literal&gt; when you mean comparison.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Exempel: &lt;_:programlisting-1/&gt; Observera att både &lt;literal&gt;:=&lt;/literal&gt; och &lt;literal&gt;=&lt;/literal&gt; är direkt utbytbara med varandra förutom om tilldelningen sker i ett villkor. Det är därför alltid säkrare att helt enkelt använda &lt;literal&gt;:=&lt;/literal&gt; då du menar tilldelning och &lt;literal&gt;==&lt;/literal&gt; då du menar jämförelse.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exempel: &lt;_:programlisting-1/&gt; Observera att &lt;literal&gt;:=&lt;/literal&gt; och &lt;literal&gt;=&lt;/literal&gt; vanligtvis kan användas omväxlande, utom när tilldelningen ingår i ett villkor. Använd därför helst &lt;literal&gt;:=&lt;/literal&gt; för tilldelning och &lt;literal&gt;==&lt;/literal&gt; för jämförelse.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Advanced Programming with GEL</seg></tuv>
-      <tuv xml:lang="sv"><seg>Avancerad programmering med GEL</seg></tuv>
+      <tuv xml:lang="sv"><seg>Avancerad programmering i GEL</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896649,7 +896649,7 @@ a@(4:8,3) := [1,2,3,4,5]'
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>If you detect an error in your function, you can bail out of it. For normal errors, such as wrong types of arguments, you can fail to compute the function by adding the statement &lt;literal&gt;bailout&lt;/literal&gt;. If something went really wrong and you want to completely kill the current computation, you can use &lt;literal&gt;exception&lt;/literal&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om du upptäcker ett fel i din funktion kan du avbryta den. För normala fel, som felaktiga typer på argument kan du misslyckas att beräkna funktionen genom att lägga till satsen &lt;literal&gt;bailout&lt;/literal&gt;. Om något gick väldigt fel och du vill fullständigt döda den pågående beräkningen kan du använda &lt;literal&gt;exception&lt;/literal&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om funktionen upptäcker ett fel kan den avbrytas. Vid vanliga fel, till exempel argument av fel typ, kan du få funktionsberäkningen att misslyckas genom att lägga till satsen &lt;literal&gt;bailout&lt;/literal&gt;. Om något har gått riktigt fel och du vill avsluta den pågående beräkningen helt kan du använda &lt;literal&gt;exception&lt;/literal&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896663,7 +896663,7 @@ a@(4:8,3) := [1,2,3,4,5]'
 </seg></tuv>
       <tuv xml:lang="sv"><seg>function f(M) = (
   if not IsMatrix (M) then (
-    error ("M inte en matris!");
+    error ("M är ingen matris!");
     bailout
   );
   ...
@@ -896673,17 +896673,17 @@ a@(4:8,3) := [1,2,3,4,5]'
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>For example if you want to check for arguments in your function. You could use the following code. &lt;_:programlisting-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om du till exempel vill kontrollera argument i din funktion kan du använda följande kod. &lt;_:programlisting-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du till exempel vill kontrollera funktionsargument kan du använda följande kod. &lt;_:programlisting-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Toplevel Syntax</seg></tuv>
-      <tuv xml:lang="sv"><seg>Toppnivåsyntax</seg></tuv>
+      <tuv xml:lang="sv"><seg>Syntax på toppnivån</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The syntax is slightly different if you enter statements on the top level versus when they are inside parentheses or inside functions. On the top level, enter acts the same as if you press return on the command line. Therefore think of programs as just a sequence of lines as if they were entered on the command line. In particular, you do not need to enter the separator at the end of the line (unless it is part of several statements inside parentheses). When a statement does not end with a separator on the top level, the result is printed after being executed.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Syntaxen skiljer sig något beroende på om du matar in satser på toppnivån gentemot då de används inom parenteser eller i funktioner. På toppnivån uppför sig retur just som om du tryckte retur på kommandoraden. Tänk därför på program som bara en följd av rader som matats in på kommandoraden. I synnerhet behöver du inte ange avskiljaren i slutet på raden (om den inte är del av flera satser inom parenteser). Då en sats inte avslutas med en avskiljare på toppnivån skrivs resultatet ut efter körning.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Syntaxen skiljer sig något mellan satser på toppnivån och satser inom parenteser eller funktioner. På toppnivån körs satsen när du trycker på Retur, precis som på kommandoraden. Tänk därför på program som sekvenser av rader, som om de hade skrivits in på kommandoraden. Du behöver framför allt inte skriva något avskiljningstecken i slutet av raden (såvida raden inte ingår i flera satser inom parenteser). Om en sats på toppnivån inte avslutas med ett avskiljningstecken skrivs resultatet ut när satsen har körts.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896723,7 +896723,7 @@ f(3)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>For example, &lt;_:programlisting-1/&gt; will print first the result of setting a function (a representation of the function, in this case &lt;computeroutput&gt;(`(x)=(x^2))&lt;/computeroutput&gt;) and then the expected 9. To avoid this, enter a separator after the function definition. &lt;_:programlisting-2/&gt; If you need to put a separator into your function then you have to surround with parenthesis. For example: &lt;_:programlisting-3/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Till exempel kommer &lt;_:programlisting-1/&gt; att först skriva ut resultatet av att ställa in en funktion (en representation av funktionen, i det här fallet &lt;computeroutput&gt;(`(x)=(x^2))&lt;/computeroutput&gt;) och sedan det förväntade 9. För att undvika detta, ange en avskiljare efter funktionsdefinitionen. &lt;_:programlisting-2/&gt; Om du behöver stoppa en avskiljare i din funktion måste den omges av parenteser. Till exempel: &lt;_:programlisting-3/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till exempel skriver &lt;_:programlisting-1/&gt; först ut värdet från funktionsdefinitionen (en representation av funktionen, här &lt;computeroutput&gt;(`(x)=(x^2))&lt;/computeroutput&gt;) och därefter det förväntade värdet 9. Lägg till ett avskiljningstecken efter funktionsdefinitionen för att undvika detta. &lt;_:programlisting-2/&gt; Om du behöver ha ett avskiljningstecken i funktionen måste du omsluta den med parenteser. Till exempel: &lt;_:programlisting-3/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896741,7 +896741,7 @@ else
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The following code will produce an error when entered on the top level of a program, while it will work just fine in a function. &lt;_:programlisting-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Följande kod producerar ett fel då den matas in i toppnivån för ett program, medan den kommer fungera fint i en funktion. &lt;_:programlisting-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Följande kod ger ett fel om den skrivs in på toppnivån i ett program, men fungerar i en funktion. &lt;_:programlisting-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
