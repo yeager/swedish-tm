@@ -900727,7 +900727,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Test if 2&lt;superscript&gt;p&lt;/superscript&gt;-1 is a Mersenne prime using the Lucas-Lehmer test. See also &lt;link linkend="gel-function-MersennePrimeExponents"&gt;MersennePrimeExponents&lt;/link&gt; and &lt;link linkend="gel-function-IsMersennePrimeExponent"&gt;IsMersennePrimeExponent&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Testa om 2&lt;superscript&gt;p&lt;/superscript&gt;-1 är ett Mersenne-primtal med Lucas-Lehmer-testet. Se även &lt;link linkend="gel-function-MersennePrimeExponents"&gt;MersennePrimeExponents&lt;/link&gt; och &lt;link linkend="gel-function-IsMersennePrimeExponent"&gt;IsMersennePrimeExponent&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Testa om 2&lt;superscript&gt;p&lt;/superscript&gt;-1 är ett Mersenneprimtal med Lucas-Lehmer-testet. Se även &lt;link linkend="gel-function-MersennePrimeExponents"&gt;MersennePrimeExponents&lt;/link&gt; och &lt;link linkend="gel-function-IsMersennePrimeExponent"&gt;IsMersennePrimeExponent&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -900767,7 +900767,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return all maximal prime power factors of a number.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera alla maximala potenser av primtalsfaktorer för ett tal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera alla maximala primtalspotenser som delar ett tal.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -900782,7 +900782,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>A vector of known Mersenne prime exponents, that is a list of positive integers &lt;varname&gt;p&lt;/varname&gt; such that 2&lt;superscript&gt;p&lt;/superscript&gt;-1 is a prime. See also &lt;link linkend="gel-function-IsMersennePrimeExponent"&gt;IsMersennePrimeExponent&lt;/link&gt; and &lt;link linkend="gel-function-LucasLehmer"&gt;LucasLehmer&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>En vektor av kända Mersenne-primtalsexponenter, det vill säga en lista över positiva heltal &lt;varname&gt;p&lt;/varname&gt; så att 2&lt;superscript&gt;p&lt;/superscript&gt;-1 är ett primtal. Se även &lt;link linkend="gel-function-IsMersennePrimeExponent"&gt;IsMersennePrimeExponent&lt;/link&gt; och &lt;link linkend="gel-function-LucasLehmer"&gt;LucasLehmer&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En vektor med kända exponenter för Mersenneprimtal, det vill säga positiva heltal &lt;varname&gt;p&lt;/varname&gt; för vilka 2&lt;superscript&gt;p&lt;/superscript&gt;-1 är ett primtal. Se även &lt;link linkend="gel-function-IsMersennePrimeExponent"&gt;IsMersennePrimeExponent&lt;/link&gt; och &lt;link linkend="gel-function-LucasLehmer"&gt;LucasLehmer&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -900792,17 +900792,17 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>MillerRabinTest (n,reps)</seg></tuv>
-      <tuv xml:lang="sv"><seg>MillerRabinTest (n,reps)</seg></tuv>
+      <tuv xml:lang="sv"><seg>MillerRabinTest (n,omgångar)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Use the Miller-Rabin primality test on &lt;varname&gt;n&lt;/varname&gt;, &lt;varname&gt;reps&lt;/varname&gt; number of times. The probability of false positive is &lt;userinput&gt;(1/4)^reps&lt;/userinput&gt;. It is probably usually better to use &lt;link linkend="gel-function-IsPrime"&gt; &lt;function&gt;IsPrime&lt;/function&gt;&lt;/link&gt; since that is faster and better on smaller integers.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Använd Miller-Rabin-primalitetstestet på &lt;varname&gt;n&lt;/varname&gt;, &lt;varname&gt;reps&lt;/varname&gt; gånger. Sannolikheten för falska positiva är &lt;userinput&gt;(1/4)^reps&lt;/userinput&gt;. Det är troligen vanligen bättre att använda &lt;link linkend="gel-function-IsPrime"&gt; &lt;function&gt;IsPrime&lt;/function&gt;&lt;/link&gt; eftersom det är snabbare och bättre för mindre heltal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Upprepa Miller-Rabin-primalitetstestet &lt;varname&gt;omgångar&lt;/varname&gt; gånger för &lt;varname&gt;n&lt;/varname&gt;. Sannolikheten för ett falskt positivt resultat är &lt;userinput&gt;(1/4)^reps&lt;/userinput&gt;. Det är troligen oftast bättre att använda &lt;link linkend="gel-function-IsPrime"&gt; &lt;function&gt;IsPrime&lt;/function&gt;&lt;/link&gt;, eftersom den är snabbare och ger bättre resultat för mindre heltal.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>See &lt;ulink url="https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test"&gt;Wikipedia&lt;/ulink&gt; or &lt;ulink url="http://planetmath.org/MillerRabinPrimeTest"&gt;Planetmath&lt;/ulink&gt; or &lt;ulink url="http://mathworld.wolfram.com/Rabin-MillerStrongPseudoprimeTest.html"&gt;Mathworld&lt;/ulink&gt; for more information.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Se &lt;ulink url="https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test"&gt;Wikipedia&lt;/ulink&gt; eller &lt;ulink url="http://planetmath.org/MillerRabinPrimeTest"&gt;Planetmath&lt;/ulink&gt; eller &lt;ulink url="http://mathworld.wolfram.com/Rabin-MillerStrongPseudoprimeTest.html"&gt;Mathworld&lt;/ulink&gt; för mer information.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Se &lt;ulink url="https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test"&gt;Wikipedia&lt;/ulink&gt;, &lt;ulink url="http://planetmath.org/MillerRabinPrimeTest"&gt;Planetmath&lt;/ulink&gt; eller &lt;ulink url="http://mathworld.wolfram.com/Rabin-MillerStrongPseudoprimeTest.html"&gt;Mathworld&lt;/ulink&gt; för mer information.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -900817,7 +900817,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Use the Miller-Rabin primality test on &lt;varname&gt;n&lt;/varname&gt; with enough bases that assuming the Generalized Riemann Hypothesis the result is deterministic.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Använd Miller-Rabin-primalitetstestet på &lt;varname&gt;n&lt;/varname&gt; med tillräckliga baser för att, givet den allmänna Riemann-hypotesen, resultatet ska vara deterministiskt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd Miller-Rabin-primalitetstestet på &lt;varname&gt;n&lt;/varname&gt; med tillräckligt många baser för att resultatet ska bli deterministiskt, förutsatt att den generaliserade Riemann-hypotesen är sann.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
