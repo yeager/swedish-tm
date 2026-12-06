@@ -898172,17 +898172,17 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>wait (secs)</seg></tuv>
-      <tuv xml:lang="sv"><seg>wait (sek)</seg></tuv>
+      <tuv xml:lang="sv"><seg>wait (sekunder)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Waits a specified number of seconds. &lt;varname&gt;secs&lt;/varname&gt; must be non-negative. Zero is accepted and nothing happens in this case, except possibly user interface events are processed.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Väntar ett angivet antal sekunder. &lt;varname&gt;sek&lt;/varname&gt; måste vara icke-negativ. Noll accepteras och inget händer i detta fall, förutom att möjligen användargränssnittshändelser behandlas.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Väntar det angivna antalet sekunder. &lt;varname&gt;sekunder&lt;/varname&gt; måste vara ett icke-negativt tal. Noll godtas; då händer inget annat än att händelser i användargränssnittet eventuellt behandlas.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Since version 1.0.18, &lt;varname&gt;secs&lt;/varname&gt; can be a noninteger number, so &lt;userinput&gt;wait(0.1)&lt;/userinput&gt; will wait for one tenth of a second.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Sedan version 1.0.18 kan &lt;varname&gt;sek&lt;/varname&gt; vara ett icke-heltal, så &lt;userinput&gt;wait(0.1)&lt;/userinput&gt; kommer vänta en tiondels sekund.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sedan version 1.0.18 kan &lt;varname&gt;sekunder&lt;/varname&gt; vara ett tal som inte är ett heltal. &lt;userinput&gt;wait(0.1)&lt;/userinput&gt; väntar då i en tiondels sekund.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898192,7 +898192,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Returns the version of Genius as a horizontal 3-vector with major version first, then minor version and finally the patch level.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnerar versionen för Genius som en horisontell 3-vektor med huvudversion först, sedan mindre version och slutligen patchnivå.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar Genius-versionen som en horisontell 3-vektor med huvudversionen först, sedan delversionen och slutligen korrigeringsnivån.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898222,12 +898222,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The absolute tolerance bound used in &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt; function which is the default algorithm for &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. The algorithm runs until the error is less than the maximum of the absolute tolerance and the relative tolerance times the integral approximation.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Den absoluta toleransbegränsning som används i funktionen &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt; som är standardalgoritmen för &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. Algoritmen kör till felet är mindre än maximum av den absoluta toleransen och den relativa toleransen gånger integraluppskattningen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gränsen för den absoluta toleransen som används av funktionen &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt;, standardalgoritmen för &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. Algoritmen körs tills felet blir mindre än det största värdet av den absoluta toleransen och den relativa toleransen multiplicerad med integralens approximationsvärde.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Version 1.0.28 onwards.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Version 1.0.28 och framåt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Från och med version 1.0.28.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898242,7 +898242,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The maximal number of iterations used in the &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt; function which is the default algorithm for &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. After this limit is reached, an error is printed and null is returned.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Det maximala antalet iterationer som används i funktionen &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt; som är standardalgoritmen för &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. Efter att denna gräns uppnåtts skrivs ett fel ut och null returneras.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det högsta antalet iterationer som används av funktionen &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt;, standardalgoritmen för &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. När gränsen nås skrivs ett felmeddelande ut och null returneras.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898257,7 +898257,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The relative tolerance bound used in &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt; function which is the default algorithm for &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. The algorithm runs until the error is less than the maximum of the absolute tolerance and the relative tolerance times the integral approximation.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Den relativa toleransbegränsning som används i funktionen &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt; som är standardalgoritmen för &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. Algoritmen kör till felet är mindre än maximum av den absoluta toleransen och den relativa toleransen gånger integraluppskattningen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gränsen för den relativa toleransen som används av funktionen &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt;, standardalgoritmen för &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. Algoritmen körs tills felet blir mindre än det största värdet av den absoluta toleransen och den relativa toleransen multiplicerad med integralens approximationsvärde.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -1741961,5 +1741961,10 @@ body{
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Basic</seg></tuv>
       <tuv xml:lang="sv"><seg>Grundläggande</seg></tuv>
+    </tu>
+    <tu>
+      <prop type="project">gnome:reviewed/genius/master/help</prop>
+      <tuv xml:lang="en"><seg>Parameters</seg></tuv>
+      <tuv xml:lang="sv"><seg>Parametrar</seg></tuv>
     </tu>
 </body></tmx>
