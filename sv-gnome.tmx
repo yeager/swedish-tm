@@ -897535,7 +897535,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Make integer (0 for &lt;constant&gt;false&lt;/constant&gt; or 1 for &lt;constant&gt;true&lt;/constant&gt;) from a boolean value. &lt;varname&gt;bval&lt;/varname&gt; can also be a number in which case a non-zero value will be interpreted as &lt;constant&gt;true&lt;/constant&gt; and zero will be interpreted as &lt;constant&gt;false&lt;/constant&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skapa heltal (0 för &lt;constant&gt;false&lt;/constant&gt; eller 1 för &lt;constant&gt;true&lt;/constant&gt;) från booleskt värde. &lt;varname&gt;bool&lt;/varname&gt; kan också vara ett tal i vilket fall ett nollskilt värde kommer tolkas som &lt;constant&gt;true&lt;/constant&gt; och noll kommer tolkas som &lt;constant&gt;false&lt;/constant&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa ett heltal (0 för &lt;constant&gt;false&lt;/constant&gt; eller 1 för &lt;constant&gt;true&lt;/constant&gt;) från ett booleskt värde. &lt;varname&gt;booleskt värde&lt;/varname&gt; kan också vara ett tal. I så fall tolkas ett värde som inte är noll som &lt;constant&gt;true&lt;/constant&gt;, och noll som &lt;constant&gt;false&lt;/constant&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897545,7 +897545,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>IsBoolean (arg)</seg></tuv>
-      <tuv xml:lang="sv"><seg>IsBoolean (arg)</seg></tuv>
+      <tuv xml:lang="sv"><seg>IsBoolean (argument)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897560,12 +897560,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>IsDefined (id)</seg></tuv>
-      <tuv xml:lang="sv"><seg>IsDefined (id)</seg></tuv>
+      <tuv xml:lang="sv"><seg>IsDefined (identifierare)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if an id is defined. You should pass a string or and identifier. If you pass a matrix, each entry will be evaluated separately and the matrix should contain strings or identifiers.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om ett id är definierat. Du bör skicka en sträng och eller identifierare. Om du skickar en matris kommer varje post att evalueras separat och matrisen bör innehålla strängar eller identifierare.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollera om en identifierare är definierad. Du kan ange en sträng eller en identifierare. Om du anger en matris utvärderas varje element för sig, och matrisen bör innehålla strängar eller identifierare.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897575,7 +897575,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>IsFunction (arg)</seg></tuv>
-      <tuv xml:lang="sv"><seg>IsFunction (arg)</seg></tuv>
+      <tuv xml:lang="sv"><seg>IsFunction (argument)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897590,7 +897590,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>IsFunctionOrIdentifier (arg)</seg></tuv>
-      <tuv xml:lang="sv"><seg>IsFunctionOrIdentifier (arg)</seg></tuv>
+      <tuv xml:lang="sv"><seg>IsFunctionOrIdentifier (argument)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897605,7 +897605,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>IsFunctionRef (arg)</seg></tuv>
-      <tuv xml:lang="sv"><seg>IsFunctionRef (arg)</seg></tuv>
+      <tuv xml:lang="sv"><seg>IsFunctionRef (argument)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897620,12 +897620,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>IsMatrix (arg)</seg></tuv>
-      <tuv xml:lang="sv"><seg>IsMatrix (arg)</seg></tuv>
+      <tuv xml:lang="sv"><seg>IsMatrix (argument)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if argument is a matrix. Even though &lt;constant&gt;null&lt;/constant&gt; is sometimes considered an empty matrix, the function &lt;function&gt;IsMatrix&lt;/function&gt; does not consider &lt;constant&gt;null&lt;/constant&gt; a matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om argumentet är en matris. Även om &lt;constant&gt;null&lt;/constant&gt; ibland anses vara en tom matris så anser funktionen &lt;function&gt;IsMatrix&lt;/function&gt; inte att &lt;constant&gt;null&lt;/constant&gt; är en matris.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollera om argumentet är en matris. Även om &lt;constant&gt;null&lt;/constant&gt; ibland betraktas som en tom matris klassar funktionen &lt;function&gt;IsMatrix&lt;/function&gt; inte &lt;constant&gt;null&lt;/constant&gt; som en matris.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897635,12 +897635,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>IsNull (arg)</seg></tuv>
-      <tuv xml:lang="sv"><seg>IsNull (arg)</seg></tuv>
+      <tuv xml:lang="sv"><seg>IsNull (argument)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if argument is a &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om argumentet är ett &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollera om argumentet är värdet &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897650,7 +897650,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>IsString (arg)</seg></tuv>
-      <tuv xml:lang="sv"><seg>IsString (arg)</seg></tuv>
+      <tuv xml:lang="sv"><seg>IsString (argument)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
