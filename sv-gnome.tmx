@@ -897405,12 +897405,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Asks a question and presents a list of buttons to the user (or a menu of options in text mode). Returns the 1-based index of the button pressed. That is, returns 1 if the first button was pressed, 2 if the second button was pressed, and so on. If the user closes the window (or simply hits enter in text mode), then &lt;constant&gt;null&lt;/constant&gt; is returned. The execution of the program is blocked until the user responds.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ställer en fråga och visar en lista med knappar för användaren (eller en meny med val i textläge). Returnerar det 1-baserade indexet för knappen som tryckts ned. Det vill säga returnerar 1 om den första knappen trycktes ned, 2 om den andra knappen trycktes ned och så vidare. Om användaren stänger fönstret (Eller helt enkelt trycker Retur i textläge) så returneras &lt;constant&gt;null&lt;/constant&gt;. Körningen av programmet blockeras till användaren svarar.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ställer en fråga och visar användaren en lista med knappar (eller en valmeny i textläge). Returnerar indexet för den knapp som användaren trycker på, räknat från 1: den första knappen ger 1, den andra 2 och så vidare. Om användaren stänger fönstret eller bara trycker på Retur i textläge returneras &lt;constant&gt;null&lt;/constant&gt;. Programmet väntar på användarens svar innan det fortsätter.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Version 1.0.10 onwards.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Version 1.0.10 och framåt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Från och med version 1.0.10.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897430,7 +897430,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Asks a question and lets the user enter a string, which it then returns. If the user cancels or closes the window, then &lt;constant&gt;null&lt;/constant&gt; is returned. The execution of the program is blocked until the user responds. If &lt;varname&gt;default&lt;/varname&gt; is given, then it is pre-typed in for the user to just press enter on (version 1.0.6 onwards).</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ställer en fråga och låter användaren mata in en sträng som det sedan returnerar. Om användaren avbryter eller stänger fönstret returneras &lt;constant&gt;null&lt;/constant&gt;. Körningen av programmet blockeras till användaren svarar. Om &lt;varname&gt;standard&lt;/varname&gt; anges är det förifyllt så att användaren helt enkelt kan trycka retur (version 1.0.6 och framåt).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ställer en fråga och låter användaren mata in en sträng som sedan returneras. Om användaren avbryter eller stänger fönstret returneras &lt;constant&gt;null&lt;/constant&gt;. Programmet väntar tills användaren svarar. Om &lt;varname&gt;standard&lt;/varname&gt; anges är värdet förifyllt, så att användaren kan trycka på Retur direkt (från och med version 1.0.6).</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897445,7 +897445,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Compose two functions and return a function that is the composition of &lt;function&gt;f&lt;/function&gt; and &lt;function&gt;g&lt;/function&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Sätt samman två funktioner och returnera en funktion som är sammanslagningen av &lt;function&gt;f&lt;/function&gt; och &lt;function&gt;g&lt;/function&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sammansätter &lt;function&gt;f&lt;/function&gt; och &lt;function&gt;g&lt;/function&gt; och returnerar en funktion som motsvarar deras sammansättning.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897475,7 +897475,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Compose and execute a function with itself &lt;varname&gt;n&lt;/varname&gt; times, passing &lt;varname&gt;x&lt;/varname&gt; as argument. Returning &lt;varname&gt;x&lt;/varname&gt; if &lt;varname&gt;n&lt;/varname&gt; equals 0. Example: &lt;_:screen-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Sätt samman en funktion med sig själv &lt;varname&gt;n&lt;/varname&gt; gånger och kör den, med &lt;varname&gt;x&lt;/varname&gt; som argument. Returnerar &lt;varname&gt;x&lt;/varname&gt; om &lt;varname&gt;n&lt;/varname&gt; är 0. Exempel: &lt;_:screen-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Sammansätt funktionen med sig själv &lt;varname&gt;n&lt;/varname&gt; gånger och beräkna resultatet med &lt;varname&gt;x&lt;/varname&gt; som argument. Om &lt;varname&gt;n&lt;/varname&gt; är 0 returneras &lt;varname&gt;x&lt;/varname&gt;. Exempel: &lt;_:screen-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897485,7 +897485,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Evaluate (str)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Evaluate (str)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Evaluate (sträng)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897505,7 +897505,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get current modulo from the context outside the function. That is, if outside of the function was executed in modulo (using &lt;literal&gt;mod&lt;/literal&gt;) then this returns what this modulo was. Normally the body of the function called is not executed in modular arithmetic, and this builtin function makes it possible to make GEL functions aware of modular arithmetic.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta aktuell modulo från kontexten utanför funktionen. Det vill säga, om utsidan av funktionen exekverades i modulo (med &lt;literal&gt;mod&lt;/literal&gt;) så returnerar detta vad detta modulo var. Normalt exekveras kroppen av den anropade funktionen inte i modulär aritmetik, och denna inbyggda funktion gör det möjligt att göra GEL-funktioner medvetna om modulär aritmetik.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hämtar det aktuella modulovärdet från kontexten utanför funktionen. Om koden utanför funktionen till exempel kördes med operatorn &lt;literal&gt;mod&lt;/literal&gt;, returnerar funktionen det modulovärde som användes. Normalt körs den anropade funktionens kropp inte med modulär aritmetik. Den här inbyggda funktionen gör det möjligt för GEL-funktioner att ta hänsyn till modulär aritmetik.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897520,7 +897520,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Identity function, returns its argument. It is equivalent to &lt;userinput&gt;function Identity(x)=x&lt;/userinput&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Identitetsfunktionen, returnerar sitt argument. Den är ekvivalent med &lt;userinput&gt;function Identity(x)=x&lt;/userinput&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Identitetsfunktion som returnerar argumentet. Den motsvarar &lt;userinput&gt;function Identity(x)=x&lt;/userinput&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897530,7 +897530,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>IntegerFromBoolean (bval)</seg></tuv>
-      <tuv xml:lang="sv"><seg>IntegerFromBoolean (bool)</seg></tuv>
+      <tuv xml:lang="sv"><seg>IntegerFromBoolean (booleskt värde)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
