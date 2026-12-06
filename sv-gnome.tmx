@@ -903867,7 +903867,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Calculate combinations, that is, the binomial coefficient. &lt;varname&gt;n&lt;/varname&gt; can be any real number.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna kombinationer, det vill säga binomialkoefficienten. &lt;varname&gt;n&lt;/varname&gt; kan vara ett godtyckligt reellt tal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna antalet kombinationer, det vill säga binomialkoefficienten. &lt;varname&gt;n&lt;/varname&gt; kan vara vilket reellt tal som helst.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -903887,7 +903887,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Calculate the number of permutations of size &lt;varname&gt;r&lt;/varname&gt; of numbers from 1 to &lt;varname&gt;n&lt;/varname&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna antalet permutationer av storlek &lt;varname&gt;r&lt;/varname&gt; av tal från 1 till &lt;varname&gt;n&lt;/varname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna antalet permutationer av &lt;varname&gt;r&lt;/varname&gt; tal valda bland talen från 1 till &lt;varname&gt;n&lt;/varname&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -903902,12 +903902,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Find the integral of &lt;function&gt;f&lt;/function&gt; over the interval [a,b] using an adaptive algorithm using Gauss-Kronrod rule G7 K15. It will subdivide adaptively until the relative error is less than &lt;link linkend="gel-function-AdaptiveGaussKronrodRelativeTolerance"&gt;&lt;function&gt;AdaptiveGaussKronrodRelativeTolerance&lt;/function&gt;&lt;/link&gt; or the absolute error is within &lt;link linkend="gel-function-AdaptiveGaussKronrodAbsoluteTolerance"&gt;&lt;function&gt;AdaptiveGaussKronrodAbsoluteTolerance&lt;/function&gt;&lt;/link&gt;. The subinterval with the largest error is subdivided into two until we get a small enough error or until we hit &lt;link linkend="gel-function-AdaptiveGaussKronrodMaxIterations"&gt;&lt;function&gt;AdaptiveGaussKronrodMaxIterations&lt;/function&gt;&lt;/link&gt; iterations.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hitta integralen för &lt;function&gt;f&lt;/function&gt; över intervallet [a,b] med en adaptiv algoritm som använder Gauss-Kronrod-regeln G7 K15. Den kommer dela upp adaptivt till det relativa felet är mindre än &lt;link linkend="gel-function-AdaptiveGaussKronrodRelativeTolerance"&gt;&lt;function&gt;AdaptiveGaussKronrodRelativeTolerance&lt;/function&gt;&lt;/link&gt; eller det absoluta felet är inom &lt;link linkend="gel-function-AdaptiveGaussKronrodAbsoluteTolerance"&gt;&lt;function&gt;AdaptiveGaussKronrodAbsoluteTolerance&lt;/function&gt;&lt;/link&gt;. Delintervallet med det största felet delas i två till vi får ett nog litet fel eller till vi når &lt;link linkend="gel-function-AdaptiveGaussKronrodMaxIterations"&gt;&lt;function&gt;AdaptiveGaussKronrodMaxIterations&lt;/function&gt;&lt;/link&gt; iterationer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna integralen av &lt;function&gt;f&lt;/function&gt; över intervallet [a,b] med den adaptiva Gauss–Kronrod-regeln G7 K15. Algoritmen delar intervallet adaptivt tills det relativa felet understiger &lt;link linkend="gel-function-AdaptiveGaussKronrodRelativeTolerance"&gt;&lt;function&gt;AdaptiveGaussKronrodRelativeTolerance&lt;/function&gt;&lt;/link&gt; eller det absoluta felet är mindre än &lt;link linkend="gel-function-AdaptiveGaussKronrodAbsoluteTolerance"&gt;&lt;function&gt;AdaptiveGaussKronrodAbsoluteTolerance&lt;/function&gt;&lt;/link&gt;. Därefter delas delintervallet med störst fel i två. Detta upprepas tills felet är tillräckligt litet eller &lt;link linkend="gel-function-AdaptiveGaussKronrodMaxIterations"&gt;&lt;function&gt;AdaptiveGaussKronrodMaxIterations&lt;/function&gt;&lt;/link&gt; iterationer har uppnåtts.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>If an estimate within the given range is not achieved within the iteration limit, then &lt;constant&gt;null&lt;/constant&gt; is returned and error is printed.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om en uppskattning inom det angivna intervallet inte uppnås inom iterationsgränsen returneras &lt;constant&gt;null&lt;/constant&gt; och ett fel skrivs ut.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om feluppskattningen inte når den angivna toleransen före iterationsgränsen returneras &lt;constant&gt;null&lt;/constant&gt; och ett fel skrivs ut.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -903927,12 +903927,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Find the integral of &lt;function&gt;f&lt;/function&gt; over the interval [a,b] using an adaptive algorithm using Gauss-Kronrod rule G7 K15. It will subdivide adaptively until the relative error is less than &lt;varname&gt;abstol&lt;/varname&gt; or the absolute error is within &lt;varname&gt;reltol&lt;/varname&gt;. The subinterval with the largest error is subdivided into two until we get a small enough error or until we hit &lt;link linkend="gel-function-AdaptiveGaussKronrodMaxIterations"&gt;&lt;function&gt;AdaptiveGaussKronrodMaxIterations&lt;/function&gt;&lt;/link&gt; iterations.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hitta integralen för &lt;function&gt;f&lt;/function&gt; över intervallet [a,b] med en adaptiv algoritm som använder Gauss-Kronrod-regeln G7 K15. Den kommer dela upp adaptivt till det relativa felet är mindre än &lt;varname&gt;abstol&lt;/varname&gt; eller det absoluta felet är inom &lt;varname&gt;reltol&lt;/varname&gt;. Delintervallet med det största felet delas i två till vi får ett nog litet fel eller till vi når &lt;link linkend="gel-function-AdaptiveGaussKronrodMaxIterations"&gt;&lt;function&gt;AdaptiveGaussKronrodMaxIterations&lt;/function&gt;&lt;/link&gt; iterationer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna integralen av &lt;function&gt;f&lt;/function&gt; över intervallet [a,b] med den adaptiva Gauss–Kronrod-regeln G7 K15. Algoritmen delar intervallet adaptivt tills det relativa felet understiger &lt;varname&gt;reltol&lt;/varname&gt; eller det absoluta felet är mindre än &lt;varname&gt;abstol&lt;/varname&gt;. Därefter delas delintervallet med störst fel i två. Detta upprepas tills felet är tillräckligt litet eller &lt;link linkend="gel-function-AdaptiveGaussKronrodMaxIterations"&gt;&lt;function&gt;AdaptiveGaussKronrodMaxIterations&lt;/function&gt;&lt;/link&gt; iterationer har uppnåtts.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>This function is useful if different precision than the defaults is needed and one does not want to change global parameters. For example, if less precision is needed and speed is paramount. Otherwise just use &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt; or &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Denna funktion är användbar om annan precision än standardvärdena behövs och vi inte vill ändra globala parametrar. Exempelvis om mindre precision behövs och hastighet är viktigast. Använd annars helt enkelt &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt; eller &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd den här funktionen när du behöver en annan precision än standardprecisionen och inte vill ändra globala parametrar, till exempel när lägre precision räcker och beräkningshastigheten är viktig. Använd annars &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt; eller &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -903947,7 +903947,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Integration of &lt;varname&gt;f&lt;/varname&gt; by Composite 1/3 Simpson's Rule on the interval [a,b] with &lt;varname&gt;n&lt;/varname&gt; subintervals with error of max(f'''')*h^4*(b-a)/180, note that &lt;varname&gt;n&lt;/varname&gt; should be even. If the given &lt;varname&gt;n&lt;/varname&gt; is odd, then 1 is added to make it even.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Integration av &lt;varname&gt;f&lt;/varname&gt; med sammansatt Simpsons 1/3-regel på intervallet [a,b] med &lt;varname&gt;n&lt;/varname&gt; delintervall med fel max(f'''')*h^4*(b-a)/180, observera att &lt;varname&gt;n&lt;/varname&gt; ska vara jämnt. Om angivet &lt;varname&gt;n&lt;/varname&gt; är udda så läggs 1 till för att göra det jämnt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Integrera &lt;varname&gt;f&lt;/varname&gt; på intervallet [a,b] med Simpsons sammansatta 1/3-regel och &lt;varname&gt;n&lt;/varname&gt; delintervall. Felgränsen är max(f'''')*h^4*(b-a)/180. &lt;varname&gt;n&lt;/varname&gt; ska vara jämnt. Om det angivna &lt;varname&gt;n&lt;/varname&gt; är udda ökas det med 1.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -1741988,4 +1741988,10 @@ body{
       <tuv xml:lang="sv"><seg>Matrisoperationer</seg></tuv>
     </tu>
 <tu><prop type="project">gnome:reviewed/genius/master/help</prop><tuv xml:lang="en"><seg>Combinatorics</seg></tuv><tuv xml:lang="sv"><seg>Kombinatorik</seg></tuv></tu>
-</body></tmx>
+
+    <tu>
+      <prop type="project">gnome:reviewed/genius/master/help</prop>
+      <tuv xml:lang="en"><seg>Calculus</seg></tuv>
+      <tuv xml:lang="sv"><seg>Matematisk analys</seg></tuv>
+    </tu>
+  </body></tmx>
