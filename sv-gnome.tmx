@@ -896218,7 +896218,7 @@ for &amp;lt;identifierare&amp;gt; = &amp;lt;från&amp;gt; to &amp;lt;till&amp;gt
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>for &amp;lt;identifier&amp;gt; in &amp;lt;matrix&amp;gt; do &amp;lt;body&amp;gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>for &amp;lt;identifierare&amp;gt; in &amp;lt;matris&amp;gt; do &amp;lt;kropp&amp;gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>for &amp;lt;identifierare&amp;gt; in &amp;lt;matris&amp;gt; do &amp;lt;slingkropp&amp;gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896237,7 +896237,7 @@ for &amp;lt;identifierare&amp;gt; = &amp;lt;från&amp;gt; to &amp;lt;till&amp;gt
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Syntax: &lt;_:programlisting-1/&gt; For each element in the matrix, going row by row from left to right we execute the body with the identifier set to the current element. To print numbers 1,2,3 and 4 in this order you could do: &lt;_:programlisting-2/&gt; If you wish to run through the rows and columns of a matrix, you can use the RowsOf and ColumnsOf functions, which return a vector of the rows or columns of the matrix. So, &lt;_:programlisting-3/&gt; will print out [1,2] and then [3,4].</seg></tuv>
-      <tuv xml:lang="sv"><seg>Syntax: &lt;_:programlisting-1/&gt; För varje element i matrisen, från rad till rad från vänster till höger exekverar vi kroppen med identifieraren inställd till aktuellt element. För att skriva ut siffrorna 1,2,3 och 4 i denna ordning kan du göra: &lt;_:programlisting-2/&gt; Om du vill gå genom raderna och kolumnerna i en matris kan du använda funktionerna RowsOf och ColumnsOf som returnerar en vektor av raderna eller kolumnerna i matrisen. Så &lt;_:programlisting-3/&gt; kommer skriva ut [1,2] och sedan [3,4].</seg></tuv>
+      <tuv xml:lang="sv"><seg>Syntax: &lt;_:programlisting-1/&gt; För varje element i matrisen går vi rad för rad från vänster till höger och kör slingkroppen med identifieraren satt till det aktuella elementet. Om du vill skriva ut talen 1, 2, 3 och 4 i den ordningen kan du göra så här: &lt;_:programlisting-2/&gt; Om du vill gå igenom matrisens rader och kolumner kan du använda funktionerna RowsOf och ColumnsOf, som returnerar matrisens rader eller kolumner som en vektor. Då skriver &lt;_:programlisting-3/&gt; ut [1,2] och därefter [3,4].</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896262,7 +896262,7 @@ for &amp;lt;identifierare&amp;gt; = &amp;lt;från&amp;gt; to &amp;lt;till&amp;gt
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>You can also use the &lt;literal&gt;break&lt;/literal&gt; and &lt;literal&gt;continue&lt;/literal&gt; commands in loops. The continue &lt;literal&gt;continue&lt;/literal&gt; command will restart the current loop at its next iteration, while the &lt;literal&gt;break&lt;/literal&gt; command exits the current loop. &lt;_:programlisting-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Du kan också använda kommandona &lt;literal&gt;break&lt;/literal&gt; och &lt;literal&gt;continue&lt;/literal&gt; i slingor. Fortsättningskommandot &lt;literal&gt;continue&lt;/literal&gt; kommer att starta om den aktuella slingan i dess nästa iteration, medan kommandot &lt;literal&gt;break&lt;/literal&gt; går ur den aktuella slingan. &lt;_:programlisting-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>I slingor kan du också använda kommandona &lt;literal&gt;break&lt;/literal&gt; och &lt;literal&gt;continue&lt;/literal&gt;. Kommandot &lt;literal&gt;continue&lt;/literal&gt; fortsätter den aktuella slingan vid nästa iteration, medan kommandot &lt;literal&gt;break&lt;/literal&gt; avslutar slingan. &lt;_:programlisting-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896277,12 +896277,12 @@ sum &amp;lt;identifier&amp;gt; in &amp;lt;matrix&amp;gt; do &amp;lt;body&amp;gt;
 prod &amp;lt;identifier&amp;gt; = &amp;lt;from&amp;gt; to &amp;lt;to&amp;gt; do &amp;lt;body&amp;gt;
 prod &amp;lt;identifier&amp;gt; = &amp;lt;from&amp;gt; to &amp;lt;to&amp;gt; by &amp;lt;increment&amp;gt; do &amp;lt;body&amp;gt;
 prod &amp;lt;identifier&amp;gt; in &amp;lt;matrix&amp;gt; do &amp;lt;body&amp;gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>sum &amp;lt;identifierare&amp;gt; = &amp;lt;från&amp;gt; to &amp;lt;till&amp;gt; do &amp;lt;kropp&amp;gt;
-sum &amp;lt;identifierare&amp;gt; = &amp;lt;från&amp;gt; to &amp;lt;till&amp;gt; by &amp;lt;ökning&amp;gt; do &amp;lt;kropp&amp;gt;
-sum &amp;lt;identifierare&amp;gt; in &amp;lt;matris&amp;gt; do &amp;lt;kropp&amp;gt;
-prod &amp;lt;identifierare&amp;gt; = &amp;lt;från&amp;gt; to &amp;lt;till&amp;gt; do &amp;lt;kropp&amp;gt;
-prod &amp;lt;identifierare&amp;gt; = &amp;lt;från&amp;gt; to &amp;lt;till&amp;gt; by &amp;lt;ökning&amp;gt; do &amp;lt;kropp&amp;gt;
-prod &amp;lt;identifierare&amp;gt; in &amp;lt;matris&amp;gt; do &amp;lt;kropp&amp;gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>sum &amp;lt;identifierare&amp;gt; = &amp;lt;från&amp;gt; to &amp;lt;till&amp;gt; do &amp;lt;slingkropp&amp;gt;
+sum &amp;lt;identifierare&amp;gt; = &amp;lt;från&amp;gt; to &amp;lt;till&amp;gt; by &amp;lt;steglängd&amp;gt; do &amp;lt;slingkropp&amp;gt;
+sum &amp;lt;identifierare&amp;gt; in &amp;lt;matris&amp;gt; do &amp;lt;slingkropp&amp;gt;
+prod &amp;lt;identifierare&amp;gt; = &amp;lt;från&amp;gt; to &amp;lt;till&amp;gt; do &amp;lt;slingkropp&amp;gt;
+prod &amp;lt;identifierare&amp;gt; = &amp;lt;från&amp;gt; to &amp;lt;till&amp;gt; by &amp;lt;steglängd&amp;gt; do &amp;lt;slingkropp&amp;gt;
+prod &amp;lt;identifierare&amp;gt; in &amp;lt;matris&amp;gt; do &amp;lt;slingkropp&amp;gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896292,12 +896292,12 @@ prod &amp;lt;identifierare&amp;gt; in &amp;lt;matris&amp;gt; do &amp;lt;kropp&am
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>If no body is executed (for example &lt;userinput&gt;sum i=1 to 0 do ...&lt;/userinput&gt;) then &lt;literal&gt;sum&lt;/literal&gt; returns 0 and &lt;literal&gt;prod&lt;/literal&gt; returns 1 as is the standard convention.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om ingen kropp exekveras (till exempel &lt;userinput&gt;sum i=1 to 0 do ...&lt;/userinput&gt;) så kommer &lt;literal&gt;sum&lt;/literal&gt; att returnera 0 och &lt;literal&gt;prod&lt;/literal&gt; att returnera 1 som är standardkonventionen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om slingkroppen inte körs (till exempel &lt;userinput&gt;sum i=1 to 0 do ...&lt;/userinput&gt;) returnerar &lt;literal&gt;sum&lt;/literal&gt; 0 och &lt;literal&gt;prod&lt;/literal&gt; 1, enligt standardkonventionen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>For floating point numbers the same roundoff error protection is done as in the for loop. See &lt;xref linkend="genius-gel-loops-for"/&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>För flyttal görs samma skydd mot avrundningsfel som i for-slingan. Se &lt;xref linkend="genius-gel-loops-for"/&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>För flyttal används samma skydd mot avrundningsfel som i for-slingan. Se &lt;xref linkend="genius-gel-loops-for"/&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896307,7 +896307,7 @@ prod &amp;lt;identifierare&amp;gt; in &amp;lt;matris&amp;gt; do &amp;lt;kropp&am
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The following standard comparison operators are supported in GEL and have the obvious meaning: &lt;literal&gt;==&lt;/literal&gt;, &lt;literal&gt;&amp;gt;=&lt;/literal&gt;, &lt;literal&gt;&amp;lt;=&lt;/literal&gt;, &lt;literal&gt;!=&lt;/literal&gt;, &lt;literal&gt;&amp;lt;&amp;gt;&lt;/literal&gt;, &lt;literal&gt;&amp;lt;&lt;/literal&gt;, &lt;literal&gt;&amp;gt;&lt;/literal&gt;. They return &lt;constant&gt;true&lt;/constant&gt; or &lt;constant&gt;false&lt;/constant&gt;. The operators &lt;literal&gt;!=&lt;/literal&gt; and &lt;literal&gt;&amp;lt;&amp;gt;&lt;/literal&gt; are the same thing and mean "is not equal to". GEL also supports the operator &lt;literal&gt;&amp;lt;=&amp;gt;&lt;/literal&gt;, which returns -1 if left side is smaller, 0 if both sides are equal, 1 if left side is larger.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Följande standardoperatorer för jämförelse stöds i GEL och har de uppenbara betydelserna: &lt;literal&gt;==&lt;/literal&gt;, &lt;literal&gt;&amp;gt;=&lt;/literal&gt;, &lt;literal&gt;&amp;lt;=&lt;/literal&gt;, &lt;literal&gt;!=&lt;/literal&gt;, &lt;literal&gt;&amp;lt;&amp;gt;&lt;/literal&gt;, &lt;literal&gt;&amp;lt;&lt;/literal&gt;, &lt;literal&gt;&amp;gt;&lt;/literal&gt;. De returnerar &lt;constant&gt;true&lt;/constant&gt; eller &lt;constant&gt;false&lt;/constant&gt;. Operatorerna &lt;literal&gt;!=&lt;/literal&gt; och &lt;literal&gt;&amp;lt;&amp;gt;&lt;/literal&gt; är samma sak och betyder ”är inte lika med”. GEL stöder även operatorn &lt;literal&gt;&amp;lt;=&amp;gt;&lt;/literal&gt; som returnerar -1 om vänstersidan är mindre, 0 om båda sidor är lika, 1 om vänstersidan är större.</seg></tuv>
+      <tuv xml:lang="sv"><seg>GEL stöder följande vanliga jämförelseoperatorer, som har den väntade betydelsen: &lt;literal&gt;==&lt;/literal&gt;, &lt;literal&gt;&amp;gt;=&lt;/literal&gt;, &lt;literal&gt;&amp;lt;=&lt;/literal&gt;, &lt;literal&gt;!=&lt;/literal&gt;, &lt;literal&gt;&amp;lt;&amp;gt;&lt;/literal&gt;, &lt;literal&gt;&amp;lt;&lt;/literal&gt;, &lt;literal&gt;&amp;gt;&lt;/literal&gt;. De returnerar &lt;constant&gt;true&lt;/constant&gt; eller &lt;constant&gt;false&lt;/constant&gt;. Operatorerna &lt;literal&gt;!=&lt;/literal&gt; och &lt;literal&gt;&amp;lt;&amp;gt;&lt;/literal&gt; är likvärdiga och betyder ”inte lika med”. GEL stöder också operatorn &lt;literal&gt;&amp;lt;=&amp;gt;&lt;/literal&gt;, som returnerar -1 om vänsterledet är mindre än högerledet, 0 om leden är lika och 1 om vänsterledet är större än högerledet.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896321,27 +896321,27 @@ if a==b then c
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Normally &lt;literal&gt;=&lt;/literal&gt; is translated to &lt;literal&gt;==&lt;/literal&gt; if it happens to be somewhere where GEL is expecting a condition such as in the if condition. For example &lt;_:programlisting-1/&gt; are the same thing in GEL. However you should really use &lt;literal&gt;==&lt;/literal&gt; or &lt;literal&gt;:=&lt;/literal&gt; when you want to compare or assign respectively if you want your code to be easy to read and to avoid mistakes.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Normalt översätts &lt;literal&gt;=&lt;/literal&gt; till &lt;literal&gt;==&lt;/literal&gt; om det förekommer någonstans där GEL förväntar sig ett villkor som i if-villkoret. Till exempel är &lt;_:programlisting-1/&gt; samma sak i GEL. Du bör dock använda &lt;literal&gt;==&lt;/literal&gt; eller &lt;literal&gt;:=&lt;/literal&gt; då du vill jämföra respektive tilldela om du vill att din kod ska vara lätt att läsa och för att undvika misstag.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Normalt tolkar GEL &lt;literal&gt;=&lt;/literal&gt; som &lt;literal&gt;==&lt;/literal&gt; om det står där GEL förväntar sig ett villkor, till exempel i villkoret i en if-sats. &lt;_:programlisting-1/&gt; visar två likvärdiga uttryck i GEL. För läsbarhetens skull och för att undvika misstag bör du ändå använda &lt;literal&gt;==&lt;/literal&gt; för jämförelser och &lt;literal&gt;:=&lt;/literal&gt; för tilldelningar.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>All the comparison operators (except for the &lt;literal&gt;&amp;lt;=&amp;gt;&lt;/literal&gt; operator, which behaves normally), are not strictly binary operators, they can in fact be grouped in the normal mathematical way, e.g.: (&lt;literal&gt;1&amp;lt;x&amp;lt;=y&amp;lt;5&lt;/literal&gt;) is a legal boolean expression and means just what it should, that is (1&amp;lt;x and x≤y and y&amp;lt;5)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Alla jämförelseoperatorerna (förutom &lt;literal&gt;&amp;lt;=&amp;gt;&lt;/literal&gt;-operatorn, vilken beter sig normalt) är inte strikt binära operatorer, de kan i själva verket grupperas på det vanliga matematiska sättet, t.ex. så är (&lt;literal&gt;1&amp;lt;x&amp;lt;=y&amp;lt;5&lt;/literal&gt;) ett giltigt booleskt uttryck och betyder precis vad det borde, det vill säga (1&amp;lt;x och x≤y och y&amp;lt;5)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Jämförelseoperatorerna kan grupperas enligt vanlig matematisk notation; de är alltså inte strikt binära (med undantag för operatorn &lt;literal&gt;&amp;lt;=&amp;gt;&lt;/literal&gt;, som fungerar som vanligt). Exempelvis är (&lt;literal&gt;1&amp;lt;x&amp;lt;=y&amp;lt;5&lt;/literal&gt;) ett giltigt booleskt uttryck som betyder (1&amp;lt;x och x≤y och y&amp;lt;5)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>To build up logical expressions use the words &lt;literal&gt;not&lt;/literal&gt;, &lt;literal&gt;and&lt;/literal&gt;, &lt;literal&gt;or&lt;/literal&gt;, &lt;literal&gt;xor&lt;/literal&gt;. The operators &lt;literal&gt;or&lt;/literal&gt; and &lt;literal&gt;and&lt;/literal&gt; are special beasts as they evaluate their arguments one by one, so the usual trick for conditional evaluation works here as well. For example, &lt;literal&gt;1 or a=1&lt;/literal&gt; will not set &lt;literal&gt;a=1&lt;/literal&gt; since the first argument was true.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Använd orden &lt;literal&gt;not&lt;/literal&gt;, &lt;literal&gt;and&lt;/literal&gt;, &lt;literal&gt;or&lt;/literal&gt;, &lt;literal&gt;xor&lt;/literal&gt; för att bygga upp logiska uttryck. Operatorerna &lt;literal&gt;or&lt;/literal&gt; och &lt;literal&gt;and&lt;/literal&gt; är speciella eftersom de evaluerar sina uttryck ett efter ett, så det vanliga tricket för villkorlig evaluering fungerar även här. Till exempel kommer &lt;literal&gt;1 or a=1&lt;/literal&gt; inte att ställa in &lt;literal&gt;a=1&lt;/literal&gt; eftersom det första argumentet var true (sant).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd nyckelorden &lt;literal&gt;not&lt;/literal&gt;, &lt;literal&gt;and&lt;/literal&gt;, &lt;literal&gt;or&lt;/literal&gt; och &lt;literal&gt;xor&lt;/literal&gt; för att skapa logiska uttryck. Operatorerna &lt;literal&gt;or&lt;/literal&gt; och &lt;literal&gt;and&lt;/literal&gt; utvärderar sina argument ett i taget, så det vanliga knepet med villkorlig utvärdering fungerar även här. Exempelvis utför &lt;literal&gt;1 or a=1&lt;/literal&gt; inte tilldelningen &lt;literal&gt;a=1&lt;/literal&gt;, eftersom det första argumentet är sant.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Global Variables and Scope of Variables</seg></tuv>
-      <tuv xml:lang="sv"><seg>Globala variabler och räckvidd för variabler</seg></tuv>
+      <tuv xml:lang="sv"><seg>Globala variabler och variablers räckvidd</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>GEL is a &lt;ulink url="https://en.wikipedia.org/wiki/Scope_%28programming%29"&gt; dynamically scoped language&lt;/ulink&gt;. We will explain what this means below. That is, normal variables and functions are dynamically scoped. The exception are &lt;link linkend="genius-gel-parameters"&gt;parameter variables&lt;/link&gt;, which are always global.</seg></tuv>
-      <tuv xml:lang="sv"><seg>GEL är ett &lt;ulink url="https://en.wikipedia.org/wiki/Scope_%28programming%29"&gt; språk med dynamisk räckvidd&lt;/ulink&gt;. Vi kommer att förklara vad detta betyder nedan. Det betyder att normala variabler och funktioner har dynamisk räckvidd. Undantaget är &lt;link linkend="genius-gel-parameters"&gt;parametervariabler&lt;/link&gt; som alltid är globala.</seg></tuv>
+      <tuv xml:lang="sv"><seg>GEL är ett &lt;ulink url="https://en.wikipedia.org/wiki/Scope_%28programming%29"&gt;språk med dynamisk räckvidd&lt;/ulink&gt;. Nedan förklarar vi vad det innebär. Vanliga variabler och funktioner har alltså dynamisk räckvidd. Undantaget är &lt;link linkend="genius-gel-parameters"&gt;parametervariabler&lt;/link&gt;, som alltid är globala.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896357,7 +896357,7 @@ f();
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Like most programming languages, GEL has different types of variables. Normally when a variable is defined in a function, it is visible from that function and from all functions that are called (all higher contexts). For example, suppose a function &lt;function&gt;f&lt;/function&gt; defines a variable &lt;varname&gt;a&lt;/varname&gt; and then calls function &lt;function&gt;g&lt;/function&gt;. Then function &lt;function&gt;g&lt;/function&gt; can reference &lt;varname&gt;a&lt;/varname&gt;. But once &lt;function&gt;f&lt;/function&gt; returns, the variable &lt;varname&gt;a&lt;/varname&gt; goes out of scope. For example, the following code will print out 5. The function &lt;function&gt;g&lt;/function&gt; cannot be called on the top level (outside &lt;function&gt;f&lt;/function&gt; as &lt;varname&gt;a&lt;/varname&gt; will not be defined). &lt;_:programlisting-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Som de flesta programmeringsspråk har GEL olika typer av variabler. Normalt då en variabel är definierad i en funktion är den synlig från den funktionen och från alla funktioner som anropas (alla högre kontexter). Anta till exempel att en funktion &lt;function&gt;f&lt;/function&gt; definierar en variabel &lt;varname&gt;a&lt;/varname&gt; och sedan anropar funktionen &lt;function&gt;g&lt;/function&gt;. Då kan funktionen &lt;function&gt;g&lt;/function&gt; referera till &lt;varname&gt;a&lt;/varname&gt;. Men då &lt;function&gt;f&lt;/function&gt; returnerar, går variabeln &lt;varname&gt;a&lt;/varname&gt; utom räckvidd. Till exempel kommer den följande koden att skriva ut 5. Funktionen &lt;function&gt;g&lt;/function&gt; kan inte anropas på toppnivån (utanför &lt;function&gt;f&lt;/function&gt; eftersom &lt;varname&gt;a&lt;/varname&gt; inte kommer vara definierad). &lt;_:programlisting-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Som de flesta programmeringsspråk har GEL flera variabeltyper. När en variabel definieras i en funktion är den vanligtvis synlig i den funktionen och i alla funktioner som den anropar (alla högre anropskontexter). Anta till exempel att en funktion &lt;function&gt;f&lt;/function&gt; definierar variabeln &lt;varname&gt;a&lt;/varname&gt; och sedan anropar funktionen &lt;function&gt;g&lt;/function&gt;. Då kan &lt;function&gt;g&lt;/function&gt; referera till &lt;varname&gt;a&lt;/varname&gt;. När &lt;function&gt;f&lt;/function&gt; returnerar faller &lt;varname&gt;a&lt;/varname&gt; utanför räckvidden. Följande kod skriver till exempel ut 5. Funktionen &lt;function&gt;g&lt;/function&gt; kan inte anropas på toppnivån (utanför &lt;function&gt;f&lt;/function&gt;), eftersom &lt;varname&gt;a&lt;/varname&gt; då inte är definierad. &lt;_:programlisting-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -896375,12 +896375,12 @@ f();
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>If you define a variable inside a function it will override any variables defined in calling functions. For example, we modify the above code and write: &lt;_:programlisting-1/&gt; This code will still print out 5. But if you call &lt;function&gt;g&lt;/function&gt; outside of &lt;function&gt;f&lt;/function&gt; then you will get a printout of 10. Note that setting &lt;varname&gt;a&lt;/varname&gt; to 5 inside &lt;function&gt;f&lt;/function&gt; does not change the value of &lt;varname&gt;a&lt;/varname&gt; at the top (global) level, so if you now check the value of &lt;varname&gt;a&lt;/varname&gt; it will still be 10.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om du definierar en variabel inuti en funktion kommer den åsidosätta variabler definierade i anropande funktioner. Som ett exempel modifierar vi koden ovan och skriver: &lt;_:programlisting-1/&gt; Denna kod kommer fortfarande skriva ut 5. Men om du anropar &lt;function&gt;g&lt;/function&gt; utanför &lt;function&gt;f&lt;/function&gt; kommer du få utskriften 10. Observera att ställa in &lt;varname&gt;a&lt;/varname&gt; till 5 inuti &lt;function&gt;f&lt;/function&gt; inte ändrar värdet på &lt;varname&gt;a&lt;/varname&gt; på toppnivån (globalt), så om du nu kontrollerar värdet på &lt;varname&gt;a&lt;/varname&gt; kommer det fortfarande vara 10.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du definierar en variabel inuti en funktion åsidosätter den variabler med samma namn som definierats i anropande funktioner. Till exempel ändrar vi koden ovan så här: &lt;_:programlisting-1/&gt; Koden skriver fortfarande ut 5. Om du däremot anropar &lt;function&gt;g&lt;/function&gt; utanför &lt;function&gt;f&lt;/function&gt; skrivs 10 ut. Observera att tilldelningen av värdet 5 till &lt;varname&gt;a&lt;/varname&gt; inuti &lt;function&gt;f&lt;/function&gt; inte ändrar värdet på &lt;varname&gt;a&lt;/varname&gt; på toppnivån (globalt). Om du sedan kontrollerar värdet på &lt;varname&gt;a&lt;/varname&gt; är det fortfarande 10.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Function arguments are exactly like variables defined inside the function, except that they are initialized with the value that was passed to the function. Other than this point, they are treated just like all other variables defined inside the function.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Funktionsargument är exakt som variabler definierade i funktionen, förutom att de initieras med värdet som skickats till funktionen. Förutom denna punkt behandlas de precis som alla andra variabler som definieras i funktionen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Funktionsargument fungerar precis som variabler som definieras i funktionen, men initieras med värdet som skickades som argument. I övrigt behandlas de på samma sätt som alla andra variabler som definieras i funktionen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
