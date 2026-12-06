@@ -901337,7 +901337,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return an identity matrix of a given size, that is &lt;varname&gt;n&lt;/varname&gt; by &lt;varname&gt;n&lt;/varname&gt;. If &lt;varname&gt;n&lt;/varname&gt; is zero, returns &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera identitetsmatris av given storlek, det vill säga &lt;varname&gt;n&lt;/varname&gt;×&lt;varname&gt;n&lt;/varname&gt;. Om &lt;varname&gt;n&lt;/varname&gt; är noll returneras &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera en identitetsmatris av den angivna storleken, det vill säga &lt;varname&gt;n&lt;/varname&gt;×&lt;varname&gt;n&lt;/varname&gt;. Om &lt;varname&gt;n&lt;/varname&gt; är noll returneras &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901352,12 +901352,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>IndexComplement (vec,msize)</seg></tuv>
-      <tuv xml:lang="sv"><seg>IndexComplement (vek,mstorl)</seg></tuv>
+      <tuv xml:lang="sv"><seg>IndexComplement (vektor,matrisstorlek)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return the index complement of a vector of indexes. Everything is one based. For example for vector &lt;userinput&gt;[2,3]&lt;/userinput&gt; and size &lt;userinput&gt;5&lt;/userinput&gt;, we return &lt;userinput&gt;[1,4,5]&lt;/userinput&gt;. If &lt;varname&gt;msize&lt;/varname&gt; is 0, we always return &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera indexkomplementet av en vektor med index. Allt är i basen ett. Till exempel för vektorn &lt;userinput&gt;[2,3]&lt;/userinput&gt; och storlek &lt;userinput&gt;5&lt;/userinput&gt; returnerar vi &lt;userinput&gt;[1,4,5]&lt;/userinput&gt;. Om &lt;varname&gt;mstorl&lt;/varname&gt; är 0, returnerar vi alltid &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar komplementet till en vektor med index. Indexeringen börjar på ett. Till exempel: för vektorn &lt;userinput&gt;[2,3]&lt;/userinput&gt; och storleken &lt;userinput&gt;5&lt;/userinput&gt; returneras &lt;userinput&gt;[1,4,5]&lt;/userinput&gt;. Om &lt;varname&gt;matrisstorlek&lt;/varname&gt; är 0 returneras alltid &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901372,7 +901372,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Is a matrix diagonal.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Är en matris diagonal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om en matris är diagonal.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901392,7 +901392,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if a matrix is the identity matrix. Automatically returns &lt;constant&gt;false&lt;/constant&gt; if the matrix is not square. Also works on numbers, in which case it is equivalent to &lt;userinput&gt;x==1&lt;/userinput&gt;. When &lt;varname&gt;x&lt;/varname&gt; is &lt;constant&gt;null&lt;/constant&gt; (we could think of that as a 0 by 0 matrix), no error is generated and &lt;constant&gt;false&lt;/constant&gt; is returned.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om en matris är identitetsmatrisen. Returnerar automatiskt &lt;constant&gt;false&lt;/constant&gt; om matrisen inte är kvadratisk. Fungerar också på tal, i vilket fall den är ekvivalent med &lt;userinput&gt;x==1&lt;/userinput&gt;. Då &lt;varname&gt;x&lt;/varname&gt; är &lt;constant&gt;null&lt;/constant&gt; (vi kan tänka oss detta som en 0×0-matris), genereras inget fel och &lt;constant&gt;false&lt;/constant&gt; returneras.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om en matris är en identitetsmatris. Om matrisen inte är kvadratisk returneras alltid &lt;constant&gt;false&lt;/constant&gt;. Funktionen fungerar även på tal. Då motsvarar den &lt;userinput&gt;x==1&lt;/userinput&gt;. Om &lt;varname&gt;x&lt;/varname&gt; är &lt;constant&gt;null&lt;/constant&gt; (vilket kan ses som en 0×0-matris) genereras inget fel, utan &lt;constant&gt;false&lt;/constant&gt; returneras.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901407,7 +901407,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Is a matrix lower triangular. That is, are all the entries above the diagonal zero.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Är en matris nedåt triangulär. Det vill säga, är alla poster ovanför diagonalen noll.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om en matris är undre triangulär, det vill säga om alla element ovanför diagonalen är noll.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901422,7 +901422,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if a matrix is a matrix of integers (non-complex).</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om en matris är en matris med heltal (icke-komplex).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om matrisen bara innehåller heltal (inga komplexa tal).</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901437,7 +901437,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if a matrix is non-negative, that is if each element is non-negative. Do not confuse positive matrices with positive semi-definite matrices.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om en matris är icke-negativ, det vill säga om varje element är icke-negativt. Förväxla inte positiva matriser med positivt semidefinita matriser.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om matrisen är icke-negativ, det vill säga om varje element är icke-negativt. Förväxla inte positiva matriser med positivt semidefinita matriser.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
