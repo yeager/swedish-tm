@@ -897139,12 +897139,12 @@ b = [ a,  10
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>In general when Genius computes the basis of a certain vectorspace (for example with the &lt;link linkend="gel-function-NullSpace"&gt;&lt;function&gt;NullSpace&lt;/function&gt;&lt;/link&gt;) it will give the basis as a matrix, in which the columns are the vectors of the basis. That is, when Genius talks of a linear subspace it means a matrix whose column space is the given linear subspace.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Allmänt då Genius beräknar basen av ett särskilt vektorrum (till exempel med &lt;link linkend="gel-function-NullSpace"&gt;&lt;function&gt;NullSpace&lt;/function&gt;&lt;/link&gt;) kommer det ge basen som en matris, i vilken kolumnerna är vektorerna för basen. Det vill säga att då Genius pratar om ett linjärt underrum menar det en matris vars kolumnrum är det angivna linjära underrummet.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I allmänhet returnerar Genius en bas för ett vektorrum (till exempel med &lt;link linkend="gel-function-NullSpace"&gt;&lt;function&gt;NullSpace&lt;/function&gt;&lt;/link&gt;) i form av en matris vars kolumner är basvektorerna. När Genius talar om ett linjärt underrum avses alltså en matris vars kolumnrum är det aktuella underrummet.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>It should be noted that Genius can remember certain properties of a matrix. For example, it will remember that a matrix is in row reduced form. If many calls are made to functions that internally use row reduced form of the matrix, we can just row reduce the matrix beforehand once. Successive calls to &lt;link linkend="gel-function-rref"&gt;&lt;function&gt;rref&lt;/function&gt;&lt;/link&gt; will be very fast.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Det bör noteras att Genius kan komma ihåg vissa egenskaper hos en matris. Till exempel kommer det att komma ihåg att en matris är i radreducerad form. Om många anrop görs till funktioner som internt använder radreducerad form av matrisen kan vi helt enkelt först radreducera matrisen en gång. Upprepade anrop till &lt;link linkend="gel-function-rref"&gt;&lt;function&gt;rref&lt;/function&gt;&lt;/link&gt; kommer att vara väldigt snabba.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Genius kan komma ihåg vissa egenskaper hos en matris. Den kan till exempel komma ihåg att en matris redan är radreducerad. Om du anropar flera funktioner som internt använder matrisens radreducerade form kan du radreducera matrisen en gång i förväg. Därefter går upprepade anrop till &lt;link linkend="gel-function-rref"&gt;&lt;function&gt;rref&lt;/function&gt;&lt;/link&gt; mycket snabbt.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897154,7 +897154,7 @@ b = [ a,  10
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Currently Genius can handle polynomials of one variable written out as vectors, and do some basic operations with these. It is planned to expand this support further.</seg></tuv>
-      <tuv xml:lang="sv"><seg>För närvarande kan Genius hantera polynom i en variabel utskrivna som vektorer, och utföra några grundläggande operationer med dessa. Det finns planer för att utöka detta stöd vidare.</seg></tuv>
+      <tuv xml:lang="sv"><seg>För närvarande kan Genius hantera polynom i en variabel som representeras av vektorer och utföra några grundläggande operationer på dem. Stödet planeras byggas ut.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897178,7 +897178,7 @@ b = [ a,  10
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Currently polynomials in one variable are just horizontal vectors with value only nodes. The power of the term is the position in the vector, with the first position being 0. So, &lt;_:programlisting-1/&gt; translates to a polynomial of &lt;_:programlisting-2/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>För närvarande är polynom i en variabel bara horisontella vektorer med värden som noder. Potensen av termen är positionen i vektorn, med den första positionen som 0. Så, &lt;_:programlisting-1/&gt; översätts till polynomet &lt;_:programlisting-2/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>För närvarande representeras polynom i en variabel som horisontella vektorer med värden i noderna. Termens exponent är dess position i vektorn, där den första positionen är 0. Det betyder att &lt;_:programlisting-1/&gt; motsvarar polynomet &lt;_:programlisting-2/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897206,17 +897206,17 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>You can add, subtract and multiply polynomials using the &lt;link linkend="gel-function-AddPoly"&gt;&lt;function&gt;AddPoly&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-SubtractPoly"&gt;&lt;function&gt;SubtractPoly&lt;/function&gt;&lt;/link&gt;, and &lt;link linkend="gel-function-MultiplyPoly"&gt;&lt;function&gt;MultiplyPoly&lt;/function&gt;&lt;/link&gt; functions respectively. You can print a polynomial using the &lt;link linkend="gel-function-PolyToString"&gt;&lt;function&gt;PolyToString&lt;/function&gt;&lt;/link&gt; function. For example, &lt;_:programlisting-1/&gt; gives &lt;_:programlisting-2/&gt; You can also get a function representation of the polynomial so that you can evaluate it. This is done by using &lt;link linkend="gel-function-PolyToFunction"&gt;&lt;function&gt;PolyToFunction&lt;/function&gt;&lt;/link&gt;, which returns an anonymous function. &lt;_:programlisting-3/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Du kan addera, subtrahera och multiplicera polynom med funktionerna &lt;link linkend="gel-function-AddPoly"&gt;&lt;function&gt;AddPoly&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-SubtractPoly"&gt;&lt;function&gt;SubtractPoly&lt;/function&gt;&lt;/link&gt; respektive &lt;link linkend="gel-function-MultiplyPoly"&gt;&lt;function&gt;MultiplyPoly&lt;/function&gt;&lt;/link&gt;. Du kan skriva ut ett polynom med funktionen &lt;link linkend="gel-function-PolyToString"&gt;&lt;function&gt;PolyToString&lt;/function&gt;&lt;/link&gt;. Till exempel, &lt;_:programlisting-1/&gt; ger &lt;_:programlisting-2/&gt; Du kan också få en funktionsrepresentation av polynomet så att du kan beräkna det. Detta görs genom &lt;link linkend="gel-function-PolyToFunction"&gt;&lt;function&gt;PolyToFunction&lt;/function&gt;&lt;/link&gt; som returnerar en anonym funktion. &lt;_:programlisting-3/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan addera, subtrahera och multiplicera polynom med funktionerna &lt;link linkend="gel-function-AddPoly"&gt;&lt;function&gt;AddPoly&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-SubtractPoly"&gt;&lt;function&gt;SubtractPoly&lt;/function&gt;&lt;/link&gt; respektive &lt;link linkend="gel-function-MultiplyPoly"&gt;&lt;function&gt;MultiplyPoly&lt;/function&gt;&lt;/link&gt;. Funktionen &lt;link linkend="gel-function-PolyToString"&gt;&lt;function&gt;PolyToString&lt;/function&gt;&lt;/link&gt; formaterar ett polynom som en sträng. Till exempel ger &lt;_:programlisting-1/&gt; resultatet &lt;_:programlisting-2/&gt; Du kan också omvandla polynomet till en funktion för att utvärdera det. Funktionen &lt;link linkend="gel-function-PolyToFunction"&gt;&lt;function&gt;PolyToFunction&lt;/function&gt;&lt;/link&gt; returnerar en anonym funktion. &lt;_:programlisting-3/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>It is also possible to find roots of polynomials of degrees 1 through 4 by using the function &lt;link linkend="gel-function-PolynomialRoots"&gt;&lt;function&gt;PolynomialRoots&lt;/function&gt;&lt;/link&gt;, which calls the appropriate formula function. Higher degree polynomials must be converted to functions and solved numerically using a function such as &lt;link linkend="gel-function-FindRootBisection"&gt;&lt;function&gt;FindRootBisection&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-FindRootFalsePosition"&gt;&lt;function&gt;FindRootFalsePosition&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-FindRootMullersMethod"&gt;&lt;function&gt;FindRootMullersMethod&lt;/function&gt;&lt;/link&gt;, or &lt;link linkend="gel-function-FindRootSecant"&gt;&lt;function&gt;FindRootSecant&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Det är också möjligt att hitta rötter för polynom av grad 1 till 4 med funktionen &lt;link linkend="gel-function-PolynomialRoots"&gt;&lt;function&gt;PolynomialRoots&lt;/function&gt;&lt;/link&gt;, som anropar lämplig formelfunktion. Polynom av högre grad måste konverteras till funktioner och lösas numeriskt med en funktion som &lt;link linkend="gel-function-FindRootBisection"&gt;&lt;function&gt;FindRootBisection&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-FindRootFalsePosition"&gt;&lt;function&gt;FindRootFalsePosition&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-FindRootMullersMethod"&gt;&lt;function&gt;FindRootMullersMethod&lt;/function&gt;&lt;/link&gt; eller &lt;link linkend="gel-function-FindRootSecant"&gt;&lt;function&gt;FindRootSecant&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rötterna till polynom av grad 1 till och med 4 kan beräknas med funktionen &lt;link linkend="gel-function-PolynomialRoots"&gt;&lt;function&gt;PolynomialRoots&lt;/function&gt;&lt;/link&gt;, som använder lämplig formel. Polynom av högre grad måste omvandlas till funktioner och lösas numeriskt, till exempel med &lt;link linkend="gel-function-FindRootBisection"&gt;&lt;function&gt;FindRootBisection&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-FindRootFalsePosition"&gt;&lt;function&gt;FindRootFalsePosition&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-FindRootMullersMethod"&gt;&lt;function&gt;FindRootMullersMethod&lt;/function&gt;&lt;/link&gt; eller &lt;link linkend="gel-function-FindRootSecant"&gt;&lt;function&gt;FindRootSecant&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>See &lt;xref linkend="genius-gel-function-list-polynomials"/&gt; in the function list for the rest of functions acting on polynomials.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Se &lt;xref linkend="genius-gel-function-list-polynomials"/&gt; i funktionslistan för resten av funktionerna som arbetar på polynom.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Se &lt;xref linkend="genius-gel-function-list-polynomials"/&gt; i funktionslistan för övriga funktioner som arbetar med polynom.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897226,7 +897226,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Genius has some basic set theoretic functionality built in. Currently a set is just a vector (or a matrix). Every distinct object is treated as a different element.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Genius har viss grundläggande mängdteoretisk funktionalitet inbyggd. För närvarande är en mängd bara en vektor (eller en matris). Varje distinkt objekt behandlas som ett eget element.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Genius har inbyggt grundläggande stöd för mängdlära. För närvarande representeras en mängd bara som en vektor (eller en matris). Varje unikt objekt behandlas som ett eget element.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897236,7 +897236,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Just like vectors, objects in sets can include numbers, strings, &lt;constant&gt;null&lt;/constant&gt;, matrices and vectors. It is planned in the future to have a dedicated type for sets, rather than using vectors. Note that floating point numbers are distinct from integers, even if they appear the same. That is, Genius will treat &lt;constant&gt;0&lt;/constant&gt; and &lt;constant&gt;0.0&lt;/constant&gt; as two distinct elements. The &lt;constant&gt;null&lt;/constant&gt; is treated as an empty set.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Precis som vektorer kan objekt i mängder inkludera tal, strängar, &lt;constant&gt;null&lt;/constant&gt;, matriser och vektorer. Det planeras att i framtiden ha en enkom typ för mängder, snarare än att använda vektorer. Observera att flyttal skiljer sig åt från heltal även om de verkar vara lika. Det vill säga Genius behandlar &lt;constant&gt;0&lt;/constant&gt; och &lt;constant&gt;0.0&lt;/constant&gt; som två olika element. &lt;constant&gt;null&lt;/constant&gt; behandlas som en tom mängd.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Precis som vektorer kan mängder innehålla tal, strängar, &lt;constant&gt;null&lt;/constant&gt;, matriser och vektorer. På sikt är det tänkt att mängder ska få en egen datatyp i stället för att representeras med vektorer. Flyttal skiljer sig från heltal även när de ser likadana ut. Genius behandlar alltså &lt;constant&gt;0&lt;/constant&gt; och &lt;constant&gt;0.0&lt;/constant&gt; som två skilda element. &lt;constant&gt;null&lt;/constant&gt; behandlas som den tomma mängden.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897250,7 +897250,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>To build a set out of a vector, use the &lt;link linkend="gel-function-MakeSet"&gt;&lt;function&gt;MakeSet&lt;/function&gt;&lt;/link&gt; function. Currently, it will just return a new vector where every element is unique. &lt;_:screen-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>För att skapa en mängd från en vektor, använd funktionen &lt;link linkend="gel-function-MakeSet"&gt;&lt;function&gt;MakeSet&lt;/function&gt;&lt;/link&gt;. För närvarande kommer den bara att returnera en ny vektor där varje element är unikt. &lt;_:screen-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa en mängd utifrån en vektor med funktionen &lt;link linkend="gel-function-MakeSet"&gt;&lt;function&gt;MakeSet&lt;/function&gt;&lt;/link&gt;. För närvarande returnerar funktionen en ny vektor där alla element är unika. &lt;_:screen-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897264,7 +897264,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Similarly there are functions &lt;link linkend="gel-function-Union"&gt;&lt;function&gt;Union&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-Intersection"&gt;&lt;function&gt;Intersection&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-SetMinus"&gt;&lt;function&gt;SetMinus&lt;/function&gt;&lt;/link&gt;, which are rather self explanatory. For example: &lt;_:screen-1/&gt; Note that no order is guaranteed for the return values. If you wish to sort the vector you should use the &lt;link linkend="gel-function-SortVector"&gt;&lt;function&gt;SortVector&lt;/function&gt;&lt;/link&gt; function.</seg></tuv>
-      <tuv xml:lang="sv"><seg>På liknande sätt finns funktionerna &lt;link linkend="gel-function-Union"&gt;&lt;function&gt;Union&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-Intersection"&gt;&lt;function&gt;Intersection&lt;/function&gt;&lt;/link&gt; och &lt;link linkend="gel-function-SetMinus"&gt;&lt;function&gt;SetMinus&lt;/function&gt;&lt;/link&gt;, som är ganska självförklarande. Till exempel: &lt;_:screen-1/&gt; Observera att ingen ordning garanteras för returvärdena. Om du vill sortera vektorn bör du använda funktionen &lt;link linkend="gel-function-SortVector"&gt;&lt;function&gt;SortVector&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns också funktionerna &lt;link linkend="gel-function-Union"&gt;&lt;function&gt;Union&lt;/function&gt;&lt;/link&gt;, &lt;link linkend="gel-function-Intersection"&gt;&lt;function&gt;Intersection&lt;/function&gt;&lt;/link&gt; och &lt;link linkend="gel-function-SetMinus"&gt;&lt;function&gt;SetMinus&lt;/function&gt;&lt;/link&gt;; namnen beskriver vad de gör. Till exempel: &lt;_:screen-1/&gt; Resultatets ordning är inte garanterad. Om du vill sortera vektorn använder du funktionen &lt;link linkend="gel-function-SortVector"&gt;&lt;function&gt;SortVector&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897278,7 +897278,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>For testing membership, there are functions &lt;link linkend="gel-function-IsIn"&gt;&lt;function&gt;IsIn&lt;/function&gt;&lt;/link&gt; and &lt;link linkend="gel-function-IsSubset"&gt;&lt;function&gt;IsSubset&lt;/function&gt;&lt;/link&gt;, which return a boolean value. For example: &lt;_:screen-1/&gt; The input &lt;userinput&gt;IsIn(x,X)&lt;/userinput&gt; is equivalent to &lt;userinput&gt;IsSubset([x],X)&lt;/userinput&gt;. Note that since the empty set is a subset of every set, &lt;userinput&gt;IsSubset(null,X)&lt;/userinput&gt; is always true.</seg></tuv>
-      <tuv xml:lang="sv"><seg>För att testa medlemskap finns funktionerna &lt;link linkend="gel-function-IsIn"&gt;&lt;function&gt;IsIn&lt;/function&gt;&lt;/link&gt; och &lt;link linkend="gel-function-IsSubset"&gt;&lt;function&gt;IsSubset&lt;/function&gt;&lt;/link&gt; vilka returnerar ett booleskt värde. Till exempel: &lt;_:screen-1/&gt; Inmatningen &lt;userinput&gt;IsIn(x,X)&lt;/userinput&gt; är ekvivalent med &lt;userinput&gt;IsSubset([x],X)&lt;/userinput&gt;. Observera att eftersom den tomma mängden är en delmängd av varje mängd så är &lt;userinput&gt;IsSubset(null,X)&lt;/userinput&gt; alltid true (sann).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Funktionerna &lt;link linkend="gel-function-IsIn"&gt;&lt;function&gt;IsIn&lt;/function&gt;&lt;/link&gt; och &lt;link linkend="gel-function-IsSubset"&gt;&lt;function&gt;IsSubset&lt;/function&gt;&lt;/link&gt; testar om ett element ingår i en mängd och returnerar ett booleskt värde. Exempel: &lt;_:screen-1/&gt; Anropet &lt;userinput&gt;IsIn(x,X)&lt;/userinput&gt; motsvarar &lt;userinput&gt;IsSubset([x],X)&lt;/userinput&gt;. Eftersom den tomma mängden är en delmängd av alla mängder är &lt;userinput&gt;IsSubset(null,X)&lt;/userinput&gt; alltid sant.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
