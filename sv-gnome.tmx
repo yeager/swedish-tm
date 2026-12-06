@@ -895111,7 +895111,7 @@ du skriver långsammare.</seg></tuv>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>There is a special value called &lt;constant&gt;null&lt;/constant&gt;. No operations can be performed on it, and nothing is printed when it is returned. Therefore, &lt;constant&gt;null&lt;/constant&gt; is useful when you do not want output from an expression. The value &lt;constant&gt;null&lt;/constant&gt; can be obtained as an expression when you type &lt;literal&gt;.&lt;/literal&gt;, the constant &lt;constant&gt;null&lt;/constant&gt; or nothing. By nothing we mean that if you end an expression with a separator &lt;literal&gt;;&lt;/literal&gt;, it is equivalent to ending it with a separator followed by a &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Det finns ett speciellt värde som kallas &lt;constant&gt;null&lt;/constant&gt;. Inga operationer kan be utföras på det, och inget skrivs ut då det returneras. Därför är &lt;constant&gt;null&lt;/constant&gt; användbart då du inte vill ha utdata från ett uttryck. Värdet &lt;constant&gt;null&lt;/constant&gt; kan erhållas som ett uttryck då du skriver &lt;literal&gt;.&lt;/literal&gt;, konstanten &lt;constant&gt;null&lt;/constant&gt; eller ingenting. Med ingenting menar vi att om du avslutar ett uttryck med en avskiljare &lt;literal&gt;;&lt;/literal&gt; är det ekvivalent med att avsluta det med en avskiljare följt av ett &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det finns ett specialvärde som kallas &lt;constant&gt;null&lt;/constant&gt;. Inga operationer kan utföras på det, och inget skrivs ut när det returneras. &lt;constant&gt;null&lt;/constant&gt; är därför användbart när du inte vill ha någon utdata från ett uttryck. Du får värdet &lt;constant&gt;null&lt;/constant&gt; genom att skriva &lt;literal&gt;.&lt;/literal&gt;, konstanten &lt;constant&gt;null&lt;/constant&gt; eller ingenting. Med ingenting menar vi att om du avslutar ett uttryck med separatorn &lt;literal&gt;;&lt;/literal&gt;, motsvarar det att avsluta det med separatorn följd av &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895130,7 +895130,7 @@ x=5;
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Some functions return &lt;constant&gt;null&lt;/constant&gt; when no value can be returned or an error happened. Also &lt;constant&gt;null&lt;/constant&gt; is used as an empty vector or matrix, or an empty reference.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Vissa funktioner returnerar &lt;constant&gt;null&lt;/constant&gt; då inget värde kan returneras eller då ett fel uppstått. &lt;constant&gt;null&lt;/constant&gt; används också som en tom vektor eller matris, eller en tom referens.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vissa funktioner returnerar &lt;constant&gt;null&lt;/constant&gt; när de inte kan returnera något värde eller när ett fel inträffar. &lt;constant&gt;null&lt;/constant&gt; används också för att representera en tom vektor eller matris, eller en tom referens.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895161,7 +895161,7 @@ x=5;
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>To evaluate a variable by itself, just enter the name of the variable. This will return the value of the variable. You can use a variable anywhere you would normally use a number or string. In addition, variables are necessary when defining functions that take arguments (see &lt;xref linkend="genius-gel-functions-defining"/&gt;).</seg></tuv>
-      <tuv xml:lang="sv"><seg>För att evaluera en ensam variabel skriver du bara in namnet på variabeln. Detta returnerar variabelns värde. Du kan använda en variabel var som helst där du vanligen skulle använda ett tal eller en sträng. Dessutom är variabler nödvändiga då man definierar funktioner som tar argument (se &lt;xref linkend="genius-gel-functions-defining"/&gt;).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du vill hämta värdet på en variabel skriver du bara variabelns namn. Då returneras variabelns värde. Du kan använda en variabel på samma ställen där du annars skulle använda ett tal eller en sträng. Variabler behövs dessutom när du definierar funktioner som tar argument (se &lt;xref linkend="genius-gel-functions-defining"/&gt;).</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895186,7 +895186,7 @@ x=5;
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Setting Variables</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ställa in variabler</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tilldela värden till variabler</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895221,17 +895221,17 @@ x := 3
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>To assign a value to a variable, use the &lt;literal&gt;=&lt;/literal&gt; or &lt;literal&gt;:=&lt;/literal&gt; operators. These operators set the value of the variable and return the value you set, so you can do things like &lt;_:programlisting-1/&gt; This will set &lt;varname&gt;b&lt;/varname&gt; to 5 and then also set &lt;varname&gt;a&lt;/varname&gt; to 5.</seg></tuv>
-      <tuv xml:lang="sv"><seg>För att tilldela ett värde till en variabel, använd operatorerna &lt;literal&gt;=&lt;/literal&gt; eller &lt;literal&gt;:=&lt;/literal&gt;. Dessa operatorer ställer in värdet på variabeln och returnerar värdet som du ställt in, så du kan göra saker som &lt;_:programlisting-1/&gt; Detta kommer ställa in &lt;varname&gt;b&lt;/varname&gt; till 5 och sedan även ställa in &lt;varname&gt;a&lt;/varname&gt; till 5.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Använd operatorn &lt;literal&gt;=&lt;/literal&gt; eller &lt;literal&gt;:=&lt;/literal&gt; för att tilldela ett värde till en variabel. Operatorerna tilldelar variabeln värdet och returnerar det. Du kan därför till exempel skriva &lt;_:programlisting-1/&gt;. Då tilldelas &lt;varname&gt;b&lt;/varname&gt; värdet 5 och därefter tilldelas &lt;varname&gt;a&lt;/varname&gt; värdet 5.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The &lt;literal&gt;=&lt;/literal&gt; and &lt;literal&gt;:=&lt;/literal&gt; operators can both be used to set variables. The difference between them is that the &lt;literal&gt;:=&lt;/literal&gt; operator always acts as an assignment operator, whereas the &lt;literal&gt;=&lt;/literal&gt; operator may be interpreted as testing for equality when used in a context where a Boolean expression is expected.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Operatorerna &lt;literal&gt;=&lt;/literal&gt; och &lt;literal&gt;:=&lt;/literal&gt; kan båda användas för att ställa in variabler. Skillnaden mellan dem är att &lt;literal&gt;:=&lt;/literal&gt;-operatorn alltid beter sig som en tilldelningsoperator medan &lt;literal&gt;=&lt;/literal&gt;-operatorn kan tolkas som ett test för likhet då den används i en kontext där ett booleskt uttryck förväntas.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Operatorerna &lt;literal&gt;=&lt;/literal&gt; och &lt;literal&gt;:=&lt;/literal&gt; kan båda användas för att tilldela värden till variabler. Skillnaden är att operatorn &lt;literal&gt;:=&lt;/literal&gt; alltid används för tilldelning, medan operatorn &lt;literal&gt;=&lt;/literal&gt; kan tolkas som en jämförelse när den används där ett booleskt uttryck förväntas.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>For more information about the scope of variables, that is when are what variables visible, see &lt;xref linkend="genius-gel-variables-global"/&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>För mer information om variablers räckvidd, det vill säga när vilka variabler är synliga, se &lt;xref linkend="genius-gel-variables-global"/&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>För mer information om variablers räckvidd, alltså vilka variabler som är synliga och var, se &lt;xref linkend="genius-gel-variables-global"/&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895241,7 +895241,7 @@ x := 3
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>GEL has a number of built-in ‘variables’, such as &lt;varname&gt;e&lt;/varname&gt;, &lt;varname&gt;pi&lt;/varname&gt; or &lt;varname&gt;GoldenRatio&lt;/varname&gt;. These are widely used constants with a preset value, and they cannot be assigned new values. There are a number of other built-in variables. See &lt;xref linkend="genius-gel-function-list-constants"/&gt; for a full list. Note that &lt;varname&gt;i&lt;/varname&gt; is not by default the square root of negative one (the imaginary number), and is undefined to allow its use as a counter. If you wish to write the imaginary number you need to use &lt;userinput&gt;1i&lt;/userinput&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>GEL har ett antal inbyggda ”variabler”, som &lt;varname&gt;e&lt;/varname&gt;, &lt;varname&gt;pi&lt;/varname&gt; eller &lt;varname&gt;GoldenRatio&lt;/varname&gt;. Dessa är ofta använda konstanter med ett förinställt värde, och de kan inte tilldelas nya värden. Det finns ett antal andra inbyggda variabler. Se &lt;xref linkend="genius-gel-function-list-constants"/&gt; för en fullständig lista. Observera att &lt;varname&gt;i&lt;/varname&gt; som standard inte är kvadratroten av minus ett (det imaginära talet), och har lämnats odefinierad för att kunna användas som en räknare. Om du vill skriva det imaginära talet kommer du behöva använda &lt;userinput&gt;1i&lt;/userinput&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>GEL har flera inbyggda ”variabler”, till exempel &lt;varname&gt;e&lt;/varname&gt;, &lt;varname&gt;pi&lt;/varname&gt; och &lt;varname&gt;GoldenRatio&lt;/varname&gt;. De är ofta använda konstanter med förinställda värden, som inte kan ändras. Det finns också andra inbyggda variabler. Se &lt;xref linkend="genius-gel-function-list-constants"/&gt; för en fullständig lista. Observera att &lt;varname&gt;i&lt;/varname&gt; som standard inte är kvadratroten ur minus ett (det imaginära talet) utan är odefinierad, så att den kan användas som räknare. Om du vill skriva det imaginära talet måste du använda &lt;userinput&gt;1i&lt;/userinput&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
