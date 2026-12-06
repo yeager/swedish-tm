@@ -905610,7 +905610,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Calculate the standard deviation of a whole matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna standardavvikelsen för en hel matris.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna standardavvikelsen för alla element i en hel matris.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -905635,12 +905635,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>DividePoly (p,q,&amp;amp;r)</seg></tuv>
-      <tuv xml:lang="sv"><seg>DividePoly (p,q,&amp;amp;r)</seg></tuv>
+      <tuv xml:lang="sv"><seg>DividePoly (p,q,&amp;rest)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Divide two polynomials (as vectors) using long division. Returns the quotient of the two polynomials. The optional argument &lt;varname&gt;r&lt;/varname&gt; is used to return the remainder. The remainder will have lower degree than &lt;varname&gt;q&lt;/varname&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Dividera två polynom (som vektorer) med lång division. Returnerar kvoten av de två polynomen. Det valfria argumentet &lt;varname&gt;r&lt;/varname&gt; används för att returnera resten. Rester kommer ha lägre grad än &lt;varname&gt;q&lt;/varname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Dividera två polynom (representerade som vektorer) med lång division. Funktionen returnerar kvoten. Det valfria argumentet &lt;varname&gt;rest&lt;/varname&gt; används för att returnera resten, som har lägre grad än &lt;varname&gt;q&lt;/varname&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -905660,7 +905660,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if a vector is usable as a polynomial.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om en vektor är användbar som ett polynom.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollera om en vektor kan användas som polynom.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -905685,12 +905685,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>NewtonsMethodPoly (poly,guess,epsilon,maxn)</seg></tuv>
-      <tuv xml:lang="sv"><seg>NewtonsMethodPoly (poly,gissning,epsilon,maxn)</seg></tuv>
+      <tuv xml:lang="sv"><seg>NewtonsMethodPoly (polynom,gissning,epsilon,maxn)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Find a root of a polynomial using Newton's method. &lt;varname&gt;poly&lt;/varname&gt; is the polynomial as a vector and &lt;varname&gt;guess&lt;/varname&gt; is the initial guess. The function returns after two successive values are within &lt;varname&gt;epsilon&lt;/varname&gt; of each other, or after &lt;varname&gt;maxn&lt;/varname&gt; tries, in which case the function returns &lt;constant&gt;null&lt;/constant&gt; indicating failure.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hitta en rot av ett polynom med Newtons metod. &lt;varname&gt;poly&lt;/varname&gt; är polynomet som en vektor och &lt;varname&gt;gissning&lt;/varname&gt; är den ursprungliga gissningen. Funktionen returnerar efter två på varandra följande värden inom &lt;varname&gt;epsilon&lt;/varname&gt; från varandra, eller efter &lt;varname&gt;maxn&lt;/varname&gt; försök, i vilket fall funktionen returnerar &lt;constant&gt;null&lt;/constant&gt; vilket indikerar misslyckande.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hitta ett nollställe till ett polynom med Newtons metod. &lt;varname&gt;polynom&lt;/varname&gt; är polynomet representerat som en vektor och &lt;varname&gt;gissning&lt;/varname&gt; är startvärdet. Funktionen returnerar när skillnaden mellan två på varandra följande värden är mindre än &lt;varname&gt;epsilon&lt;/varname&gt;, eller efter &lt;varname&gt;maxn&lt;/varname&gt; försök. Om försöksgränsen nås returneras &lt;constant&gt;null&lt;/constant&gt; för att ange misslyckande.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -905717,7 +905717,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Take second polynomial (as vector) derivative.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ta andraderivata av polynom (som vektor).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna polynomets andraderivata (polynomet representerat som en vektor).</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -1742929,5 +1742929,11 @@ Skicka synpunkter på översättningen till
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Statistics</seg></tuv>
       <tuv xml:lang="sv"><seg>Statistik</seg></tuv>
+    </tu>
+
+    <tu>
+      <prop type="project">gnome:reviewed/genius/master/help</prop>
+      <tuv xml:lang="en"><seg>Polynomials</seg></tuv>
+      <tuv xml:lang="sv"><seg>Polynom</seg></tuv>
     </tu>
 </body></tmx>
