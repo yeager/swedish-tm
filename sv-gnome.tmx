@@ -905214,7 +905214,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Find root of a function using the secant method. &lt;varname&gt;a&lt;/varname&gt; and &lt;varname&gt;b&lt;/varname&gt; are the initial guess interval, &lt;userinput&gt;f(a)&lt;/userinput&gt; and &lt;userinput&gt;f(b)&lt;/userinput&gt; should have opposite signs. &lt;varname&gt;TOL&lt;/varname&gt; is the desired tolerance and &lt;varname&gt;N&lt;/varname&gt; is the limit on the number of iterations to run, 0 means no limit. The function returns a vector &lt;userinput&gt;[success,value,iteration]&lt;/userinput&gt;, where &lt;varname&gt;success&lt;/varname&gt; is a boolean indicating success, &lt;varname&gt;value&lt;/varname&gt; is the last value computed, and &lt;varname&gt;iteration&lt;/varname&gt; is the number of iterations done.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hitta rot för en funktion med sekantmetoden. &lt;varname&gt;a&lt;/varname&gt; och &lt;varname&gt;b&lt;/varname&gt; är det ursprungliga gissningsintervallet, &lt;userinput&gt;f(a)&lt;/userinput&gt; och &lt;userinput&gt;f(b)&lt;/userinput&gt; måste ha olika tecken. &lt;varname&gt;TOL&lt;/varname&gt; är den önskade toleransen och &lt;varname&gt;N&lt;/varname&gt; är gränsen för hur många iterationer att köra, 0 betyder ingen gräns. Funktionen returnerar en vektor &lt;userinput&gt;[lyckad,värde,iteration]&lt;/userinput&gt;, där &lt;varname&gt;lyckad&lt;/varname&gt; är ett booleskt värde som indikerar om den lyckats, &lt;varname&gt;värde&lt;/varname&gt; är det sista beräknade värdet, och &lt;varname&gt;iteration&lt;/varname&gt; är antalet utförda iterationer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hitta ett nollställe till en funktion med sekantmetoden. &lt;varname&gt;a&lt;/varname&gt; och &lt;varname&gt;b&lt;/varname&gt; anger ändpunkterna för det initiala intervallet; &lt;userinput&gt;f(a)&lt;/userinput&gt; och &lt;userinput&gt;f(b)&lt;/userinput&gt; måste ha olika tecken. &lt;varname&gt;TOL&lt;/varname&gt; är den önskade toleransen och &lt;varname&gt;N&lt;/varname&gt; anger det högsta antalet iterationer; 0 betyder obegränsat. Funktionen returnerar en vektor &lt;userinput&gt;[lyckad,värde,iteration]&lt;/userinput&gt;, där &lt;varname&gt;lyckad&lt;/varname&gt; är ett booleskt värde som anger om beräkningen lyckades, &lt;varname&gt;värde&lt;/varname&gt; är det senast beräknade värdet och &lt;varname&gt;iteration&lt;/varname&gt; anger antalet utförda iterationer.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -905229,7 +905229,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Find zeros using Halley's method. &lt;varname&gt;f&lt;/varname&gt; is the function, &lt;varname&gt;df&lt;/varname&gt; is the derivative of &lt;varname&gt;f&lt;/varname&gt;, and &lt;varname&gt;ddf&lt;/varname&gt; is the second derivative of &lt;varname&gt;f&lt;/varname&gt;. &lt;varname&gt;guess&lt;/varname&gt; is the initial guess. The function returns after two successive values are within &lt;varname&gt;epsilon&lt;/varname&gt; of each other, or after &lt;varname&gt;maxn&lt;/varname&gt; tries, in which case the function returns &lt;constant&gt;null&lt;/constant&gt; indicating failure.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hitta nollpunkter med Halleys metod. &lt;varname&gt;f&lt;/varname&gt; är funktionen, &lt;varname&gt;df&lt;/varname&gt; är derivatan av &lt;varname&gt;f&lt;/varname&gt;, och &lt;varname&gt;ddf&lt;/varname&gt; är andraderivatan av &lt;varname&gt;f&lt;/varname&gt;. &lt;varname&gt;gissning&lt;/varname&gt; är den ursprungliga gissningen. Funktionen returnerar efter att två på varandra följande värden är inom &lt;varname&gt;epsilon&lt;/varname&gt; från varandra, eller efter &lt;varname&gt;maxn&lt;/varname&gt; försök, i vilket fall funktionen returnerar sedan &lt;constant&gt;null&lt;/constant&gt; vilket indikerar misslyckande.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hitta nollställen med Halleys metod. &lt;varname&gt;f&lt;/varname&gt; är funktionen, &lt;varname&gt;df&lt;/varname&gt; är derivatan av &lt;varname&gt;f&lt;/varname&gt; och &lt;varname&gt;ddf&lt;/varname&gt; är andraderivatan av &lt;varname&gt;f&lt;/varname&gt;. &lt;varname&gt;gissning&lt;/varname&gt; är startvärdet. Funktionen returnerar när två på varandra följande värden skiljer sig åt med mindre än &lt;varname&gt;epsilon&lt;/varname&gt;, eller efter &lt;varname&gt;maxn&lt;/varname&gt; försök. Om försöksgränsen nås returneras &lt;constant&gt;null&lt;/constant&gt; för att ange misslyckande.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -905246,7 +905246,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Example to find the square root of 10: &lt;_:screen-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Exempel för att hitta kvadratroten av 10: &lt;_:screen-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exempel på hur du beräknar kvadratroten ur 10: &lt;_:screen-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -905266,7 +905266,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Find zeros using Newton's method. &lt;varname&gt;f&lt;/varname&gt; is the function and &lt;varname&gt;df&lt;/varname&gt; is the derivative of &lt;varname&gt;f&lt;/varname&gt;. &lt;varname&gt;guess&lt;/varname&gt; is the initial guess. The function returns after two successive values are within &lt;varname&gt;epsilon&lt;/varname&gt; of each other, or after &lt;varname&gt;maxn&lt;/varname&gt; tries, in which case the function returns &lt;constant&gt;null&lt;/constant&gt; indicating failure.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hitta nollor med Newtons metod. &lt;varname&gt;f&lt;/varname&gt; är funktionen och &lt;varname&gt;df&lt;/varname&gt; är derivatan av &lt;varname&gt;f&lt;/varname&gt;. &lt;varname&gt;gissning&lt;/varname&gt; är den ursprungliga gissningen. Funktionen returnerar efter två på varandra följande värden inom &lt;varname&gt;epsilon&lt;/varname&gt; från varandra, eller efter &lt;varname&gt;maxn&lt;/varname&gt; försök, i vilket fall funktionen returnerar &lt;constant&gt;null&lt;/constant&gt; vilket indikerar misslyckande.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hitta nollställen med Newtons metod. &lt;varname&gt;f&lt;/varname&gt; är funktionen och &lt;varname&gt;df&lt;/varname&gt; är derivatan av &lt;varname&gt;f&lt;/varname&gt;. &lt;varname&gt;gissning&lt;/varname&gt; är startvärdet. Funktionen returnerar när två på varandra följande värden skiljer sig åt med mindre än &lt;varname&gt;epsilon&lt;/varname&gt;, eller efter &lt;varname&gt;maxn&lt;/varname&gt; försök. Om försöksgränsen nås returneras &lt;constant&gt;null&lt;/constant&gt; för att ange misslyckande.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -905298,12 +905298,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Compute roots of a polynomial (degrees 1 through 4) using one of the formulas for such polynomials. The polynomial should be given as a vector of coefficients. That is &lt;userinput&gt;4*x^3 + 2*x + 1&lt;/userinput&gt; corresponds to the vector &lt;userinput&gt;[1,2,0,4]&lt;/userinput&gt;. Returns a column vector of the solutions.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna rötter för ett polynom (grad 1 till 4) med en av formlerna för sådana polynom. Polynomet ska anges som en vektor av koefficienter. Det vill säga &lt;userinput&gt;4*x^3 + 2*x + 1&lt;/userinput&gt; motsvarar vektorn &lt;userinput&gt;[1,2,0,4]&lt;/userinput&gt;. Returnerar en kolumnvektor av lösningarna.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna rötterna till ett polynom av grad 1 till 4 med en av lösningsformlerna för dessa grader. Polynomet ska anges som en vektor med koefficienter. Det innebär att &lt;userinput&gt;4*x^3 + 2*x + 1&lt;/userinput&gt; motsvarar koefficientvektorn &lt;userinput&gt;[1,2,0,4]&lt;/userinput&gt;. Funktionen returnerar en kolumnvektor med lösningarna.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The function calls &lt;link linkend="gel-function-QuadraticFormula"&gt;QuadraticFormula&lt;/link&gt;, &lt;link linkend="gel-function-CubicFormula"&gt;CubicFormula&lt;/link&gt;, and &lt;link linkend="gel-function-QuarticFormula"&gt;QuarticFormula&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Funktionsanropen &lt;link linkend="gel-function-QuadraticFormula"&gt;QuadraticFormula&lt;/link&gt;, &lt;link linkend="gel-function-CubicFormula"&gt;CubicFormula&lt;/link&gt; och &lt;link linkend="gel-function-QuarticFormula"&gt;QuarticFormula&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Funktionen anropar &lt;link linkend="gel-function-QuadraticFormula"&gt;QuadraticFormula&lt;/link&gt;, &lt;link linkend="gel-function-CubicFormula"&gt;CubicFormula&lt;/link&gt; och &lt;link linkend="gel-function-QuarticFormula"&gt;QuarticFormula&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -905318,7 +905318,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Compute roots of a quadratic (degree 2) polynomial using the quadratic formula. The polynomial should be given as a vector of coefficients. That is &lt;userinput&gt;3*x^2 + 2*x + 1&lt;/userinput&gt; corresponds to the vector &lt;userinput&gt;[1,2,3]&lt;/userinput&gt;. Returns a column vector of the two solutions.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna rötter för ett andragradspolynom med formel. Polynomet ska anges som en vektor av koefficienter. Det vill säga &lt;userinput&gt;3*x^2 + 2*x + 1&lt;/userinput&gt; motsvarar vektorn &lt;userinput&gt;[1,2,3]&lt;/userinput&gt;. Returnerar en kolumnvektor av de två lösningarna.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna rötterna till ett andragradspolynom med andragradsekvationens lösningsformel. Polynomet ska anges som en vektor med koefficienter. Det innebär att &lt;userinput&gt;3*x^2 + 2*x + 1&lt;/userinput&gt; motsvarar koefficientvektorn &lt;userinput&gt;[1,2,3]&lt;/userinput&gt;. Funktionen returnerar en kolumnvektor med de två lösningarna.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -905338,7 +905338,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Compute roots of a quartic (degree 4) polynomial using the quartic formula. The polynomial should be given as a vector of coefficients. That is &lt;userinput&gt;5*x^4 + 2*x + 1&lt;/userinput&gt; corresponds to the vector &lt;userinput&gt;[1,2,0,0,5]&lt;/userinput&gt;. Returns a column vector of the four solutions.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna rötter för ett fjärdegradspolynom med formel. Polynomet ska anges som en vektor av koefficienter. Det vill säga &lt;userinput&gt;5*x^4 + 2*x + 1&lt;/userinput&gt; motsvarar vektorn &lt;userinput&gt;[1,2,0,0,5]&lt;/userinput&gt;. Returnerar en kolumnvektor av de fyra lösningarna.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna rötterna till ett fjärdegradspolynom med fjärdegradsekvationens lösningsformel. Polynomet ska anges som en vektor med koefficienter. Det innebär att &lt;userinput&gt;5*x^4 + 2*x + 1&lt;/userinput&gt; motsvarar koefficientvektorn &lt;userinput&gt;[1,2,0,0,5]&lt;/userinput&gt;. Funktionen returnerar en kolumnvektor med de fyra lösningarna.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
