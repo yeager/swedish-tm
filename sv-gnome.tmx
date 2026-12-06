@@ -904342,7 +904342,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return a function that is the sine Fourier series of &lt;function&gt;f&lt;/function&gt; with half-period &lt;varname&gt;L&lt;/varname&gt;. That is, we take &lt;function&gt;f&lt;/function&gt; defined on &lt;userinput&gt;[0,L]&lt;/userinput&gt; take the odd periodic extension and compute the Fourier series, which only has sine terms. The series is computed up to the &lt;varname&gt;N&lt;/varname&gt;th harmonic. The coefficients are computed by numerical integration using &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera en funktion som är sinus-Fourierserien av &lt;function&gt;f&lt;/function&gt; med halvperiod &lt;varname&gt;L&lt;/varname&gt;. Det vill säga vi tar &lt;function&gt;f&lt;/function&gt; definierad på &lt;userinput&gt;[0,L]&lt;/userinput&gt; och tar den udda periodiska utvidgningen och beräknar Fourierserien, som endast har sinustermer. Serien beräknas upp till &lt;varname&gt;N&lt;/varname&gt;:e deltonen. Koefficienterna beräknas med numerisk integration med &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera en funktion som motsvarar sinus-Fourierserien för &lt;function&gt;f&lt;/function&gt;, med halvperioden &lt;varname&gt;L&lt;/varname&gt;. Vi utgår från &lt;function&gt;f&lt;/function&gt; definierad på &lt;userinput&gt;[0,L]&lt;/userinput&gt;; dess udda periodiska utvidgning används för att beräkna Fourierserien, som bara innehåller sinustermer. Beräkningen går upp till den &lt;varname&gt;N&lt;/varname&gt;:e harmoniska termen. Koefficienterna beräknas med numerisk integration via &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904357,12 +904357,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Integration by rule set in NumericalIntegralFunction of f from a to b. By default NumericalIntegralFunction is the &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt;, which implements an adaptive algorithm based on the Gauss-Kronrod G7 K15 rule. It is possible that &lt;constant&gt;null&lt;/constant&gt; is returned if the algorithm cannot find an approximation within tolerance in a tunable maximum number of iterations.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Integrering efter regel satt i NumericalIntegralFunction på f från a till b. Som standard är NumericalIntegralFunction &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt;, vilken implementerar en adaptiv algoritm baserad på Gauss-Kronrod-regeln G7 K15. Det är möjligt att &lt;constant&gt;null&lt;/constant&gt; returneras om algoritmen inte kan hitta en uppskattning inom toleransen på ett justerbart maximalt antal iterationer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Integrera f från a till b med den regel som anges av NumericalIntegralFunction. Som standard är NumericalIntegralFunction inställd på &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt;, som använder en adaptiv algoritm baserad på Gauss-Kronrod-regeln G7 K15. Algoritmen kan returnera &lt;constant&gt;null&lt;/constant&gt; om den inte hittar en approximation inom toleransen inom ett inställbart maximalt antal iterationer.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Gauss-Kronrod is the default algorithm since version 1.0.28 onwards.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Gauss-Kronrod är standardalgoritmen sedan version 1.0.28 och framåt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Gauss-Kronrod har varit standardalgoritmen från och med version 1.0.28.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904377,7 +904377,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Attempt to calculate numerical left derivative.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Försök beräkna numerisk vänsterderivata.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Försök beräkna vänsterderivatan numeriskt.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904392,7 +904392,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Attempt to calculate the limit of f(step_fun(i)) as i goes from 1 to N.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Försök beräkna gränsvärdet av f(step_fun(i)) medan i går från 1 till N.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Försök beräkna gränsvärdet för f(step_fun(i)) när i ökar från 1 till N.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904407,7 +904407,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Attempt to calculate numerical right derivative.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Försök beräkna numerisk högerderivata.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Försök beräkna högerderivatan numeriskt.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904422,7 +904422,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return a function that is the odd periodic extension of &lt;function&gt;f&lt;/function&gt; with half period &lt;varname&gt;L&lt;/varname&gt;. That is a function defined on the interval &lt;userinput&gt;[0,L]&lt;/userinput&gt; extended to be odd on &lt;userinput&gt;[-L,L]&lt;/userinput&gt; and then extended to be periodic with period &lt;userinput&gt;2*L&lt;/userinput&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera en funktion som är den udda periodiska utvidgningen av &lt;function&gt;f&lt;/function&gt; med halvperiod &lt;varname&gt;L&lt;/varname&gt;. Det vill säga en funktion definierad på intervallet &lt;userinput&gt;[0,L]&lt;/userinput&gt; utvidgad att vara udda på &lt;userinput&gt;[-L,L]&lt;/userinput&gt; och sedan utvidgad för att vara periodisk med perioden &lt;userinput&gt;2*L&lt;/userinput&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera en funktion som är den udda periodiska utvidgningen av &lt;function&gt;f&lt;/function&gt;, med halvperioden &lt;varname&gt;L&lt;/varname&gt;. Funktionen definieras på intervallet &lt;userinput&gt;[0,L]&lt;/userinput&gt;, utvidgas till en udda funktion på &lt;userinput&gt;[-L,L]&lt;/userinput&gt; och görs sedan periodisk med perioden &lt;userinput&gt;2*L&lt;/userinput&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904442,7 +904442,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Compute one-sided derivative using five point formula.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna ensidig derivata med fempunktsformel.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna den ensidiga derivatan med fempunktsformeln.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
