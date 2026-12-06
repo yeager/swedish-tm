@@ -898045,7 +898045,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>SetElement (id,elt,val)</seg></tuv>
-      <tuv xml:lang="sv"><seg>SetElement (id,elt,värde)</seg></tuv>
+      <tuv xml:lang="sv"><seg>SetElement (identifierare,element,värde)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898057,12 +898057,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Set an element of a global variable which is a vector. The &lt;varname&gt;id&lt;/varname&gt; can be either a string or a quoted identifier. For example: &lt;_:programlisting-1/&gt; will set the second element of the global vector variable &lt;varname&gt;x&lt;/varname&gt; to the value 1. If no global variable of the name exists, or if it is set to something that's not a vector (matrix), a new zero row vector of appropriate size will be created.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ställ in ett element i en global variabel som är en vektor. &lt;varname&gt;id&lt;/varname&gt; kan vara antingen en sträng eller en citerad identifierare. Till exempel: &lt;_:programlisting-1/&gt; kommer att ställa in det andra elementet i den globala vektorvariabeln &lt;varname&gt;x&lt;/varname&gt; till värdet 1. Om ingen global variabel med det namnet existerar, eller om den är inställd till något som inte är en vektor (matris) kommer en ny nollradvektor av lämplig storlek att skapas.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ange ett element i en global variabel som är en vektor. &lt;varname&gt;identifierare&lt;/varname&gt; kan vara en sträng eller en citerad identifierare. Exempel: &lt;_:programlisting-1/&gt; ställer in det andra elementet i den globala vektorn &lt;varname&gt;x&lt;/varname&gt; till värdet 1. Om det inte finns någon global variabel med det namnet, eller om den inte är en vektor (matris), skapas en ny radvektor fylld med nollor och med lämplig storlek.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The &lt;varname&gt;elt&lt;/varname&gt; can also be a range, and the semantics are the same as for regular setting of the elements with an equals sign.</seg></tuv>
-      <tuv xml:lang="sv"><seg>&lt;varname&gt;elt&lt;/varname&gt; kan också vara ett intervall, och semantiken är densamma som för vanlig inställning av elementen med ett lika med-tecken.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;varname&gt;element&lt;/varname&gt; kan också vara ett intervall, och beteendet är detsamma som vid vanlig tilldelning av elementen med ett likhetstecken.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898072,12 +898072,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>string (s)</seg></tuv>
-      <tuv xml:lang="sv"><seg>string (s)</seg></tuv>
+      <tuv xml:lang="sv"><seg>string (sträng)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Make a string. This will make a string out of any argument.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skapa en sträng. Detta kommer göra en sträng av ett godtyckligt argument.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapa en sträng. Funktionen omvandlar valfritt argument till en sträng.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898107,7 +898107,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>undefine (id)</seg></tuv>
-      <tuv xml:lang="sv"><seg>undefine (id)</seg></tuv>
+      <tuv xml:lang="sv"><seg>undefine (identifierare)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898117,7 +898117,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Undefine a variable. This includes locals and globals, every value on all context levels is wiped. This function should really not be used on local variables. A vector of identifiers can also be passed to undefine several variables.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Avdefiniera en variabel. Detta inkluderar lokala och globala variabler, varje värde i alla kontextnivåer rensas. Denna funktion bör egentligen inte användas på lokala variabler. En vektor av identifierare kan också skickas för att avdefiniera flera variabler.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ta bort definitionen av en variabel. Det gäller både lokala och globala variabler: alla värden rensas på samtliga kontextnivåer. Använd helst inte funktionen på lokala variabler. Du kan också ange en vektor med identifierare för att ta bort definitionerna av flera variabler.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898132,7 +898132,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Undefine all unprotected global variables (including functions and parameters). Normally &lt;application&gt;Genius Mathematics Tool&lt;/application&gt; considers protected variables as system defined functions and variables. Note that &lt;function&gt;UndefineAll&lt;/function&gt; only removes the global definition of symbols not local ones, so that it may be run from inside other functions safely.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Avdefiniera alla oskyddade globala variabler (inklusive funktioner och parametrar). Normalt anser &lt;application&gt;Genius matematikverktyg&lt;/application&gt; skyddade variabler vara systemdefinierade funktioner och variabler. Observera att &lt;function&gt;UndefineAll&lt;/function&gt; endast tar bort den globala definitionen av symboler, inte lokala, så den kan köras säkert inifrån andra funktioner.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ta bort definitionerna av alla oskyddade globala variabler (även funktioner och parametrar). &lt;application&gt;Genius matematikverktyg&lt;/application&gt; betraktar normalt skyddade variabler som systemdefinierade funktioner och variabler. Observera att &lt;function&gt;UndefineAll&lt;/function&gt; bara tar bort symbolernas globala definitioner, inte de lokala. Därför kan funktionen köras säkert inifrån andra funktioner.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898142,12 +898142,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>unprotect (id)</seg></tuv>
-      <tuv xml:lang="sv"><seg>unprotect (id)</seg></tuv>
+      <tuv xml:lang="sv"><seg>unprotect (identifierare)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Unprotect a variable from being modified.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skydda inte längre en variabel från att ändras.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ta bort skyddet mot ändringar från en variabel.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898162,7 +898162,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return a vector of identifiers of user defined (unprotected) global variables.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera en vektor av identifierar för användardefinierade (oskyddade) globala variabelnamn.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar en vektor med identifierare för användardefinierade (oskyddade) globala variabler.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
