@@ -898557,12 +898557,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>MixedFractions = boolean</seg></tuv>
-      <tuv xml:lang="sv"><seg>MixedFractions = boolean</seg></tuv>
+      <tuv xml:lang="sv"><seg>MixedFractions = booleskt värde</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>If true, mixed fractions are printed.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om true (sant) skrivs blandade bråk ut.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om värdet är true (sant) skrivs blandade bråk ut.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898582,17 +898582,17 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The function should take three arguments, the function, and the left and right limits of integration.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Funktionen ska ta tre argument: funktionen, samt de vänstra och högra integrationsgränserna.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Funktionen ska ta tre argument: själva funktionen samt de nedre och övre integrationsgränserna.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>By default it is the &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt; which implements an adaptive algorithm based on the Gauss-Kronrod G7 K15 rule. The function should take three arguments, the function, and the left and right limits of integration.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Som standard är det &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt; som implementerar en adaptiv algoritm baserad på Gauss-Kronrod-regeln G7 K15. Funktionen ska ta tre argument: funktionen, samt de vänstra och högra integrationsgränserna.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Som standard används &lt;link linkend="gel-function-AdaptiveGaussKronrod"&gt;&lt;function&gt;AdaptiveGaussKronrod&lt;/function&gt;&lt;/link&gt;, som implementerar en adaptiv algoritm baserad på Gauss–Kronrod-regeln G7 K15. Funktionen ska ta tre argument: själva funktionen samt de nedre och övre integrationsgränserna.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Since version 1.0.28 onwards, the function does not take the 4th parameter with the number of steps.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Sedan version 1.0.28 och framåt tar funktionen inte den 4:e parametern med antalet steg.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Från och med version 1.0.28 behöver funktionen inte längre det fjärde argumentet som anger antalet steg.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898607,7 +898607,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Default number of steps to perform in midpoint, left-hand, right-hand, trapezoid, and composite Simpson's rule. If any of these rules are used as the &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegralFunction&lt;/function&gt;&lt;/link&gt;, then that is the number of steps used when &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt; is called. By default, the adaptive Gauss-Kronrod method is used and it does not use this parameter.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Antalet steg att utföra som standard i mittpunkts- och trapetsregel, vänster och höger rektagelregel, samt sammansatt Simpsons regel. Om någon av dessa regler används som &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegralFunction&lt;/function&gt;&lt;/link&gt; så används det antalet steg när &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt; anropas. Som standard används den adaptiva Gauss-Kronrod-metoden och den använder inte denna parameter.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Standardantal steg för mittpunktsregeln, vänster- och högerrektangelreglerna, trapetsregeln och Simpsons sammansatta regel. Om någon av reglerna används som &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegralFunction&lt;/function&gt;&lt;/link&gt; används samma antal steg när &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt; anropas. Som standard används den adaptiva Gauss–Kronrod-metoden, som inte använder den här parametern.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898622,17 +898622,17 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>When another number in the object being printed (a matrix or a value) is greater than 10&lt;superscript&gt;-OutputChopWhenExponent&lt;/superscript&gt;, and the number being printed is less than 10&lt;superscript&gt;-OutputChopExponent&lt;/superscript&gt;, then display &lt;computeroutput&gt;0.0&lt;/computeroutput&gt; instead of the number.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Då ett annat tal i objektet som skrivs ut (en matris eller ett värde) är större än 10&lt;superscript&gt;-OutputChopWhenExponent&lt;/superscript&gt;, och talet som skrivs ut är mindre än 10&lt;superscript&gt;-OutputChopExponent&lt;/superscript&gt; visas &lt;computeroutput&gt;0.0&lt;/computeroutput&gt; i stället för talet.</seg></tuv>
+      <tuv xml:lang="sv"><seg>När ett annat tal i objektet (en matris eller ett värde) som skrivs ut är större än 10&lt;superscript&gt;-OutputChopWhenExponent&lt;/superscript&gt; och talet som ska skrivas ut är mindre än 10&lt;superscript&gt;-OutputChopExponent&lt;/superscript&gt;, visas &lt;computeroutput&gt;0.0&lt;/computeroutput&gt; i stället.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Output is never chopped if &lt;function&gt;OutputChopExponent&lt;/function&gt; is zero. It must be a non-negative integer.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Utdata klipps aldrig om &lt;function&gt;OutputChopExponent&lt;/function&gt; är noll. De måste vara ett icke-negativt heltal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utdata klipps aldrig om &lt;function&gt;OutputChopExponent&lt;/function&gt; är noll. Värdet måste vara ett icke-negativt heltal.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>If you want output always chopped according to &lt;function&gt;OutputChopExponent&lt;/function&gt;, then set &lt;function&gt;OutputChopWhenExponent&lt;/function&gt;, to something greater than or equal to &lt;function&gt;OutputChopExponent&lt;/function&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om du vill att utdata alltid ska klippas enligt &lt;function&gt;OutputChopExponent&lt;/function&gt;, ställ då in &lt;function&gt;OutputChopWhenExponent&lt;/function&gt; till något större än eller lika med &lt;function&gt;OutputChopExponent&lt;/function&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om utdata alltid ska klippas enligt &lt;function&gt;OutputChopExponent&lt;/function&gt; ställer du in &lt;function&gt;OutputChopWhenExponent&lt;/function&gt; på ett värde som är minst lika stort som &lt;function&gt;OutputChopExponent&lt;/function&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898647,7 +898647,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>When to chop output. See &lt;link linkend="gel-function-OutputChopExponent"&gt;&lt;function&gt;OutputChopExponent&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>När utdata ska klippas. Se &lt;link linkend="gel-function-OutputChopExponent"&gt;&lt;function&gt;OutputChopExponent&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Anger när utdata ska klippas. Se &lt;link linkend="gel-function-OutputChopExponent"&gt;&lt;function&gt;OutputChopExponent&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
