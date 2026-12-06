@@ -902457,7 +902457,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Test if a vector is in a subspace.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Testa om en vektor är i ett underrum.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Testa om en vektor tillhör ett underrum.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902472,7 +902472,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Is a matrix (or number) invertible (Integer matrix is invertible if and only if it is invertible over the integers).</seg></tuv>
-      <tuv xml:lang="sv"><seg>Är en matris (eller tal) inverterbar (En heltalsmatris är inverterbar om och endast om den är inverterbar över heltalen).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om en matris eller ett tal är inverterbart. En heltalsmatris är inverterbar om och endast om den är inverterbar över heltalen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902487,7 +902487,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Is a matrix (or number) invertible over a field.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Är en matris (eller ett tal) inverterbar över en kropp.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om en matris eller ett tal är inverterbart över en kropp.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902502,7 +902502,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Is &lt;varname&gt;M&lt;/varname&gt; a normal matrix. That is, does &lt;userinput&gt;M*M' == M'*M&lt;/userinput&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Är &lt;varname&gt;M&lt;/varname&gt; en normal matris. Det vill säga är &lt;userinput&gt;M*M' == M'*M&lt;/userinput&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>En matris &lt;varname&gt;M&lt;/varname&gt; är normal om &lt;userinput&gt;M*M' == M'*M&lt;/userinput&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902522,12 +902522,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Is &lt;varname&gt;M&lt;/varname&gt; a Hermitian positive definite matrix. That is if &lt;userinput&gt;HermitianProduct(M*v,v)&lt;/userinput&gt; is always strictly positive for any vector &lt;varname&gt;v&lt;/varname&gt;. &lt;varname&gt;M&lt;/varname&gt; must be square and Hermitian to be positive definite. The check that is performed is that every principal submatrix has a non-negative determinant. (See &lt;link linkend="gel-function-HermitianProduct"&gt;HermitianProduct&lt;/link&gt;)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Är &lt;varname&gt;M&lt;/varname&gt; en hermitesk positivt definit matris. Det vill säga om &lt;userinput&gt;HermitianProduct(M*v,v)&lt;/userinput&gt; alltid är strikt positiv för varje vektor &lt;varname&gt;v&lt;/varname&gt;. &lt;varname&gt;M&lt;/varname&gt; måste vara kvadratisk och hermitesk för att vara positivt definit. Kontrollen som utförs är att varje principal-undermatris har en icke-negativ determinant. (Se &lt;link linkend="gel-function-HermitianProduct"&gt;HermitianProduct&lt;/link&gt;)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Är &lt;varname&gt;M&lt;/varname&gt; en hermitesk matris som är positivt definit? Det innebär att värdet på &lt;userinput&gt;HermitianProduct(M*v,v)&lt;/userinput&gt; alltid är strikt positivt för varje vektor &lt;varname&gt;v&lt;/varname&gt;. &lt;varname&gt;M&lt;/varname&gt; måste vara kvadratisk och hermitesk för att vara positivt definit. Funktionen kontrollerar att determinanten för varje principal delmatris är icke-negativ. (Se &lt;link linkend="gel-function-HermitianProduct"&gt;HermitianProduct&lt;/link&gt;)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Note that some authors (for example Mathworld) do not require that &lt;varname&gt;M&lt;/varname&gt; be Hermitian, and then the condition is on the real part of the inner product, but we do not take this view. If you wish to perform this check, just check the Hermitian part of the matrix &lt;varname&gt;M&lt;/varname&gt; as follows: &lt;userinput&gt;IsPositiveDefinite(M+M')&lt;/userinput&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Observera att vissa författare (till exempel Mathworld) inte kräver att &lt;varname&gt;M&lt;/varname&gt; är hermitesk, och då är villkoret på realdelen av den inre produkten, men vi delar inte denna åskådning. Om du vill utföra denna kontroll, se bara på den hermiteska delen av matrisen &lt;varname&gt;M&lt;/varname&gt; enligt följande: &lt;userinput&gt;IsPositiveSemidefinite(M+M')&lt;/userinput&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Observera att vissa författare (till exempel Mathworld) inte kräver att &lt;varname&gt;M&lt;/varname&gt; är hermitesk. Då ställs villkoret på realdelen av den inre produkten, men vi använder inte den tolkningen. Om du vill utföra den kontrollen kan du kontrollera den hermiteska delen av matrisen &lt;varname&gt;M&lt;/varname&gt; så här: &lt;userinput&gt;IsPositiveDefinite(M+M')&lt;/userinput&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902547,12 +902547,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Is &lt;varname&gt;M&lt;/varname&gt; a Hermitian positive semidefinite matrix. That is if &lt;userinput&gt;HermitianProduct(M*v,v)&lt;/userinput&gt; is always non-negative for any vector &lt;varname&gt;v&lt;/varname&gt;. &lt;varname&gt;M&lt;/varname&gt; must be square and Hermitian to be positive semidefinite. The check that is performed is that every principal submatrix has a non-negative determinant. (See &lt;link linkend="gel-function-HermitianProduct"&gt;HermitianProduct&lt;/link&gt;)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Är &lt;varname&gt;M&lt;/varname&gt; en hermitesk positivt semidefinit matris. Det vill säga om &lt;userinput&gt;HermitianProduct(M*v,v)&lt;/userinput&gt; alltid är icke-negativ för varje vektor &lt;varname&gt;v&lt;/varname&gt;. &lt;varname&gt;M&lt;/varname&gt; måste vara kvadratisk och hermitesk för att vara positivt semidefinit. Kontrollen som utförs är att varje principal-undermatris har en icke-negativ determinant. (Se &lt;link linkend="gel-function-HermitianProduct"&gt;HermitianProduct&lt;/link&gt;)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Är &lt;varname&gt;M&lt;/varname&gt; en hermitesk matris som är positivt semidefinit? Det innebär att värdet på &lt;userinput&gt;HermitianProduct(M*v,v)&lt;/userinput&gt; alltid är icke-negativt för varje vektor &lt;varname&gt;v&lt;/varname&gt;. &lt;varname&gt;M&lt;/varname&gt; måste vara kvadratisk och hermitesk för att vara positivt semidefinit. Funktionen kontrollerar att determinanten för varje principal delmatris är icke-negativ. (Se &lt;link linkend="gel-function-HermitianProduct"&gt;HermitianProduct&lt;/link&gt;)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Note that some authors do not require that &lt;varname&gt;M&lt;/varname&gt; be Hermitian, and then the condition is on the real part of the inner product, but we do not take this view. If you wish to perform this check, just check the Hermitian part of the matrix &lt;varname&gt;M&lt;/varname&gt; as follows: &lt;userinput&gt;IsPositiveSemidefinite(M+M')&lt;/userinput&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Observera att vissa författare inte kräver att &lt;varname&gt;M&lt;/varname&gt; är hermitesk, och då är villkoret på realdelen av den inre produkten, men vi delar inte denna åskådning. Om du vill utföra denna kontroll, se bara på den hermiteska delen av matrisen &lt;varname&gt;M&lt;/varname&gt; enligt följande: &lt;userinput&gt;IsPositiveSemidefinite(M+M')&lt;/userinput&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Observera att vissa författare inte kräver att &lt;varname&gt;M&lt;/varname&gt; är hermitesk. Då ställs villkoret på realdelen av den inre produkten, men vi använder inte den tolkningen. Om du vill utföra den kontrollen kan du kontrollera den hermiteska delen av matrisen &lt;varname&gt;M&lt;/varname&gt; så här: &lt;userinput&gt;IsPositiveSemidefinite(M+M')&lt;/userinput&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
