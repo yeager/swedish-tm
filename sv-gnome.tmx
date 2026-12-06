@@ -895258,7 +895258,7 @@ x := 3
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The &lt;varname&gt;Ans&lt;/varname&gt; and &lt;varname&gt;ans&lt;/varname&gt; variables can be used to get the result of the last expression. For example, if you had performed some calculation, to add 389 to the result you could do: &lt;_:programlisting-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Variablerna &lt;varname&gt;Ans&lt;/varname&gt; och &lt;varname&gt;ans&lt;/varname&gt; kan användas för att få resultatet av det senaste uttrycket. Om du till exempel utfört någon beräkning kan du göra följande för att lägga till 389 till resultatet: &lt;_:programlisting-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Variablerna &lt;varname&gt;Ans&lt;/varname&gt; och &lt;varname&gt;ans&lt;/varname&gt; kan användas för att hämta resultatet av det senaste uttrycket. Om du till exempel har gjort en beräkning och vill lägga till 389 till resultatet kan du skriva: &lt;_:programlisting-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895281,7 +895281,7 @@ gcd(921,317)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Syntax: &lt;_:programlisting-1/&gt; Example: &lt;_:programlisting-2/&gt; To evaluate a function, enter the name of the function, followed by the arguments (if any) to the function in parentheses. This will return the result of applying the function to its arguments. The number of arguments to the function is, of course, different for each function.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Syntax: &lt;_:programlisting-1/&gt; Exempel: &lt;_:programlisting-2/&gt; För att evaluera en funktion, mata in funktionens namn följt av funktionens argument (om sådana finns) i parenteser. Detta kommer returnera resultatet av att tillämpa funktionen på dess argument. Antalet argument för funktionen skiljer sig förstås åt för varje funktion.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Syntax: &lt;_:programlisting-1/&gt; Exempel: &lt;_:programlisting-2/&gt; Om du vill anropa en funktion skriver du funktionsnamnet och därefter eventuella argument inom parentes. Då returneras resultatet av funktionsanropet. Antalet argument varierar förstås mellan olika funktioner.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895301,7 +895301,7 @@ gcd(921,317)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The names of functions are case sensitive. That means that functions named &lt;function&gt;dosomething&lt;/function&gt;, &lt;function&gt;DOSOMETHING&lt;/function&gt; and &lt;function&gt;DoSomething&lt;/function&gt; are all different functions.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Namnen på funktioner är skiftlägeskänsliga. Detta betyder att funktionerna med namnen &lt;function&gt;arbeta&lt;/function&gt;, &lt;function&gt;ARBETA&lt;/function&gt; och &lt;function&gt;Arbeta&lt;/function&gt; alla är olika funktioner.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Funktionsnamn är skiftlägeskänsliga. Det innebär att &lt;function&gt;görnågot&lt;/function&gt;, &lt;function&gt;GÖRNÅGOT&lt;/function&gt; och &lt;function&gt;GörNågot&lt;/function&gt; är tre olika funktioner.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895320,7 +895320,7 @@ gcd(921,317)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Syntax: &lt;_:programlisting-1/&gt; The &lt;literal&gt;`&lt;/literal&gt; is the backquote character, and signifies an anonymous function. By setting it to a variable name you effectively define a function.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Syntax: &lt;_:programlisting-1/&gt; &lt;literal&gt;`&lt;/literal&gt; är tecknet grav accent och betecknar en anonym funktion. Genom att sätta den till ett variabelnamn definierar du praktiskt sett en funktion.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Syntax: &lt;_:programlisting-1/&gt; Tecknet &lt;literal&gt;`&lt;/literal&gt; är ett bakåtcitattecken och markerar en anonym funktion. Genom att tilldela den ett variabelnamn definierar du i praktiken en funktion.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895332,7 +895332,7 @@ gcd(921,317)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>A function takes zero or more comma separated arguments, and returns the result of the function body. Defining your own functions is primarily a matter of convenience; one possible use is to have sets of functions defined in GEL files that Genius can load in order to make them available. Example: &lt;_:programlisting-1/&gt; then &lt;userinput&gt;addup(1,4,9)&lt;/userinput&gt; yields 14</seg></tuv>
-      <tuv xml:lang="sv"><seg>En funktion tar noll eller fler kommaseparerade argument och returnerar resultatet av funktionskroppen. Att definiera dina egna funktioner är främst en bekvämlighetsfråga; en möjlig användning är att ha uppsättningar av funktioner definierade i GEL-filer som Genius kan läsa in för att göra dem tillgängliga. Exempel: &lt;_:programlisting-1/&gt; och sedan &lt;userinput&gt;addup(1,4,9)&lt;/userinput&gt; ger 14</seg></tuv>
+      <tuv xml:lang="sv"><seg>En funktion tar noll eller fler kommaseparerade argument och returnerar resultatet av funktionskroppen. Det är främst praktiskt att definiera egna funktioner. Du kan till exempel samla funktioner i GEL-filer som Genius kan läsa in så att de blir tillgängliga. Exempel: &lt;_:programlisting-1/&gt; Då ger &lt;userinput&gt;addup(1,4,9)&lt;/userinput&gt; resultatet 14</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895349,17 +895349,17 @@ gcd(921,317)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>If you include &lt;literal&gt;...&lt;/literal&gt; after the last argument name in the function declaration, then Genius will allow any number of arguments to be passed in place of that argument. If no arguments were passed then that argument will be set to &lt;constant&gt;null&lt;/constant&gt;. Otherwise, it will be a horizontal vector containing all the arguments. For example: &lt;_:programlisting-1/&gt; Then &lt;userinput&gt;f(1,2,3)&lt;/userinput&gt; yields &lt;computeroutput&gt;[2,3]&lt;/computeroutput&gt;, while &lt;userinput&gt;f(1)&lt;/userinput&gt; yields a &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om du inkluderar &lt;literal&gt;...&lt;/literal&gt; efter det sista argumentnamnet i funktionsdeklarationen kommer Genius att tillåta ett godtyckligt antal argument att skickas i stället för det argumentet. Om inga skickades så kommer det argumentet att ställas in till &lt;constant&gt;null&lt;/constant&gt;. I andra fall kommer det vara en horisontell vektor som innehåller alla argumenten. Till exempel: &lt;_:programlisting-1/&gt; Då kommer &lt;userinput&gt;f(1,2,3)&lt;/userinput&gt; att ge &lt;computeroutput&gt;[2,3]&lt;/computeroutput&gt;, medan &lt;userinput&gt;f(1)&lt;/userinput&gt; ger ett &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du skriver &lt;literal&gt;...&lt;/literal&gt; efter det sista argumentnamnet i funktionsdeklarationen kan Genius ta emot valfritt antal argument där. Om inga argument skickas får det argumentet värdet &lt;constant&gt;null&lt;/constant&gt;. Annars blir det en horisontell vektor som innehåller argumenten. Till exempel: &lt;_:programlisting-1/&gt; Då ger &lt;userinput&gt;f(1,2,3)&lt;/userinput&gt; &lt;computeroutput&gt;[2,3]&lt;/computeroutput&gt;, medan &lt;userinput&gt;f(1)&lt;/userinput&gt; ger &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Passing Functions to Functions</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skicka funktioner till funktioner</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skicka funktioner som argument</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>In Genius, it is possible to pass a function as an argument to another function. This can be done using either ‘function nodes’ or anonymous functions.</seg></tuv>
-      <tuv xml:lang="sv"><seg>I Genius är det möjligt att skicka en funktion som ett argument till en annan funktion. Detta kan antingen göras med ”funktionsnoder” eller anonyma funktioner.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I Genius kan du skicka en funktion som argument till en annan funktion, antingen som en ”funktionsnod” eller som en anonym funktion.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895375,7 +895375,7 @@ f(b,2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>If you do not enter the parentheses after a function name, instead of being evaluated, the function will instead be returned as a ‘function node’. The function node can then be passed to another function. Example: &lt;_:programlisting-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om du inte matar in parenteserna efter ett funktionsnamn så kommer funktionen i stället för att evalueras returneras som en ”funktionsnod”. Funktionsnoden kan sedan skickas till en annan funktion. Exempel: &lt;_:programlisting-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du utelämnar parenteserna efter ett funktionsnamn anropas inte funktionen. I stället returneras den som en ”funktionsnod”, som du sedan kan skicka vidare till en annan funktion. Exempel: &lt;_:programlisting-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -895398,7 +895398,7 @@ f(`(x) = x*x,2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>To pass functions that are not defined, you can use an anonymous function (see &lt;xref linkend="genius-gel-functions-defining"/&gt;). That is, you want to pass a function without giving it a name. Syntax: &lt;_:programlisting-1/&gt; Example: &lt;_:programlisting-2/&gt; This will return 5.</seg></tuv>
-      <tuv xml:lang="sv"><seg>För att skicka funktioner som inte är definierade kan du använda en anonym funktion (se &lt;xref linkend="genius-gel-functions-defining"/&gt;). Det vill säga att du vill skicka en funktion utan att ge den ett namn. Syntax: &lt;_:programlisting-1/&gt; Exempel: &lt;_:programlisting-2/&gt; Detta kommer returnera 5.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om du vill skicka en funktion utan att först definiera den kan du använda en anonym funktion (se &lt;xref linkend="genius-gel-functions-defining"/&gt;). Du skickar då funktionen utan att ge den ett namn. Syntax: &lt;_:programlisting-1/&gt; Exempel: &lt;_:programlisting-2/&gt; Då returneras 5.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -1741931,4 +1741931,9 @@ body{
       <tuv xml:lang="en"><seg>Toolbar.</seg></tuv>
       <tuv xml:lang="sv"><seg>Verktygsfält.</seg></tuv>
     </tu>
-    </body></tmx>
+    <tu tuid="gnome-genius-master-help-4750fd9aaf5546caa8bf56bc183f545f" creationdate="20261206T030000Z" creationid="GNOME review">
+<prop type="project">gnome:reviewed/genius/master/help</prop>
+<tuv xml:lang="en"><seg>Using Functions</seg></tuv>
+<tuv xml:lang="sv"><seg>Använda funktioner</seg></tuv>
+</tu>
+</body></tmx>
