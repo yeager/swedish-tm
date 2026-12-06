@@ -897139,7 +897139,7 @@ b = [ a,  10
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>In general when Genius computes the basis of a certain vectorspace (for example with the &lt;link linkend="gel-function-NullSpace"&gt;&lt;function&gt;NullSpace&lt;/function&gt;&lt;/link&gt;) it will give the basis as a matrix, in which the columns are the vectors of the basis. That is, when Genius talks of a linear subspace it means a matrix whose column space is the given linear subspace.</seg></tuv>
-      <tuv xml:lang="sv"><seg>I allmänhet returnerar Genius en bas för ett vektorrum (till exempel med &lt;link linkend="gel-function-NullSpace"&gt;&lt;function&gt;NullSpace&lt;/function&gt;&lt;/link&gt;) i form av en matris vars kolumner är basvektorerna. När Genius talar om ett linjärt underrum avses alltså en matris vars kolumnrum är det aktuella underrummet.</seg></tuv>
+      <tuv xml:lang="sv"><seg>I allmänhet returnerar Genius en bas för ett vektorrum (till exempel med &lt;link linkend="gel-function-NullSpace"&gt;&lt;function&gt;NullSpace&lt;/function&gt;&lt;/link&gt;) i form av en matris vars kolumner är basvektorerna. När Genius talar om ett linjärt underrum avses alltså en matris vars kolonnrum är det aktuella underrummet.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902087,7 +902087,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get a basis matrix for the columnspace of a matrix. That is, return a matrix whose columns are the basis for the column space of &lt;varname&gt;M&lt;/varname&gt;. That is the space spanned by the columns of &lt;varname&gt;M&lt;/varname&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnerar en basmatris för kolumnrummet till &lt;varname&gt;M&lt;/varname&gt;. Matrisens kolumner bildar en bas för kolumnrummet, det vill säga det rum som spänns upp av kolumnerna i &lt;varname&gt;M&lt;/varname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar en basmatris för kolonnrummet till &lt;varname&gt;M&lt;/varname&gt;. Matrisens kolumner bildar en bas för kolonnrummet, det vill säga det rum som spänns upp av kolumnerna i &lt;varname&gt;M&lt;/varname&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902377,7 +902377,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the image (columnspace) of a linear transform.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta bilden (kolumnrummet) av en linjär avbildning.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hämta bilden (kolonnrummet) av en linjär avbildning.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902774,7 +902774,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the nullspace of a matrix. That is the kernel of the linear mapping that the matrix represents. This is returned as a matrix whose column space is the nullspace of &lt;varname&gt;T&lt;/varname&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta matrisens nollrum, det vill säga kärnan till den linjära avbildning som matrisen representerar. Resultatet är en matris vars kolumnrum är &lt;varname&gt;T&lt;/varname&gt;s nollrum.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hämta matrisens nollrum, det vill säga kärnan till den linjära avbildning som matrisen representerar. Resultatet är en matris vars kolonnrum är &lt;varname&gt;T&lt;/varname&gt;s nollrum.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902819,7 +902819,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the orthogonal complement of the columnspace.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta det ortogonala komplementet till kolumnrummet.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hämta det ortogonala komplementet till kolonnrummet.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902834,7 +902834,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return pivot columns of a matrix, that is columns that have a leading 1 in row reduced form. Also returns the row where they occur.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera pivotkolumner för en matris, det vill säga kolumner som börjar med 1 i radreducerad trappstegsform, returnerar också raden där de förekommer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera matrisens pivotkolumner, det vill säga kolumnerna med en ledande etta i radreducerad trappstegsform. Funktionen returnerar även raden där varje pivot finns.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902849,7 +902849,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Projection of vector &lt;varname&gt;v&lt;/varname&gt; onto subspace &lt;varname&gt;W&lt;/varname&gt; with respect to inner product given by &lt;varname&gt;B&lt;/varname&gt;. If &lt;varname&gt;B&lt;/varname&gt; is not given then the standard Hermitian product is used. &lt;varname&gt;B&lt;/varname&gt; can either be a sesquilinear function of two arguments or it can be a matrix giving a sesquilinear form.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Projicering av vektor &lt;varname&gt;v&lt;/varname&gt; till underrum &lt;varname&gt;W&lt;/varname&gt; med avseende på inre produkt given av &lt;varname&gt;B&lt;/varname&gt;. Om &lt;varname&gt;B&lt;/varname&gt; ej angiven används den vanliga hermiteska produkten. &lt;varname&gt;B&lt;/varname&gt; kan antingen vara en seskvilinjär funktion av två argument eller så kan det vara en matris som ger en seskvilinjär form.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Projicera vektorn &lt;varname&gt;v&lt;/varname&gt; på underrummet &lt;varname&gt;W&lt;/varname&gt; med avseende på den inre produkt som definieras av &lt;varname&gt;B&lt;/varname&gt;. Om &lt;varname&gt;B&lt;/varname&gt; inte anges används den standardmässiga hermiteska inre produkten. &lt;varname&gt;B&lt;/varname&gt; kan antingen vara en seskvilinjär funktion med två argument eller en matris som definierar en seskvilinjär form.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902871,12 +902871,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the QR decomposition of a square matrix &lt;varname&gt;A&lt;/varname&gt;, returns the upper triangular matrix &lt;varname&gt;R&lt;/varname&gt; and sets &lt;varname&gt;Q&lt;/varname&gt; to the orthogonal (unitary) matrix. &lt;varname&gt;Q&lt;/varname&gt; should be a reference or &lt;constant&gt;null&lt;/constant&gt; if you don't want any return. For example: &lt;_:screen-1/&gt; You will have the upper triangular matrix stored in a variable called &lt;varname&gt;R&lt;/varname&gt; and the orthogonal (unitary) matrix stored in &lt;varname&gt;Q&lt;/varname&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta QR-faktoriseringen av en kvadratisk matris &lt;varname&gt;A&lt;/varname&gt;, returnerar den uppåt triangulära matrisen &lt;varname&gt;R&lt;/varname&gt; och ställer in &lt;varname&gt;Q&lt;/varname&gt; till den ortogonala (unitära) matrisen. &lt;varname&gt;Q&lt;/varname&gt; bör vara en referens eller &lt;constant&gt;null&lt;/constant&gt; om du inte vill att något ska returneras. Till exempel: &lt;_:screen-1/&gt; Du kommer att ha den uppåt triangulära matrisen lagrad i en variabel kallad &lt;varname&gt;R&lt;/varname&gt; och den ortogonala (unitära) matrisen lagrad i &lt;varname&gt;Q&lt;/varname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna QR-faktoriseringen av en kvadratisk matris &lt;varname&gt;A&lt;/varname&gt;. Funktionen returnerar den övre triangulära matrisen &lt;varname&gt;R&lt;/varname&gt; och lagrar den ortogonala (unitära) matrisen i &lt;varname&gt;Q&lt;/varname&gt;. &lt;varname&gt;Q&lt;/varname&gt; ska vara en referens om du vill få ut den ortogonala matrisen, eller &lt;constant&gt;null&lt;/constant&gt; om du inte vill ha den som utdata. Till exempel: &lt;_:screen-1/&gt; Efter körningen finns den övre triangulära matrisen lagrad i variabeln &lt;varname&gt;R&lt;/varname&gt; och den ortogonala (unitära) matrisen i variabeln &lt;varname&gt;Q&lt;/varname&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>See &lt;ulink url="https://en.wikipedia.org/wiki/QR_decomposition"&gt;Wikipedia&lt;/ulink&gt; or &lt;ulink url="http://planetmath.org/QRDecomposition"&gt;Planetmath&lt;/ulink&gt; or &lt;ulink url="http://mathworld.wolfram.com/QRDecomposition.html"&gt;Mathworld&lt;/ulink&gt; for more information.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Se &lt;ulink url="https://en.wikipedia.org/wiki/QR_decomposition"&gt;Wikipedia&lt;/ulink&gt; eller &lt;ulink url="http://planetmath.org/QRDecomposition"&gt;Planetmath&lt;/ulink&gt; eller &lt;ulink url="http://mathworld.wolfram.com/QRDecomposition.html"&gt;Mathworld&lt;/ulink&gt; för mer information.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Se &lt;ulink url="https://en.wikipedia.org/wiki/QR_decomposition"&gt;Wikipedia&lt;/ulink&gt;, &lt;ulink url="http://planetmath.org/QRDecomposition"&gt;Planetmath&lt;/ulink&gt; eller &lt;ulink url="http://mathworld.wolfram.com/QRDecomposition.html"&gt;Mathworld&lt;/ulink&gt; för mer information.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902891,7 +902891,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return the Rayleigh quotient (also called the Rayleigh-Ritz quotient or ratio) of a matrix and a vector.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera Rayleighkvoten (även kallad Rayleigh-Ritz-kvoten eller förhållandet) av en matris och en vektor.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera Rayleigh-kvoten (även kallad Rayleigh–Ritz-kvoten eller Rayleigh-förhållandet) för en matris och en vektor.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902906,17 +902906,17 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>RayleighQuotientIteration (A,x,epsilon,maxiter,vecref)</seg></tuv>
-      <tuv xml:lang="sv"><seg>RayleighQuotientIteration (A,x,epsilon,maxiter,vekref)</seg></tuv>
+      <tuv xml:lang="sv"><seg>RayleighQuotientIteration (A,x,epsilon,maxiter,vecref)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Find eigenvalues of &lt;varname&gt;A&lt;/varname&gt; using the Rayleigh quotient iteration method. &lt;varname&gt;x&lt;/varname&gt; is a guess at a eigenvector and could be random. It should have nonzero imaginary part if it will have any chance at finding complex eigenvalues. The code will run at most &lt;varname&gt;maxiter&lt;/varname&gt; iterations and return &lt;constant&gt;null&lt;/constant&gt; if we cannot get within an error of &lt;varname&gt;epsilon&lt;/varname&gt;. &lt;varname&gt;vecref&lt;/varname&gt; should either be &lt;constant&gt;null&lt;/constant&gt; or a reference to a variable where the eigenvector should be stored.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hitta egenvärdena av &lt;varname&gt;A&lt;/varname&gt; med Rayleighkvot-iterationsmetoden. &lt;varname&gt;x&lt;/varname&gt; är en gissning av en egenvektor och kan vara slumpmässig. Den ska ha nollskild imaginärdel om den ska ha någon chans att hitta komplexa egenvärden. Koden kommer köras som mest &lt;varname&gt;maxiter&lt;/varname&gt; iterationer och returnera &lt;constant&gt;null&lt;/constant&gt; om vi inte kan få ett mindre fel än &lt;varname&gt;epsilon&lt;/varname&gt;. &lt;varname&gt;vekref&lt;/varname&gt; ska antingen vara &lt;constant&gt;null&lt;/constant&gt; eller en referens till en variabel där egenvektorn ska lagras.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hitta egenvärdena för &lt;varname&gt;A&lt;/varname&gt; med Rayleigh-kvotiterationsmetoden. &lt;varname&gt;x&lt;/varname&gt; är en uppskattning av en egenvektor och kan vara slumpmässig. Den bör ha en nollskild imaginärdel för att iterationen ska kunna hitta komplexa egenvärden. Algoritmen kör högst &lt;varname&gt;maxiter&lt;/varname&gt; iterationer och returnerar &lt;constant&gt;null&lt;/constant&gt; om ett egenvärde inte kan beräknas med felet mindre än &lt;varname&gt;epsilon&lt;/varname&gt;. &lt;varname&gt;vecref&lt;/varname&gt; ska vara &lt;constant&gt;null&lt;/constant&gt; eller en referens till variabeln där egenvektorn ska lagras.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>See &lt;ulink url="http://planetmath.org/RayleighQuotient"&gt;Planetmath&lt;/ulink&gt; for more information on Rayleigh quotient.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Se &lt;ulink url="http://planetmath.org/RayleighQuotient"&gt;Planetmath&lt;/ulink&gt; för mer information om Rayleighkvot.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Se &lt;ulink url="http://planetmath.org/RayleighQuotient"&gt;Planetmath&lt;/ulink&gt; för mer information om Rayleigh-kvoten.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902936,7 +902936,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the rank of a matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta rangen av en matris.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hämta matrisens rang.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
