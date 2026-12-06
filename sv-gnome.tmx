@@ -902072,7 +902072,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the characteristic polynomial as a function. This is the polynomial defined by &lt;userinput&gt;det(M-xI)&lt;/userinput&gt;. The roots of this polynomial are the eigenvalues of &lt;varname&gt;M&lt;/varname&gt;. See also &lt;link linkend="gel-function-CharacteristicPolynomial"&gt;CharacteristicPolynomial&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta det karakteristiska polynomet som en funktion. Detta är polynomet som definieras av &lt;userinput&gt;det(M-xI)&lt;/userinput&gt;. Rötterna för detta polynom är egenvärdena för &lt;varname&gt;M&lt;/varname&gt;. Se även &lt;link linkend="gel-function-CharacteristicPolynomial"&gt;CharacteristicPolynomial&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar det karakteristiska polynomet som en funktion. Polynomet definieras av &lt;userinput&gt;det(M-xI)&lt;/userinput&gt;. Rötterna till polynomet är egenvärdena till &lt;varname&gt;M&lt;/varname&gt;. Se även &lt;link linkend="gel-function-CharacteristicPolynomial"&gt;CharacteristicPolynomial&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902087,7 +902087,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get a basis matrix for the columnspace of a matrix. That is, return a matrix whose columns are the basis for the column space of &lt;varname&gt;M&lt;/varname&gt;. That is the space spanned by the columns of &lt;varname&gt;M&lt;/varname&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta en basmatris för kolumnrummet för en matris. Det vill säga returnera en matris vars kolumner är basen för kolumnrummet av &lt;varname&gt;M&lt;/varname&gt;. Det vill säga rummet som spänns upp av kolumnerna i &lt;varname&gt;M&lt;/varname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar en basmatris för kolumnrummet till &lt;varname&gt;M&lt;/varname&gt;. Matrisens kolumner bildar en bas för kolumnrummet, det vill säga det rum som spänns upp av kolumnerna i &lt;varname&gt;M&lt;/varname&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902102,12 +902102,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>CommutationMatrix (m, n)</seg></tuv>
-      <tuv xml:lang="sv"><seg>CommutationMatrix (m, n)</seg></tuv>
+      <tuv xml:lang="sv"><seg>CommutationMatrix (rader,kolumner)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return the commutation matrix &lt;userinput&gt;K(m,n)&lt;/userinput&gt;, which is the unique &lt;userinput&gt;m*n&lt;/userinput&gt; by &lt;userinput&gt;m*n&lt;/userinput&gt; matrix such that &lt;userinput&gt;K(m,n) * MakeVector(A) = MakeVector(A.')&lt;/userinput&gt; for all &lt;varname&gt;m&lt;/varname&gt; by &lt;varname&gt;n&lt;/varname&gt; matrices &lt;varname&gt;A&lt;/varname&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera kommutationsmatrisen &lt;userinput&gt;K(m,n)&lt;/userinput&gt; som är den unika &lt;userinput&gt;m*n&lt;/userinput&gt;×&lt;userinput&gt;m*n&lt;/userinput&gt;-matrisen så att &lt;userinput&gt;K(m,n) * MakeVector(A) = MakeVector(A.')&lt;/userinput&gt; för alla &lt;varname&gt;m&lt;/varname&gt;×&lt;varname&gt;n&lt;/varname&gt;-matriser &lt;varname&gt;A&lt;/varname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar kommutationsmatrisen &lt;userinput&gt;K(rader,kolumner)&lt;/userinput&gt;, den entydiga &lt;userinput&gt;rader*kolumner&lt;/userinput&gt; × &lt;userinput&gt;rader*kolumner&lt;/userinput&gt;-matrisen som uppfyller &lt;userinput&gt;K(rader,kolumner) * MakeVector(A) = MakeVector(A.')&lt;/userinput&gt; för alla &lt;varname&gt;rader&lt;/varname&gt;×&lt;varname&gt;kolumner&lt;/varname&gt;-matriser &lt;varname&gt;A&lt;/varname&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902117,12 +902117,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>CompanionMatrix (p)</seg></tuv>
-      <tuv xml:lang="sv"><seg>CompanionMatrix (p)</seg></tuv>
+      <tuv xml:lang="sv"><seg>CompanionMatrix (polynom)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Companion matrix of a polynomial (as vector).</seg></tuv>
-      <tuv xml:lang="sv"><seg>Följeslagarmatris av ett polynom (som en vektor).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Följeslagarmatris till ett polynom vars koefficienter anges som en vektor.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902137,7 +902137,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Conjugate transpose of a matrix (adjoint). This is the same as the &lt;userinput&gt;'&lt;/userinput&gt; operator.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Konjugattransponatet av en matris (adjungerad matris). Detta är det samma som &lt;userinput&gt;.'&lt;/userinput&gt;-operatorn.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Konjugattransponatet av en matris (adjungeringen). Det är samma sak som operatorn &lt;userinput&gt;'&lt;/userinput&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902152,7 +902152,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Convolution (a,b)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Convolution (a,b)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Convolution (vektor1,vektor2)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902162,7 +902162,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Calculate convolution of two horizontal vectors.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna faltningen av två horisontella vektorer.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräknar faltningen av två radvektorer.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902172,12 +902172,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>ConvolutionVector (a,b)</seg></tuv>
-      <tuv xml:lang="sv"><seg>ConvolutionVector (a,b)</seg></tuv>
+      <tuv xml:lang="sv"><seg>ConvolutionVector (vektor1,vektor2)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Calculate convolution of two horizontal vectors. Return result as a vector and not added together.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna faltning av två horisontella vektorer. Returnera resultatet som en vektor och inte adderade.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräknar faltningen av två radvektorer och returnerar resultaten som en vektor utan att summera dem.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
