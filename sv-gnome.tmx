@@ -905971,7 +905971,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Convert a vector of 0-based alphabet values (positions in the alphabet string) to a string. A &lt;constant&gt;null&lt;/constant&gt; vector results in an empty string. See also &lt;link linkend="gel-function-StringToAlphabet"&gt;&lt;function&gt;StringToAlphabet&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Konvertera en vektor med alfabetsvärdena 0 och uppåt (positioner i alfabetssträngen) till en sträng. En &lt;constant&gt;null&lt;/constant&gt;-vektor resulterar i en tom sträng. Se även &lt;link linkend="gel-function-StringToAlphabet"&gt;&lt;function&gt;StringToAlphabet&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Omvandla en vektor med 0-baserade alfabetvärden (positioner i alfabetssträngen) till en sträng. En &lt;constant&gt;null&lt;/constant&gt;-vektor ger en tom sträng. Se även &lt;link linkend="gel-function-StringToAlphabet"&gt;&lt;function&gt;StringToAlphabet&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -905999,12 +905999,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>StringToASCII (str)</seg></tuv>
-      <tuv xml:lang="sv"><seg>StringToASCII (str)</seg></tuv>
+      <tuv xml:lang="sv"><seg>StringToASCII (sträng)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Convert a string to a (row) vector of ASCII values. See also &lt;link linkend="gel-function-ASCIIToString"&gt;&lt;function&gt;ASCIIToString&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Konvertera en sträng till en (rad)vektor av ASCII-värden. Se även &lt;link linkend="gel-function-ASCIIToString"&gt;&lt;function&gt;ASCIIToString&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Omvandla en sträng till en radvektor med ASCII-värden. Se även &lt;link linkend="gel-function-ASCIIToString"&gt;&lt;function&gt;ASCIIToString&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906023,12 +906023,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>StringToAlphabet (str,alphabet)</seg></tuv>
-      <tuv xml:lang="sv"><seg>StringToAlphabet (str,alfabet)</seg></tuv>
+      <tuv xml:lang="sv"><seg>StringToAlphabet (sträng,alfabet)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Convert a string to a (row) vector of 0-based alphabet values (positions in the alphabet string), -1's for unknown letters. An empty string results in a &lt;constant&gt;null&lt;/constant&gt;. See also &lt;link linkend="gel-function-AlphabetToString"&gt;&lt;function&gt;AlphabetToString&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Konvertera en sträng till en (rad)vektor med alfabetsvärden 0 och uppåt (positioner i alfabetssträngen), -1 för okända bokstäver. En tom sträng resulterar i &lt;constant&gt;null&lt;/constant&gt;. Se även &lt;link linkend="gel-function-AlphabetToString"&gt;&lt;function&gt;AlphabetToString&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Omvandla en sträng till en (rad)vektor med 0-baserade alfabetvärden (positioner i alfabetssträngen) och värdet -1 för okända bokstäver. En tom sträng ger &lt;constant&gt;null&lt;/constant&gt;. Se även &lt;link linkend="gel-function-AlphabetToString"&gt;&lt;function&gt;AlphabetToString&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906079,7 +906079,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Attempt to symbolically differentiate the function f, where f is a function of one variable, returns &lt;constant&gt;null&lt;/constant&gt; if unsuccessful but is silent. (See &lt;link linkend="gel-function-SymbolicDerivative"&gt;&lt;function&gt;SymbolicDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Försök att symboliskt differentiera funktionen f, där f är en funktion av en variabel, returnerar &lt;constant&gt;null&lt;/constant&gt; vid misslyckande men är tyst. (Se &lt;link linkend="gel-function-SymbolicDerivative"&gt;&lt;function&gt;SymbolicDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Försöker symboliskt derivera funktionen f, där f är en funktion av en variabel. Returnerar &lt;constant&gt;null&lt;/constant&gt; vid misslyckande utan att visa något meddelande. (Se &lt;link linkend="gel-function-SymbolicDerivative"&gt;&lt;function&gt;SymbolicDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906094,7 +906094,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Attempt to symbolically differentiate a function n times. (See &lt;link linkend="gel-function-SymbolicDerivative"&gt;&lt;function&gt;SymbolicDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Försök att symboliskt differentiera en funktion n gånger. (Se &lt;link linkend="gel-function-SymbolicDerivative"&gt;&lt;function&gt;SymbolicDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Försöker symboliskt derivera en funktion n gånger. (Se &lt;link linkend="gel-function-SymbolicDerivative"&gt;&lt;function&gt;SymbolicDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906109,7 +906109,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Attempt to symbolically differentiate a function n times quietly and return &lt;constant&gt;null&lt;/constant&gt; on failure (See &lt;link linkend="gel-function-SymbolicNthDerivative"&gt;&lt;function&gt;SymbolicNthDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Försök att symboliskt differentiera en funktion n gånger tyst, och returnera &lt;constant&gt;null&lt;/constant&gt; vid misslyckande (Se &lt;link linkend="gel-function-SymbolicNthDerivative"&gt;&lt;function&gt;SymbolicNthDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Försöker symboliskt derivera en funktion n gånger utan att visa något meddelande. Returnerar &lt;constant&gt;null&lt;/constant&gt; om försöket misslyckas. (Se &lt;link linkend="gel-function-SymbolicNthDerivative"&gt;&lt;function&gt;SymbolicNthDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -1742953,5 +1742953,17 @@ Skicka synpunkter på översättningen till
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Miscellaneous</seg></tuv>
       <tuv xml:lang="sv"><seg>Diverse</seg></tuv>
+    </tu>
+
+    <tu>
+      <prop type="project">gnome:reviewed/genius/master/help</prop>
+      <tuv xml:lang="en"><seg>Attempt to symbolically differentiate the function f, where f is a function of one variable.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Försöker symboliskt derivera funktionen f, där f är en funktion av en variabel.</seg></tuv>
+    </tu>
+
+    <tu>
+      <prop type="project">gnome:reviewed/genius/master/help</prop>
+      <tuv xml:lang="en"><seg>Symbolic Operations</seg></tuv>
+      <tuv xml:lang="sv"><seg>Symboliska operationer</seg></tuv>
     </tu>
 </body></tmx>
