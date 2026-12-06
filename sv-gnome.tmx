@@ -901952,7 +901952,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Make an matrix of all ones (or a row vector if only one argument is given). Returns &lt;constant&gt;null&lt;/constant&gt; if either rows or columns are zero.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skapa en matris med ettor överallt (eller en radvektor om endast ett argument ges). Returnerar &lt;constant&gt;null&lt;/constant&gt; om antingen rader eller kolumner är noll.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapar en matris fylld med ettor (eller en radvektor om bara ett argument anges). Returnerar &lt;constant&gt;null&lt;/constant&gt; om radantalet eller kolumnantalet är noll.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901967,7 +901967,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the number of rows of a matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta antalet rader i en matris.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar antalet rader i en matris.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901982,7 +901982,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Make a matrix of all zeros (or a row vector if only one argument is given). Returns &lt;constant&gt;null&lt;/constant&gt; if either rows or columns are zero.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skapa en matris med nollor överallt (eller en radvektor om endast ett argument ges). Returnerar &lt;constant&gt;null&lt;/constant&gt; om antingen rader eller kolumner är noll.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skapar en matris fylld med nollor (eller en radvektor om bara ett argument anges). Returnerar &lt;constant&gt;null&lt;/constant&gt; om radantalet eller kolumnantalet är noll.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901992,12 +901992,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>AuxiliaryUnitMatrix (n)</seg></tuv>
-      <tuv xml:lang="sv"><seg>AuxiliaryUnitMatrix (n)</seg></tuv>
+      <tuv xml:lang="sv"><seg>AuxiliaryUnitMatrix (storlek)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the auxiliary unit matrix of size &lt;varname&gt;n&lt;/varname&gt;. This is a square matrix with that is all zero except the superdiagonal being all ones. It is the Jordan block matrix of one zero eigenvalue.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta hjälpenhetsmatrisen av storlek &lt;varname&gt;n&lt;/varname&gt;. Detta är en kvadratisk matris med bara nollor, förutom element i överdiagonalen (i,i+1) som har värdet 1. Det är Jordanblockmatrisen med ett egenvärde som är noll.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar en kvadratisk matris vars dimension är &lt;varname&gt;storlek&lt;/varname&gt;. Alla element är noll utom ettorna på överdiagonalen. Matrisen är ett Jordanblock med egenvärdet noll.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902017,7 +902017,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Evaluate (v,w) with respect to the bilinear form given by the matrix A.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna (v,w) med avseende på den bilinjära formen given av matrisen A.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräknar värdet av den bilinjära formen för vektorerna (v,w) med matrisen A.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902032,7 +902032,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return a function that evaluates two vectors with respect to the bilinear form given by A.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera en funktion som beräknar två vektorer med avseende på den bilinjära formen given av A.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar en funktion som beräknar den bilineära formen för två vektorer utifrån matrisen A.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902052,7 +902052,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the characteristic polynomial as a vector. That is, return the coefficients of the polynomial starting with the constant term. This is the polynomial defined by &lt;userinput&gt;det(M-xI)&lt;/userinput&gt;. The roots of this polynomial are the eigenvalues of &lt;varname&gt;M&lt;/varname&gt;. See also &lt;link linkend="gel-function-CharacteristicPolynomialFunction"&gt;CharacteristicPolynomialFunction&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta det karakteristiska polynomet som en vektor. Det vill säga returnera koefficienterna för polynomet med den konstanta termen först. Detta är polynomet som definieras av &lt;userinput&gt;det(M-xI)&lt;/userinput&gt;. Rötterna för detta polynom är egenvärdena för &lt;varname&gt;M&lt;/varname&gt;. Se även &lt;link linkend="gel-function-CharacteristicPolynomialFunction"&gt;CharacteristicPolynomialFunction&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar det karakteristiska polynomet som en vektor. Koefficienterna ordnas med konstanttermen först. Polynom definieras av &lt;userinput&gt;det(M-xI)&lt;/userinput&gt;. Polynomets rötter är egenvärdena för &lt;varname&gt;M&lt;/varname&gt;. Se även &lt;link linkend="gel-function-CharacteristicPolynomialFunction"&gt;CharacteristicPolynomialFunction&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
