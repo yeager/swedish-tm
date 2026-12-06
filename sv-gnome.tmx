@@ -901457,7 +901457,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if a matrix is positive, that is if each element is positive (and hence real). In particular, no element is 0. Do not confuse positive matrices with positive definite matrices.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om en matris är positiv, det vill säga om varje element är positivt (och därmed reellt). Specifikt är inget element 0. Förväxla inte positiva matriser med positivt definita matriser.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om en matris är positiv, det vill säga om varje element är positivt och därmed reellt. Inget element får vara noll. Förväxla inte positiva matriser med positivt definita matriser.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901472,7 +901472,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if a matrix is a matrix of rational (non-complex) numbers.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om en matris är en matris med rationella (icke-komplexa) tal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om matrisen består av rationella tal (icke-komplexa tal).</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901487,7 +901487,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if a matrix is a matrix of real (non-complex) numbers.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om en matris är en matris med reella (icke-komplexa) tal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om matrisen består av reella tal (icke-komplexa tal).</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901502,7 +901502,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if a matrix is square, that is its width is equal to its height.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om en matris är kvadratisk, det vill säga att dess bredd är samma som dess höjd.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om matrisen är kvadratisk, det vill säga om den har lika många rader som kolumner.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901517,7 +901517,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Is a matrix upper triangular? That is, a matrix is upper triangular if all the entries below the diagonal are zero.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Är en matris uppåt triangulär? Det vill säga, en matris är uppåt triangulär om alla poster nedanför diagonalen är noll.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Är matrisen övre triangulär? Det innebär att alla element nedanför diagonalen är noll.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901532,7 +901532,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if a matrix is a matrix of numbers only. Many internal functions make this check. Values can be any number including complex numbers.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om en matris är en matris med endast tal. Många interna funktioner utför denna kontroll. Värden kan vara godtyckliga tal, inklusive komplexa tal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om en matris endast innehåller tal. Många interna funktioner gör den här kontrollen. Värdena kan vara vilka tal som helst, även komplexa tal.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901542,12 +901542,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>IsVector (v)</seg></tuv>
-      <tuv xml:lang="sv"><seg>IsVector (v)</seg></tuv>
+      <tuv xml:lang="sv"><seg>IsVector (vektor)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Is argument a horizontal or a vertical vector. Genius does not distinguish between a matrix and a vector and a vector is just a 1 by &lt;varname&gt;n&lt;/varname&gt; or &lt;varname&gt;n&lt;/varname&gt; by 1 matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Är argument en horisontell eller vertikal vektor. Genius skiljer inte mellan en matris och en vektor, och en vektor är bara en 1×&lt;varname&gt;n&lt;/varname&gt;- eller &lt;varname&gt;n&lt;/varname&gt;×1-matrix.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om argumentet är en horisontell eller vertikal vektor. Genius skiljer inte mellan en matris och en vektor; en vektor är helt enkelt en 1×&lt;varname&gt;n&lt;/varname&gt;- eller &lt;varname&gt;n&lt;/varname&gt;×1-matris.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -901562,7 +901562,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Check if a matrix is composed of all zeros. Also works on numbers, in which case it is equivalent to &lt;userinput&gt;x==0&lt;/userinput&gt;. When &lt;varname&gt;x&lt;/varname&gt; is &lt;constant&gt;null&lt;/constant&gt; (we could think of that as a 0 by 0 matrix), no error is generated and &lt;constant&gt;true&lt;/constant&gt; is returned as the condition is vacuous.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Kontrollera om en matris består av endast nollor. Fungerar också på tal, i vilket fall det är ekvivalent med &lt;userinput&gt;x==0&lt;/userinput&gt;. Då &lt;varname&gt;x&lt;/varname&gt; är &lt;constant&gt;null&lt;/constant&gt; (vi kan tänka oss det som en 0×0-matris), genereras inget fel och &lt;constant&gt;true&lt;/constant&gt; returneras eftersom villkoret är tomt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Kontrollerar om en matris enbart består av nollor. Funktionen fungerar även på tal; då motsvarar villkoret &lt;userinput&gt;x==0&lt;/userinput&gt;. Om &lt;varname&gt;x&lt;/varname&gt; är &lt;constant&gt;null&lt;/constant&gt; (vilket kan ses som en 0×0-matris) genereras inget fel och &lt;constant&gt;true&lt;/constant&gt; returneras, eftersom det inte finns några element att pröva.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
