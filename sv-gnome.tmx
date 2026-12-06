@@ -904202,7 +904202,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Calculate the limit of a real-valued function at x0. Tries to calculate both left and right limits.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna gränsvärdet för en reellvärd funktion vid x0. Försöker beräkna både vänster- och högergränsvärden.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräknar gränsvärdet för en reellvärd funktion vid x0 genom att närma sig x0 från både vänster och höger.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904217,12 +904217,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Integration by midpoint rule on the interval [a,b] with n subintervals.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Integration enligt mittpunktsregeln på intervallet [a,b] med n delintervall.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Numerisk integration med mittpunktsregeln på intervallet [a,b], indelat i n delintervall.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The &lt;varname&gt;n&lt;/varname&gt; is optional for version 1.0.28 onwards.</seg></tuv>
-      <tuv xml:lang="sv"><seg>&lt;varname&gt;n&lt;/varname&gt; är valfritt från version 1.0.28 och framåt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Argumentet &lt;varname&gt;n&lt;/varname&gt; är valfritt från och med version 1.0.28.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904242,7 +904242,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Attempt to calculate numerical derivative.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Försök beräkna numerisk derivata.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Försök beräkna derivatan numeriskt.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904257,7 +904257,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return a vector of vectors &lt;userinput&gt;[a,b]&lt;/userinput&gt; where &lt;varname&gt;a&lt;/varname&gt; are the cosine coefficients and &lt;varname&gt;b&lt;/varname&gt; are the sine coefficients of the Fourier series of &lt;function&gt;f&lt;/function&gt; with half-period &lt;varname&gt;L&lt;/varname&gt; (that is defined on &lt;userinput&gt;[-L,L]&lt;/userinput&gt; and extended periodically) with coefficients up to &lt;varname&gt;N&lt;/varname&gt;th harmonic computed numerically. The coefficients are computed by numerical integration using &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera en vektor av vektorer &lt;userinput&gt;[a,b]&lt;/userinput&gt; där &lt;varname&gt;a&lt;/varname&gt; är cosinuskoefficienterna och &lt;varname&gt;b&lt;/varname&gt; är sinuskoefficienterna för Fourierserien av &lt;function&gt;f&lt;/function&gt; med halvperiod &lt;varname&gt;L&lt;/varname&gt; (det vill säga definierad på &lt;userinput&gt;[-L,L]&lt;/userinput&gt; och utvidgad periodiskt) med koefficienter upp till &lt;varname&gt;N&lt;/varname&gt;:e deltonen beräknade numeriskt. Koefficienterna beräknas med numerisk integration med &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera en vektor med två vektorer, &lt;userinput&gt;[a,b]&lt;/userinput&gt;, där &lt;varname&gt;a&lt;/varname&gt; innehåller Fourierseriens cosinuskoefficienter och &lt;varname&gt;b&lt;/varname&gt; dess sinuskoefficienter för &lt;function&gt;f&lt;/function&gt;. Funktionen har halvperioden &lt;varname&gt;L&lt;/varname&gt;, det vill säga den definieras på &lt;userinput&gt;[-L,L]&lt;/userinput&gt; och utvidgas periodiskt. Koefficienterna beräknas numeriskt upp till den &lt;varname&gt;N&lt;/varname&gt;:e harmoniska termen med numerisk integration via &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904272,7 +904272,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return a function that is the Fourier series of &lt;function&gt;f&lt;/function&gt; with half-period &lt;varname&gt;L&lt;/varname&gt; (that is defined on &lt;userinput&gt;[-L,L]&lt;/userinput&gt; and extended periodically) with coefficients up to &lt;varname&gt;N&lt;/varname&gt;th harmonic computed numerically. This is the trigonometric real series composed of sines and cosines. The coefficients are computed by numerical integration using &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera en funktion som är Fourierserien av &lt;function&gt;f&lt;/function&gt; med halvperiod &lt;varname&gt;L&lt;/varname&gt; (det vill säga definierad på &lt;userinput&gt;[-L,L]&lt;/userinput&gt; och utvidgad periodiskt) med koefficienter upp till &lt;varname&gt;N&lt;/varname&gt;:e deltonen beräknade numeriskt. Detta är den trigonometriska reella serien som byggs upp av sinus och cosinus. Koefficienterna beräknas med numerisk integration med &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera en funktion som motsvarar Fourierserien för &lt;function&gt;f&lt;/function&gt; med halvperioden &lt;varname&gt;L&lt;/varname&gt; (funktionen definieras på &lt;userinput&gt;[-L,L]&lt;/userinput&gt; och utvidgas periodiskt). Koefficienterna beräknas numeriskt upp till den &lt;varname&gt;N&lt;/varname&gt;:e harmoniska termen. Serien är en reell trigonometrisk serie av sinus- och cosinustermer. Koefficienterna beräknas med numerisk integration via &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904287,7 +904287,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return a vector of coefficients of the cosine Fourier series of &lt;function&gt;f&lt;/function&gt; with half-period &lt;varname&gt;L&lt;/varname&gt;. That is, we take &lt;function&gt;f&lt;/function&gt; defined on &lt;userinput&gt;[0,L]&lt;/userinput&gt; take the even periodic extension and compute the Fourier series, which only has cosine terms. The series is computed up to the &lt;varname&gt;N&lt;/varname&gt;th harmonic. The coefficients are computed by numerical integration using &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. Note that &lt;userinput&gt;a@(1)&lt;/userinput&gt; is the constant coefficient! That is, &lt;userinput&gt;a@(n)&lt;/userinput&gt; refers to the term &lt;userinput&gt;cos(x*(n-1)*pi/L)&lt;/userinput&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera en vektor av koefficienter för cosinus-Fourierserien av &lt;function&gt;f&lt;/function&gt; med halvperiod &lt;varname&gt;L&lt;/varname&gt;. Det vill säga vi tar &lt;function&gt;f&lt;/function&gt; definierad på &lt;userinput&gt;[0,L]&lt;/userinput&gt; och tar den jämna periodiska utvidgningen och beräknar Fourierserien, som endast har cosinustermer. Serien beräknas upp till &lt;varname&gt;N&lt;/varname&gt;:e deltonen. Koefficienterna beräknas med numerisk integration med &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. Observera att &lt;userinput&gt;a@(1)&lt;/userinput&gt; är den konstanta koefficienten! Det vill säga, &lt;userinput&gt;a@(n)&lt;/userinput&gt; avser termen &lt;userinput&gt;cos(x*(n-1)*pi/L)&lt;/userinput&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera en vektor med koefficienterna i cosinus-Fourierserien för &lt;function&gt;f&lt;/function&gt;, med halvperioden &lt;varname&gt;L&lt;/varname&gt;. Funktionen &lt;function&gt;f&lt;/function&gt; definieras på &lt;userinput&gt;[0,L]&lt;/userinput&gt;; dess jämna periodiska utvidgning används för att beräkna Fourierserien, som bara innehåller cosinustermer. Beräkningen går upp till den &lt;varname&gt;N&lt;/varname&gt;:e harmoniska termen. Koefficienterna beräknas med numerisk integration via &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;. Observera att &lt;userinput&gt;a@(1)&lt;/userinput&gt; är konstantkoefficienten! Det innebär att &lt;userinput&gt;a@(n)&lt;/userinput&gt; motsvarar termen &lt;userinput&gt;cos(x*(n-1)*pi/L)&lt;/userinput&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904307,7 +904307,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return a function that is the cosine Fourier series of &lt;function&gt;f&lt;/function&gt; with half-period &lt;varname&gt;L&lt;/varname&gt;. That is, we take &lt;function&gt;f&lt;/function&gt; defined on &lt;userinput&gt;[0,L]&lt;/userinput&gt; take the even periodic extension and compute the Fourier series, which only has cosine terms. The series is computed up to the &lt;varname&gt;N&lt;/varname&gt;th harmonic. The coefficients are computed by numerical integration using &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera en funktion som är cosinus-Fourierserien av &lt;function&gt;f&lt;/function&gt; med halvperiod &lt;varname&gt;L&lt;/varname&gt;. Det vill säga vi tar &lt;function&gt;f&lt;/function&gt; definierad på &lt;userinput&gt;[0,L]&lt;/userinput&gt; och tar den jämna periodiska utvidgningen och beräknar Fourierserien, som endast har cosinustermer. Serien beräknas upp till &lt;varname&gt;N&lt;/varname&gt;:e deltonen. Koefficienterna beräknas med numerisk integration med &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera en funktion som motsvarar cosinus-Fourierserien för &lt;function&gt;f&lt;/function&gt;, med halvperioden &lt;varname&gt;L&lt;/varname&gt;. Funktionen &lt;function&gt;f&lt;/function&gt; definieras på &lt;userinput&gt;[0,L]&lt;/userinput&gt;; dess jämna periodiska utvidgning används för att beräkna Fourierserien, som bara innehåller cosinustermer. Beräkningen går upp till den &lt;varname&gt;N&lt;/varname&gt;:e harmoniska termen. Koefficienterna beräknas med numerisk integration via &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -904322,7 +904322,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return a vector of coefficients of the sine Fourier series of &lt;function&gt;f&lt;/function&gt; with half-period &lt;varname&gt;L&lt;/varname&gt;. That is, we take &lt;function&gt;f&lt;/function&gt; defined on &lt;userinput&gt;[0,L]&lt;/userinput&gt; take the odd periodic extension and compute the Fourier series, which only has sine terms. The series is computed up to the &lt;varname&gt;N&lt;/varname&gt;th harmonic. The coefficients are computed by numerical integration using &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera en vektor av koefficienter för sinus-Fourierserien av &lt;function&gt;f&lt;/function&gt; med halvperiod &lt;varname&gt;L&lt;/varname&gt;. Det vill säga vi tar &lt;function&gt;f&lt;/function&gt; definierad på &lt;userinput&gt;[0,L]&lt;/userinput&gt; och tar den udda periodiska utvidgningen och beräknar Fourierserien, som endast har sinustermer. Serien beräknas upp till &lt;varname&gt;N&lt;/varname&gt;:e deltonen. Koefficienterna beräknas med numerisk integration med &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera en vektor med koefficienterna i sinus-Fourierserien för &lt;function&gt;f&lt;/function&gt;, med halvperioden &lt;varname&gt;L&lt;/varname&gt;. Funktionen &lt;function&gt;f&lt;/function&gt; definieras på &lt;userinput&gt;[0,L]&lt;/userinput&gt;; dess udda periodiska utvidgning används för att beräkna Fourierserien, som bara innehåller sinustermer. Beräkningen går upp till den &lt;varname&gt;N&lt;/varname&gt;:e harmoniska termen. Koefficienterna beräknas med numerisk integration via &lt;link linkend="gel-function-NumericalIntegral"&gt;&lt;function&gt;NumericalIntegral&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
