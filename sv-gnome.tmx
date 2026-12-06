@@ -906124,7 +906124,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Attempt to construct the Taylor approximation function around x0 to the nth degree. (See &lt;link linkend="gel-function-SymbolicDerivative"&gt;&lt;function&gt;SymbolicDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Försök att konstruera Taylorapproximationsfunktionen kring x0 till n:e graden. (Se &lt;link linkend="gel-function-SymbolicDerivative"&gt;&lt;function&gt;SymbolicDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Försök konstruera en Taylorapproximation kring x0 av grad n. (Se &lt;link linkend="gel-function-SymbolicDerivative"&gt;&lt;function&gt;SymbolicDerivative&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906144,7 +906144,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Export the contents of the plotting window to a file. The type is a string that specifies the file type to use, "png", "eps", or "ps". If the type is not specified, then it is taken to be the extension, in which case the extension must be ".png", ".eps", or ".ps".</seg></tuv>
-      <tuv xml:lang="sv"><seg>Exportera innehållet för graffönstret till en fil. Typen är en sträng som anger filtypen att använda, "png", "eps" eller "ps". Om typen inte är angiven antas den vara ändelsen, i vilket fall ändelsen måste vara ".png", ".eps", eller ".ps".</seg></tuv>
+      <tuv xml:lang="sv"><seg>Exportera innehållet i graffönstret till en fil. Filtypen anges som en sträng: "png", "eps" eller "ps". Om typen utelämnas används filändelsen; den måste då vara ".png", ".eps" eller ".ps".</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906154,7 +906154,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>On successful export, true is returned. Otherwise error is printed and exception is raised.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Vid lyckad export returneras true. I annat fall skrivs ett fel ut och ett undantag flaggas.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Vid lyckad export returneras true. Annars skrivs ett felmeddelande ut och ett undantag utlöses.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906173,37 +906173,37 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>LinePlot (func1,func2,func3,...)</seg></tuv>
-      <tuv xml:lang="sv"><seg>LinePlot (funk1,funk2,funk3,...)</seg></tuv>
+      <tuv xml:lang="sv"><seg>LinePlot (funktion1,funktion2,funktion3,...)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>LinePlot (func1,func2,func3,x1,x2)</seg></tuv>
-      <tuv xml:lang="sv"><seg>LinePlot (funk1,funk2,funk3,x1,x2)</seg></tuv>
+      <tuv xml:lang="sv"><seg>LinePlot (funktion1,funktion2,funktion3,x1,x2)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>LinePlot (func1,func2,func3,x1,x2,y1,y2)</seg></tuv>
-      <tuv xml:lang="sv"><seg>LinePlot (funk1,funk2,funk3,x1,x2,y1,y2)</seg></tuv>
+      <tuv xml:lang="sv"><seg>LinePlot (funktion1,funktion2,funktion3,x1,x2,y1,y2)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>LinePlot (func1,func2,func3,[x1,x2])</seg></tuv>
-      <tuv xml:lang="sv"><seg>LinePlot (funk1,funk2,funk3,[x1,x2])</seg></tuv>
+      <tuv xml:lang="sv"><seg>LinePlot (funktion1,funktion2,funktion3,[x1,x2])</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>LinePlot (func1,func2,func3,[x1,x2,y1,y2])</seg></tuv>
-      <tuv xml:lang="sv"><seg>LinePlot (funk1,funk2,funk3,[x1,x2,y1,y2])</seg></tuv>
+      <tuv xml:lang="sv"><seg>LinePlot (funktion1,funktion2,funktion3,[x1,x2,y1,y2])</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Plot a function (or several functions) with a line. First (up to 10) arguments are functions, then optionally you can specify the limits of the plotting window as &lt;varname&gt;x1&lt;/varname&gt;, &lt;varname&gt;x2&lt;/varname&gt;, &lt;varname&gt;y1&lt;/varname&gt;, &lt;varname&gt;y2&lt;/varname&gt;. If limits are not specified, then the currently set limits apply (See &lt;link linkend="gel-function-LinePlotWindow"&gt;&lt;function&gt;LinePlotWindow&lt;/function&gt;&lt;/link&gt;) If the y limits are not specified, then the functions are computed and then the maxima and minima are used.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Rita en funktion (eller flera) med en linjegraf. De första (upp till 10) argumenten är funktioner, sedan kan du valfritt ange gränserna för graffönstret som &lt;varname&gt;x1&lt;/varname&gt;, &lt;varname&gt;x2&lt;/varname&gt;, &lt;varname&gt;y1&lt;/varname&gt;, &lt;varname&gt;y2&lt;/varname&gt;. Om gränser inte anges kommer de aktuellt inställda gränserna att användas (Se &lt;link linkend="gel-function-LinePlotWindow"&gt;&lt;function&gt;LinePlotWindow&lt;/function&gt;&lt;/link&gt;) Om y-gränserna inte anges beräknas funktionerna och sedan används max- och minvärdena.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ritar upp en eller flera funktioner som linjer. De första (högst 10) argumenten är funktioner. Därefter kan du vid behov ange graffönstrets gränser med &lt;varname&gt;x1&lt;/varname&gt;, &lt;varname&gt;x2&lt;/varname&gt;, &lt;varname&gt;y1&lt;/varname&gt; och &lt;varname&gt;y2&lt;/varname&gt;. Om du utelämnar gränserna används de som redan är inställda (se &lt;link linkend="gel-function-LinePlotWindow"&gt;&lt;function&gt;LinePlotWindow&lt;/function&gt;&lt;/link&gt;). Om y-gränserna saknas beräknas funktionerna, varefter deras minsta och största värden används.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The parameter &lt;link linkend="gel-function-LinePlotDrawLegends"&gt;&lt;function&gt;LinePlotDrawLegends&lt;/function&gt;&lt;/link&gt; controls the drawing of the legend.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Parametern &lt;link linkend="gel-function-LinePlotDrawLegends"&gt;&lt;function&gt;LinePlotDrawLegends&lt;/function&gt;&lt;/link&gt; styr om förklaringen ritas ut.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Parametern &lt;link linkend="gel-function-LinePlotDrawLegends"&gt;&lt;function&gt;LinePlotDrawLegends&lt;/function&gt;&lt;/link&gt; styr om teckenförklaringen visas.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906227,7 +906227,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Show the line plot window and clear out functions and any other lines that were drawn.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Visa linjegrafsfönstret och rensa bort funktioner och alla andra linjer som ritades.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Visa linjegrafen och ta bort alla funktioner och andra linjer som redan har ritats upp.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906237,12 +906237,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>LinePlotCParametric (func,...)</seg></tuv>
-      <tuv xml:lang="sv"><seg>LinePlotCParametric (funk,...)</seg></tuv>
+      <tuv xml:lang="sv"><seg>LinePlotCParametric (funktion,...)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>LinePlotCParametric (func,t1,t2,tinc)</seg></tuv>
-      <tuv xml:lang="sv"><seg>LinePlotCParametric (funk,t1,t2,tinc)</seg></tuv>
+      <tuv xml:lang="sv"><seg>LinePlotCParametric (funktion,t1,t2,tsteg)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
