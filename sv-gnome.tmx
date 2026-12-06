@@ -897914,12 +897914,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>printn (str)</seg></tuv>
-      <tuv xml:lang="sv"><seg>printn (str)</seg></tuv>
+      <tuv xml:lang="sv"><seg>printn (sträng)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Prints an expression without a trailing newline. The argument &lt;varname&gt;str&lt;/varname&gt; can be any expression. It is made into a string before being printed.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skriver ut ett uttryck utan en avslutande nyrad. Argumentet &lt;varname&gt;str&lt;/varname&gt; kan vara ett godtyckligt uttryck. Det omvandlas till en sträng innan det skrivs ut.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skriver ut ett uttryck utan avslutande radbrytning. Argumentet &lt;varname&gt;sträng&lt;/varname&gt; kan vara vilket uttryck som helst. Innan det skrivs ut omvandlas det till en sträng.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897929,7 +897929,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>PrintTable (f,v)</seg></tuv>
-      <tuv xml:lang="sv"><seg>PrintTable (f,v)</seg></tuv>
+      <tuv xml:lang="sv"><seg>PrintTable (funktion,vektor)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897941,7 +897941,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Print a table of values for a function. The values are in the vector &lt;varname&gt;v&lt;/varname&gt;. You can use the vector building notation as follows: &lt;_:programlisting-1/&gt; If &lt;varname&gt;v&lt;/varname&gt; is a positive integer, then the table of integers from 1 up to and including v will be used.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skriv ut en tabell med värden för en funktion. Värdena är i vektorn &lt;varname&gt;v&lt;/varname&gt;. Du kan använda vektorbyggnotationen enligt följande: &lt;_:programlisting-1/&gt; Om &lt;varname&gt;v&lt;/varname&gt; är ett positivt heltal kommer tabellen av heltal från 1 upp till och inklusive v att användas.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skriv ut en tabell med funktionsvärden. Värdena finns i vektorn &lt;varname&gt;vektor&lt;/varname&gt;. Du kan bygga en vektor med följande notation: &lt;_:programlisting-1/&gt; Om &lt;varname&gt;vektor&lt;/varname&gt; är ett positivt heltal används heltalen från 1 till och med det talet som tabellvärden.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897951,12 +897951,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>protect (id)</seg></tuv>
-      <tuv xml:lang="sv"><seg>protect (id)</seg></tuv>
+      <tuv xml:lang="sv"><seg>protect (identifierare)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Protect a variable from being modified. This is used on the internal GEL functions to avoid them being accidentally overridden.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skydda en variabel från att ändras. Detta används på de interna GEL-funktionerna för att förhindra att de skrivs över av misstag.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skydda en variabel från att ändras. Det används för GEL:s inbyggda funktioner så att de inte skrivs över av misstag.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897971,7 +897971,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Protect all currently defined variables, parameters and functions from being modified. This is used on the internal GEL functions to avoid them being accidentally overridden. Normally &lt;application&gt;Genius Mathematics Tool&lt;/application&gt; considers unprotected variables as user defined.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Skydda alla för närvarande definierade variabler, parametrar och funktioner från att ändras. Detta används på de interna GEL-funktionerna för att förhindra dem från att skrivas över av misstag. Normalt anser &lt;application&gt;Genius matematikverktyg&lt;/application&gt; oskyddade variabler vara användardefinierade.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Skydda alla variabler, parametrar och funktioner som för närvarande är definierade från att ändras. Det används för GEL:s inbyggda funktioner så att de inte skrivs över av misstag. Normalt betraktar &lt;application&gt;Genius matematikverktyg&lt;/application&gt; oskyddade variabler som användardefinierade.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897986,7 +897986,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>set (id,val)</seg></tuv>
-      <tuv xml:lang="sv"><seg>set (id,värde)</seg></tuv>
+      <tuv xml:lang="sv"><seg>set (identifierare,värde)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -897998,12 +897998,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Set a global variable. The &lt;varname&gt;id&lt;/varname&gt; can be either a string or a quoted identifier. For example: &lt;_:programlisting-1/&gt; will set the global variable &lt;varname&gt;x&lt;/varname&gt; to the value 1.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ställ in en global variabel. &lt;varname&gt;id&lt;/varname&gt; kan antingen vara en sträng eller en citerad identifierare. Till exempel: &lt;_:programlisting-1/&gt; kommer ställa in den globala variabeln &lt;varname&gt;x&lt;/varname&gt; till värdet 1.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ställ in en global variabel. &lt;varname&gt;identifierare&lt;/varname&gt; kan vara en sträng eller en citerad identifierare. Exempel: &lt;_:programlisting-1/&gt; ställer in den globala variabeln &lt;varname&gt;x&lt;/varname&gt; till värdet 1.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The function returns the &lt;varname&gt;val&lt;/varname&gt;, to be usable in chaining.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Funktionen returnerar &lt;varname&gt;värde&lt;/varname&gt;, att användas i en kedja.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Funktionen returnerar &lt;varname&gt;värde&lt;/varname&gt;, så att värdet kan användas i en kedja.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898013,7 +898013,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>SetElement (id,row,col,val)</seg></tuv>
-      <tuv xml:lang="sv"><seg>SetElement (id,rad,kol,värde)</seg></tuv>
+      <tuv xml:lang="sv"><seg>SetElement (identifierare,rad,kolumn,värde)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -898025,17 +898025,17 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Set an element of a global variable which is a matrix. The &lt;varname&gt;id&lt;/varname&gt; can be either a string or a quoted identifier. For example: &lt;_:programlisting-1/&gt; will set the second row third column element of the global variable &lt;varname&gt;x&lt;/varname&gt; to the value 1. If no global variable of the name exists, or if it is set to something that's not a matrix, a new zero matrix of appropriate size will be created.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ställ in ett element i en global variabel som är en matris. &lt;varname&gt;id&lt;/varname&gt; kan vara antingen en sträng eller en citerad identifierare. Till exempel: &lt;_:programlisting-1/&gt; kommer att ställa in elementet i andra raden och tredje kolumnen av den globala variabeln &lt;varname&gt;x&lt;/varname&gt; till värdet 1. Om ingen global variabel med det namnet existerar, eller om den är inställd till något som inte är en matris kommer en ny nollmatris av lämplig storlek att skapas.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ange ett element i en global variabel som är en matris. &lt;varname&gt;identifierare&lt;/varname&gt; kan vara en sträng eller en citerad identifierare. Exempel: &lt;_:programlisting-1/&gt; ställer in elementet på rad 2, kolumn 3 i den globala variabeln &lt;varname&gt;x&lt;/varname&gt; till värdet 1. Om det inte finns någon global variabel med det namnet, eller om variabeln inte innehåller en matris, skapas en ny nollmatris med lämplig storlek.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The &lt;varname&gt;row&lt;/varname&gt; and &lt;varname&gt;col&lt;/varname&gt; can also be ranges, and the semantics are the same as for regular setting of the elements with an equals sign.</seg></tuv>
-      <tuv xml:lang="sv"><seg>&lt;varname&gt;rad&lt;/varname&gt; och &lt;varname&gt;kol&lt;/varname&gt; kan också vara intervall, och semantiken är densamma som för vanlig inställning av elementen med ett lika med-tecken.</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;varname&gt;rad&lt;/varname&gt; och &lt;varname&gt;kolumn&lt;/varname&gt; kan också vara intervall, och beteendet är detsamma som vid vanlig tilldelning av elementen med ett likhetstecken.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Available from 1.0.18 onwards.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Tillgängligt i 1.0.18 och framåt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tillgängligt från och med 1.0.18.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
