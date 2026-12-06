@@ -900837,7 +900837,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Returns inverse of n mod m.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnerar inversen av n mod m.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar inversen av n modulo m.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -900857,7 +900857,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return the Moebius mu function evaluated in &lt;varname&gt;n&lt;/varname&gt;. That is, it returns 0 if &lt;varname&gt;n&lt;/varname&gt; is not a product of distinct primes and &lt;userinput&gt;(-1)^k&lt;/userinput&gt; if it is a product of &lt;varname&gt;k&lt;/varname&gt; distinct primes.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera Möbiusfunktionen µ(n) beräknad i &lt;varname&gt;n&lt;/varname&gt;. Det vill säga, returnerar 0 om &lt;varname&gt;n&lt;/varname&gt; inte är en produkt av distinkta primtal och &lt;userinput&gt;(-1)^k&lt;/userinput&gt; om det är en produkt av &lt;varname&gt;k&lt;/varname&gt; distinkta primtal.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar Möbiusfunktionens värde för &lt;varname&gt;n&lt;/varname&gt;. Funktionen returnerar 0 om &lt;varname&gt;n&lt;/varname&gt; inte är en produkt av olika primtal och &lt;userinput&gt;(-1)^k&lt;/userinput&gt; om det är en produkt av &lt;varname&gt;k&lt;/varname&gt; olika primtal.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -900877,12 +900877,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Returns the least prime greater than &lt;varname&gt;n&lt;/varname&gt;. Negatives of primes are considered prime and so to get the previous prime you can use &lt;userinput&gt;-NextPrime(-n)&lt;/userinput&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnerar det minsta primtalet större än &lt;varname&gt;n&lt;/varname&gt;. Negativer av primtal anses vara primtal så för att få det föregående primtalet kan du använda &lt;userinput&gt;-NextPrime(-n)&lt;/userinput&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar det minsta primtalet som är större än &lt;varname&gt;n&lt;/varname&gt;. Även negativa tal vars absolutbelopp är ett primtal räknas som primtal. Använd &lt;userinput&gt;-NextPrime(-n)&lt;/userinput&gt; om du vill få det föregående primtalet.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>This function uses the GMPs &lt;function&gt;mpz_nextprime&lt;/function&gt;, which in turn uses the probabilistic Miller-Rabin test (See also &lt;link linkend="gel-function-MillerRabinTest"&gt;&lt;function&gt;MillerRabinTest&lt;/function&gt;&lt;/link&gt;). The probability of false positive is not tunable, but is low enough for all practical purposes.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Denna funktion använder GMP:s &lt;function&gt;mpz_nextprime&lt;/function&gt;, som i sin tur använder det probabilistiska Miller-Rabin-testet (Se även &lt;link linkend="gel-function-MillerRabinTest"&gt;&lt;function&gt;MillerRabinTest&lt;/function&gt;&lt;/link&gt;). Sannolikheten för att få falska positiva går inte att ställa in, men är låg nog för alla praktiska användningsområden.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Den här funktionen använder GMP:s &lt;function&gt;mpz_nextprime&lt;/function&gt;, som i sin tur använder det probabilistiska Miller-Rabin-testet (se även &lt;link linkend="gel-function-MillerRabinTest"&gt;&lt;function&gt;MillerRabinTest&lt;/function&gt;&lt;/link&gt;). Det går inte att ställa in sannolikheten för ett falskt positivt resultat, men den är tillräckligt låg för praktiska ändamål.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -900897,7 +900897,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Returns the p-adic valuation (number of trailing zeros in base &lt;varname&gt;p&lt;/varname&gt;).</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera den p-adiska beräkningen (antal efterföljande nollor i bas &lt;varname&gt;p&lt;/varname&gt;).</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnerar den p-adiska valueringen (antalet avslutande nollor i bas &lt;varname&gt;p&lt;/varname&gt;).</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -900917,7 +900917,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Compute &lt;userinput&gt;a^b mod m&lt;/userinput&gt;. The &lt;varname&gt;b&lt;/varname&gt;'s power of &lt;varname&gt;a&lt;/varname&gt; modulo &lt;varname&gt;m&lt;/varname&gt;. It is not necessary to use this function as it is automatically used in modulo mode. Hence &lt;userinput&gt;a^b mod m&lt;/userinput&gt; is just as fast.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Beräkna &lt;userinput&gt;a^b mod m&lt;/userinput&gt;. &lt;varname&gt;b&lt;/varname&gt;-potensen av &lt;varname&gt;a&lt;/varname&gt; modulo &lt;varname&gt;m&lt;/varname&gt;. Det är inte nödvändigt att använda denna funktion eftersom den används automatiskt i moduloläge. Därför går &lt;userinput&gt;a^b mod m&lt;/userinput&gt; precis lika snabbt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Beräkna &lt;userinput&gt;a^b mod m&lt;/userinput&gt;, alltså &lt;varname&gt;a&lt;/varname&gt; upphöjt till &lt;varname&gt;b&lt;/varname&gt; modulo &lt;varname&gt;m&lt;/varname&gt;. Funktionen behöver inte anropas direkt, eftersom den används automatiskt i moduloläge. Därför går &lt;userinput&gt;a^b mod m&lt;/userinput&gt; lika snabbt.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
