@@ -902694,12 +902694,12 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>This is the LU decomposition of a matrix aka Crout and/or Cholesky reduction. (ISBN 0-201-11577-8 pp.99-103) The upper triangular matrix features a diagonal of values 1 (one). This is not Doolittle's Method, which features the 1's diagonal on the lower matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Detta är LU-faktoriseringen av en matris, även känd som Crout- och/eller Cholesky-faktorisering. (ISBN 0-201-11577-8 pp.99-103) Den uppåt triangulära matrisen har värdet 1 (ett) på diagonalen. Detta är inte Doolittles metod som har ettorna diagonalt på nedermatrisen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här är LU-faktorisering av en matris, även känd som Crout- och/eller Cholesky-reduktion. (ISBN 0-201-11577-8 s. 99–103) Den övre triangulära matrisen har ettor på diagonalen. Detta är inte Doolittles metod, där den undre triangulära matrisen har ettor på diagonalen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Not all matrices have LU decompositions, for example &lt;userinput&gt;[0,1;1,0]&lt;/userinput&gt; does not and this function returns &lt;constant&gt;false&lt;/constant&gt; in this case and sets &lt;varname&gt;L&lt;/varname&gt; and &lt;varname&gt;U&lt;/varname&gt; to &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Alla matriser har inte LU-faktoriseringar, till exempel har &lt;userinput&gt;[0,1;1,0]&lt;/userinput&gt; inte det och denna funktion returnerar &lt;constant&gt;false&lt;/constant&gt; i det fallet och ställer in &lt;varname&gt;L&lt;/varname&gt; och &lt;varname&gt;U&lt;/varname&gt; till &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Alla matriser har inte en LU-faktorisering. Exempelvis saknar &lt;userinput&gt;[0,1;1,0]&lt;/userinput&gt; en sådan. I så fall returnerar funktionen &lt;constant&gt;false&lt;/constant&gt; och sätter &lt;varname&gt;L&lt;/varname&gt; och &lt;varname&gt;U&lt;/varname&gt; till &lt;constant&gt;null&lt;/constant&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902719,7 +902719,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the &lt;varname&gt;i&lt;/varname&gt;-&lt;varname&gt;j&lt;/varname&gt; minor of a matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta &lt;varname&gt;i&lt;/varname&gt;-&lt;varname&gt;j&lt;/varname&gt;-underdeterminanten (minoren) av en matris.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hämta minoren för rad &lt;varname&gt;i&lt;/varname&gt; och kolumn &lt;varname&gt;j&lt;/varname&gt; i en matris.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902739,7 +902739,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Return the columns that are not the pivot columns of a matrix.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Returnera kolumnerna som inte är pivotkolumnerna av en matris.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Returnera de kolumner i en matris som inte är pivotkolumner.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902774,7 +902774,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the nullspace of a matrix. That is the kernel of the linear mapping that the matrix represents. This is returned as a matrix whose column space is the nullspace of &lt;varname&gt;T&lt;/varname&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta nollrummet för en matris. Det vill säga kärnan för den linjära avbildningen som matrisen representerar. Detta returneras som en matris vars kolumnrum är nollrummet av &lt;varname&gt;T&lt;/varname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hämta matrisens nollrum, det vill säga kärnan till den linjära avbildning som matrisen representerar. Resultatet är en matris vars kolumnrum är &lt;varname&gt;T&lt;/varname&gt;s nollrum.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -902799,7 +902799,7 @@ f(2)
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Get the nullity of a matrix. That is, return the dimension of the nullspace; the dimension of the kernel of &lt;varname&gt;M&lt;/varname&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hämta nulliteten av en matris. Det vill säga returnera nollrummets dimension; dimensionen på kärnan av &lt;varname&gt;M&lt;/varname&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Hämta matrisens nullitet, det vill säga nollrummets dimension, som också är dimensionen av kärnan till &lt;varname&gt;M&lt;/varname&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
