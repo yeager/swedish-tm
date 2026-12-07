@@ -906958,7 +906958,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>This is a direct port of the factorial function from the &lt;application&gt;bc&lt;/application&gt; manpage. The syntax seems similar to &lt;application&gt;bc&lt;/application&gt;, but different in that in GEL, the last expression is the one that is returned. Using the &lt;literal&gt;return&lt;/literal&gt; function instead, it would be: &lt;_:programlisting-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Detta är en direkt portering av fakultetsfunktionen från manualsidan för &lt;application&gt;bc&lt;/application&gt;. Syntaxen verkar liknande som i &lt;application&gt;bc&lt;/application&gt;, men skiljer sig åt i att i GEL är det sista uttrycket det som returneras. Om funktionen &lt;literal&gt;return&lt;/literal&gt; används i stället blir det: &lt;_:programlisting-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det här är en direktöversättning av fakultetsfunktionen från manualsidan för &lt;application&gt;bc&lt;/application&gt;. Syntaxen liknar den i &lt;application&gt;bc&lt;/application&gt;, men i GEL returneras det sista uttrycket. Om funktionen &lt;literal&gt;return&lt;/literal&gt; används i stället blir det: &lt;_:programlisting-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906970,7 +906970,7 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>By far the easiest way to define a factorial function would be using the product loop as follows. This is not only the shortest and fastest, but also probably the most readable version. &lt;_:programlisting-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Det absolut enklaste sättet att definiera en fakultetsfunktion är att använda produktloopen enligt följande. Detta är inte bara kortast och snabbast, utan också troligen den mest läsbara versionen. &lt;_:programlisting-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Det enklaste sättet att definiera en fakultetsfunktion är att använda produktloopen så här. Den här varianten är inte bara kortast och snabbast, utan troligen också den mest lättlästa. &lt;_:programlisting-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -907019,14 +907019,14 @@ function MyOwnREF(m) = (
       <tuv xml:lang="sv"><seg># Beräkna trappstegsformen för en matris
 function MyOwnREF(m) = (
   if not IsMatrix(m) or not IsValueOnly(m) then
-    (error("MyOwnREF: argumentet är inte en matris med bara värden");bailout);
+    (error("MyOwnREF: argumentet är inte en matris som bara innehåller värden");bailout);
   s := min(rows(m), columns(m));
   i := 1;
   d := 1;
   while d &amp;lt;= s and i &amp;lt;= columns(m) do (
 
-    # Detta gör helt enkelt ankarelementet nollskilt om
-    # överhuvudtaget möjligt
+    # Om möjligt ser vi till att pivotelementet inte är noll
+    # 
     if m@(d,i) == 0 then (
       j := d+1;
       while j &amp;lt;= rows(m) do (
@@ -907042,8 +907042,8 @@ function MyOwnREF(m) = (
     if m@(d,i) == 0 then
       (i:=i+1;continue);
     
-    # Här det faktiska nollandet av allt utom
-    # ankarelementraderna
+    # Nu nollställs alla element under pivotelementet
+    # 
     j := d+1;
     while j &amp;lt;= rows(m)) do (
       if m@(j,i) != 0 then (
@@ -907062,12 +907062,12 @@ function MyOwnREF(m) = (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Here is a larger example, this basically redefines the internal &lt;link linkend="gel-function-ref"&gt;&lt;function&gt;ref&lt;/function&gt;&lt;/link&gt; function to calculate the row echelon form of a matrix. The function &lt;function&gt;ref&lt;/function&gt; is built in and much faster, but this example demonstrates some of the more complex features of GEL. &lt;_:programlisting-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Här är ett större exempel som i stort sett omdefinierar den inbyggda funktionen &lt;link linkend="gel-function-ref"&gt;&lt;function&gt;ref&lt;/function&gt;&lt;/link&gt; för att beräkna trappstegsformen för en matris. Funktionen &lt;function&gt;ref&lt;/function&gt; är inbyggd och mycket snabbare, men detta exempel demonstrerar några av de mer komplexa funktionerna i GEL. &lt;_:programlisting-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Här följer ett större exempel. Det omdefinierar i stort sett den inbyggda funktionen &lt;link linkend="gel-function-ref"&gt;&lt;function&gt;ref&lt;/function&gt;&lt;/link&gt; för att beräkna trappstegsformen för en matris. Funktionen &lt;function&gt;ref&lt;/function&gt; är inbyggd och mycket snabbare, men exemplet visar några av GEL:s mer avancerade funktioner. &lt;_:programlisting-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>To configure &lt;application&gt;Genius Mathematics Tool&lt;/application&gt;, choose &lt;menuchoice&gt;&lt;guimenu&gt;Settings&lt;/guimenu&gt; &lt;guimenuitem&gt;Preferences&lt;/guimenuitem&gt;&lt;/menuchoice&gt;. There are several basic parameters provided by the calculator in addition to the ones provided by the standard library. These control how the calculator behaves.</seg></tuv>
-      <tuv xml:lang="sv"><seg>För att konfigurera &lt;application&gt;Genius matematikverktyg&lt;/application&gt;, välj &lt;menuchoice&gt;&lt;guimenu&gt;Inställningar&lt;/guimenu&gt; &lt;guimenuitem&gt;Inställningar&lt;/guimenuitem&gt;&lt;/menuchoice&gt;. Det finns flera grundläggande parametrar som tillhandahålls av miniräknaren utöver de som tillhandahålls av standardbiblioteket. Dessa styr hur miniräknaren beter sig.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Konfigurera &lt;application&gt;Genius Mathematics Tool&lt;/application&gt; genom att välja &lt;menuchoice&gt;&lt;guimenu&gt;Inställningar&lt;/guimenu&gt; &lt;guimenuitem&gt;Alternativ&lt;/guimenuitem&gt;&lt;/menuchoice&gt;. Utöver standardbibliotekets parametrar har räknaren flera grundläggande parametrar som styr hur den fungerar.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -907077,7 +907077,7 @@ function MyOwnREF(m) = (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Many of the settings in Genius are simply global variables, and can be evaluated and assigned to in the same way as normal variables. See &lt;xref linkend="genius-gel-variables"/&gt; about evaluating and assigning to variables, and &lt;xref linkend="genius-gel-function-parameters"/&gt; for a list of settings that can be modified in this way.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Många av inställningarna i Genius är helt enkelt globala variabler, och kan evalueras och tilldelas till på samma sätt som vanliga variabler. Se &lt;xref linkend="genius-gel-variables"/&gt; om evaluering och tilldelning till variabler, och &lt;xref linkend="genius-gel-function-parameters"/&gt; för en lista över inställningar som kan ändras på detta sätt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Många av Genius inställningar är helt enkelt globala variabler som kan läsas av och tilldelas värden på samma sätt som vanliga variabler. I &lt;xref linkend="genius-gel-variables"/&gt; beskrivs hur du läser av och tilldelar värden till variabler. I &lt;xref linkend="genius-gel-function-parameters"/&gt; finns en lista över inställningar som kan ändras på det sättet.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -907089,7 +907089,7 @@ function MyOwnREF(m) = (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>As an example, you can set the maximum number of digits in a result to 12 by typing: &lt;_:programlisting-1/&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>Som ett exempel kan du ställa in det maximala antalet siffror i ett resultat till 12 genom att skriva: &lt;_:programlisting-1/&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>Du kan till exempel ställa in resultatets maximala antal siffror till 12 genom att skriva: &lt;_:programlisting-1/&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -907129,27 +907129,27 @@ function MyOwnREF(m) = (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Should we print out full expressions for non-numeric return values (longer than a line) (&lt;link linkend="gel-function-FullExpressions"&gt;&lt;function&gt;FullExpressions&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Ska vi skriva ut fullständiga uttryck för icke-numeriska returvärden (längre än en rad) (&lt;link linkend="gel-function-FullExpressions"&gt;&lt;function&gt;FullExpressions&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ska fullständiga uttryck skrivas ut för icke-numeriska returvärden som är längre än en rad? (&lt;link linkend="gel-function-FullExpressions"&gt;&lt;function&gt;FullExpressions&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>&lt;guilabel&gt;Use mixed fractions&lt;/guilabel&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Använd blandade bråk&lt;/guilabel&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Använd blandad form&lt;/guilabel&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>If fractions should be printed as mixed fractions such as "1 1/3" rather than "4/3". (&lt;link linkend="gel-function-MixedFractions"&gt;&lt;function&gt;MixedFractions&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om bråk ska skrivas ut som blandade bråk som exempelvis ”1 1/3” snarare än ”4/3”. (&lt;link linkend="gel-function-MixedFractions"&gt;&lt;function&gt;MixedFractions&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ska bråk skrivas på blandad form, till exempel ”1 1/3” i stället för ”4/3”? (&lt;link linkend="gel-function-MixedFractions"&gt;&lt;function&gt;MixedFractions&lt;/function&gt;&lt;/link&gt;)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>&lt;guilabel&gt;Display 0.0 when floating point number is less than 10^-x (0=never chop)&lt;/guilabel&gt;</seg></tuv>
-      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Visa 0.0 när flyttal är mindre än 10^-x (0=klipp aldrig)&lt;/guilabel&gt;</seg></tuv>
+      <tuv xml:lang="sv"><seg>&lt;guilabel&gt;Visa 0.0 för flyttal mindre än 10^-x (0 = visa aldrig som noll)&lt;/guilabel&gt;</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>How to chop output. But only when other numbers nearby are large. See the documentation of the parameter &lt;link linkend="gel-function-OutputChopExponent"&gt;&lt;function&gt;OutputChopExponent&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Hur utmatning klipps. Men bara när andra tal i närheten är stora. Se dokumentationen för parametern &lt;link linkend="gel-function-OutputChopExponent"&gt;&lt;function&gt;OutputChopExponent&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Styr när små tal i utdata ska visas som noll. Det sker bara när närliggande tal är stora. Läs mer i dokumentationen för parametern &lt;link linkend="gel-function-OutputChopExponent"&gt;&lt;function&gt;OutputChopExponent&lt;/function&gt;&lt;/link&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -1742965,5 +1742965,17 @@ Skicka synpunkter på översättningen till
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Symbolic Operations</seg></tuv>
       <tuv xml:lang="sv"><seg>Symboliska operationer</seg></tuv>
+    </tu>
+
+    <tu>
+      <prop type="project">gnome:reviewed/genius/master/help</prop>
+      <tuv xml:lang="en"><seg>Output</seg></tuv>
+      <tuv xml:lang="sv"><seg>Utdata</seg></tuv>
+    </tu>
+
+    <tu>
+      <prop type="project">gnome:reviewed/genius/master/help</prop>
+      <tuv xml:lang="en"><seg>Settings</seg></tuv>
+      <tuv xml:lang="sv"><seg>Inställningar</seg></tuv>
     </tu>
 </body></tmx>
