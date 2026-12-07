@@ -265265,5 +265265,1071 @@ Systemet eller andra program kanske inte fungerar som de ska</seg>
         <seg>Roll för korshänvisningar till ekvationer som definieras med direktivet :rst:dir:`math`, med hjälp av deras etiketter. Exempel::</seg>
       </tuv>
     </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:95e825f11ecd4f7632704af0b2847ef5:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Event callbacks API</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Event callbacks API</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>API för händelseåteranrop</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:3331e7195b7d1bf6558f4f2574632acc:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Connecting callback functions to events is a simple way to extend Sphinx, by hooking into the build process at various points.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Connecting callback functions to events is a simple way to extend Sphinx, by hooking into the build process at various points.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Återanropsfunktioner är ett enkelt sätt att utöka Sphinx genom att koppla in sig i byggprocessen vid olika punkter.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:94637a4b01011b97c326971bd5dd427f:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Use :meth:`.Sphinx.connect` in an extension's ``setup`` function, or a ``setup`` function in your project's :file:`conf.py`, to connect functions to the events:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Use :meth:`.Sphinx.connect` in an extension's ``setup`` function, or a ``setup`` function in your project's :file:`conf.py`, to connect functions to the events:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Använd :meth:`.Sphinx.connect` i funktionen ``setup`` för ett tillägg eller i funktionen ``setup`` i projektets :file:`conf.py` för att koppla funktioner till händelserna:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:3cc40616ab61d3ac5ec18d3bbc879071:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Extensions can add their own events by using :meth:`.Sphinx.add_event`, and calling them them with :meth:`.EventManager.emit` or :meth:`.EventManager.emit_firstresult`.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Extensions can add their own events by using :meth:`.Sphinx.add_event`, and calling them them with :meth:`.EventManager.emit` or :meth:`.EventManager.emit_firstresult`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tillägg kan lägga till egna händelser med :meth:`.Sphinx.add_event` och utlösa dem med :meth:`.EventManager.emit` eller :meth:`.EventManager.emit_firstresult`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:8d8a704866c424f2f4f130a6d9d9397b:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Many events pass a :term:`doctree` to their callbacks. See the glossary entry for where its node types are documented.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Many events pass a :term:`doctree` to their callbacks. See the glossary entry for where its node types are documented.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Många händelser skickar ett :term:`doctree` till sina återanropsfunktioner. I ordlistan finns information om var nodtyperna dokumenteras.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:8b4cd993fe5b08518f4abe2e19d60ca9:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Core events overview</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Core events overview</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Översikt över systemhändelser</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:9cec936e8464b5bb0016e14b61d7782b:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Below is an overview of the core event that happens during a build.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Below is an overview of the core event that happens during a build.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Nedan följer en översikt över systemhändelserna som inträffar under ett bygge.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:5ed6341258b6a97063569301390cb5cd:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Here is also a flow diagram of the events, within the context of the Sphinx build process:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Here is also a flow diagram of the events, within the context of the Sphinx build process:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Här visas även ett flödesschema över händelserna under Sphinx byggprocess:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:12286e7f41e9284f93153bcaa5225688:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Sphinx core events flow</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Sphinx core events flow</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Flöde för Sphinx systemhändelser</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:e48fcb08d06349dd963dcb4a939eecda:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Core event details</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Core event details</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Systemhändelser i detalj</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:d7c923a9377890521a41ab0e7073baf1:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Here is a more detailed list of these events.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Here is a more detailed list of these events.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Här följer en mer detaljerad lista över händelserna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:d3d5b156c9c3c50a59e79b533b306c13:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Parameters</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Parameters</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Parametrar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:cfaacccb5c9f7fa17d87ab028d947d68:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">:class:`.Sphinx`</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>:class:`.Sphinx`</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>:class:`.Sphinx`</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:eb9323d360f57d4a3e6ed414dbcc9ba5:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">:class:`.Config`</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>:class:`.Config`</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>:class:`.Config`</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:98414b3890ddb5be452c8ae9107d3dc2:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when the config object has been initialized.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when the config object has been initialized.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när config-objektet har initialiserats.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:64f3ccdb78f4bc09ba438a1fc8478267:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when the builder object has been created (available as ``app.builder``).</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when the builder object has been created (available as ``app.builder``).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när byggobjektet har skapats (tillgängligt som ``app.builder``).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:99f690ca92d2dd2402470a830d289ed6:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">:class:`.BuildEnvironment`</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>:class:`.BuildEnvironment`</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>:class:`.BuildEnvironment`</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:1d0468ce4037ada81fd3ebd0396aa0dd:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``Set[str]``</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``Set[str]``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``Set[str]```</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:a0dd3545f6f0b042901c7909d31e5503:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">returns</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>returns</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>returnerar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:a6eb8bf8d12caa4e1254c96c7396aa36:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``Sequence[str]`` of additional docnames to re-read</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``Sequence[str]`` of additional docnames to re-read</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``Sequence[str]`` av ytterligare dokumentnamn som ska läsas om</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:90f50af69808db4e616e175314291b3f:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when the environment determines which source files have changed and should be re-read. *added*, *changed* and *removed* are sets of docnames that the environment has determined. You can return a list of docnames to re-read in addition to these.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when the environment determines which source files have changed and should be re-read. *added*, *changed* and *removed* are sets of docnames that the environment has determined. You can return a list of docnames to re-read in addition to these.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när miljön avgör vilka källfiler som har ändrats och bör läsas om. *added*, *changed* och *removed* är uppsättningar av dokumentnamn som miljön har bestämt. Du kan returnera en lista med dokumentnamn som ska läsas om utöver dessa.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:631f2c37ec3e9c6fa832c12f6ffb6b43:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``str``</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``str``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``str``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:40f2e0827ae57525a7eb73f5e6f091ae:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when all traces of a source file should be cleaned from the environment, that is, if the source file is removed or before it is freshly read. This is for extensions that keep their own caches in attributes of the environment.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when all traces of a source file should be cleaned from the environment, that is, if the source file is removed or before it is freshly read. This is for extensions that keep their own caches in attributes of the environment.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när alla spår av en källfil ska rensas bort från miljön, dvs. om källfilen tas bort eller innan den läses på nytt. Detta är för tillägg som håller sina egna cacher i attribut till miljön.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:e2bfe397e208e994aaf642dc3b165c32:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">For example, there is a cache of all modules on the environment. When a source file has been changed, the cache's entries for the file are cleared, since the module declarations could have been removed from the file.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>For example, there is a cache of all modules on the environment. When a source file has been changed, the cache's entries for the file are cleared, since the module declarations could have been removed from the file.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Det finns t.ex. en cache för alla moduler i miljön. När en källfil har ändrats rensas cachens poster för filen, eftersom moduldeklarationerna kan ha tagits bort från filen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:26d632fefed46f011e8006d0ee8d279a:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``list[str]``</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``list[str]``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``list[str]```</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:a3f9e97247ef453780d3d3434677b544:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted after the environment has determined the list of all added and changed files and just before it reads them. It allows extension authors to reorder the list of docnames (*inplace*) before processing, or add more docnames that Sphinx did not consider changed (but never add any docnames that are not in :attr:`.found_docs`).</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted after the environment has determined the list of all added and changed files and just before it reads them. It allows extension authors to reorder the list of docnames (*inplace*) before processing, or add more docnames that Sphinx did not consider changed (but never add any docnames that are not in :attr:`.found_docs`).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut efter att miljön har fastställt listan över alla tillagda och ändrade filer och precis innan den läser dem. Det gör det möjligt för tilläggsförfattare att omorganisera listan över dokumentnamn (*inplace*) före bearbetning, eller lägga till fler dokumentnamn som Sphinx inte ansåg vara ändrade (men lägg aldrig till några dokumentnamn som inte finns i :attr:`.found_docs`).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:3ce35ffbae39684b46b3f2d2fa73daff:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">You can also remove document names; do this with caution since it will make Sphinx treat changed files as unchanged.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>You can also remove document names; do this with caution since it will make Sphinx treat changed files as unchanged.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Du kan också ta bort dokumentnamn; gör detta med försiktighet eftersom det gör att Sphinx behandlar ändrade filer som oförändrade.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:05c015c74827acad195fbffedd809377:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``list[str]`` with a single element, representing the content of the source file.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``list[str]`` with a single element, representing the content of the source file.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``list[str]`` med ett enda element som innehåller källfilens innehåll.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:38d07adf635f975d17149a37fbe23a37:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when a source file has been read.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when a source file has been read.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när en källfil har lästs.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:c150b3f885488979d15d2d009a003fb7:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">You can process the ``content`` and replace this item to implement source-level transformations.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>You can process the ``content`` and replace this item to implement source-level transformations.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Du kan bearbeta ``innehållet`` och ersätta detta objekt för att implementera transformationer på källnivå.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:2975162f8f0cd37f635f3b4ac73ad7cf:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">For example, if you want to use ``$`` signs to delimit inline math, like in LaTeX, you can use a regular expression to replace ``$...$`` by ``:math:`...```.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>For example, if you want to use ``$`` signs to delimit inline math, like in LaTeX, you can use a regular expression to replace ``$...$`` by ``:math:`...```.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om du till exempel vill använda ``$``-tecken för att avgränsa inline-matematik, som i LaTeX, kan du använda ett reguljärt uttryck för att ersätta ``$...$`` med ``:math:`...```.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:2f69dc0e5e4640c52523ce86b4e8cfc5:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">:class:`~pathlib.Path` representing the included file relative to the :term:`source directory`.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>:class:`~pathlib.Path` representing the included file relative to the :term:`source directory`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>:class:`~pathlib.Path` som representerar den inkluderade filen i förhållande till :term:`källkatalogen`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:6b7e4e47fc7c298b38594388d2ade2ff:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``str`` of the document name that contains the :dudir:`include` directive.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``str`` of the document name that contains the :dudir:`include` directive.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``str`` av det dokumentnamn som innehåller :dudir:`include`-direktivet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:8c0d95a34e659e2e62a1e5277b329688:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``list[str]`` with a single element, representing the content of the included file.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``list[str]`` with a single element, representing the content of the included file.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``list[str]`` med ett enda element som representerar innehållet i den inkluderade filen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:2259e08edcc2655127991263d314ad6d:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when a file has been read with the :dudir:`include` directive.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when a file has been read with the :dudir:`include` directive.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när en fil har lästs med direktivet :dudir:`include`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:5ddad193093d760431bac32652dce105:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">You can process the ``content`` and replace this item to transform the included content, as with the :event:`source-read` event.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>You can process the ``content`` and replace this item to transform the included content, as with the :event:`source-read` event.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Du kan bearbeta ``content`` och ersätta det här objektet för att omvandla det innehåll som ingår, som med :event:`source-read`-händelsen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:04efcb02d5e9e9f0d3b2a05eb07c2cdd:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">The :dudir:`include` directive and the :event:`source-read` event.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The :dudir:`include` directive and the :event:`source-read` event.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Direktivet :dudir:`include` och händelsen :event:`source-read`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:b3618f688bcd8e33321b94527816a5be:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">:class:`.desc_content`</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>:class:`.desc_content`</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>:class:`.desc_content`</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:9c81d5b28f57a11517bbbdc5f396ecc8:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when an object description directive has run.  The *domain* and *objtype* arguments are strings indicating object description of the object. And *contentnode* is a content for the object.  It can be modified in-place.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when an object description directive has run.  The *domain* and *objtype* arguments are strings indicating object description of the object. And *contentnode* is a content for the object.  It can be modified in-place.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när ett objektbeskrivningsdirektiv har körts.  Argumenten *domain* och *objtype* är strängar som anger objektbeskrivningen för objektet. Och *contentnode* är ett innehåll för objektet.  Det kan modifieras på plats.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:ea8e169ed63e3ab8c5a0de200d16efa5:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">:class:`docutils.nodes.document`</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>:class:`docutils.nodes.document`</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>:class:`docutils.nodes.document`</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:f9ceb2aa8e8d20679a7a43cdb33ed639:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when a doctree has been parsed and read by the environment, and is about to be pickled. The ``doctree`` can be modified in-place.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when a doctree has been parsed and read by the environment, and is about to be pickled. The ``doctree`` can be modified in-place.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när ett doctree har analyserats och lästs av omgivningen och är på väg att betas. Doktrinen kan modifieras på plats.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:9295be895656cc219340f2a381f91848:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">The :class:`.pending_xref` node to be resolved. Its docutils node attributes ``reftype``, ``reftarget``, ``modname``, and ``classname`` determine the type and target of the reference. These attributes can be accessed using mapping syntax, such as ``node['reftype']``.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The :class:`.pending_xref` node to be resolved. Its docutils node attributes ``reftype``, ``reftarget``, ``modname``, and ``classname`` determine the type and target of the reference. These attributes can be accessed using mapping syntax, such as ``node['reftype']``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Noden :class:`.pending_xref` som ska lösas. Nodens docutils-attribut ``reftype``, ``reftarget``, ``modname`` och ``classname`` avgör referensens typ och mål. Attributen kan nås med mappningssyntax, till exempel ``node['reftype']``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:d1b2b8997b1a729ccab760dd7087b4ce:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">The node that carries the text and formatting inside the future reference and should be a child of the returned reference node.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The node that carries the text and formatting inside the future reference and should be a child of the returned reference node.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den nod som innehåller text och formatering i den framtida referensen och som bör vara underordnad den returnerade referensnoden.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:5b4976c544691db30a2f335720125593:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">A new node to be inserted in the document tree in place of the node, or ``None`` to let other handlers try.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>A new node to be inserted in the document tree in place of the node, or ``None`` to let other handlers try.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En ny nod som ska infogas i dokumentträdet i stället för noden, eller ``None`` för att låta andra hanterare försöka.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:79ef4c4ffa52273cf408e69cbdcf74ea:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when a cross-reference to an object cannot be resolved. If the event handler can resolve the reference, it should return a new docutils node to be inserted in the document tree in place of the node *node*.  Usually this node is a :class:`~nodes.reference` node containing *contnode* as a child. If the handler can not resolve the cross-reference, it can either return ``None`` to let other handlers try, or raise :class:`~sphinx.errors.NoUri` to prevent other handlers in trying and suppress a warning about this cross-reference being unresolved.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when a cross-reference to an object cannot be resolved. If the event handler can resolve the reference, it should return a new docutils node to be inserted in the document tree in place of the node *node*.  Usually this node is a :class:`~nodes.reference` node containing *contnode* as a child. If the handler can not resolve the cross-reference, it can either return ``None`` to let other handlers try, or raise :class:`~sphinx.errors.NoUri` to prevent other handlers in trying and suppress a warning about this cross-reference being unresolved.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när en korsreferens till ett objekt inte kan lösas. Om händelsehanteraren kan lösa referensen bör den returnera en ny docutils-nod som ska infogas i dokumentträdet i stället för noden *node*.  Vanligtvis är denna nod en :class:`~nodes.reference`-nod som innehåller *contnode* som ett barn. Om hanteraren inte kan lösa korsreferensen kan den antingen returnera ``None`` för att låta andra hanterare försöka, eller ge upphov till :class:`~sphinx.errors.NoUri`` för att förhindra andra hanterare att försöka och undertrycka en varning om att korsreferensen inte är löst.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:a616f3321190a41ef6bb0d0e9c76de4a:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">The :class:`.Domain` of the missing reference.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The :class:`.Domain` of the missing reference.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den saknade referensens :class:`.Domain`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:b35af2b92460861d7d31ef87f4b2c0a4:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">The :class:`.pending_xref` node that could not be resolved.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The :class:`.pending_xref` node that could not be resolved.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Noden :class:`.pending_xref` som inte kunde lösas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:92bbac99d1a694ca9b20895198284d82:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``True`` if a warning was emitted, else ``None``</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``True`` if a warning was emitted, else ``None``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``True`` om en varning utfärdades, annars ``None``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:7ff71dbcf2cf2aea7346c611b84cfb3f:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when a cross-reference to an object cannot be resolved even after :event:`missing-reference`. If the event handler can emit warnings for the missing reference, it should return ``True``. The configuration variables :confval:`nitpick_ignore` and :confval:`nitpick_ignore_regex` prevent the event from being emitted for the corresponding nodes.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when a cross-reference to an object cannot be resolved even after :event:`missing-reference`. If the event handler can emit warnings for the missing reference, it should return ``True``. The configuration variables :confval:`nitpick_ignore` and :confval:`nitpick_ignore_regex` prevent the event from being emitted for the corresponding nodes.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när en korsreferens till ett objekt inte kan lösas ens efter :event:`missing-reference`. Om händelsehanteraren kan utfärda varningar för den saknade referensen bör den returnera ``True``. Konfigurationsvariablerna :confval:`nitpick_ignore` och :confval:`nitpick_ignore_regex` förhindrar att händelsen sänds ut för motsvarande noder.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:5bc75eef61cf7ae7593399c836a91a41:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when a doctree has been "resolved" by the environment, that is, all references have been resolved and TOCs have been inserted.  The *doctree* can be modified in place.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when a doctree has been "resolved" by the environment, that is, all references have been resolved and TOCs have been inserted.  The *doctree* can be modified in place.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när en doktrin har "lösts upp" av miljön, dvs. alla referenser har lösts upp och TOC:er har infogats.  *Doktrinen* kan modifieras på plats.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:f7abc68731b7b62683a429fcdbf67a40:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Here is the place to replace custom nodes that don't have visitor methods in the writers, so that they don't cause errors when the writers encounter them.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Here is the place to replace custom nodes that don't have visitor methods in the writers, so that they don't cause errors when the writers encounter them.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Här är platsen för att ersätta anpassade noder som inte har besöksmetoder i skribenterna, så att de inte orsakar fel när skribenterna stöter på dem.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:996ee22510668caa5a375942b26ead40:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">This event is only emitted when parallel reading of documents is enabled.  It is emitted once for every subprocess that has read some documents.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>This event is only emitted when parallel reading of documents is enabled.  It is emitted once for every subprocess that has read some documents.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Denna händelse sänds endast ut när parallell läsning av dokument är aktiverad.  Den sänds ut en gång för varje underprocess som har läst några dokument.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:5a24229e85f9917489057c8152c564c6:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">You must handle this event in an extension that stores data in the environment in a custom location.  Otherwise the environment in the main process will not be aware of the information stored in the subprocess.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>You must handle this event in an extension that stores data in the environment in a custom location.  Otherwise the environment in the main process will not be aware of the information stored in the subprocess.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Du måste hantera den här händelsen i ett tillägg som lagrar data i miljön på en anpassad plats.  Annars kommer miljön i huvudprocessen inte att känna till den information som lagras i underprocessen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:47ab2b4c7e0f5d59cd66300512478e4c:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">*other* is the environment object from the subprocess, *env* is the environment from the main process.  *docnames* is a set of document names that have been read in the subprocess.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>*other* is the environment object from the subprocess, *env* is the environment from the main process.  *docnames* is a set of document names that have been read in the subprocess.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>*other* är miljöobjektet från underprocessen, *env* är miljön från huvudprocessen.  *docnames* är en uppsättning dokumentnamn som har lästs in i underprocessen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:5b397c2b57f88366b9ef397c39e279f1:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">iterable of ``str``</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>iterable of ``str``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>iterabel av ``str``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:f837bc71c5aca53724034850687404f4:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted after reading all documents, when the environment and all doctrees are now up-to-date.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted after reading all documents, when the environment and all doctrees are now up-to-date.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut efter att ha läst alla dokument, när miljön och alla doktriner nu är uppdaterade.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:9fe1b87949c2b37c9c2c74325c5872be:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">You can return an iterable of docnames from the handler.  These documents will then be considered updated, and will be (re-)written during the writing phase.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>You can return an iterable of docnames from the handler.  These documents will then be considered updated, and will be (re-)written during the writing phase.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Du kan returnera en iterabel med dokumentnamn från hanteraren.  Dessa dokument kommer då att betraktas som uppdaterade och kommer att (om)skrivas under skrivfasen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:c916759597f2aeff7141d6e997eba2e6:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">The handlers' return value is now used.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The handlers' return value is now used.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Handlarens returvärde används nu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:13d0ff3d16511ec5f49f68d33655d5a8:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when the environment determines which source files have changed and should be re-read. You can return an iterable of docnames to re-read.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when the environment determines which source files have changed and should be re-read. You can return an iterable of docnames to re-read.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när miljön avgör vilka källfiler som har ändrats och bör läsas om. Du kan returnera en iterabel med dokumentnamn som ska läsas om.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:4b3abfd960e6104cb4fed5c0c87a39a3:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when Consistency checks phase.  You can check consistency of metadata for whole of documents.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when Consistency checks phase.  You can check consistency of metadata for whole of documents.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när fasen Konsistenskontroller.  Du kan kontrollera att metadata är konsekventa för hela dokument.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:1aa567c3e735057fdef467da9f634d50:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">:class:`.Builder`</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>:class:`.Builder`</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>:class:`.Builder`</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:a2d0250320d97e282b476e6f201939ed:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted before the builder starts to resolve and write documents.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted before the builder starts to resolve and write documents.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut innan byggaren börjar lösa och skriva dokument.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:0c49f1965ff97d6671998022e32c7c39:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``Exception`` or ``None``</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``Exception`` or ``None``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``Exception`` eller ``None``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:fbd492bb4cc3a1b65494c1489c8f0fa4:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when a build has finished, before Sphinx exits, usually used for cleanup.  This event is emitted even when the build process raised an exception, given as the *exception* argument.  The exception is reraised in the application after the event handlers have run.  If the build process raised no exception, *exception* will be ``None``.  This allows to customize cleanup actions depending on the exception status.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when a build has finished, before Sphinx exits, usually used for cleanup.  This event is emitted even when the build process raised an exception, given as the *exception* argument.  The exception is reraised in the application after the event handlers have run.  If the build process raised no exception, *exception* will be ``None``.  This allows to customize cleanup actions depending on the exception status.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när en byggprocess är klar, innan Sphinx avslutas, används vanligtvis för upprensning.  Denna händelse sänds även om byggprocessen gav upphov till ett undantag, som anges som argumentet *exception*.  Undantaget tas upp på nytt i programmet efter att händelsehanterarna har körts.  Om byggprocessen inte gav upphov till något undantag kommer *exception* att vara ``None``.  Detta gör det möjligt att anpassa rensningsåtgärder beroende på undantagets status.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:45367adc88e492a66ee71e5fcd9abdb8:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Builder specific events</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Builder specific events</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Byggherrens specifika händelser</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:f15ae29e323b49110947e84b6fe71bd7:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">These events are emitted by specific builders.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>These events are emitted by specific builders.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Dessa händelser avges av specifika byggare.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:46327dcd350b39aada0c9e1f8045fd51:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">iterable of ``(pagename, context, templatename)`` where *pagename* and *templatename* are strings and *context* is a ``dict[str, Any]``.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>iterable of ``(pagename, context, templatename)`` where *pagename* and *templatename* are strings and *context* is a ``dict[str, Any]``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>iterabel av ``(pagename, context, templatename)`` där *pagename* och *templatename* är strängar och *context* är en ``dict[str, Any]``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:29efd38fd68498c0304ab293fb247492:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when the HTML builder is starting to write non-document pages.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when the HTML builder is starting to write non-document pages.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när HTML-byggaren börjar skriva sidor som inte är dokument.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:8adc00ad3b954a54aace01d4a79c45f8:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">You can add pages to write by returning an iterable from this event.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>You can add pages to write by returning an iterable from this event.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Du kan lägga till sidor för att skriva genom att returnera en iterabel från denna händelse.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:45f8b0466f734711484ee9daacd138d6:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``dict[str, Any]``</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``dict[str, Any]``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``dict[str, valfri]``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:6bdb17add29cdb88f4f163548a95c81b:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">:class:`docutils.nodes.document` or ``None``</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>:class:`docutils.nodes.document` or ``None``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>:class:`docutils.nodes.document` eller ``None``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:2c7c3bfcbaa72ab28fcd4b1adb8cac41:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``str`` or ``None``</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``str`` or ``None``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``str`` eller ``None``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:3a8b3216822fef44a5cca95f027bb3a3:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when the HTML builder has created a context dictionary to render a template with -- this can be used to add custom elements to the context.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when the HTML builder has created a context dictionary to render a template with -- this can be used to add custom elements to the context.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sänds ut när HTML-byggaren har skapat en kontextordbok för att rendera en mall med - detta kan användas för att lägga till anpassade element i kontexten.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:9b62bd68baa5249ae0da7f204f172e56:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">The *pagename* argument is the canonical name of the page being rendered, that is, without ``.html`` suffix and using slashes as path separators. The *templatename* is the name of the template to render, this will be ``'page.html'`` for all pages from reStructuredText documents.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The *pagename* argument is the canonical name of the page being rendered, that is, without ``.html`` suffix and using slashes as path separators. The *templatename* is the name of the template to render, this will be ``'page.html'`` for all pages from reStructuredText documents.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Argumentet *pagename* är det kanoniska namnet på den sida som ska återges, dvs. utan suffixet ``.html`` och med snedstreck som sökvägsavgränsare. Argumentet *templatename* är namnet på den mall som ska återges, vilket kommer att vara ``'page.html'`` för alla sidor från reStructuredText-dokument.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:84f79cf564e9830540c17b3e3f399b09:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">The *context* argument is a dictionary of values that are given to the template engine to render the page and can be modified to include custom values.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The *context* argument is a dictionary of values that are given to the template engine to render the page and can be modified to include custom values.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Argumentet *context* är en ordlista med värden som ges till mallmotorn för att rendera sidan och kan ändras för att inkludera anpassade värden.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:0360d003c2152940e475707173a37702:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">The *doctree* argument will be a doctree when the page is created from a reStructuredText documents; it will be ``None`` when the page is created from an HTML template alone.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The *doctree* argument will be a doctree when the page is created from a reStructuredText documents; it will be ``None`` when the page is created from an HTML template alone.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Argumentet *doctree* kommer att vara ett doctree när sidan skapas från ett reStructuredText-dokument; det kommer att vara ``None`` när sidan skapas från enbart en HTML-mall.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:d88161e27c34c83678c6a1df1543e5a5:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">You can return a string from the handler, it will then replace ``'page.html'`` as the HTML template for this page.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>You can return a string from the handler, it will then replace ``'page.html'`` as the HTML template for this page.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Du kan returnera en sträng från hanteraren, den kommer då att ersätta ``'page.html'`` som HTML-mall för den här sidan.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:0e3600bf56be39f990d733463fd5e980:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">You can install JS/CSS files for the specific page via :meth:`.Sphinx.add_js_file` and :meth:`.Sphinx.add_css_file` (since v3.5.0).</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>You can install JS/CSS files for the specific page via :meth:`.Sphinx.add_js_file` and :meth:`.Sphinx.add_css_file` (since v3.5.0).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Du kan installera JS/CSS-filer för den specifika sidan via :meth:`.Sphinx.add_js_file` och :meth:`.Sphinx.add_css_file` (sedan v3.5.0).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:faf8af5d8c16420dbfaf76bb35b33028:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">The return value can now specify a template name.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The return value can now specify a template name.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Returvärdet kan nu ange ett mallnamn.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:2ecfd3b79584a013e242014ba5f8134d:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">``str`` of the collected URI</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>``str`` of the collected URI</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``str`` av den insamlade URI:n</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:eaadc8a9761381c693af2a925e17948a:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">Emitted when the linkcheck builder collects hyperlinks from document.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Emitted when the linkcheck builder collects hyperlinks from document.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utlöses när linkcheck-byggaren samlar in hyperlänkar från dokumentet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks:s:16c7f3d6294b6e6ab78b3b68ce8c6812:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:extdev--event_callbacks</prop>
+      <prop type="key">The event handlers can modify the URI by returning a string.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The event handlers can modify the URI by returning a string.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Händelsehanterarna kan ändra URI:n genom att returnera en sträng.</seg>
+      </tuv>
+    </tu>
   </body>
 </tmx>
