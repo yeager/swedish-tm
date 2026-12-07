@@ -906247,17 +906247,17 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>LinePlotCParametric (func,t1,t2,tinc,x1,x2,y1,y2)</seg></tuv>
-      <tuv xml:lang="sv"><seg>LinePlotCParametric (funk,t1,t2,tinc,x1,x2,y1,y2)</seg></tuv>
+      <tuv xml:lang="sv"><seg>LinePlotCParametric (funktion,t1,t2,tsteg,x1,x2,y1,y2)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Plot a parametric complex valued function with a line. First comes the function that returns &lt;computeroutput&gt;x+iy&lt;/computeroutput&gt;, then optionally the &lt;varname&gt;t&lt;/varname&gt; limits as &lt;userinput&gt;t1,t2,tinc&lt;/userinput&gt;, then optionally the limits as &lt;userinput&gt;x1,x2,y1,y2&lt;/userinput&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Rita en parametrisk komplexvärd funktion med en linjegraf. Först kommer funktionen som returnerar &lt;computeroutput&gt;x+iy&lt;/computeroutput&gt; sedan valfritt &lt;varname&gt;t&lt;/varname&gt;-gränserna som &lt;userinput&gt;t1,t2,tinc&lt;/userinput&gt;, sedan valfritt gränserna som &lt;userinput&gt;x1,x2,y1,y2&lt;/userinput&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rita en parametrisk funktion med komplexa värden som en linje. Först anges funktionen, som returnerar &lt;computeroutput&gt;x+iy&lt;/computeroutput&gt;. Därefter kan gränserna för &lt;varname&gt;t&lt;/varname&gt; anges som &lt;userinput&gt;t1,t2,tsteg&lt;/userinput&gt; och sedan, valfritt, gränserna som &lt;userinput&gt;x1,x2,y1,y2&lt;/userinput&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>If limits are not specified, then the currently set limits apply (See &lt;link linkend="gel-function-LinePlotWindow"&gt;&lt;function&gt;LinePlotWindow&lt;/function&gt;&lt;/link&gt;). If instead the string "fit" is given for the x and y limits, then the limits are the maximum extent of the graph</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om gränser inte anges kommer de aktuellt inställda gränserna att användas (Se &lt;link linkend="gel-function-LinePlotWindow"&gt;&lt;function&gt;LinePlotWindow&lt;/function&gt;&lt;/link&gt;). Om i stället strängen "fit" anges för x- och y-gränserna kommer gränserna vara den största utsträckningen för grafen</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om gränserna inte anges används de som är inställda för tillfället (se &lt;link linkend="gel-function-LinePlotWindow"&gt;&lt;function&gt;LinePlotWindow&lt;/function&gt;&lt;/link&gt;). Om strängen "fit" i stället anges för x- och y-gränserna anpassas gränserna till grafens yttersta utbredning</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906277,37 +906277,37 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Draw a line from &lt;varname&gt;x1&lt;/varname&gt;,&lt;varname&gt;y1&lt;/varname&gt; to &lt;varname&gt;x2&lt;/varname&gt;,&lt;varname&gt;y2&lt;/varname&gt;. &lt;varname&gt;x1&lt;/varname&gt;,&lt;varname&gt;y1&lt;/varname&gt;, &lt;varname&gt;x2&lt;/varname&gt;,&lt;varname&gt;y2&lt;/varname&gt; can be replaced by an &lt;varname&gt;n&lt;/varname&gt; by 2 matrix for a longer polyline. Alternatively the vector &lt;varname&gt;v&lt;/varname&gt; may be a column vector of complex numbers, that is an &lt;varname&gt;n&lt;/varname&gt; by 1 matrix and each complex number is then considered a point in the plane.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Rita en linje från &lt;varname&gt;x1&lt;/varname&gt;,&lt;varname&gt;y1&lt;/varname&gt; till &lt;varname&gt;x2&lt;/varname&gt;,&lt;varname&gt;y2&lt;/varname&gt;. &lt;varname&gt;x1&lt;/varname&gt;,&lt;varname&gt;y1&lt;/varname&gt;, &lt;varname&gt;x2&lt;/varname&gt;,&lt;varname&gt;y2&lt;/varname&gt; kan ersättas med en &lt;varname&gt;n&lt;/varname&gt;×2-matris för ett längre polygontåg. Alternativt kan vektorn &lt;varname&gt;v&lt;/varname&gt; vara en kolumnvektor med komplexa tal, det vill säga en &lt;varname&gt;n&lt;/varname&gt;×1-matris och varje komplext tal anses då vara en punkt i planet.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rita en linje från &lt;varname&gt;x1&lt;/varname&gt;,&lt;varname&gt;y1&lt;/varname&gt; till &lt;varname&gt;x2&lt;/varname&gt;,&lt;varname&gt;y2&lt;/varname&gt;. Koordinaterna &lt;varname&gt;x1&lt;/varname&gt;,&lt;varname&gt;y1&lt;/varname&gt;, &lt;varname&gt;x2&lt;/varname&gt;,&lt;varname&gt;y2&lt;/varname&gt; kan ersättas med en &lt;varname&gt;n&lt;/varname&gt;×2-matris för en längre polylinje. Vektorn &lt;varname&gt;v&lt;/varname&gt; kan också vara en kolumnvektor med komplexa tal, alltså en &lt;varname&gt;n&lt;/varname&gt;×1-matris där varje komplext tal motsvarar en punkt i planet.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Extra parameters can be added to specify line color, thickness, arrows, the plotting window, or legend. You can do this by adding an argument string &lt;userinput&gt;"color"&lt;/userinput&gt;, &lt;userinput&gt;"thickness"&lt;/userinput&gt;, &lt;userinput&gt;"window"&lt;/userinput&gt;, &lt;userinput&gt;"arrow"&lt;/userinput&gt;, or &lt;userinput&gt;"legend"&lt;/userinput&gt;, and after it specify the color, the thickness, the window as 4-vector, type of arrow, or the legend. (Arrow and window are from version 1.0.6 onwards.)</seg></tuv>
-      <tuv xml:lang="sv"><seg>Extra parametrar kan läggas till för att ange linjefärg, tjocklek, pilar, graffönstret eller förklaring. Du kan göra detta genom att lägga till en argumentsträng &lt;userinput&gt;"color"&lt;/userinput&gt;, &lt;userinput&gt;"thickness"&lt;/userinput&gt;, &lt;userinput&gt;"window"&lt;/userinput&gt;, &lt;userinput&gt;"arrow"&lt;/userinput&gt; eller &lt;userinput&gt;"legend"&lt;/userinput&gt;, och efter detta ange färgen, tjockleken, fönstret som en 4-vektor, piltyp eller förklaringen. (Pil och fönster är från version 1.0.6 och framåt.)</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ytterligare parametrar kan ange linjefärg, tjocklek, pilar, graffönster eller teckenförklaring. Lägg till en argumentsträng: &lt;userinput&gt;"color"&lt;/userinput&gt;, &lt;userinput&gt;"thickness"&lt;/userinput&gt;, &lt;userinput&gt;"window"&lt;/userinput&gt;, &lt;userinput&gt;"arrow"&lt;/userinput&gt; eller &lt;userinput&gt;"legend"&lt;/userinput&gt;. Ange sedan färgen, tjockleken, fönstret som en 4-vektor, piltypen eller teckenförklaringen. (Argumenten "arrow" och "window" finns från och med version 1.0.6.)</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>If the line is to be treated as a filled polygon, filled with the given color, you can specify the argument &lt;userinput&gt;"filled"&lt;/userinput&gt;. Since version 1.0.22 onwards.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Om linjen ska behandlas som en fylld polygon som är fylld med den angivna färgen kan du ange argumentet &lt;userinput&gt;"filled"&lt;/userinput&gt;. Sedan version 1.0.22 och framåt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Om linjen ska behandlas som en fylld polygon kan du ange argumentet &lt;userinput&gt;"filled"&lt;/userinput&gt; och färgen som ska användas. Funktionen finns från och med version 1.0.22.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The color should be either a string indicating the common English word for the color that GTK will recognize such as &lt;userinput&gt;"red"&lt;/userinput&gt;, &lt;userinput&gt;"blue"&lt;/userinput&gt;, &lt;userinput&gt;"yellow"&lt;/userinput&gt;, etc... Alternatively the color can be specified in RGB format as &lt;userinput&gt;"#rgb"&lt;/userinput&gt;, &lt;userinput&gt;"#rrggbb"&lt;/userinput&gt;, or &lt;userinput&gt;"#rrrrggggbbbb"&lt;/userinput&gt;, where the r, g, or b are hex digits of the red, green, and blue components of the color. Finally, since version 1.0.18, the color can also be specified as a real vector specifying the red green and blue components where the components are between 0 and 1, e.g. &lt;userinput&gt;[1.0,0.5,0.1]&lt;/userinput&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Färgen ska vara antingen en sträng som indikerar det vanliga engelska ordet för färgen som GTK kommer känna igen, som &lt;userinput&gt;"red"&lt;/userinput&gt;, &lt;userinput&gt;"blue"&lt;/userinput&gt;, &lt;userinput&gt;"yellow"&lt;/userinput&gt;, o.s.v... Alternativt kan färgen anges i RGB-format som &lt;userinput&gt;"#rgb"&lt;/userinput&gt;, &lt;userinput&gt;"#rrggbb"&lt;/userinput&gt; eller &lt;userinput&gt;"#rrrrggggbbbb"&lt;/userinput&gt;, där r, g och b är hexadecimala tal för de röda, gröna och blåa komponenterna av färgen. Slutligen kan sedan version 1.0.18 färgen också anges som en reell vektor som anger de röda gröna och blåa komponenterna där komponenterna är mellan 0 och 1, t.ex. &lt;userinput&gt;[1.0,0.5,0.1]&lt;/userinput&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Färgen ska anges antingen som ett vanligt engelskt färgord som GTK känner igen, till exempel &lt;userinput&gt;"red"&lt;/userinput&gt;, &lt;userinput&gt;"blue"&lt;/userinput&gt; eller &lt;userinput&gt;"yellow"&lt;/userinput&gt;, eller i RGB-format: &lt;userinput&gt;"#rgb"&lt;/userinput&gt;, &lt;userinput&gt;"#rrggbb"&lt;/userinput&gt; eller &lt;userinput&gt;"#rrrrggggbbbb"&lt;/userinput&gt;. Bokstäverna r, g och b är hexadecimala siffror för färgens röda, gröna respektive blå komponent. Sedan version 1.0.18 kan färgen också anges som en reell vektor med de röda, gröna och blå komponenterna, där varje komponent är mellan 0 och 1, till exempel &lt;userinput&gt;[1.0,0.5,0.1]&lt;/userinput&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The window should be given as usual as &lt;userinput&gt;[x1,x2,y1,y2]&lt;/userinput&gt;, or alternatively can be given as a string &lt;userinput&gt;"fit"&lt;/userinput&gt; in which case, the x range will be set precisely and the y range will be set with five percent borders around the line.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Fönstret ska som vanligt anges som &lt;userinput&gt;[x1,x2,y1,y2]&lt;/userinput&gt;, eller kan alternativt anges som en sträng &lt;userinput&gt;"fit"&lt;/userinput&gt; i vilket fall x-intervallet kommer ställas in precis och y-intervallet med fem procents gränser kring linjen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Fönstret anges som vanligt med &lt;userinput&gt;[x1,x2,y1,y2]&lt;/userinput&gt;. Det kan också anges med strängen &lt;userinput&gt;"fit"&lt;/userinput&gt;. Då anpassas x-intervallet exakt, och y-intervallet får fem procents marginal runt linjen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Arrow specification should be &lt;userinput&gt;"origin"&lt;/userinput&gt;, &lt;userinput&gt;"end"&lt;/userinput&gt;, &lt;userinput&gt;"both"&lt;/userinput&gt;, or &lt;userinput&gt;"none"&lt;/userinput&gt;.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Pilspecifikation ska vara &lt;userinput&gt;"origin"&lt;/userinput&gt;, &lt;userinput&gt;"end"&lt;/userinput&gt;, &lt;userinput&gt;"both"&lt;/userinput&gt; eller &lt;userinput&gt;"none"&lt;/userinput&gt;.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Pilen anges med &lt;userinput&gt;"origin"&lt;/userinput&gt;, &lt;userinput&gt;"end"&lt;/userinput&gt;, &lt;userinput&gt;"both"&lt;/userinput&gt; eller &lt;userinput&gt;"none"&lt;/userinput&gt;.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Finally, legend should be a string that can be used as the legend in the graph. That is, if legends are being printed.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Slutligen ska förklaring vara en sträng som kan användas som förklaring i grafen. Det vill säga om förklaringar skrivs ut.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Teckenförklaringen anges till sist som en sträng som kan visas i grafen, om teckenförklaringar skrivs ut.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906329,12 +906329,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Unlike many other functions that do not care if they take a column or a row vector, if specifying points as a vector of complex values, due to possible ambiguities, it must always be given as a column vector.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Till skillnad från många andra funktioner som inte bryr sig om de tar en kolumn- eller radvektor så måste på grund av möjliga tvetydigheter punkter som anges som en vektor av komplexa tal alltid anges som en kolumnvektor.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till skillnad från många andra funktioner, som accepterar både kolumn- och radvektorer, måste punkter som anges som en vektor med komplexa värden alltid ges som en kolumnvektor. Det beror på att en radvektor kan vara tvetydig.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Specifying &lt;varname&gt;v&lt;/varname&gt; as a column vector of complex numbers is implemented from version 1.0.22 and onwards.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Att ange &lt;varname&gt;v&lt;/varname&gt; som en kolumnvektor med komplexa tal är implementerat från version 1.0.22 och framåt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Möjligheten att ange &lt;varname&gt;v&lt;/varname&gt; som en kolumnvektor med komplexa tal finns från och med version 1.0.22.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906354,17 +906354,17 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Draw a point at &lt;varname&gt;x&lt;/varname&gt;,&lt;varname&gt;y&lt;/varname&gt;. The input can be an &lt;varname&gt;n&lt;/varname&gt; by 2 matrix for &lt;varname&gt;n&lt;/varname&gt; different points. This function has essentially the same input as &lt;link linkend="gel-function-LinePlotDrawLine"&gt;LinePlotDrawLine&lt;/link&gt;. Alternatively the vector &lt;varname&gt;v&lt;/varname&gt; may be a column vector of complex numbers, that is an &lt;varname&gt;n&lt;/varname&gt; by 1 matrix and each complex number is then considered a point in the plane.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Rita en punkt vid &lt;varname&gt;x&lt;/varname&gt;,&lt;varname&gt;y&lt;/varname&gt;. Indata kan vara en &lt;varname&gt;n&lt;/varname&gt;×2-matris för &lt;varname&gt;n&lt;/varname&gt; olika punkter. Denna funktion har i stort sett samma indata som &lt;link linkend="gel-function-LinePlotDrawLine"&gt;LinePlotDrawLine&lt;/link&gt;. Alternativt kan vektorn &lt;varname&gt;v&lt;/varname&gt; vara en kolumnvektor med komplexa tal, det vill säga en &lt;varname&gt;n&lt;/varname&gt;×1-matris och varje komplext tal anses då vara en punkt i planet.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Rita en punkt vid &lt;varname&gt;x&lt;/varname&gt;,&lt;varname&gt;y&lt;/varname&gt;. Indata kan vara en &lt;varname&gt;n&lt;/varname&gt;×2-matris med &lt;varname&gt;n&lt;/varname&gt; olika punkter. Funktionen tar i stort sett samma argument som &lt;link linkend="gel-function-LinePlotDrawLine"&gt;LinePlotDrawLine&lt;/link&gt;. Vektorn &lt;varname&gt;v&lt;/varname&gt; kan också vara en kolumnvektor med komplexa tal, alltså en &lt;varname&gt;n&lt;/varname&gt;×1-matris där varje komplext tal motsvarar en punkt i planet.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Extra parameters can be added to specify color, thickness, the plotting window, or legend. You can do this by adding an argument string &lt;userinput&gt;"color"&lt;/userinput&gt;, &lt;userinput&gt;"thickness"&lt;/userinput&gt;, &lt;userinput&gt;"window"&lt;/userinput&gt;, or &lt;userinput&gt;"legend"&lt;/userinput&gt;, and after it specify the color, the thickness, the window as 4-vector, or the legend.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Extra parametrar kan läggas till för att ange färg, tjocklek, graffönstret eller förklaring. Du kan göra detta genom att lägga till en argumentsträng &lt;userinput&gt;"color"&lt;/userinput&gt;, &lt;userinput&gt;"thickness"&lt;/userinput&gt;, &lt;userinput&gt;"window"&lt;/userinput&gt; eller &lt;userinput&gt;"legend"&lt;/userinput&gt;, och efter detta ange färgen, tjockleken, fönstret som en 4-vektor eller förklaringen.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Ytterligare parametrar kan ange färg, tjocklek, graffönster eller teckenförklaring. Lägg till en argumentsträng: &lt;userinput&gt;"color"&lt;/userinput&gt;, &lt;userinput&gt;"thickness"&lt;/userinput&gt;, &lt;userinput&gt;"window"&lt;/userinput&gt; eller &lt;userinput&gt;"legend"&lt;/userinput&gt;. Ange sedan färgen, tjockleken, fönstret som en 4-vektor eller teckenförklaringen.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>The color should be either a string indicating the common English word for the color that GTK will recognize such as &lt;userinput&gt;"red"&lt;/userinput&gt;, &lt;userinput&gt;"blue"&lt;/userinput&gt;, &lt;userinput&gt;"yellow"&lt;/userinput&gt;, etc... Alternatively the color can be specified in RGB format as &lt;userinput&gt;"#rgb"&lt;/userinput&gt;, &lt;userinput&gt;"#rrggbb"&lt;/userinput&gt;, or &lt;userinput&gt;"#rrrrggggbbbb"&lt;/userinput&gt;, where the r, g, or b are hex digits of the red, green, and blue components of the color. Finally the color can also be specified as a real vector specifying the red green and blue components where the components are between 0 and 1.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Färgen ska vara antingen en sträng som indikerar det vanliga engelska ordet för färgen som GTK kommer känna igen, som &lt;userinput&gt;"red"&lt;/userinput&gt;, &lt;userinput&gt;"blue"&lt;/userinput&gt;, &lt;userinput&gt;"yellow"&lt;/userinput&gt;, o.s.v... Alternativt kan färgen anges i RGB-format som &lt;userinput&gt;"#rgb"&lt;/userinput&gt;, &lt;userinput&gt;"#rrggbb"&lt;/userinput&gt; eller &lt;userinput&gt;"#rrrrggggbbbb"&lt;/userinput&gt;, där r, g och b är hexadecimala tal för de röda, gröna och blåa komponenterna av färgen. Slutligen kan färgen också anges som en reell vektor som anger de röda gröna och blåa komponenterna där komponenterna är mellan 0 och 1.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Färgen ska anges antingen som ett vanligt engelskt färgord som GTK känner igen, till exempel &lt;userinput&gt;"red"&lt;/userinput&gt;, &lt;userinput&gt;"blue"&lt;/userinput&gt; eller &lt;userinput&gt;"yellow"&lt;/userinput&gt;, eller i RGB-format: &lt;userinput&gt;"#rgb"&lt;/userinput&gt;, &lt;userinput&gt;"#rrggbb"&lt;/userinput&gt; eller &lt;userinput&gt;"#rrrrggggbbbb"&lt;/userinput&gt;. Bokstäverna r, g och b är hexadecimala siffror för färgens röda, gröna respektive blå komponent. Färgen kan också anges som en reell vektor med de röda, gröna och blå komponenterna, där varje komponent är mellan 0 och 1.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
@@ -906384,12 +906384,12 @@ do (
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Unlike many other functions that do not care if they take a column or a row vector, if specifying points as a vector of complex values, due to possible ambiguities, it must always be given as a column vector. Therefore, notice in the last example the transpose of the vector &lt;userinput&gt;0:6&lt;/userinput&gt; to make it into a column vector.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Till skillnad från många andra funktioner som inte bryr sig om de tar en kolumn- eller radvektor så måste på grund av möjliga tvetydigheter punkter som anges som en vektor av komplexa tal alltid anges som en kolumnvektor. Notera därför i sista exemplet transponatet av vektorn &lt;userinput&gt;0:6&lt;/userinput&gt; för att göra den till en kolumvektor.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Till skillnad från många andra funktioner, som accepterar både kolumn- och radvektorer, måste punkter som anges som en vektor med komplexa värden alltid ges som en kolumnvektor. Det beror på att en radvektor kan vara tvetydig. Lägg därför märke till att den sista exempelraden transponerar vektorn &lt;userinput&gt;0:6&lt;/userinput&gt; så att den blir en kolumnvektor.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
       <tuv xml:lang="en"><seg>Available from version 1.0.18 onwards. Specifying &lt;varname&gt;v&lt;/varname&gt; as a column vector of complex numbers is implemented from version 1.0.22 and onwards.</seg></tuv>
-      <tuv xml:lang="sv"><seg>Tillgängligt från version 1.0.18 och framåt. Att ange &lt;varname&gt;v&lt;/varname&gt; som en kolumnvektor med komplexa tal är implementerat från version 1.0.22 och framåt.</seg></tuv>
+      <tuv xml:lang="sv"><seg>Tillgängligt från och med version 1.0.18. Möjligheten att ange &lt;varname&gt;v&lt;/varname&gt; som en kolumnvektor med komplexa tal finns från och med version 1.0.22.</seg></tuv>
     </tu>
     <tu>
       <prop type="project">gnome:reviewed/genius/master/help</prop>
