@@ -260806,5 +260806,395 @@ Systemet eller andra program kanske inte fungerar som de ska</seg>
         <seg>Återanropsfunktionen för moderering ska ta ett argument: samma kommentarsordlista som returneras av :meth:`.WebSupport.add_comment`.</seg>
       </tuv>
     </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:683d916f486cdc7eee9a7faf708a7cbf:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">Search adapters</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Search adapters</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sökanpassare</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:564e89103bcea903aac25d2763f0c205:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">To create a custom search adapter you will need to subclass the :class:`BaseSearch` class.  Then create an instance of the new class and pass that as the *search* keyword argument when you create the :class:`~.WebSupport` object::</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>To create a custom search adapter you will need to subclass the :class:`BaseSearch` class.  Then create an instance of the new class and pass that as the *search* keyword argument when you create the :class:`~.WebSupport` object::</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om du vill skapa en egen sökanpassare ärver du från klassen :class:`BaseSearch`. Skapa sedan en instans av den nya klassen och skicka den som nyckelordsargumentet *search* när du skapar objektet :class:`~.WebSupport`::</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:5475444cca1b4826f9322f37b6b059ce:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">For more information about creating a custom search adapter, please see the documentation of the :class:`BaseSearch` class below.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>For more information about creating a custom search adapter, please see the documentation of the :class:`BaseSearch` class below.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Mer information om hur du skapar en egen sökanpassare finns i dokumentationen för klassen :class:`BaseSearch` nedan.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:3333b73eb34070f245107b9f0290755d:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">Defines an interface for search adapters.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Defines an interface for search adapters.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Definierar ett gränssnitt för sökanpassare.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:f9404b814152146d05cec8aba05440f5:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">BaseSearch class is moved to sphinxcontrib.websupport.search from sphinx.websupport.search.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>BaseSearch class is moved to sphinxcontrib.websupport.search from sphinx.websupport.search.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Klassen BaseSearch har flyttats från sphinx.websupport.search till sphinxcontrib.websupport.search.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:382445c68d3d8aa8e479a3075fdca557:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">Methods</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Methods</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Metoder</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:124a91a68acee95a6d0bedf5be2f17dd:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">The following methods are defined in the BaseSearch class. Some methods do not need to be overridden, but some (:meth:`~BaseSearch.add_document` and :meth:`~BaseSearch.handle_query`) must be overridden in your subclass. For a working example, look at the built-in adapter for whoosh.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The following methods are defined in the BaseSearch class. Some methods do not need to be overridden, but some (:meth:`~BaseSearch.add_document` and :meth:`~BaseSearch.handle_query`) must be overridden in your subclass. For a working example, look at the built-in adapter for whoosh.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Klassen BaseSearch definierar följande metoder. Vissa behöver inte åsidosättas, men metoderna :meth:`~BaseSearch.add_document` och :meth:`~BaseSearch.handle_query` måste åsidosättas i din underklass. Se den inbyggda Whoosh-anpassaren för ett fungerande exempel.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:4f22c0cdbd085ac22d8faf53dcf20310:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">Called by the builder to initialize the search indexer. `changed` is a list of pagenames that will be reindexed. You may want to remove these from the search index before indexing begins.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Called by the builder to initialize the search indexer. `changed` is a list of pagenames that will be reindexed. You may want to remove these from the search index before indexing begins.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anropas av byggaren för att initiera sökindexeraren. `changed` är en lista över sidnamn som ska indexeras på nytt. Du kan ta bort dem ur sökindexet innan indexeringen börjar.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:d3d5b156c9c3c50a59e79b533b306c13:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">Parameters</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Parameters</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Parametrar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:b028353124394a590e8a044ca7e5e20c:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">a list of pagenames that will be re-indexed</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>a list of pagenames that will be re-indexed</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>en lista över sidnamn som ska indexeras på nytt</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:e0743247d9d49c74129a805b68a9b144:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">Called by the builder when writing has been completed. Use this to perform any finalization or cleanup actions after indexing is complete.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Called by the builder when writing has been completed. Use this to perform any finalization or cleanup actions after indexing is complete.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anropas av byggaren när skrivningen är klar. Använd metoden för att slutföra eller rensa upp efter indexeringen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:c8c4813762278e5b7ecd9980284ba28b:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">Called by the builder to add a doctree to the index. Converts the `doctree` to text and passes it to :meth:`add_document`. You probably won't want to override this unless you need access to the `doctree`. Override :meth:`add_document` instead.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Called by the builder to add a doctree to the index. Converts the `doctree` to text and passes it to :meth:`add_document`. You probably won't want to override this unless you need access to the `doctree`. Override :meth:`add_document` instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anropas av byggaren för att lägga till ett dokumentträd i indexet. Metoden omvandlar `doctree` till text och skickar den till :meth:`add_document`. Du behöver troligen bara åsidosätta den om du måste komma åt `doctree`. Annars åsidosätter du :meth:`add_document`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:2aa390a872d8a37a12ad2b6808d21953:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">the name of the page to be indexed</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>the name of the page to be indexed</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>sidans namn som ska indexeras</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:6234dc797bb3aaaea5363a250956471e:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">the name of the original source file</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>the name of the original source file</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>namnet på den ursprungliga källfilen</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:2c8c0662aba6fc1f381ccf76045c60e3:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">the title of the page to be indexed</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>the title of the page to be indexed</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>titeln på sidan som ska indexeras</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:170059c3f584d0146203e3d720399e02:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">is the docutils doctree representation of the page</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>is the docutils doctree representation of the page</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>sidans representation som ett doctree från docutils</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:82b2e232643dcd1ab10cfd080f708d1a:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">Called by :meth:`feed` to add a document to the search index. This method should should do everything necessary to add a single document to the search index.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Called by :meth:`feed` to add a document to the search index. This method should should do everything necessary to add a single document to the search index.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anropas av :meth:`feed` för att lägga till ett dokument i sökindexet. Metoden ska utföra allt som krävs för att lägga till ett enskilt dokument i indexet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:1c63a5a451e0abce9490c7cdfec44cc2:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">`pagename` is name of the page being indexed. It is the combination of the source files relative path and filename, minus the extension. For example, if the source file is "ext/builders.rst", the `pagename` would be "ext/builders". This will need to be returned with search results when processing a query.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>`pagename` is name of the page being indexed. It is the combination of the source files relative path and filename, minus the extension. For example, if the source file is "ext/builders.rst", the `pagename` would be "ext/builders". This will need to be returned with search results when processing a query.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>`pagename` är namnet på sidan som indexeras. Det består av källfilens relativa sökväg och filnamn utan filtillägget. Om källfilen exempelvis är "ext/builders.rst" blir `pagename` "ext/builders". Namnet ska returneras i sökresultaten när en fråga behandlas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:ed5da38ea9cc43b1974b88247138ae51:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">the name of the page being indexed</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>the name of the page being indexed</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>namnet på sidan som indexeras</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:fb5679db9be3b2c9bf7540480f0b4b80:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">the page's title</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>the page's title</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>sidans titel</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:13cb4e5457b8d08da99331e2c3789d93:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">the full text of the page</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>the full text of the page</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>sidans fullständiga text</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:0771cddc2b5fa76f9e1a7d9d044c3e0e:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">Called by the web support api to get search results. This method compiles the regular expression to be used when :meth:`extracting context &lt;extract_context&gt;`, then calls :meth:`handle_query`.  You won't want to override this unless you don't want to use the included :meth:`extract_context` method.  Override :meth:`handle_query` instead.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Called by the web support api to get search results. This method compiles the regular expression to be used when :meth:`extracting context &lt;extract_context&gt;`, then calls :meth:`handle_query`.  You won't want to override this unless you don't want to use the included :meth:`extract_context` method.  Override :meth:`handle_query` instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anropas av webbstödets API för att hämta sökresultat. Metoden sammanställer det reguljära uttryck som används när :meth:`kontexten hämtas &lt;extract_context&gt;` och anropar sedan :meth:`handle_query`. Åsidosätt metoden bara om du inte vill använda den inbyggda metoden :meth:`extract_context`. Åsidosätt annars :meth:`handle_query`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:0099b01dca124239fa151749b10374cb:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">the search query string.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>the search query string.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>sökfrågan som en sträng.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:9d0778c48be1870e3e3d1fbf97a1a666:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">Called by :meth:`query` to retrieve search results for a search query `q`. This should return an iterable containing tuples of the following format::</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Called by :meth:`query` to retrieve search results for a search query `q`. This should return an iterable containing tuples of the following format::</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anropas av :meth:`query` för att hämta sökresultat för sökfrågan `q`. Metoden ska returnera en itererbar samling med tupler i följande format::</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:4107e7f5c4ef334fda6fd5c949d7332b:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">`path` and `title` are the same values that were passed to :meth:`add_document`, and `context` should be a short text snippet of the text surrounding the search query in the document.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>`path` and `title` are the same values that were passed to :meth:`add_document`, and `context` should be a short text snippet of the text surrounding the search query in the document.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>`path` och `title` är samma värden som skickades till :meth:`add_document`. `context` ska vara ett kort textutdrag runt sökfrågan i dokumentet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:309e11810d68a58bdc7985af6ed416db:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">The :meth:`extract_context` method is provided as a simple way to create the `context`.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The :meth:`extract_context` method is provided as a simple way to create the `context`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Metoden :meth:`extract_context` är ett enkelt sätt att skapa `context`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:faf5558be6a085ca2d60558fceb30d79:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">the search query</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>the search query</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>sökfrågan</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:f6953a7a4051d6b2fbcdad30f4567a18:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">Extract the context for the search query from the document's full `text`.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Extract the context for the search query from the document's full `text`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Hämtar kontexten för sökfrågan ur dokumentets fullständiga `text`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:38898cf60f76a6543ac0e82a560c7359:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">the full text of the document to create the context for</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>the full text of the document to create the context for</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>dokumentets fullständiga text som kontexten ska hämtas från</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters:s:2ecddfb3a70d7d683a15511da45a572f:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:usage--advanced--websupport--searchadapters</prop>
+      <prop type="key">the length of the context snippet to return.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>the length of the context snippet to return.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>längden på textutdraget som ska returneras.</seg>
+      </tuv>
+    </tu>
   </body>
 </tmx>
