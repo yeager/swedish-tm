@@ -438807,5 +438807,619 @@ om alla fraktioner ställdes mot varandra när var och en befann sig på höjden
         <seg>De genererade filerna baseras på `Jinja2-mallar &lt;https://jinja.palletsprojects.com/&gt;`_ som :ref:`kan anpassas &lt;autosummary-customizing-templates&gt;`, men det ligger utanför den här handledningens omfattning.</seg>
       </tuv>
     </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:3d993206d5b682330465434ba47e411f:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Describing code in Sphinx</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Describing code in Sphinx</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Beskriva kod i Sphinx</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:23a89e2746e749d0792358726b915baa:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">In the :doc:`previous sections of the tutorial &lt;/tutorial/index&gt;` you can read how to write narrative or prose documentation in Sphinx. In this section you will describe code objects instead.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>In the :doc:`previous sections of the tutorial &lt;/tutorial/index&gt;` you can read how to write narrative or prose documentation in Sphinx. In this section you will describe code objects instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>I :doc:`föregående avsnitt i handledningen &lt;/tutorial/index&gt;` kan du läsa om hur du skriver löptext och berättande dokumentation i Sphinx. I det här avsnittet beskriver du i stället kodobjekt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:ea2b254dcce07a3c1206e9a4544f6de1:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Sphinx supports documenting code objects in several languages, namely Python, C, C++, JavaScript, and reStructuredText. Each of them can be documented using a series of directives and roles grouped by :doc:`domain &lt;/usage/domains/index&gt;`. For the remainder of the tutorial you will use the Python domain, but all the concepts seen in this section apply for the other domains as well.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Sphinx supports documenting code objects in several languages, namely Python, C, C++, JavaScript, and reStructuredText. Each of them can be documented using a series of directives and roles grouped by :doc:`domain &lt;/usage/domains/index&gt;`. For the remainder of the tutorial you will use the Python domain, but all the concepts seen in this section apply for the other domains as well.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sphinx stöder dokumentation av kodobjekt i flera språk: Python, C, C++, JavaScript och reStructuredText. Varje språk dokumenteras med direktiv och roller som grupperas i en :doc:`domän &lt;/usage/domains/index&gt;`. Resten av handledningen använder Python-domänen, men begreppen i det här avsnittet gäller även för de andra domänerna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:913ffb6e71174bb165d75e7127aff4c1:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Python</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Python</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Python</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:93d50e5bfeea4adae98e9f615aec2be7:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Documenting Python objects</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Documenting Python objects</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Dokumentera Python-objekt</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:41de7a88c77afc683dbd7f1a36f75ed6:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Sphinx offers several roles and directives to document Python objects, all grouped together in :doc:`the Python domain &lt;/usage/domains/python&gt;`. For example, you can use the :rst:dir:`py:function` directive to document a Python function, as follows:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Sphinx offers several roles and directives to document Python objects, all grouped together in :doc:`the Python domain &lt;/usage/domains/python&gt;`. For example, you can use the :rst:dir:`py:function` directive to document a Python function, as follows:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sphinx har flera roller och direktiv för att dokumentera Python-objekt, samlade i :doc:`Python-domänen &lt;/usage/domains/python&gt;`. Du kan till exempel dokumentera en Python-funktion med direktivet :rst:dir:`py:function` så här:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:f05b521691b2ff602b71ec4c4aa3b476:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">docs/source/usage.rst</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>docs/source/usage.rst</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>docs/source/usage.rst</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:f04055c2901fabc16bfe5afe740cb3f4:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Which will render like this:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Which will render like this:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Resultatet blir då så här:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:33928aacaadf0e9b69390698ac149a45:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">HTML result of documenting a Python function in Sphinx</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>HTML result of documenting a Python function in Sphinx</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>HTML-resultat av en Python-funktionsdokumentation i Sphinx</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:a3682a30ddfbe37878482e257608465b:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">The rendered result of documenting a Python function in Sphinx</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The rendered result of documenting a Python function in Sphinx</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den återgivna dokumentationen av en Python-funktion i Sphinx</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:158f22e7cabb9b133b0238950b561184:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Notice several things:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Notice several things:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lägg märke till följande:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:37b57597f416009aeec9a0887b3f33d9:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Sphinx parsed the argument of the ``.. py:function`` directive and highlighted the module, the function name, and the parameters appropriately.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Sphinx parsed the argument of the ``.. py:function`` directive and highlighted the module, the function name, and the parameters appropriately.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sphinx parsade argumentet till direktivet ``.. py:function`` och markerade modulen, funktionsnamnet och parametrarna på lämpligt sätt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:abf01cefd582bedb67eb4f3f25fc6be1:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">The directive content includes a one-line description of the function, as well as an :ref:`info field list &lt;info-field-lists&gt;` containing the function parameter, its expected type, the return value, and the return type.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The directive content includes a one-line description of the function, as well as an :ref:`info field list &lt;info-field-lists&gt;` containing the function parameter, its expected type, the return value, and the return type.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Direktivets innehåll består av en kort funktionsbeskrivning och en :ref:`infolista med fält &lt;info-field-lists&gt;` som innehåller funktionsparametern, dess förväntade typ, returvärdet och returtypen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:101fbf1e929491f37c5bcc2dcf2d2779:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">The ``py:`` prefix specifies the :term:`domain`. You may configure the default domain so you can omit the prefix, either globally using the :confval:`primary_domain` configuration, or use the :rst:dir:`default-domain` directive to change it from the point it is called until the end of the file. For example, if you set it to ``py`` (the default), you can write ``.. function::`` directly.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The ``py:`` prefix specifies the :term:`domain`. You may configure the default domain so you can omit the prefix, either globally using the :confval:`primary_domain` configuration, or use the :rst:dir:`default-domain` directive to change it from the point it is called until the end of the file. For example, if you set it to ``py`` (the default), you can write ``.. function::`` directly.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Prefixet ``py:`` anger :term:`domänen`. Du kan konfigurera standarddomänen och utelämna prefixet, antingen globalt med konfigurationen :confval:`primary_domain` eller med direktivet :rst:dir:`default-domain`, som ändrar domänen från den plats där det anropas till slutet av filen. Om du till exempel anger ``py`` (standardvärdet) kan du skriva ``.. function::`` direkt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:cccad0b42a866fca01e56dc6cde7a3ea:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Cross-referencing Python objects</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Cross-referencing Python objects</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Korsreferenser till Python-objekt</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:cf281c5a22eac0c6e5c84c38b655b162:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">By default, most of these directives generate entities that can be cross-referenced from any part of the documentation by using :ref:`a corresponding role &lt;python-xref-roles&gt;`. For the case of functions, you can use :rst:role:`py:func` for that, as follows:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>By default, most of these directives generate entities that can be cross-referenced from any part of the documentation by using :ref:`a corresponding role &lt;python-xref-roles&gt;`. For the case of functions, you can use :rst:role:`py:func` for that, as follows:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>De flesta av dessa direktiv skapar som standard objekt som kan korsrefereras från andra delar av dokumentationen med en :ref:`motsvarande roll &lt;python-xref-roles&gt;`. För funktioner kan du använda :rst:role:`py:func` så här:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:25769f2b3aa75cb7f84be36e8152f4f9:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">When generating code documentation, Sphinx will generate a cross-reference automatically just by using the name of the object, without you having to explicitly use a role for that. For example, you can describe the custom exception raised by the function using the :rst:dir:`py:exception` directive:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>When generating code documentation, Sphinx will generate a cross-reference automatically just by using the name of the object, without you having to explicitly use a role for that. For example, you can describe the custom exception raised by the function using the :rst:dir:`py:exception` directive:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>När Sphinx genererar kodens dokumentation skapas korsreferenser automatiskt om du bara anger objektets namn. Du behöver alltså inte uttryckligen ange en roll. Du kan till exempel beskriva ett anpassat undantag som funktionen ger med direktivet :rst:dir:`py:exception`:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:5114a0eb5099f7e7ffbfd85745aaaab4:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Then, add this exception to the original description of the function:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Then, add this exception to the original description of the function:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lägg sedan till undantaget i funktionens ursprungliga beskrivning:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:5869aed969b47a94eedc67612bdea51c:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">And finally, this is how the result would look:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>And finally, this is how the result would look:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Slutligen ser resultatet ut så här:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:d7db14f125302231cc296e075435b8bf:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">HTML result of documenting a Python function in Sphinx
+with cross-references</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>HTML result of documenting a Python function in Sphinx
+with cross-references</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>HTML-resultat av en Python-funktionsdokumentation i Sphinx
+med korsreferenser</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:fbfe75773a142f0edcc51f42172b7dee:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">HTML result of documenting a Python function in Sphinx with cross-references</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>HTML result of documenting a Python function in Sphinx with cross-references</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>HTML-resultat av en Python-funktionsdokumentation i Sphinx med korsreferenser</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:e239c3a2f4f26ffbebbd3359052bfc67:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Beautiful, isn't it?</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Beautiful, isn't it?</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Snyggt, eller hur?</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:087bfea417e6cefe8c0f658259e5b236:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Including doctests in your documentation</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Including doctests in your documentation</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Inkludera doctest i dokumentationen</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:bd32d234ec1b6cf6ec86dfaed130b833:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Since you are now describing code from a Python library, it will become useful to keep both the documentation and the code as synchronized as possible. One of the ways to do that in Sphinx is to include code snippets in the documentation, called *doctests*, that are executed when the documentation is built.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Since you are now describing code from a Python library, it will become useful to keep both the documentation and the code as synchronized as possible. One of the ways to do that in Sphinx is to include code snippets in the documentation, called *doctests*, that are executed when the documentation is built.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Eftersom du nu beskriver kod från ett Python-bibliotek är det bra att hålla dokumentation och kod så synkroniserade som möjligt. Ett sätt i Sphinx är att inkludera kodexempel i dokumentationen, så kallade *doctest*. Exemplen körs när dokumentationen byggs.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:24371a16246abf3d9b31c241a2b89daf:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">To demonstrate doctests and other Sphinx features covered in this tutorial, Sphinx will need to be able to import the code. To achieve that, write this at the beginning of ``conf.py``:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>To demonstrate doctests and other Sphinx features covered in this tutorial, Sphinx will need to be able to import the code. To achieve that, write this at the beginning of ``conf.py``:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sphinx måste kunna importera koden för att demonstrera doctest och andra Sphinx-funktioner i handledningen. Skriv följande i början av ``conf.py``:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:46f41deb85f4f4de05f1fb4b6cda068a:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">docs/source/conf.py</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>docs/source/conf.py</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>docs/source/conf.py</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:f22ab2de97e73d1711d777062a7b3a16:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">An alternative to changing the :py:data:`sys.path` variable is to create a ``pyproject.toml`` file and make the code installable, so it behaves like any other Python library. However, the ``sys.path`` approach is simpler.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>An alternative to changing the :py:data:`sys.path` variable is to create a ``pyproject.toml`` file and make the code installable, so it behaves like any other Python library. However, the ``sys.path`` approach is simpler.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ett alternativ till att ändra variabeln :py:data:`sys.path` är att skapa en fil med namnet ``pyproject.toml`` och göra koden installerbar, så att den fungerar som vilket Python-bibliotek som helst. Metoden med ``sys.path`` är dock enklare.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:4440c5271b029d73f53cf8123b5ae849:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Then, before adding doctests to your documentation, enable the :doc:`doctest &lt;/usage/extensions/doctest&gt;` extension in ``conf.py``:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Then, before adding doctests to your documentation, enable the :doc:`doctest &lt;/usage/extensions/doctest&gt;` extension in ``conf.py``:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Aktivera sedan tillägget :doc:`doctest &lt;/usage/extensions/doctest&gt;` i ``conf.py`` innan du lägger till doctest i dokumentationen:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:055cd758a478109f9263841453b5d705:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Next, write a doctest block as follows:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Next, write a doctest block as follows:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skriv därefter ett doctest-block så här:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:77935cee2a946783ca043664db113042:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Doctests include the Python instructions to be run preceded by ``&gt;&gt;&gt;``, the standard Python interpreter prompt, as well as the expected output of each instruction. This way, Sphinx can check whether the actual output matches the expected one.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Doctests include the Python instructions to be run preceded by ``&gt;&gt;&gt;``, the standard Python interpreter prompt, as well as the expected output of each instruction. This way, Sphinx can check whether the actual output matches the expected one.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Doctest innehåller Python-instruktionerna som ska köras, inledda med ``&gt;&gt;&gt;`` (den vanliga Python-prompten), samt det förväntade resultatet av varje instruktion. På så sätt kan Sphinx kontrollera om det faktiska resultatet stämmer med det förväntade.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:3ffd4a3c06cd0bc7bbd11b22eec094be:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">To observe how a doctest failure looks like (rather than a code error as above), let's write the return value incorrectly first. Therefore, add a function ``get_random_ingredients`` like this:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>To observe how a doctest failure looks like (rather than a code error as above), let's write the return value incorrectly first. Therefore, add a function ``get_random_ingredients`` like this:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Vi börjar med att skriva returvärdet fel för att visa hur ett doctest-fel ser ut (i stället för ett kodfel som ovan). Lägg till funktionen ``get_random_ingredients`` så här:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:f8ac7c35c903f1e27ed805f8f9a44708:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">lumache.py</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>lumache.py</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>lumache.py</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:8771865712f11e0fff088bfcde542ce5:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">You can now run ``make doctest`` to execute the doctests of your documentation. Initially this will display an error, since the actual code does not behave as specified:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>You can now run ``make doctest`` to execute the doctests of your documentation. Initially this will display an error, since the actual code does not behave as specified:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kör nu ``make doctest`` för att köra dokumentationens doctest. Först visas ett fel eftersom den faktiska koden inte ger det angivna resultatet:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:e37287b2e02bbcbeae94c49112bcbcbf:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">As you can see, doctest reports the expected and the actual results, for easy examination. It is now time to fix the function:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>As you can see, doctest reports the expected and the actual results, for easy examination. It is now time to fix the function:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Som du ser rapporterar doctest både det förväntade och det faktiska resultatet, så att de är enkla att jämföra. Nu är det dags att rätta funktionen:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:e1f00efe80d9f04e4b69a8864984c5fa:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">And finally, ``make doctest`` reports success!</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>And finally, ``make doctest`` reports success!</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Till sist visar ``make doctest`` att allt har gått bra!</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:7c8ee7f1386c8a877a8f412c6153eed4:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">For big projects though, this manual approach can become a bit tedious. In the next section, you will see :doc:`how to automate the process &lt;/tutorial/automatic-doc-generation&gt;`.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>For big projects though, this manual approach can become a bit tedious. In the next section, you will see :doc:`how to automate the process &lt;/tutorial/automatic-doc-generation&gt;`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den manuella metoden kan bli omständlig i stora projekt. I nästa avsnitt får du läsa :doc:`hur du automatiserar processen &lt;/tutorial/automatic-doc-generation&gt;`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:82963662f72785801a5c926e035f4a2b:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Other languages (C, C++, others)</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Other languages (C, C++, others)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Andra språk (C, C++ och fler)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:a3202ac7a309520a1f988908e4845c9b:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Documenting and cross-referencing objects</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Documenting and cross-referencing objects</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Dokumentera objekt och skapa korsreferenser</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:fe1dda3f3dd839e7a22c825964bf0bbf:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Sphinx also supports documenting and cross-referencing objects written in other programming languages. There are four additional built-in domains: C, C++, JavaScript, and reStructuredText. Third-party extensions may define domains for more languages, such as</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Sphinx also supports documenting and cross-referencing objects written in other programming languages. There are four additional built-in domains: C, C++, JavaScript, and reStructuredText. Third-party extensions may define domains for more languages, such as</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sphinx stöder även dokumentation av och korsreferenser till objekt i andra programmeringsspråk. Fyra ytterligare domäner ingår: C, C++, JavaScript och reStructuredText. Tillägg från tredje part kan lägga till domäner för fler språk, till exempel</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:45452e77125fa5d309d8abd9f90c3846:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">`Fortran &lt;https://sphinx-fortran.readthedocs.io&gt;`_,</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>`Fortran &lt;https://sphinx-fortran.readthedocs.io&gt;`_,</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>`Fortran &lt;https://sphinx-fortran.readthedocs.io&gt;`_,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:a571199bbf5aa7864952202046375c2e:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">`Julia &lt;https://bastikr.github.io/sphinx-julia&gt;`_, or</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>`Julia &lt;https://bastikr.github.io/sphinx-julia&gt;`_, or</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>`Julia &lt;https://bastikr.github.io/sphinx-julia&gt;`_ eller</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:33df4498845728953dcc37042d4df8c4:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">`PHP &lt;https://github.com/markstory/sphinxcontrib-phpdomain&gt;`_.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>`PHP &lt;https://github.com/markstory/sphinxcontrib-phpdomain&gt;`_.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>`PHP &lt;https://github.com/markstory/sphinxcontrib-phpdomain&gt;`_.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:53dafc78bd1a28f58129e35ff7d086cb:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">For example, to document a C++ type definition, you would use the built-in :rst:dir:`cpp:type` directive, as follows:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>For example, to document a C++ type definition, you would use the built-in :rst:dir:`cpp:type` directive, as follows:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om du till exempel vill dokumentera en typedefinition i C++ använder du det inbyggda direktivet :rst:dir:`cpp:type` så här:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:077141beca30e8ddc3fe180dd948e2b4:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Which would give the following result:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Which would give the following result:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Resultatet blir då följande:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:dc84fe3b9cda0c49bbda193a43f9babd:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">A typedef-like declaration of a type.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>A typedef-like declaration of a type.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En typedef-liknande deklaration av en typ.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:647159fcbf7b6408bf8c534e26445070:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">All such directives then generate references that can be cross-referenced by using the corresponding role. For example, to reference the previous type definition, you can use the :rst:role:`cpp:type` role as follows:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>All such directives then generate references that can be cross-referenced by using the corresponding role. For example, to reference the previous type definition, you can use the :rst:role:`cpp:type` role as follows:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Alla sådana direktiv skapar referenser som kan korsrefereras med motsvarande roll. Använd till exempel rollen :rst:role:`cpp:type` så här för att hänvisa till den föregående typdefinitionen:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code:s:4ac627d04cd995d6a736bb3e3caa0270:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:tutorial--describing-code</prop>
+      <prop type="key">Which would produce a hyperlink to the previous definition: :cpp:type:`CustomList`.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Which would produce a hyperlink to the previous definition: :cpp:type:`CustomList`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Detta skapar en hyperlänk till den föregående definitionen: :cpp:type:`CustomList`.</seg>
+      </tuv>
+    </tu>
   </body>
 </tmx>
