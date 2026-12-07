@@ -439421,5 +439421,590 @@ med korsreferenser</seg>
         <seg>Detta skapar en hyperlänk till den föregående definitionen: :cpp:type:`CustomList`.</seg>
       </tuv>
     </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:316387de4f043c60fc111de6809d5fb8:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Extending syntax with roles and directives</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Extending syntax with roles and directives</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utöka syntaxen med roller och direktiv</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:349c80369e23ae493cb4112ef996a75b:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Overview</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Overview</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Översikt</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:d48092045c9b284d4d176a796d207258:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">The syntax of both reStructuredText and MyST can be extended by creating new **directives** - for block-level elements - and **roles** - for inline elements.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The syntax of both reStructuredText and MyST can be extended by creating new **directives** - for block-level elements - and **roles** - for inline elements.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Syntaxen i både reStructuredText och MyST kan utökas genom att skapa nya **direktiv** för blockelement och **roller** för element i löptext.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:1e7abb935c1a0a9dce766593147ac62c:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">In this tutorial we shall extend Sphinx to add:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>In this tutorial we shall extend Sphinx to add:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>I den här handledningen utökar vi Sphinx med följande:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:b01afec39907cc7fab793f66ebe4d82e:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">A ``hello`` role, that will simply output the text ``Hello {text}!``.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>A ``hello`` role, that will simply output the text ``Hello {text}!``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En ``hello``-roll som helt enkelt visar texten ``Hello {text}!``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:61ef24d9b6567f4d68c7c239a0ff64c6:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">A ``hello`` directive, that will simply output the text ``Hello {text}!``, as a paragraph.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>A ``hello`` directive, that will simply output the text ``Hello {text}!``, as a paragraph.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ett ``hello``-direktiv som helt enkelt visar texten ``Hello {text}!`` som ett stycke.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:5c90b472969d2dcf94142c1109b3f8d9:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">For this extension, you will need some basic understanding of Python, and we shall also introduce aspects of the docutils_ API.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>For this extension, you will need some basic understanding of Python, and we shall also introduce aspects of the docutils_ API.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Du behöver grundläggande kunskaper i Python för det här tillägget. Vi går också igenom delar av docutils_-API:t.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:8dbe02146d957e2ee49043d9bab3d06f:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Setting up the project</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Setting up the project</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Konfigurera projektet</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:cac831b1dca526bb84a6a7400eeb6760:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">You can either use an existing Sphinx project or create a new one using :program:`sphinx-quickstart`.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>You can either use an existing Sphinx project or create a new one using :program:`sphinx-quickstart`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Du kan använda ett befintligt Sphinx-projekt eller skapa ett nytt med :program:`sphinx-quickstart`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:e1d0073ec79ef7c88d167b93dd986be2:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">With this we will add the extension to the project, within the :file:`source` folder:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>With this we will add the extension to the project, within the :file:`source` folder:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lägg till tillägget i projektet i mappen :file:`source` så här:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:4c35071336c8cfbb4c924a557eadbb40:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Create an :file:`_ext` folder in :file:`source`</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Create an :file:`_ext` folder in :file:`source`</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skapa en :file:`_ext`-mapp i :file:`source`</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:587e5e1998bb9a9b2f6b0da95bc2dc59:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Create a new Python file in the :file:`_ext` folder called :file:`helloworld.py`</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Create a new Python file in the :file:`_ext` folder called :file:`helloworld.py`</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skapa en ny Python-fil med namnet :file:`helloworld.py` i mappen :file:`_ext`</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:4b4d2ebdafbeaa12f7e667fa886658f7:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Here is an example of the folder structure you might obtain:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Here is an example of the folder structure you might obtain:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Här är ett exempel på en mappstruktur som du kan få:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:9b0566c19a96d981b74956dfdb0a22d0:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Writing the extension</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Writing the extension</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skriv tillägget</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:30b67fb80590e8124a713591896c360f:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Open :file:`helloworld.py` and paste the following code in it:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Open :file:`helloworld.py` and paste the following code in it:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Öppna :file:`helloworld.py` och klistra in följande kod:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:8c0d0efaa8df14dc92559a0c9c1f0fe7:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Some essential things are happening in this example:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Some essential things are happening in this example:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Här händer några viktiga saker:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:b06cc3c589b66249997e0eff6ab39473:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">The role class</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The role class</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rollklassen</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:2ed64da6e3d695bf3265aa436cffcb00:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Our new role is declared in the ``HelloRole`` class.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Our new role is declared in the ``HelloRole`` class.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Vår nya roll deklareras i klassen ``HelloRole``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:ba430a13168ba5afed6cb4829e0e7514:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">This class extends the :class:`.SphinxRole` class. The class contains a ``run`` method, which is a requirement for every role. It contains the main logic of the role and it returns a tuple containing:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>This class extends the :class:`.SphinxRole` class. The class contains a ``run`` method, which is a requirement for every role. It contains the main logic of the role and it returns a tuple containing:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Klassen ärver från :class:`.SphinxRole`. Den innehåller metoden ``run``, som alla roller måste ha. Metoden innehåller rollens huvudlogik och returnerar en tupel med:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:c92162b092a7139020f99f644d335adf:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">a list of inline-level docutils nodes to be processed by Sphinx.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>a list of inline-level docutils nodes to be processed by Sphinx.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>en lista med docutils-noder på inline-nivå som Sphinx ska bearbeta.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:83d5e38e27a808273531db5a7126de73:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">an (optional) list of system message nodes</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>an (optional) list of system message nodes</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>en valfri lista med systemmeddelandenoder</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:eaba54e2254dbbbc5aea7a20c9672854:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">The directive class</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The directive class</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Direktivklassen</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:f5fa0cb8b07791b25cfebe7243f8a2a7:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Our new directive is declared in the ``HelloDirective`` class.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Our new directive is declared in the ``HelloDirective`` class.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Vårt nya direktiv deklareras i klassen ``HelloDirective``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:123666bd2359857214e9e1fa9be0b9af:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">This class extends the :class:`.SphinxDirective` class. The class contains a ``run`` method, which is a requirement for every directive. It contains the main logic of the directive and it returns a list of block-level docutils nodes to be processed by Sphinx. It also contains a ``required_arguments`` attribute, which tells Sphinx how many arguments are required for the directive.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>This class extends the :class:`.SphinxDirective` class. The class contains a ``run`` method, which is a requirement for every directive. It contains the main logic of the directive and it returns a list of block-level docutils nodes to be processed by Sphinx. It also contains a ``required_arguments`` attribute, which tells Sphinx how many arguments are required for the directive.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Klassen ärver från :class:`.SphinxDirective`. Den innehåller metoden ``run``, som alla direktiv måste ha. Metoden innehåller direktivets huvudlogik och returnerar en lista med docutils-noder på blocknivå som Sphinx ska bearbeta. Klassen har även attributet ``required_arguments``, som anger hur många argument direktivet kräver.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:204d2356508ef1459c62373024d185f6:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">What are docutils nodes?</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>What are docutils nodes?</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Vad är docutils-noder?</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:d54feb82093760a9f3524582c180ae5b:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">When Sphinx parses a document, it creates an "Abstract Syntax Tree" (AST) of nodes that represent the content of the document in a structured way, that is generally independent of any one input (rST, MyST, etc) or output (HTML, LaTeX, etc) format. It is a tree because each node can have children nodes, and so on:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>When Sphinx parses a document, it creates an "Abstract Syntax Tree" (AST) of nodes that represent the content of the document in a structured way, that is generally independent of any one input (rST, MyST, etc) or output (HTML, LaTeX, etc) format. It is a tree because each node can have children nodes, and so on:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>När Sphinx parsar ett dokument skapar det ett abstrakt syntaxträd (AST) av noder som på ett strukturerat sätt representerar dokumentets innehåll. Strukturen är i regel oberoende av både indataformat (reStructuredText, MyST med flera) och utdataformat (HTML, LaTeX med flera). Trädet kan ha flera nivåer eftersom varje nod kan ha underordnade noder:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:9ed29f13082b353b25063f9519cc1763:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">The docutils_ package provides many `built-in nodes &lt;docutils nodes_&gt;`_, to represent different types of content such as text, paragraphs, references, tables, etc.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The docutils_ package provides many `built-in nodes &lt;docutils nodes_&gt;`_, to represent different types of content such as text, paragraphs, references, tables, etc.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Paketet docutils_ tillhandahåller många `inbyggda noder &lt;docutils nodes_&gt;`_ som representerar olika innehållstyper, till exempel text, stycken, referenser och tabeller.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:3e21eb6843b8a152c7c94249ff1015c4:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Each node type generally only accepts a specific set of direct child nodes, for example the ``document`` node should only contain "block-level" nodes, such as ``paragraph``, ``section``, ``table``, etc, whilst the ``paragraph`` node should only contain "inline-level" nodes, such as ``text``, ``emphasis``, ``strong``, etc.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Each node type generally only accepts a specific set of direct child nodes, for example the ``document`` node should only contain "block-level" nodes, such as ``paragraph``, ``section``, ``table``, etc, whilst the ``paragraph`` node should only contain "inline-level" nodes, such as ``text``, ``emphasis``, ``strong``, etc.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Varje nodtyp godtar i regel bara vissa typer av direkta underordnade noder. Noden ``document`` ska till exempel bara innehålla noder på blocknivå, såsom ``paragraph``, ``section`` och ``table``, medan noden ``paragraph`` bara ska innehålla noder på inline-nivå, såsom ``text``, ``emphasis`` och ``strong``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:9d570aa066296d4bd59525c273fa48ab:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">The docutils documentation on `creating directives &lt;docutils directives_&gt;`_, and `creating roles &lt;docutils roles_&gt;`_.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The docutils documentation on `creating directives &lt;docutils directives_&gt;`_, and `creating roles &lt;docutils roles_&gt;`_.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Dokumentationen för docutils beskriver hur du `skapar direktiv &lt;docutils directives_&gt;`_ och `skapar roller &lt;docutils roles_&gt;`_.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:113a9957baeba0572815586dc4515a82:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">The ``setup`` function</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The ``setup`` function</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Funktionen ``setup``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:a3e28f54a2e4f67408a2e17c1da22148:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">This function is a requirement. We use it to plug our new directive into Sphinx.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>This function is a requirement. We use it to plug our new directive into Sphinx.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här funktionen krävs. Vi använder den för att koppla in det nya direktivet i Sphinx.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:e9141ae2bb5a6c74489bface9b315913:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">The simplest thing you can do is to call the :meth:`.Sphinx.add_role` and :meth:`.Sphinx.add_directive` methods, which is what we've done here. For this particular call, the first argument is the name of the role/directive itself as used in a reStructuredText file. In this case, we would use ``hello``. For example:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The simplest thing you can do is to call the :meth:`.Sphinx.add_role` and :meth:`.Sphinx.add_directive` methods, which is what we've done here. For this particular call, the first argument is the name of the role/directive itself as used in a reStructuredText file. In this case, we would use ``hello``. For example:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Enklast är att anropa metoderna :meth:`.Sphinx.add_role` och :meth:`.Sphinx.add_directive`, som i exemplet här. Det första argumentet i det här anropet är namnet på rollen eller direktivet som det används i en reStructuredText-fil. I det här fallet använder vi ``hello``. Till exempel:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:6fa5699c0960b84109f70b0366103620:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">We also return the :ref:`extension metadata &lt;ext-metadata&gt;` that indicates the version of our extension, along with the fact that it is safe to use the extension for both parallel reading and writing.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>We also return the :ref:`extension metadata &lt;ext-metadata&gt;` that indicates the version of our extension, along with the fact that it is safe to use the extension for both parallel reading and writing.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Vi returnerar även :ref:`tilläggets metadata &lt;ext-metadata&gt;`, som anger tilläggets version och att det kan användas både vid parallell läsning och parallell skrivning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:b945f2c442f8533c9fe7bf364636e51c:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Using the extension</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Using the extension</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Använd tillägget</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:3fc09b46c3c8b12fd2197fb941253253:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">The extension has to be declared in your :file:`conf.py` file to make Sphinx aware of it. There are two steps necessary here:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The extension has to be declared in your :file:`conf.py` file to make Sphinx aware of it. There are two steps necessary here:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tillägget måste anges i filen :file:`conf.py` så att Sphinx känner till det. Gör så här i två steg:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:7f3eb7724bbe590723f65904fa4b5529:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Add the :file:`_ext` directory to the `Python path`_ using ``sys.path.append``. This should be placed at the top of the file.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Add the :file:`_ext` directory to the `Python path`_ using ``sys.path.append``. This should be placed at the top of the file.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lägg till katalogen :file:`_ext` i `Pythons sökväg`_ med ``sys.path.append``. Anropet ska placeras högst upp i filen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:95a72379bdcbd2ec269133a07628d7e3:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Update or create the :confval:`extensions` list and add the extension file name to the list</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Update or create the :confval:`extensions` list and add the extension file name to the list</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Uppdatera eller skapa listan :confval:`extensions` och lägg till tilläggets filnamn</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:96411acad42c0a3119d1cbe4f97706b2:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">For example:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>For example:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Till exempel:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:fcfacaf9ec936385e8d5aaf7a2c53904:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Because we haven't installed our extension as a `Python package`_, we need to modify the `Python path`_ so Sphinx can find our extension. This is why we need the call to ``sys.path.append``.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Because we haven't installed our extension as a `Python package`_, we need to modify the `Python path`_ so Sphinx can find our extension. This is why we need the call to ``sys.path.append``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Eftersom vi inte har installerat tillägget som ett `Python-paket`_ måste vi ändra `Pythons sökväg`_ så att Sphinx hittar det. Därför behöver vi anropet ``sys.path.append``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:5ee43b0a6bf3403a3b8c760fd1324e6c:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">You can now use the extension in a file. For example:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>You can now use the extension in a file. For example:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Nu kan du använda tillägget i en fil. Till exempel:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:8e4b602c8cc39a28fb1a2a0d70caf330:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">The sample above would generate:</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>The sample above would generate:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Exemplet ovan skulle generera:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:04366867ce4ab3f6c0e90d9668213cce:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">Further reading</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>Further reading</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Läs mer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:3acb9eaa2dd88ad239229d5746325046:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">This is the very basic principle of an extension that creates a new role and directive.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>This is the very basic principle of an extension that creates a new role and directive.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Det här är grundprincipen för ett tillägg som skapar en ny roll och ett nytt direktiv.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:2bc0fa899f8cfb9ac194e1f6ec080d2d:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">For a more advanced example, refer to :ref:`tutorial-extend-build`.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>For a more advanced example, refer to :ref:`tutorial-extend-build`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ett mer avancerat exempel finns i :ref:`tutorial-extend-build`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax:s:e9e796bc73c7d6eb182633a58fd15681:l:sv">
+      <prop type="project">Sphinx documentation</prop>
+      <prop type="resource">o:sphinx-doc:p:sphinx-doc:r:development--tutorials--extending_syntax</prop>
+      <prop type="key">If you wish to share your extension across multiple projects or with others, check out the :ref:`third-party-extensions` section.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-07</prop>
+      <tuv xml:lang="en">
+        <seg>If you wish to share your extension across multiple projects or with others, check out the :ref:`third-party-extensions` section.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Läs avsnittet :ref:`third-party-extensions` om du vill dela tillägget mellan flera projekt eller med andra.</seg>
+      </tuv>
+    </tu>
   </body>
 </tmx>
