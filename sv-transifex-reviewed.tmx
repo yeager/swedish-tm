@@ -674400,5 +674400,1097 @@ maskinläsbara tabeller som Ernie Wright hade sammanställt.&lt;/p&gt;</seg>
         <seg>Massicus</seg>
       </tuv>
     </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:00d07d26f86d61cf16ab4e3937488f2c:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">To mitigate this vulnerability, language codes longer than 500 characters are now rejected or truncated before the cached lookup.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>To mitigate this vulnerability, language codes longer than 500 characters are now rejected or truncated before the cached lookup.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>För att begränsa sårbarheten avvisas eller trunkeras språkkoder som är längre än 500 tecken nu innan de används i cacheuppslaget.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:044d6cfb5ec3d9549b03054b3747841c:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">Fixed a data loss issue in Django 4.0 where :ref:`network rasters &lt;gdal-raster-network&gt;` were deleted by GeoDjango when closed.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Fixed a data loss issue in Django 4.0 where :ref:`network rasters &lt;gdal-raster-network&gt;` were deleted by GeoDjango when closed.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Åtgärdade ett problem med dataförlust i Django 4.0 där GeoDjango tog bort :ref:`nätverksrastrar &lt;gdal-raster-network&gt;` när de stängdes.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:0a1a5bf97948b0ae6c1bdca27340419e:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">CVE-2026-84429: Potential denial-of-service vulnerability in HTTP header parsing</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>CVE-2026-84429: Potential denial-of-service vulnerability in HTTP header parsing</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>CVE-2026-84429: Möjlig överbelastningssårbarhet vid tolkning av HTTP-rubriker</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:1594e179e5e970169319ff8368d6e232:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">:func:`~django.utils.translation.get_supported_language_variant` was subject to a potential denial-of-service attack when processing many distinct, very long language codes. Language codes were used as keys in an in-memory cache before their length was limited, potentially consuming excessive process memory.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>:func:`~django.utils.translation.get_supported_language_variant` was subject to a potential denial-of-service attack when processing many distinct, very long language codes. Language codes were used as keys in an in-memory cache before their length was limited, potentially consuming excessive process memory.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>:func:`~django.utils.translation.get_supported_language_variant` kunde utsättas för en överbelastningsattack när många olika och mycket långa språkkoder behandlades. Språkkoderna användes som nycklar i en cache i minnet innan deras längd begränsades, vilket kunde förbruka orimligt mycket processminne.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:16baa0992516597735a9d07575881c96:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">Model formsets incorrectly allowed forged ``POST`` data to either delete instances outside the limiting queryset or create instances via :ref:`edit-only &lt;model-formsets-edit-only&gt;` formsets when the model's primary key could be set through the form, such as with: a ``OneToOneField`` (or parent link used as the primary key of an inline formset's model), or a natural or UUID primary key included in the form's fields. Models using the default ``BigAutoField`` primary key were not affected.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Model formsets incorrectly allowed forged ``POST`` data to either delete instances outside the limiting queryset or create instances via :ref:`edit-only &lt;model-formsets-edit-only&gt;` formsets when the model's primary key could be set through the form, such as with: a ``OneToOneField`` (or parent link used as the primary key of an inline formset's model), or a natural or UUID primary key included in the form's fields. Models using the default ``BigAutoField`` primary key were not affected.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Formulärsatser tillät felaktigt manipulerade ``POST``-data att antingen ta bort instanser utanför den queryset som begränsar resultaten eller skapa instanser genom :ref:`formulärsatser som endast tillåter redigering &lt;model-formsets-edit-only&gt;`. Detta kunde ske när formuläret lät användaren ange modellens primärnyckel, till exempel en ``OneToOneField`` (eller en överordnad länk som används som primärnyckel i modellen för en inbäddad formulärsats), en naturlig primärnyckel eller en UUID-primärnyckel bland formulärfälten. Modeller med standardprimärnyckeln ``BigAutoField`` påverkades inte.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:284cbe05366e9ab32b382a9cd9c497ca:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">*October 6, 2026*</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>*October 6, 2026*</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>*6 oktober 2026*</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:38390e94870a7953321f1a99a7114455:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">CVE-2026-77050: Potential denial-of-service vulnerability in ``get_supported_language_variant()``</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>CVE-2026-77050: Potential denial-of-service vulnerability in ``get_supported_language_variant()``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>CVE-2026-77050: Möjlig överbelastningssårbarhet i ``get_supported_language_variant()``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:40fc503356209d9395541cf2bcbb4468:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">This is a backward incompatible change. As a reminder, all untrusted user input should be validated before use.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This is a backward incompatible change. As a reminder, all untrusted user input should be validated before use.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Detta är en bakåtinkompatibel ändring. Kom ihåg att validera all användarindata som inte går att lita på innan den används.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:4b6dcb3de8627799c25de97944ac0510:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">Spatial lookups accepted raster values provided as ``bytes`` without requiring them to be explicitly wrapped in :class:`~django.contrib.gis.gdal.GDALRaster`. Although these values were opened through GDAL's in-memory virtual filesystem, they could contain a VRT document referencing an external raster source. This could cause GDAL to issue network requests as the Django process user while preparing the lookup.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Spatial lookups accepted raster values provided as ``bytes`` without requiring them to be explicitly wrapped in :class:`~django.contrib.gis.gdal.GDALRaster`. Although these values were opened through GDAL's in-memory virtual filesystem, they could contain a VRT document referencing an external raster source. This could cause GDAL to issue network requests as the Django process user while preparing the lookup.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Geospatiala uppslag accepterade rastervärden av typen ``bytes`` utan att kräva att de uttryckligen omslöts av :class:`~django.contrib.gis.gdal.GDALRaster`. Även om värdena öppnades via GDAL:s virtuella filsystem i minnet kunde de innehålla ett VRT-dokument som hänvisade till en extern rasterkälla. Då kunde GDAL göra nätverksanrop som Django-processens användare när uppslaget förbereddes.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:4cca0a7b80db2850bc7e8a411f5cee90:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">Django 5.2.18 fixes one security issue with severity "low", three security issues with severity "moderate", and provides a fix for an insufficient security mitigation in 5.2.17. It also fixes one data loss issue in 4.0.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Django 5.2.18 fixes one security issue with severity "low", three security issues with severity "moderate", and provides a fix for an insufficient security mitigation in 5.2.17. It also fixes one data loss issue in 4.0.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Django 5.2.18 åtgärdar ett säkerhetsproblem med allvarlighetsgraden ”låg”, tre säkerhetsproblem med allvarlighetsgraden ”måttlig” och förbättrar en otillräcklig säkerhetsåtgärd i 5.2.17. Dessutom åtgärdas ett problem med dataförlust i 4.0.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:95698ae324184b459572b972ddcb2f45:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">CVE-2026-87890: Potential request forgery via spatial lookup byte values</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>CVE-2026-87890: Potential request forgery via spatial lookup byte values</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>CVE-2026-87890: Möjlig förfalskning av begäranden via bytevärden i geospatiala uppslag</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:a560d57c5b1680379f830146470ed674:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">To mitigate this issue, raster values provided as ``bytes`` must now be wrapped in :class:`~django.contrib.gis.gdal.GDALRaster` before being used in spatial lookups. Byte values representing valid hexadecimal geometries remain accepted.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>To mitigate this issue, raster values provided as ``bytes`` must now be wrapped in :class:`~django.contrib.gis.gdal.GDALRaster` before being used in spatial lookups. Byte values representing valid hexadecimal geometries remain accepted.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>För att åtgärda problemet måste rastervärden av typen ``bytes`` nu omslutas av :class:`~django.contrib.gis.gdal.GDALRaster` innan de används i geospatiala uppslag. Bytevärden som motsvarar giltiga hexadecimala geometrier accepteras fortfarande.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:c8400f806eb97bd6e91ea2b924aee0f6:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">``django.utils.http.parse_header_parameters()`` was subject to a potential denial-of-service attack due to quadratic time complexity when parsing a value with many separators inside a quoted parameter. An unauthenticated request could reach this parsing through headers such as ``Accept`` or ``Content-Type``, for instance via the content negotiation performed by ``HttpRequest.accepts()``. The per-call length limit does not bound the combined size of repeated headers.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``django.utils.http.parse_header_parameters()`` was subject to a potential denial-of-service attack due to quadratic time complexity when parsing a value with many separators inside a quoted parameter. An unauthenticated request could reach this parsing through headers such as ``Accept`` or ``Content-Type``, for instance via the content negotiation performed by ``HttpRequest.accepts()``. The per-call length limit does not bound the combined size of repeated headers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``django.utils.http.parse_header_parameters()`` kunde utsättas för en överbelastningsattack på grund av kvadratisk tidskomplexitet när ett värde med många avgränsare i en citerad parameter tolkades. En begäran utan autentisering kunde nå den här kodvägen via rubriker som ``Accept`` eller ``Content-Type``, till exempel genom innehållsförhandlingen i ``HttpRequest.accepts()``. Längdgränsen per anrop begränsar inte den sammanlagda storleken på upprepade rubriker.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:cc6da0b1bd36dbba608cb6cccb962e1c:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">Fixed a class of bugs in Django 5.2.17 that allowed bypassing the depth limiter for deeply nested geometry collections (:cve:`2026-15830`). The new algorithm treats WKB and WKT inputs more consistently and also fixes a rare case where a valid geometry could have been rejected.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Fixed a class of bugs in Django 5.2.17 that allowed bypassing the depth limiter for deeply nested geometry collections (:cve:`2026-15830`). The new algorithm treats WKB and WKT inputs more consistently and also fixes a rare case where a valid geometry could have been rejected.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Åtgärdade en typ av fel i Django 5.2.17 som gjorde det möjligt att kringgå djupbegränsaren för djupt nästlade geometrisamlingar (:cve:`2026-15830`). Den nya algoritmen hanterar WKB- och WKT-indata mer konsekvent och åtgärdar även ett ovanligt fall där en giltig geometri kunde avvisas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:d29bd13e6015d401e05f36477508c90c:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">CVE-2026-87975: Privilege abuse in model formsets with editable primary keys</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>CVE-2026-87975: Privilege abuse in model formsets with editable primary keys</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>CVE-2026-87975: Behörighetsmissbruk i formulärsatser med redigerbara primärnycklar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:eb482863e0e92a905509a6f7230cf768:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">Django 5.2.18 release notes</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Django 5.2.18 release notes</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Versionsinformation för Django 5.2.18</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:f0cba558a820c5db9e6ab1cb14297e2b:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">This issue could be exploited by applications that passed attacker-controlled bytes directly to a spatial lookup. It was overlooked in the fix for CVE-2026-15307.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This issue could be exploited by applications that passed attacker-controlled bytes directly to a spatial lookup. It was overlooked in the fix for CVE-2026-15307.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sårbarheten kunde utnyttjas i program som skickade bytevärden under angriparens kontroll direkt till ett geospatialt uppslag. Problemet missades i åtgärden för CVE-2026-15307.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:releases:s:fa601505a2df876487d42998eae29765:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">releases</prop>
+      <prop type="key">The undocumented ``django.utils.http.parse_header_parameters()`` function now uses Python's :class:`email.message.Message` for parsing. As a result, parsing of some malformed or unusual header values may differ, for example, :rfc:`2231` values with a missing encoding are now decoded.</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The undocumented ``django.utils.http.parse_header_parameters()`` function now uses Python's :class:`email.message.Message` for parsing. As a result, parsing of some malformed or unusual header values may differ, for example, :rfc:`2231` values with a missing encoding are now decoded.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den odokumenterade funktionen ``django.utils.http.parse_header_parameters()`` använder nu Pythons :class:`email.message.Message` för tolkningen. Därför kan vissa felaktiga eller ovanliga rubrikvärden tolkas annorlunda. Till exempel avkodas nu :rfc:`2231`-värden som saknar teckenkodning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:36f9576395f8ab7a05ae1d2a1bd82424:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">An Etruscan ally of Aeneas.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>An Etruscan ally of Aeneas.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En etruskisk allierad till Aeneas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:549d6d80c494338c0eb9742066647101:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Palinurus</prop>
+      <prop type="context">crater</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Palinurus</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Palinurus</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:3570d518a9aa528aed451d0c06a05554:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Pilot of Aeneas' fleet.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Pilot of Aeneas' fleet.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lots på Aeneas flotta.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:0e0f8ef256889cb6a232dc84082226b3:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Romulus</prop>
+      <prop type="context">crater</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Romulus</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Romulus</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:594e49174a976bd93a23890c8e0b750e:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Mythical founder of Rome in 754 or 753 B.C., son of Mars by Ilia (Rhea Silvia).</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Mythical founder of Rome in 754 or 753 B.C., son of Mars by Ilia (Rhea Silvia).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Enligt myten grundade Romulus Rom år 754 eller 753 f.Kr. Han var son till Mars och Ilia (Rhea Silvia).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:120da5bd1e905e9c59eb033c1e2f3cff:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Remus</prop>
+      <prop type="context">crater</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Remus</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Remus</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:f22e0c0cf2ba687b6bc438f9ab486562:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">He and his brother Romulus founded Rome.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>He and his brother Romulus founded Rome.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Han och hans bror Romulus grundade Rom.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:3a8ac5163d80459e02c9a82ffb3dc086:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Ripheus</prop>
+      <prop type="context">crater</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Ripheus</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ripheus</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:da998e98b73a882e666d387baa8c274a:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">A Trojan. He fought at the side of Aeneas during Troy's last night.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>A Trojan. He fought at the side of Aeneas during Troy's last night.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En trojan. Han stred vid Aeneas sida under Trojas sista natt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:8a820f0ec41b8c4055791bdb6ad5b4d2:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Sabinus</prop>
+      <prop type="context">crater</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Sabinus</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sabinus</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:30779d48df94a69cf203c50b226197fb:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Fabled ancestor of the Sabines.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Fabled ancestor of the Sabines.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sabinernas mytomspunna förfader.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:f35703d5e229514d4f884e821994565d:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Turnus</prop>
+      <prop type="context">crater</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Turnus</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Turnus</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:8f924b24a97d4731c4d230e87f4414cd:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Rutililan king; Aeneas' rival for hand of Lavinia.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Rutililan king; Aeneas' rival for hand of Lavinia.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rutulernas kung och Aeneas rival om Lavinias hand.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:8011e4ebfdeeb54e699fbeaa03a84d42:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Hector</prop>
+      <prop type="context">crater</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Hector</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Hektor</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:5129fc9e0b807e136a7f946f02ea1de2:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Trojan prince and warrior, son of King Priam and Queen Hecuba; appears to Aeneas as a ghost in a dream, warning him that Troy has fallen and that he should flee.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Trojan prince and warrior, son of King Priam and Queen Hecuba; appears to Aeneas as a ghost in a dream, warning him that Troy has fallen and that he should flee.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Trojansk prins och krigare, son till kung Priamos och drottning Hekabe. Han visar sig för Aeneas som ett spöke i en dröm och varnar honom för att Troja har fallit och att han bör fly.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:4963e0abcdc595268cbe1dbf9c20a8c6:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Andromache</prop>
+      <prop type="context">crater</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Andromache</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Andromake</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:1b6f01b3ff3ce1db5cef45a96f424d51:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Wife of Hector; meets with Aeneas at the cenotaph of Hector in Buthrotum.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Wife of Hector; meets with Aeneas at the cenotaph of Hector in Buthrotum.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Hektors hustru; möter Aeneas vid Hektors minnesgrav i Buthrotum.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:14a13dd8ec50326930942889a74ec372:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Pactolus Catena</prop>
+      <prop type="context">catena</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Pactolus Catena</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Pactolus Catena</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:737d0198bb5d73874a40576ba38efd5b:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">A Lydian river said to carry gold dust after King Midas washed off his golden touch in its waters.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>A Lydian river said to carry gold dust after King Midas washed off his golden touch in its waters.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En lydisk flod som enligt sägnen förde med sig guldstoft sedan kung Midas tvättat bort sin förmåga att förvandla allt han rörde vid till guld i floden.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:612e4df6593a5891659e54c4dbb96d4e:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Pantagias Catenae</prop>
+      <prop type="context">catena</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Pantagias Catenae</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Pantagias Catenae</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:1c0482ad8c446b533c6105b9fe62dd04:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">River of Sicily.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>River of Sicily.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Flod på Sicilien.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:770bef05f5132622e0ba8196814ae367:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Aufidus Catena</prop>
+      <prop type="context">catena</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Aufidus Catena</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Aufidus Catena</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:2142b061c37cfc35488e0678dc34a1b0:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">River in the Apulian territory of Diomedes, now called the Ofanto.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>River in the Apulian territory of Diomedes, now called the Ofanto.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Flod i Diomedes apuliska område, numera kallad Ofanto.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:51bb5098ce7d0c81ce717d4f8eb70517:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Padua Chasmata</prop>
+      <prop type="context">chasma</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Padua Chasmata</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Padua Chasmata</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:38d7f0c93205fd40c8f90b7cbe1cf0a6:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">City in northern Italy founded by Antenor.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>City in northern Italy founded by Antenor.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stad i norra Italien som grundades av Antenor.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:5078513c38b1d1b874bd6cbaddd77954:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Aurunca Chasmata</prop>
+      <prop type="context">chasma</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Aurunca Chasmata</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Aurunca Chasmata</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:3b42a1dd46bff90de87b7976d3fec1ba:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">An old town in Campania.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>An old town in Campania.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En gammal stad i Kampanien.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:3cf697addf4ebcc953c8c94593ac056d:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Drepanum Chasma</prop>
+      <prop type="context">chasma</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Drepanum Chasma</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Drepanum Chasma</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:bc1755cf474bf52321ef8991bd8ff301:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Coastal town of Sicily where Aeneas found a safe harbor during a raging storm, and where Anchises died.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Coastal town of Sicily where Aeneas found a safe harbor during a raging storm, and where Anchises died.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kuststad på Sicilien där Aeneas fann en säker hamn under en rasande storm och där Anchises dog.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:a71e5a65f0ac0359525ff0b3a21d535d:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Eurotas Chasmata</prop>
+      <prop type="context">chasma</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Eurotas Chasmata</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Eurotas Chasmata</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:7a29b1b88d4db13743252fe835de8608:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">The river on which Sparta stood.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>The river on which Sparta stood.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Floden som Sparta låg vid.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:ef0167fbe170ad4014f068e18d87f7b6:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Larissa Chasma</prop>
+      <prop type="context">chasma</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Larissa Chasma</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Larissa Chasma</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:6b06f3c0c744e1eaedcbf5f941c225e5:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">A town in Thessaly, Achilles' native region.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>A town in Thessaly, Achilles' native region.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En stad i Thessalien, Akilles födelseregion.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:ce75f815f58440a05b7a1b82ed574809:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Latium Chasma</prop>
+      <prop type="context">chasma</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Latium Chasma</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Latium Chasma</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:cea03da6fc34f180d540d2bb682b1fd2:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">The Trojans' promised land in Italy.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>The Trojans' promised land in Italy.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Trojanernas förlovade land i Italien.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:d85b4ca53b04d8fde1493d2cd10622be:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Palatine Chasmata</prop>
+      <prop type="context">chasma</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Palatine Chasmata</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Palatine Chasmata</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:7471bcd927b08eaa436a8f14ce3aac26:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">One of the Seven Hills of Rome.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>One of the Seven Hills of Rome.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En av Roms sju kullar.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:2a4f2429ac37d633457c77048a828f9e:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Tibur Chasmata</prop>
+      <prop type="context">chasma</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Tibur Chasmata</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tibur Chasmata</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:d3ab974b165e392b267144c444d2a135:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Ancient town of Italy (modern name Tivoli) not far from Rome on the river Anio.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Ancient town of Italy (modern name Tivoli) not far from Rome on the river Anio.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Forntida stad i Italien (nuvarande namn Tivoli) inte långt från Rom vid floden Anio.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:8ee18ec5d470fefb7684dec1a0360731:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Janiculum Dorsa</prop>
+      <prop type="context">dorsum</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Janiculum Dorsa</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Janiculum Dorsa</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:f9206c5385ee2ce871b2b6aee4ae4c2d:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Hill across the Tiber river from Rome.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Hill across the Tiber river from Rome.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Berg på andra sidan floden Tibern från Rom.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:426288271d93b0c461df47b6799f9a05:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Arpi Fossae</prop>
+      <prop type="context">fossa</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Arpi Fossae</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Arpi Fossae</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:ba9da94ffaab8632e55edb9ccba03616:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Town in Apulia (now Puglia, southern Italy) founded after the Trojan war by Diomedes.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Town in Apulia (now Puglia, southern Italy) founded after the Trojan war by Diomedes.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stad i Apulien (numera Puglia, södra Italien) som grundades efter trojanska kriget av Diomedes.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:c8bda5ec077e48a83768b7eca4ba8c07:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Clusium Fossae</prop>
+      <prop type="context">fossa</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Clusium Fossae</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Clusium Fossae</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:16be1cc6a2a70eba0644e078125d777d:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">One of the twelve chief cities of Etruria, situated on the river Clanis.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>One of the twelve chief cities of Etruria, situated on the river Clanis.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En av Etruriens tolv viktigaste städer, belägen vid floden Clanis.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:fa75808e70fc74f85197a4de90f5c76f:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Fidena Fossae</prop>
+      <prop type="context">fossa</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Fidena Fossae</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Fidena Fossae</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:c81aa70036f5cfcd43e620d2ece5eb66:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Town in Latium near Rome.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Town in Latium near Rome.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stad i Latium nära Rom.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:1dbf9553de450df1a43776149e1ac715:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Petelia Fossae</prop>
+      <prop type="context">fossa</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Petelia Fossae</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Petelia Fossae</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:b30a35eb7d146ed2138376d47340d729:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Town of Lucania in southern Italy, founded by Philoctetes.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Town of Lucania in southern Italy, founded by Philoctetes.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stad i Lucanien i södra Italien, grundad av Filoktetes.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:45dae78879b449e0b1f1db1ddbaac29c:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Helorus Fossa</prop>
+      <prop type="context">fossa</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Helorus Fossa</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Helorus Fossa</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:55ff036c8b94d49ca964fa225c583204:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">A river in southeastern Sicily with wide marshes near its mouth.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>A river in southeastern Sicily with wide marshes near its mouth.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En flod på sydöstra Sicilien med vidsträckta träskmarker nära mynningen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:362a82ec9347f1b8de728b308de6b8c8:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Himella Fossa</prop>
+      <prop type="context">fossa</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Himella Fossa</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Himella Fossa</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:979fd5f5f2119883067411a392bf66fb:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">A river of the Sabines, affluent of the Tiber.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>A river of the Sabines, affluent of the Tiber.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En flod i Sabinerna, tillflöde till Tibern.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:1baef7b901345eccca978cd30f83b34e:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Argiletum Fossae</prop>
+      <prop type="context">fossa</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Argiletum Fossae</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Argiletum Fossae</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:06cd4f65ac554ecc01502254559c3b7d:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">A district of Rome near the Forum.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>A district of Rome near the Forum.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En stadsdel i Rom nära Forum.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:42cdcdd50adfb2771f2114fdc0076086:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Carthage Fossae</prop>
+      <prop type="context">fossa</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Carthage Fossae</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Karthago Fossae</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:559b012fcebe31d3178f200c362e1d7b:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">A Punic (Phoenician) city in North Africa.</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>A Punic (Phoenician) city in North Africa.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En punisk (fenicisk) stad i Nordafrika.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:0ac84b4fb172e17d81fb4341996f7628:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Narmada</prop>
+      <prop type="context">crater</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Narmada</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Narmada</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:a9ac4bf11b5a69be625babc81f417e85:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Narmada River Valley (India), site of Narmada Human, fossil remains of an indeterminate hominin species, the oldest found in India (50,000 – 150,000 BCE).</prop>
+      <prop type="context">origin</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Narmada River Valley (India), site of Narmada Human, fossil remains of an indeterminate hominin species, the oldest found in India (50,000 – 150,000 BCE).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Narmadaflodens dalgång i Indien, där man fann Narmada-människan: fossil från en ännu inte närmare klassificerad människosläkting, de äldsta sådana fynden i Indien (50 000–150 000 f.Kr.).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:stellarium:p:stellarium:r:po-stellarium-planetary-features-stellarium-planetary-features-pot--master:s:33ea6f9b6b9c9a7c96ce7ea57840e5e8:l:sv">
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="key">Mungo</prop>
+      <prop type="context">crater</prop>
+      <prop type="resource">Planetary Features</prop>
+      <prop type="project">Stellarium</prop>
+      <tuv xml:lang="en">
+        <seg>Mungo</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Mungo</seg>
+      </tuv>
+    </tu>
   </body>
 </tmx>
