@@ -683418,5 +683418,2170 @@ maskinläsbara tabeller som Ernie Wright hade sammanställt.&lt;/p&gt;</seg>
         <seg>Åtgärdade en regression i Django 6.1 där ett :class:`~django.db.models.Value`-uttryck utan uttryckligt utdatafält av typen ``JSONField`` kraschade eller gav fel resultat när det användes i en överordnad :lookup:`in`-uppslagning för :class:`~django.db.models.JSONField` i databaser utan inbyggt JSON-stöd (:ticket:`37377`).</seg>
       </tuv>
     </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:17648e3b8400463efb6d2d8822050456:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``gis``: Checks :mod:`django.contrib.gis` configuration.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``gis``: Kontrollerar konfigurationen för :mod:`django.contrib.gis`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:552f151bf7d31e61d9d164c1cd5748f6:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The ``gis`` tag was added.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Taggen ``gis`` lades till.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:f710ae390024e63430a5d346846f705d:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>**fields.W225**: ``null`` has no effect on ``GeneratedField``. *This check is removed in Django 6.1.2.*</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>**fields.W225**: ``null`` påverkar inte ``GeneratedField``. *Den här kontrollen tas bort i Django 6.1.2.*</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:4bc3f0eeccac06be9991f8369ccbc998:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The following checks are performed when using :mod:`django.contrib.gis`:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Följande kontroller utförs när :mod:`django.contrib.gis` används:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:1b45ff1f414090a02317c267b97d50be:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>**gis.W001**: The installed version of GDAL does not allow blocking file and network access. Upgrade to GDAL 3.9 or higher to receive protection against malicious spatial references.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>**gis.W001**: Den installerade GDAL-versionen kan inte blockera fil- och nätverksåtkomst. Uppgradera till GDAL 3.9 eller senare för att skydda dig mot skadliga geografiska referenser.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:68a79444c9d023c545919e4219269450:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>It checks if the authentication backend stored in the session is present in :setting:`AUTHENTICATION_BACKENDS`. If so, it uses the backend's ``get_user()`` method to retrieve the user model instance and then verifies the session by calling the user model's :meth:`~django.contrib.auth.models.AbstractBaseUser.get_session_auth_hash` method. If the verification fails and :setting:`SECRET_KEY_FALLBACKS` are provided, it verifies the session against each fallback key using :meth:`~django.contrib.auth.models.AbstractBaseUser. get_session_auth_fallback_hash`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kontrollerar om autentiseringsbackend som lagrats i sessionen finns i :setting:`AUTHENTICATION_BACKENDS`. I så fall hämtar den användarmodellens instans med backendens metod ``get_user()`` och verifierar sedan sessionen genom att anropa användarmodellens metod :meth:`~django.contrib.auth.models.AbstractBaseUser.get_session_auth_hash`. Om verifieringen misslyckas och :setting:`SECRET_KEY_FALLBACKS` har angetts verifieras sessionen mot varje reservnyckel med :meth:`~django.contrib.auth.models.AbstractBaseUser. get_session_auth_fallback_hash`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:562889fe560aaadf8d2b95205b5ee300:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Returns the model class represented by this :class:`~django.contrib.contenttypes.models.ContentType` instance, or ``None`` in case of a stale content type for a deleted model.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Returnerar modellklassen som representeras av den här instansen av :class:`~django.contrib.contenttypes.models.ContentType`, eller ``None`` om innehållstypen är inaktuell eftersom modellen har tagits bort.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:4bd4dd9d0995cd53a055ffc09bb6f8a3:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>When creating raster models, the raster field will implicitly convert the input into a :class:`~django.contrib.gis.gdal.GDALRaster` using lazy-evaluation. The raster field will therefore accept almost any input that is accepted by the :class:`~django.contrib.gis.gdal.GDALRaster` constructor.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>När rastermodeller skapas konverterar rasterfältet automatiskt indata till :class:`~django.contrib.gis.gdal.GDALRaster` vid behov. Därför godtar rasterfältet nästan all indata som konstruktorn för :class:`~django.contrib.gis.gdal.GDALRaster` godtar.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:cc6c0db649679963c0805a651abd74d5:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The only inputs :class:`~django.contrib.gis.db.models.RasterField` rejects that :class:`~django.contrib.gis.gdal.GDALRaster` would otherwise accept are ``dict`` objects or JSON strings that do not use the default ``"MEM"`` driver:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den enda indata som :class:`~django.contrib.gis.db.models.RasterField` avvisar, men som :class:`~django.contrib.gis.gdal.GDALRaster` annars skulle godta, är ``dict``-objekt eller JSON-strängar som inte använder standarddrivrutinen ``"MEM"``:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:cc3e3e13d4343a0f92fc313be009d388:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This precaution makes it harder to mishandle user-supplied ``dict`` objects and JSON strings, but it does not prevent every possible security concern. See :ref:`raster security considerations &lt;raster-security&gt;` before accepting untrusted input.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här försiktighetsåtgärden minskar risken för felaktig hantering av användarstyrda ``dict``-objekt och JSON-strängar, men den förebygger inte alla tänkbara säkerhetsproblem. Läs :ref:`säkerhetsaspekter för raster &lt;raster-security&gt;` innan du godtar otillförlitlig indata.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:9343e1b74cf4c1b261b649c16e127709:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``dict`` objects and JSON strings were restricted to the ``"MEM"`` driver.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Användningen av ``dict``-objekt och JSON-strängar begränsades till drivrutinen ``"MEM"``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:176658b496876d7cc052b22e8156a466:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Filters on 'normal' fields (e.g. :class:`~django.db.models.CharField`) may be chained with those on geographic fields. Geographic lookups accept geometry and raster input on both sides, and input types can be mixed freely in most cases. However, unlike assignments to model fields, with lookups, types such as ``bytes``, ``str``, :class:`pathlib.Path`, and ``dict`` must be wrapped by :class:`~django.contrib.gis.gdal.GDALRaster` to signify that the potential for file writing or network fetching is acceptable. For the rationale, see :ref:`raster security considerations &lt;raster-security&gt;`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Filter på vanliga fält (t.ex. :class:`~django.db.models.CharField`) kan kedjas ihop med filter på geografiska fält. Geografiska uppslagningar tar emot geometri- och rasterindata på båda sidor, och i de flesta fall kan indatatyper blandas fritt. Till skillnad från tilldelning till modellfält måste dock datatyper som ``bytes``, ``str``, :class:`pathlib.Path` och ``dict`` omslutas av :class:`~django.contrib.gis.gdal.GDALRaster` vid uppslagningar. Detta markerar att eventuell filskrivning eller hämtning via nätverket är tillåten. Läs om bakgrunden i :ref:`säkerhetsaspekter för raster &lt;raster-security&gt;`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:48c5ba1aa2d7a595972fa39b32c09eec:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The limit bounds the nesting depth for well-known text (WKT), well-known binary (WKB), and hex-encoded WKB. For GeoJSON, the limit is not applied at all, since GDAL parses that input type instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gränsen begränsar nästlingsdjupet för well-known text (WKT), well-known binary (WKB) och hex-kodad WKB. Den tillämpas inte alls på GeoJSON, eftersom GDAL hanterar parsningen av den indatatypen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:9cb38229f6a827dd103b2e711b9b1917:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Set this to ``True`` if you want the coordinate reference system to be included in the returned GeoJSON. Ignored on MySQL &lt; 9.5, MariaDB, and Oracle.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sätt detta till ``True`` om koordinatreferenssystemet ska tas med i GeoJSON-resultatet. Ignoreras i MySQL &lt; 9.5, MariaDB och Oracle.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:eaa5dc37b93c0ff472e43e0c9f45792d:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>**Use with trusted data only**</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>**Använd endast med betrodda data**</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:6ce0fcb005a5fd82d5e084cdd2d98de2:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The ``DataSource`` utility is intended for loading trusted data only. For instance, unlike :class:`~django.contrib.gis.geos.GEOSGeometry`, it does not raise ``SuspiciousOperation`` before forwarding to GDAL any GeoJSON geometries using the legacy ``crs`` member to specify a URL-based coordinate reference system. Do not use it with untrusted inputs.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyget ``DataSource`` är endast avsett för inläsning av betrodda data. Till skillnad från :class:`~django.contrib.gis.geos.GEOSGeometry` utlöser det till exempel inte ``SuspiciousOperation`` innan GeoJSON-geometrier som använder den äldre medlemmen ``crs`` för att ange ett URL-baserat koordinatreferenssystem skickas vidare till GDAL. Använd det inte med otillförlitlig indata.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:3739c59cc2a74a0d00f02f17246d330d:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>**URLs and file paths resolved below GDAL 3.9**</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>**URL:er och filsökvägar tolkas i versioner före GDAL 3.9**</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:2d65b3b941a5972fed6037aa5e0ef3c9:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>If a URL or file path is provided to ``SpatialReference``, versions of GDAL below 3.9 will resolve it. Compare user-supplied strings to an allow list first, or use an integer.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om en URL eller filsökväg anges till ``SpatialReference`` kommer GDAL-versioner före 3.9 att slå upp den. Jämför först användarstyrda strängar med en tillåtelselista eller använd ett heltal.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:d9b5367140fadacfa499ebf9bca1b041:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Blocking file and network access when forwarding inputs to GDAL 3.9+ was added.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stöd för att blockera fil- och nätverksåtkomst när indata skickas vidare till GDAL 3.9 eller senare lades till.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:369d6596a5bbe9d53bf7c1524ae3b058:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>A ``bytes`` representation of this raster. Returns ``None`` for rasters that are not stored in GDAL's in-memory virtual filesystem.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En ``bytes``-representation av rastret. Returnerar ``None`` för raster som inte lagras i GDAL:s virtuella minnesfilsystem.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:0b5d4e10d8d5e87931051f9f28d0ce09:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>String representing the driver (default: ``"MEM"``).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sträng som anger drivrutinen (standard: ``"MEM"``).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:08d6c4de1fab8f03e7ce4638b0c0cb9a:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Non-default drivers and ``RasterField``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Icke-standardiserade drivrutiner och ``RasterField``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:6adac2b5bd92e771fb206a17136a3ff0:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>:class:`~django.contrib.gis.db.models.RasterField` does not accept a ``ds_input`` dictionary specifying a driver other than ``"MEM"``. To use other drivers, explicitly wrap the value in :class:`~django.contrib.gis.gdal.GDALRaster` to signify that the potential for file writing is acceptable.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>:class:`~django.contrib.gis.db.models.RasterField` godtar inte en ``ds_input``-ordbok som anger en annan drivrutin än ``"MEM"``. Om du vill använda andra drivrutiner omsluter du värdet uttryckligen med :class:`~django.contrib.gis.gdal.GDALRaster` för att markera att filskrivning är tillåten.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:f58de06beddb8c272dfac119ef1bfa78:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Rejecting non-default drivers when assigning ``ds_input`` dictionaries to ``RasterField`` was added.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stöd för att avvisa icke-standardiserade drivrutiner när ``ds_input``-ordböcker tilldelas ``RasterField`` lades till.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:6fef92804542bed9977284227a3dab40:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The memory-based virtual filesystem doesn't make untrusted raster data safe. Raster data may reference local or remote resources, for example through a VRT source, causing GDAL to access files or make network requests. Only instantiate :class:`GDALRaster` from trusted input.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Det minnesbaserade virtuella filsystemet gör inte otillförlitliga rasterdata säkra. Rasterdata kan hänvisa till lokala eller fjärranslutna resurser, till exempel via en VRT-källa, vilket kan få GDAL att komma åt filer eller skicka nätverksbegäranden. Skapa endast instanser av :class:`GDALRaster` från betrodd indata.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:a1d98d592d02437ac83c43a618c5f2a0:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Instantiating :class:`GDALRaster` from untrusted input allows an attacker to write a file or make a network request.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om :class:`GDALRaster` skapas från otillförlitlig indata kan en angripare skriva en fil eller skicka en nätverksbegäran.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:f0ee5de3e8ff82b5862c95e05a08ca40:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>To mitigate this, :ref:`spatial lookups &lt;spatial-lookups-intro&gt;` prevent ``bytes``, ``str``, :class:`pathlib.Path`, and ``dict`` values from reaching :class:`GDALRaster` altogether. To use these types with lookups, wrap them explicitly with :class:`GDALRaster`, indicating that the value is trusted.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>För att motverka detta hindrar :ref:`geografiska uppslagningar &lt;spatial-lookups-intro&gt;` värden av typen ``bytes``, ``str``, :class:`pathlib.Path` och ``dict`` från att nå :class:`GDALRaster`. Om typerna ska användas i uppslagningar måste du uttryckligen omsluta dem med :class:`GDALRaster`, vilket anger att värdet är betrott.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:87aba40878bdb16d14888beedfaa1019:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>:class:`~django.contrib.gis.db.models.RasterField` accepts these input types and implicitly converts them into :class:`GDALRaster` objects. However, ``dict`` objects and JSON strings must use the default ``"MEM"`` driver. This restriction prevents file writes, but does not prevent network requests. Do not assign untrusted input to :class:`~django.contrib.gis.db.models.RasterField` without custom validation. To use another driver with trusted input, explicitly wrap the value in :class:`GDALRaster`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>:class:`~django.contrib.gis.db.models.RasterField` godtar de här indatatyperna och konverterar dem automatiskt till :class:`GDALRaster`-objekt. ``dict``-objekt och JSON-strängar måste dock använda standarddrivrutinen ``"MEM"``. Begränsningen förhindrar filskrivning men inte nätverksbegäranden. Tilldela inte otillförlitlig indata till :class:`~django.contrib.gis.db.models.RasterField` utan egen validering. Om en annan drivrutin ska användas med betrodd indata omsluter du värdet uttryckligen med :class:`GDALRaster`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:9b709425368bfdfd560d8f8a0892a502:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>When validating geometry inputs, the :class:`~django.contrib.gis.forms.GeometryField` form field will reject raster values.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>När geometrindata valideras avvisar formulärfältet :class:`~django.contrib.gis.forms.GeometryField` rastervärden.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:fa9653a4cc050afc1cac4e25bbbaf416:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Rejecting non-default drivers when assigning ``ds_input`` dictionaries (or their JSON string equivalents) to ``RasterField`` was added.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stöd för att avvisa icke-standardiserade drivrutiner när ``ds_input``-ordböcker (eller motsvarande JSON-strängar) tilldelas ``RasterField`` lades till.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:afad81b86c7a5af55dadd931bdebf9d2:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>maximum number of nested geometry collections accepted before parsing is refused</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>högsta antalet nästlade geometrisamlingar som godtas innan parsningen avbryts</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:a1328328c2ba01e1dbcf23de7da253d5:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>For the GeoJSON format, the SRID is set based on the ``crs`` member. If ``crs`` isn't provided, the SRID defaults to 4326. (The ``crs`` member was :rfc:`removed &lt;7946#section-4&gt;` from the GeoJSON spec, and some clients consider it invalid.)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>För GeoJSON-formatet sätts SRID utifrån medlemmen ``crs``. Om ``crs`` inte anges är standardvärdet för SRID 4326. (Medlemmen ``crs`` togs bort ur GeoJSON-specifikationen :rfc:`removed &lt;7946#section-4&gt;`, och vissa klienter betraktar den som ogiltig.)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:f05bfc7e80a5a30424a44cff0ec59768:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>References to external ``crs`` definitions not allowed</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Referenser till externa ``crs``-definitioner tillåts inte</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:e0acea4b297a2850fafe7b91c06dc960:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>A ``SuspiciousOperation`` is raised before forwarding inputs to GDAL when a CRS reference to an external resource is found.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ett ``SuspiciousOperation``-fel utlöses innan indata skickas vidare till GDAL om en CRS-referens till en extern resurs hittas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:d282d8d0e9c376fb3ec83d839b26b6d1:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Raising ``SuspiciousOperation`` for external coordinate reference systems was added.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stöd för att utlösa ``SuspiciousOperation`` för externa koordinatreferenssystem lades till.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:b450504bedc67f9b088d6a53a0298db4:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>By default, ``RasterField`` sets :attr:`~django.db.models.Field.editable` to ``False``, in which case it can't be included in a :class:`~django.forms.ModelForm`. Before including it in a form, see :ref:`raster security considerations &lt;raster-security&gt;` and implement custom validation.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Som standard sätter ``RasterField`` :attr:`~django.db.models.Field.editable` till ``False``, vilket innebär att fältet inte kan ingå i en :class:`~django.forms.ModelForm`. Läs :ref:`säkerhetsaspekter för raster &lt;raster-security&gt;` och inför egen validering innan du tar med fältet i ett formulär.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:83ea8559a78a5a88c7130b59f2e7fa9c:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Defaulting ``editable`` to ``False`` was added.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stöd för att sätta ``editable`` till ``False`` som standard lades till.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:e87c12e1a444cfd340a25a5c143a200c:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Setting the SRID to ``-1`` disables automatic SRID transformations when saving geometries. The assigned geometry's SRID is set to ``-1``, discarding any explicit SRID it had.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om SRID sätts till ``-1`` inaktiveras automatiska SRID-transformeringar när geometrier sparas. Den tilldelade geometrins SRID sätts till ``-1``, och dess eventuella uttryckliga SRID tas bort.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:a0bdc911bde7c95af4996900c55e64c7:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This option is forwarded to the :attr:`form field &lt;django.contrib.gis.forms.Field.max_geom_collections&gt;` generated for this model field, bounding the geometry collection nesting depth in submitted WKB/WKT inputs before raising :exc:`ValueError`. Since spatial field assignments are lazy, it is also checked when values are accessed, e.g. when saving an instance, but not when read from a database. It defaults to ``198``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Alternativet skickas vidare till :attr:`formulärfältet &lt;django.contrib.gis.forms.Field.max_geom_collections&gt;` som genereras för modellfältet. Det begränsar nästlingsdjupet för geometrisamlingar i inskickad WKB/WKT-indata och utlöser :exc:`ValueError` om gränsen överskrids. Eftersom tilldelningar till geografiska fält utvärderas först senare kontrolleras värdet även när det används, till exempel när en instans sparas, men inte när det läses från databasen. Standardvärdet är ``198``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:a752882ca242929f6a9ebae5dc923fa7:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Connection pooling allows connections to be reused across threads, reducing connection setup overhead. When enabled, Django maintains a separate pool for each database alias in each process. Closing a Django database connection returns it to the pool for reuse.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Med anslutningspoolning kan anslutningar återanvändas mellan trådar, vilket minskar kostnaden för att upprätta anslutningar. När funktionen är aktiverad har Django en separat pool för varje databasalias i varje process. När en Django-databasanslutning stängs återförs den till poolen för återanvändning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:7755d93e42250a3809da329e09d8b79a:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Connection pooling is supported only with `psycopg`_ and requires ``psycopg[pool]`` (which installs :pypi:`psycopg-pool`).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anslutningspoolning stöds endast med `psycopg`_ och kräver ``psycopg[pool]`` (som installerar :pypi:`psycopg-pool`).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:1311bc89e1f44c125f083de0eb7740b4:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>To enable connection pooling, set ``"pool"`` in the :setting:`OPTIONS` part of your database configuration in :setting:`DATABASES` to a dictionary of options to pass to :class:`~psycopg:psycopg_pool.ConnectionPool`, or to ``True`` to use the :class:`~psycopg:psycopg_pool.ConnectionPool` defaults::</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Aktivera anslutningspoolning genom att sätta ``"pool"`` i delen :setting:`OPTIONS` av databaskonfigurationen i :setting:`DATABASES` till en ordlista med alternativ som ska skickas till :class:`~psycopg:psycopg_pool.ConnectionPool`, eller till ``True`` för att använda standardvärdena för :class:`~psycopg:psycopg_pool.ConnectionPool`::</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:38adae17885f9d1482df23a759248b3c:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The :setting:`CONN_MAX_AGE` setting must be ``0`` when connection pooling is enabled. Configure connection lifetime with the ``max_lifetime`` pool option instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>När anslutningspoolning är aktiverad måste inställningen :setting:`CONN_MAX_AGE` vara ``0``. Ange i stället anslutningens livslängd med poolalternativet ``max_lifetime``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:b1637a7e5eae63c6aab8dc4ab5ca3ac3:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Unless a ``check`` callback is provided in the pool options, :setting:`CONN_HEALTH_CHECKS` determines whether connections are checked when retrieved from the pool.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om inget ``check``-återanrop har angetts bland poolalternativen avgör :setting:`CONN_HEALTH_CHECKS` om anslutningar kontrolleras när de hämtas ur poolen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:c2a9dde2d467457c2141ad0eafd18e80:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Changing an object's primary key and saving it does not change the original object in the database. If another object already has the new primary key, that object is updated. Otherwise, a new object is created.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om du ändrar ett objekts primärnyckel och sparar det ändras inte det ursprungliga objektet i databasen. Om ett annat objekt redan har den nya primärnyckeln uppdateras det objektet. Annars skapas ett nytt objekt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:7c913299f46f8775e55942c73aca779d:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Inherits all attributes and methods from :class:`FileField`, and also provides ``height`` and ``width`` attributes. No additional image-specific validation is performed at the model field level.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ärver alla attribut och metoder från :class:`FileField` och tillhandahåller dessutom attributen ``height`` och ``width``. Ingen ytterligare bildspecifik validering utförs på modellfältsnivå.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:8bcd2613b99bbac692c37d3f672e1bd8:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>To facilitate querying on ``height`` and ``width``, :class:`ImageField` has the following optional arguments:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>För att underlätta frågor på ``height`` och ``width`` har :class:`ImageField` följande valfria argument:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:74f63808994152ec35bcc50280c41207:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Object key order is not guaranteed to be preserved</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Det går inte att garantera att objektens nyckelordning bevaras</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:3c2275e84aa6db940f97bb4a017c99ca:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>JSON objects are unordered collections of key/value pairs (:rfc:`8259`). Although Python's :class:`dict` preserves insertion order, you should not rely on ``JSONField`` preserving that order when storing and retrieving data.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>JSON-objekt är oordnade samlingar av nyckel/värde-par (:rfc:`8259`). Även om Pythons :class:`dict` bevarar insättningsordningen bör du inte räkna med att ``JSONField`` bevarar den ordningen när data sparas och läses in.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:97ebb3706ff4148a696eafc3fa50dfa2:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>PostgreSQL has two native JSON based data types: ``json`` and ``jsonb``. The main difference between them is how they are stored and how they can be queried. PostgreSQL's ``json`` field is stored as the original string representation of the JSON and must be decoded on the fly when queried based on keys. The ``jsonb`` field is stored based on the actual structure of the JSON, which allows indexing but doesn't preserve the order of object keys. The trade-off is a small additional cost on writing to the ``jsonb`` field. ``JSONField`` uses ``jsonb``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>PostgreSQL har två inbyggda JSON-datatyper: ``json`` och ``jsonb``. Den största skillnaden mellan dem är hur de lagras och kan efterfrågas. PostgreSQL-fältet ``json`` lagras som JSON-dokumentets ursprungliga strängrepresentation och måste avkodas vid varje nyckelbaserad fråga. Fältet ``jsonb`` lagras utifrån JSON-dokumentets faktiska struktur, vilket möjliggör indexering men inte bevarar objektens nyckelordning. Nackdelen är en något högre kostnad när data skrivs till ``jsonb``-fältet. ``JSONField`` använder ``jsonb``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:8fe07c61f1d7bb8078ff61b8a4da1411:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>For more details, see PostgreSQL's `documentation on JSON types &lt;https://www.postgresql.org/docs/current/datatype-json.html&gt;`_.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Mer information finns i PostgreSQLs `dokumentation om JSON-typer &lt;https://www.postgresql.org/docs/current/datatype-json.html&gt;`_.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:90a518ed1dc8296987b9b344a8e02884:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Support for ``from_db()`` methods that do not accept the ``fetch_mode`` keyword argument is deprecated and will be removed in Django 2028.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stöd för ``from_db()``-metoder som inte godtar det namngivna argumentet ``fetch_mode`` är föråldrat och tas bort i Django 2028.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:f00fd4a9a818db46faebfab936d02f44:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``NULL`` values and three-valued logic</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``NULL``-värden och trevärd logik</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:d48a0e54dbacb059c0aded5b33a614d2:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>When passing a ``QuerySet`` to the :lookup:`in` lookup, ensure the subquery does not return ``NULL`` values. See :ref:`this note &lt;null-and-three-valued-logic&gt;` for details.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>När du skickar en ``QuerySet`` till uppslagningen :lookup:`in` ska du se till att underfrågan inte returnerar ``NULL``-värden. Mer information finns i :ref:`den här anmärkningen &lt;null-and-three-valued-logic&gt;`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:d6ea35d14de8a292528c37d4a8eb94c1:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Calling ``select_related()`` with no arguments is deprecated, and support for it will be removed in Django 2028. Specify the fields to fetch instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Det är föråldrat att anropa ``select_related()`` utan argument; stödet tas bort i Django 2028. Ange i stället vilka fält som ska hämtas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:22649504547d02b60b8f3bffd7a46468:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>When using a subquery (a ``QuerySet``) on the right-hand side of an ``__in`` lookup, if the subquery returns any ``NULL`` values, it can produce unexpected results due to SQL's three-valued logic.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om en underfråga (en ``QuerySet``) på högersidan av en ``__in``-uppslagning returnerar något ``NULL``-värde kan resultatet bli oväntat på grund av SQL:s trevärda logik.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:f4487681b1787ef06c262805a010d742:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>For example, when using ``exclude(field__in=subquery)``, if the subquery returns even a single ``NULL`` value, the SQL ``NOT IN`` comparison evaluates to ``UNKNOWN`` for all rows, resulting in an empty queryset.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om du till exempel använder ``exclude(field__in=subquery)`` och underfrågan returnerar ett enda ``NULL``-värde utvärderas SQL-jämförelsen ``NOT IN`` till ``UNKNOWN`` för alla rader, vilket ger en tom frågeuppsättning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:ab61bb641cd7808db8b653fb5e3eedad:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>To avoid this, filter out ``NULL`` values from the subquery::</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Undvik detta genom att filtrera bort ``NULL``-värden från underfrågan::</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:d1b179bfb35661419fdfbe260c6cceac:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Alternatively, rewrite the query to use a NULL-safe :class:`~django.db.models.Exists` subquery.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Du kan också skriva om frågan så att den använder en NULL-säker :class:`~django.db.models.Exists`-underfråga.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:45fd77f41f40883473f505271f1e7b6e:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The maximum size in bytes that a request body may be before a :exc:`~django.core.exceptions.SuspiciousOperation` (``RequestDataTooBig``) is raised. The size check occurs when you access ``request.body`` or ``request.POST``. For ``request.POST``, the size check uses the total request size without the file upload data (``request.FILES``). For ``request.body``, the size check uses the total raw request payload. The payload includes the file upload data. You can set this to ``None`` to disable the check. Applications that are expected to receive unusually large form posts should tune this setting.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den största storlek i byte som en begäranskropp får ha innan :exc:`~django.core.exceptions.SuspiciousOperation` (``RequestDataTooBig``) utlöses. Storleken kontrolleras när du använder ``request.body`` eller ``request.POST``. För ``request.POST`` räknas den totala begärans storlek utan filuppladdningsdata (``request.FILES``). För ``request.body`` räknas den totala råa nyttolasten, inklusive filuppladdningsdata. Sätt värdet till ``None`` för att inaktivera kontrollen. Program som väntas ta emot ovanligt stora formulärinlägg bör justera den här inställningen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:9e81638a62913b1c01dbcac22ec9bca8:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting is deprecated and will be removed in Django 2028. Its replacement is :setting:`BACKEND &lt;MAILERS-BACKEND&gt;` in the :setting:`MAILERS` ``"default"`` configuration. See :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen är föråldrad och tas bort i Django 2028. Ersätt den med :setting:`BACKEND &lt;MAILERS-BACKEND&gt;` i konfigurationen ``"default"`` för :setting:`MAILERS`. Se :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:00744b1eb75f4a85320524cc25fb4e31:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting is deprecated and will be removed in Django 2028. Its replacement is ``"file_path"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` in a :setting:`MAILERS` definition that uses the file email backend. See :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen är föråldrad och tas bort i Django 2028. Ersätt den med ``"file_path"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` i en :setting:`MAILERS`-definition som använder filbackend för e-post. Se :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:c65ba69e17768eee985dd2f1ac819401:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting is deprecated and will be removed in Django 2028. Its replacement is ``"host"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` in a :setting:`MAILERS` definition that uses the SMTP email backend. See :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen är föråldrad och tas bort i Django 2028. Ersätt den med ``"host"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` i en :setting:`MAILERS`-definition som använder SMTP-backend för e-post. Se :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:2bc3f35aafd911a5eec23301966721ab:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting is deprecated and will be removed in Django 2028. Its replacement is ``"password"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` in a :setting:`MAILERS` definition that uses the SMTP email backend. See :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen är föråldrad och tas bort i Django 2028. Ersätt den med ``"password"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` i en :setting:`MAILERS`-definition som använder SMTP-backend för e-post. Se :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:e15c594b886a8681ff876e26f8383133:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting is deprecated and will be removed in Django 2028. Its replacement is ``"username"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` in a :setting:`MAILERS` definition that uses the SMTP email backend. See :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen är föråldrad och tas bort i Django 2028. Ersätt den med ``"username"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` i en :setting:`MAILERS`-definition som använder SMTP-backend för e-post. Se :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:d842bcfdb759df13e2060af245f7705b:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting is deprecated and will be removed in Django 2028. Its replacement is ``"port"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` in a :setting:`MAILERS` definition that uses the SMTP email backend. See :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen är föråldrad och tas bort i Django 2028. Ersätt den med ``"port"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` i en :setting:`MAILERS`-definition som använder SMTP-backend för e-post. Se :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:19a17bf3827d8dc4bf1d132269e59c71:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting is deprecated and will be removed in Django 2028. Its replacement is ``"use_tls"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` in a :setting:`MAILERS` definition that uses the SMTP email backend. See :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen är föråldrad och tas bort i Django 2028. Ersätt den med ``"use_tls"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` i en :setting:`MAILERS`-definition som använder SMTP-backend för e-post. Se :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:4956e24b1b73979e2ea6427f9d62bc7c:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting is deprecated and will be removed in Django 2028. Its replacement is ``"use_ssl"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` in a :setting:`MAILERS` definition that uses the SMTP email backend. See :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen är föråldrad och tas bort i Django 2028. Ersätt den med ``"use_ssl"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` i en :setting:`MAILERS`-definition som använder SMTP-backend för e-post. Se :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:07eaff4c1a7fac8f0ea68722e0465a5f:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting is deprecated and will be removed in Django 2028. Its replacement is ``"ssl_certfile"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` in a :setting:`MAILERS` definition that uses the SMTP email backend. See :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen är föråldrad och tas bort i Django 2028. Ersätt den med ``"ssl_certfile"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` i en :setting:`MAILERS`-definition som använder SMTP-backend för e-post. Se :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:ed6cdac7f472ca5ba714ce8c51e6f007:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting is deprecated and will be removed in Django 2028. Its replacement is ``"ssl_keyfile"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` in a :setting:`MAILERS` definition that uses the SMTP email backend. See :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen är föråldrad och tas bort i Django 2028. Ersätt den med ``"ssl_keyfile"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` i en :setting:`MAILERS`-definition som använder SMTP-backend för e-post. Se :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:bb7f869edea28d3647a571a9b43ead40:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting is deprecated and will be removed in Django 2028. Its replacement is ``"timeout"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` in a :setting:`MAILERS` definition that uses the SMTP email backend. See :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen är föråldrad och tas bort i Django 2028. Ersätt den med ``"timeout"`` under :setting:`OPTIONS &lt;MAILERS-OPTIONS&gt;` i en :setting:`MAILERS`-definition som använder SMTP-backend för e-post. Se :ref:`migrating-to-mailers`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:73a8adb2a688806b3fd05cbf5dbf4670:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>In Django 2028, the default value will change from "Not defined" to ``{}``. Until then, if ``MAILERS`` is not defined in the project's settings, Django will create a ``"default"`` mailer using the :setting:`EMAIL_BACKEND` setting. Projects can opt into the Django 2028 behavior at any time by adding ``MAILERS`` and removing ``EMAIL_BACKEND`` from their settings. See :ref:`migrating-to-mailers-settings`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>I Django 2028 ändras standardvärdet från ”Not defined” till ``{}``. Fram till dess skapar Django en ``"default"``-motor för e-postutskick som använder inställningen :setting:`EMAIL_BACKEND` om ``MAILERS`` inte har angetts i projektets inställningar. Projekt kan när som helst välja beteendet i Django 2028 genom att lägga till ``MAILERS`` och ta bort ``EMAIL_BACKEND`` från inställningarna. Se :ref:`migrating-to-mailers-settings`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:f9338f3e2b0a51c893cd0036b9881033:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This transitional setting will be removed in Django 2028, when legacy signed cookies will no longer be accepted.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här övergångsinställningen tas bort i Django 2028, då äldre signerade kakor inte längre godtas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:d8f22cbf087f477e6761989018e6f244:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>This setting will be removed in Django 2028. To use a custom default blank choice label, override ``django.db.models.fields.BLANK_CHOICE_LABEL`` in the app's ``ready()`` method.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här inställningen tas bort i Django 2028. Om du vill använda en egen standardetikett för ett tomt val åsidosätter du ``django.db.models.fields.BLANK_CHOICE_LABEL`` i appens metod ``ready()``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:d9ef05d4bc713fd0f365c9d1523bd1c2:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The earliest time the ``Task`` will be executed. This can be a timezone-aware :class:`datetime &lt;datetime.datetime&gt;`, or ``None`` if not constrained. Defaults to ``None``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tidigaste tidpunkt då ``Task`` körs. Värdet kan vara ett tidszonsmedvetet :class:`datetime &lt;datetime.datetime&gt;` eller ``None`` om ingen begränsning finns. Standardvärdet är ``None``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:578f0d5866645910bc17ab091bc3335a:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The default protocol when none is provided will change from HTTP to HTTPS in Django 2028. Hence, the output will become:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Standardprotokollet ändras från HTTP till HTTPS i Django 2028 när inget protokoll anges. Resultatet blir då:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:reference:s:792ec0260ad339bd43b92540cc691c34:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">reference</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>UTC offsets aren't supported; if ``value`` describes one, the offset is ignored and a naive :class:`datetime.time` is returned.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>UTC-offset stöds inte. Om ``value`` anger en sådan ignoreras offseten och ett naivt :class:`datetime.time` returneras.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:60050f8e1eb7d0333356421bf3c678e9:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Run ``SOURCE_DATE_EPOCH=$(git log -1 --pretty=%ct) python -m build`` to generate the release packages. This will create the release artifacts (tarball and wheel) in a ``dist/`` directory.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kör ``SOURCE_DATE_EPOCH=$(git log -1 --pretty=%ct) python -m build`` för att skapa utgåvepaketen. Då skapas utgåveartefakterna (tarball och wheel) i katalogen ``dist/``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:f3c8c9e4dce6445b63f5c4bebce532d3:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Feature releases contain new features, improvements to existing features, and other enhancements. Each version will be mostly backwards compatible with the previous release. Exceptions to this rule will be listed in the release notes.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Funktionsversioner innehåller nya funktioner, förbättringar av befintliga funktioner och andra utökningar. Varje version är i huvudsak bakåtkompatibel med den föregående. Undantag från den regeln anges i versionsinformationen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:7dc5ab74d15e2d2182f90725f6c514f7:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>A release containing bug fixes and/or security fixes, issued as needed.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En version med felrättningar och/eller säkerhetsrättningar, som ges ut vid behov.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:7b14f28919a7457f7e271c9691aeb283:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>These releases will be 100% compatible with the associated feature release, unless this is impossible for security reasons or to prevent data loss, in which case the release notes will provide detailed upgrade instructions. Generally, you should always upgrade to the latest patch release. Each patch release supersedes earlier patch releases in its series, which may contain known security vulnerabilities.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Dessa versioner är till 100 % kompatibla med motsvarande funktionsversion, utom när det inte går av säkerhetsskäl eller för att förhindra dataförlust. I sådana fall innehåller versionsinformationen detaljerade uppgraderingsanvisningar. Uppgradera i regel alltid till den senaste patchversionen. Varje patchversion ersätter tidigare patchversioner i samma serie, vilka kan innehålla kända säkerhetsbrister.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:0cf4640229efc1c4fa823531a5fac295:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Under the ``A.B`` versioning scheme, certain feature releases are designated as long-term support (LTS) releases. These releases receive security and data loss fixes for three years.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Enligt versionsschemat ``A.B`` utses vissa funktionsversioner till långtidsversioner (LTS). De får säkerhetsrättningar och rättningar mot dataförlust i tre år.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:7ac5b1973e6721d6aa7a909295fb0cbe:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Starting with Django 2028, there are no separate LTS releases. All feature releases receive security and data loss fixes for three years: one year of mainstream support followed by two years of extended support. See the :ref:`annual release cycle &lt;annual-supported-versions&gt;` for more details.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Från och med Django 2028 finns inga separata LTS-versioner. Alla funktionsversioner får säkerhetsrättningar och rättningar mot dataförlust i tre år: ett år med ordinarie support följt av två år med utökad support. Mer information finns i :ref:`den årliga versionscykeln &lt;annual-supported-versions&gt;`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:4bb9c858b943a116362e7aea1ca00ad5:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>See `the download page`_ for the ``A.B`` releases that have been designated for long-term support.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Se `nedladdningssidan &lt;the download page&gt;`_ för ``A.B``-versionerna som har utsetts till långtidsversioner.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:aafcf41389ef2200ecf9dca269d54c5c:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Since version 1.0, and ending with Django 6.2, Django's release numbering works as follows:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Från version 1.0 till och med Django 6.2 fungerar Djangos versionsnumrering så här:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:e2d22e198f9b17342a3b7a616e0b41a7:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``A.B`` is the :term:`feature release` version number.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``A.B`` är versionsnumret för en funktionsversion (:term:`feature release`).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:6d6e8a91cdb647d4748847c3a2a8a874:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``C`` is the :term:`patch release` version number.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``C`` är versionsnumret för en patchversion (:term:`patch release`).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:d2175c793799321ce67a528d42cb4c12:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Django 6.2 is the last release using this numbering scheme and release cadence. Please see :ref:`the annual release cycle &lt;annual-release-cycle&gt;` for details on the new release process.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Django 6.2 är den sista versionen med det här numreringsschemat och den här utgivningstakten. Mer information om den nya utgivningsprocessen finns i :ref:`den årliga versionscykeln &lt;annual-release-cycle&gt;`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:3c26e96fd8264f56f08ca70007c20789:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>From Django 2.0, and ending with Django 6.2, version numbers use a loose form of `semantic versioning &lt;https://semver.org/&gt;`_ such that each version following a :term:`long-term support release` will bump to the next "dot zero" version. For example: 2.0, 2.1, 2.2 (LTS), 3.0, 3.1, 3.2 (LTS), etc.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Från Django 2.0 till och med Django 6.2 följer versionsnumren en förenklad variant av `semantisk versionshantering &lt;https://semver.org/&gt;`_. Varje version efter en :term:`långtidsversion &lt;long-term support release&gt;` höjs då till nästa version med noll som sista siffra. Exempel: 2.0, 2.1, 2.2 (LTS), 3.0, 3.1, 3.2 (LTS) och så vidare.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:7d40d6d98e9cc3706f8ff3ad11bd0f39:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>SemVer makes it easier to see at a glance how compatible releases are with each other. It also helps to anticipate when compatibility shims will be removed. It's not a pure form of SemVer as each feature release will continue to have a few documented backwards incompatibilities where a deprecation path isn't possible or not worth the cost. Also, deprecations started in an LTS release (``X.2``) will be dropped in a non-dot-zero release (``Y.1``) to accommodate our policy of keeping deprecation shims for at least two feature releases. Read on to the next section for an example.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>SemVer gör det lättare att snabbt se hur kompatibla versionerna är med varandra. Det hjälper också till att förutse när kompatibilitetskoden tas bort. Det är inte en helt renodlad SemVer-modell, eftersom varje funktionsversion fortfarande kan innehålla några dokumenterade bakåtinkompatibiliteter när en utfasningsväg inte är möjlig eller inte motiverar kostnaden. Utfasningar som inleds i en LTS-version (``X.2``) tas dessutom bort i en version som inte slutar på noll (``Y.1``), så att kompatibilitetskoden behålls i minst två funktionsversioner. Se nästa avsnitt för ett exempel.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:987b19ff3c98aecb8b93199abe063c9e:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>A feature release may deprecate certain features from previous releases. If a feature is deprecated in feature release ``A.x``, it will continue to work in all ``A.x`` versions (for all versions of ``x``) but raise warnings. Deprecated features will be removed in the ``B.0`` release, or ``B.1`` for features deprecated in the last ``A.x`` feature release to ensure deprecations are done over at least 2 feature releases.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En funktionsversion kan fasa ut funktioner från tidigare versioner. Om en funktion fasas ut i funktionsversionen ``A.x`` fortsätter den att fungera i alla versioner av ``A.x`` (oavsett värdet på ``x``), men varningar visas. Utfasade funktioner tas bort i version ``B.0`` eller, om de fasades ut i den sista funktionsversionen ``A.x``, i ``B.1``. På så sätt fördelas utfasningarna över minst två funktionsversioner.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:45910b84b8260c231030de601d15769e:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``X.0``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``X.0``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:deb0e4673d16f1afb70c6d2f5456facb:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``X.1``</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``X.1``</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:cf4fe64c2eafd2970261e4ed927ce65a:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``X.2`` LTS</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``X.2`` LTS</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:a1549f606c7d69824e074e51c681387d:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``Y.0``: Drop deprecation shims added in ``X.0`` and ``X.1``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``Y.0``: Ta bort kompatibilitetskoden som lades till i ``X.0`` och ``X.1``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:cf40f1679c8bdcdecdf7836314ed8881:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``Y.1``: Drop deprecation shims added in ``X.2``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``Y.1``: Ta bort kompatibilitetskoden som lades till i ``X.2``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:234553fd9a06a0eae2bada7274ca855f:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``Y.2`` LTS: No deprecation shims dropped (while ``Y.0`` is no longer supported, third-party apps need to maintain compatibility back to ``X.2`` LTS to ease LTS to LTS upgrades).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``Y.2`` LTS: Ingen kompatibilitetskod tas bort (även om ``Y.0`` inte längre stöds måste tredjepartsappar behålla kompatibilitet tillbaka till ``X.2`` LTS för att underlätta uppgraderingar mellan LTS-versioner).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:127bdd3c093a882dbfdb34ecdbcf65a9:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``Z.0``: Drop deprecation shims added in ``Y.0`` and ``Y.1``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``Z.0``: Ta bort kompatibilitetskoden som lades till i ``Y.0`` och ``Y.1``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:140f79080f0ad0be4cfafe66af33a3c7:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Features deprecated in Django 6.0, 6.1, or 6.2 are removed following the same rules, with Django 2028 taking the place of 7.0 and Django 2029 taking the place of 7.1. Features deprecated in Django 2028 or later follow the :ref:`annual release cycle deprecation policy &lt;annual-deprecation-policy&gt;`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Funktioner som fasas ut i Django 6.0, 6.1 eller 6.2 tas bort enligt samma regler, där Django 2028 ersätter 7.0 och Django 2029 ersätter 7.1. Funktioner som fasas ut i Django 2028 eller senare följer :ref:`utfasningspolicyn för den årliga versionscykeln &lt;annual-deprecation-policy&gt;`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:0600716e718e3de99b64b5f7e0da93ad:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Patches applied to the ``main`` branch must also be applied to the last feature release branch, to be released in the next patch release of that feature series, when they fix critical problems:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>När en rättning åtgärdar ett kritiskt problem måste den föras över från grenen ``main`` till den senaste grenen för en funktionsversion. Där ges den ut i nästa patchversion i serien:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:f834690fa26a62d81edb95694715932e:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Security fixes and data loss bugs will be applied to the current ``main`` branch and all supported feature release branches.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Säkerhetsrättningar och fel som orsakar dataförlust förs över till den aktuella grenen ``main`` och alla grenar för funktionsversioner som fortfarande stöds.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:6311d327c641cdf47c5f41a5c2d299f9:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Features will be added to the development ``main`` branch, to be released as Django 5.2.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Funktioner läggs till i utvecklingsgrenen ``main`` och ges ut i Django 5.2.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:db5f1bf52406e561eaa729d88fb915e7:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Security fixes and bug fixes for data loss issues will be applied to ``main`` and to the ``stable/5.1.x``, ``stable/5.0.x``, and ``stable/4.2.x`` (LTS) branches. They will trigger the release of 5.1.1, 5.0.5, 4.2.8, etc.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Säkerhetsrättningar och felrättningar för problem med dataförlust förs över till grenarna ``main``, ``stable/5.1.x``, ``stable/5.0.x`` och ``stable/4.2.x`` (LTS). De leder till utgivning av versionerna 5.1.1, 5.0.5, 4.2.8 och så vidare.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:58956e46e3cf6f0560b91b0a69aad755:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Django uses a time-based release schedule. Up to Django 6.2, feature releases happen every eight months or so. From Django 2028, they happen once a year, as described in :ref:`the annual release cycle &lt;annual-release-cadence&gt;`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Django följer ett tidsbaserat utgivningsschema. Fram till Django 6.2 kommer funktionsversioner ungefär var åttonde månad. Från Django 2028 kommer de en gång om året, enligt :ref:`den årliga versionscykeln &lt;annual-release-cadence&gt;`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:65acc9d88c8d33d2d0ad61b0448de845:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>After each feature release, the release manager will publish a timeline for the next feature release. The timeline for an upcoming feature release can be found in the corresponding roadmap page, e.g. https://www.djangoproject.com/download/6.0/roadmap.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Efter varje funktionsversion publicerar versionsansvarig en tidsplan för nästa funktionsversion. Tidsplanen för en kommande version finns på tillhörande färdplanssida, till exempel https://www.djangoproject.com/download/6.0/roadmap.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:b7b0cbd54990a3e0b2d1983a865afc98:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>The annual release cycle</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den årliga versionscykeln</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:ebe82f8e096402b98cce98a32df649b7:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Starting with Django 2028, Django's release numbering works as follows:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Från och med Django 2028 fungerar Djangos versionsnumrering så här:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:8c41edeccbfa1fcd3db9fea679cf5b5b:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Versions are numbered in the form ``YYYY`` or ``YYYY.N``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Versioner numreras som ``YYYY`` eller ``YYYY.N``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:eccf96525ca22f7ee0859b3617227a48:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``YYYY`` is the :term:`feature release` version number, using the four-digit year of release, for example 2028.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``YYYY`` är versionsnumret för :term:`funktionsversion &lt;feature release&gt;` och anger utgivningsåret med fyra siffror, till exempel 2028.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:0571c2c8cd9f67768e68d82884776789:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>``N`` is the :term:`patch release` version number, incremented with each patch release, for example 2028.1 and 2028.2.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>``N`` är versionsnumret för :term:`patchversion &lt;patch release&gt;` och ökas med varje patchversion, till exempel 2028.1 och 2028.2.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:0ef3e93a21b6d3d3cf303f87cbac5733:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Before a new feature release, there are alpha, beta, and release candidate releases, for example 2028 alpha 1, 2028 beta 1, and 2028 rc 1.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Före en ny funktionsversion ges alfa-, beta- och release candidate-versioner ut, till exempel 2028 alfa 1, 2028 beta 1 och 2028 rc 1.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:d76bff4f38d2e8b37edf73351c009a28:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>In git, each Django release will have a tag indicating its version number, signed with the Django release key. Additionally, each release series has its own branch, called ``stable/YYYY.x``, and bugfix/security releases will be issued from those branches.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>I Git får varje Django-version en tagg med versionsnumret, signerad med Djangos utgivningsnyckel. Varje versionsserie har dessutom en egen gren med namnet ``stable/YYYY.x``. Fel- och säkerhetsrättningar ges ut från dessa grenar.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:45ca640821899216e8211d31b31a0cae:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>One feature release will be made each calendar year. Final releases are planned for approximately the second week of January and use that calendar year's number. The exact release date is at the release manager's discretion.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En funktionsversion ges ut varje kalenderår. Slutversioner planeras till ungefär den andra veckan i januari och får kalenderårets nummer. Versionsansvarig bestämmer det exakta utgivningsdatumet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:f930f0545efa85dd112fdf474d3650a6:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>If a feature is deprecated in feature release ``YYYY``, it will continue to work in the following feature release, ``YYYY+1``, while raising warnings. The feature will be removed in ``YYYY+2``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om en funktion fasas ut i funktionsversionen ``YYYY`` fortsätter den att fungera i nästa funktionsversion, ``YYYY+1``, men varningar visas. Funktionen tas bort i ``YYYY+2``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:2dfe90170b28fb3edfaa6d2fd0aaee5b:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>For example, if a feature is deprecated in Django 2028:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om en funktion till exempel fasas ut i Django 2028:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:558a53a8d48f6da26f30db2bb2f6f73e:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Django 2028 will contain the deprecated feature and raise a ``RemovedInDjango2030Warning``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Django 2028 innehåller den utfasade funktionen och visar varningen ``RemovedInDjango2030Warning``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:fafae0f8ac31c2970f6a5d9b2ae6791f:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Django 2029 will continue to contain the deprecated feature.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Django 2029 innehåller fortfarande den utfasade funktionen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:ac86ba7c90badeef012ea5e2133816a3:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Django 2030 will remove the feature.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Django 2030 tar bort funktionen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:cc3f4bd059634b4697657ba77b6ca4c2:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Deprecation warnings are silent by default. You can turn on display of these warnings with the ``python -Wd`` option.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utfasningsvarningar visas inte som standard. Du kan slå på visningen med alternativet ``python -Wd``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:cf9d5315fab99426949a831fe6ac7f0c:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Each feature release series goes through two support phases:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Varje serie av funktionsversioner har två supportfaser:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:1e6861c0acc650ea05c30cfefd60740c:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Mainstream support lasts one year, until the next feature release. During this time, patches applied to ``main`` are also applied to the release branch when they fix critical problems: security issues, data loss bugs, crashing bugs, major functionality bugs in new features, and regressions introduced in the current release series.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den ordinarie supporten varar ett år, fram till nästa funktionsversion. Under den tiden förs rättningar från ``main`` även över till versionsgrenen om de åtgärdar kritiska problem: säkerhetsproblem, fel som orsakar dataförlust eller krascher, allvarliga funktionsfel i nya funktioner och regressioner som införts i den aktuella serien.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:7f7a337b144408830009294b763b6261:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Extended support lasts another two years. During this time, only security fixes and data loss fixes are applied.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den utökade supporten varar ytterligare två år. Under den tiden införs endast säkerhetsrättningar och rättningar mot dataförlust.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:436198cd58a9be1d3b84e4e564c0b48d:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>See `the supported versions section &lt;https://www.djangoproject.com/download/#supported-versions&gt;`__ of the download page for the current state of support for each version.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Se avsnittet `versioner med support &lt;https://www.djangoproject.com/download/#supported-versions&gt;`__ på nedladdningssidan för aktuell supportstatus för varje version.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:e0fa4d907f0c34445d31e35c862a9b95:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>As a concrete example, consider a moment in time halfway between the release of Django 2029 and 2030. At this point in time:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Som konkret exempel kan vi tänka oss en tidpunkt mitt emellan utgivningen av Django 2029 och 2030. Då gäller följande:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:79afd350390a729095d4f85aacca118f:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Features will be added to the development ``main`` branch, to be released as Django 2030 around mid-January 2030.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Funktioner läggs till i utvecklingsgrenen ``main`` och ges ut i Django 2030 omkring mitten av januari 2030.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:6cb9ceac17ce0b9ef4df7415d6bf3624:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Critical bug fixes will be applied to the ``stable/2029.x`` branch, and released roughly once a month as patch releases 2029.1, 2029.2, etc.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kritiska felrättningar förs över till grenen ``stable/2029.x`` och ges ut ungefär en gång i månaden som patchversionerna 2029.1, 2029.2 och så vidare.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:9d08d2cbad8d4019b1274802e858a64e:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Security fixes and bug fixes for data loss issues will be applied to ``main`` and to each stable branch still in support, in this case, the ``stable/2029.x``, ``stable/2028.x``, and ``stable/6.2.x`` (LTS) branches. They will trigger a patch release for each version e.g. 2029.1, 2028.5, and 6.2.8.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Säkerhetsrättningar och felrättningar för dataförlust förs över till ``main`` och varje stabil gren som fortfarande stöds, i det här fallet ``stable/2029.x``, ``stable/2028.x`` och ``stable/6.2.x`` (LTS). De leder till en patchversion för varje serie, till exempel 2029.1, 2028.5 och 6.2.8.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:5b30117133c1b03e09d95e0899478912:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Documentation fixes will be applied to ``main``, and, if easily backported, to the latest stable branch, ``stable/2029.x``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Dokumentationsrättningar förs över till ``main`` och, om det är enkelt, även bakåt till den senaste stabila grenen ``stable/2029.x``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:4185e542af06a2d62b80f1c6d8dffc4e:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Django uses a time-based release schedule, with feature releases every year in January.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Django följer ett tidsbaserat utgivningsschema med en funktionsversion varje år i januari.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:a0a4b600c940f1b196847e925e0d74c9:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>After each feature release, the release manager will publish a timeline for the next feature release. The timeline for an upcoming feature release can be found in the corresponding roadmap page, e.g. https://www.djangoproject.com/download/2028/roadmap.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Efter varje funktionsversion publicerar versionsansvarig en tidsplan för nästa funktionsversion. Tidsplanen för en kommande version finns på tillhörande färdplanssida, till exempel https://www.djangoproject.com/download/2028/roadmap.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:1a1c14a5b4b5f68b85732e18b109130e:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Work begins on the feature release ``YYYY`` after the feature freeze of the previous release, i.e. when the ``stable/YYYY-1.x`` branch is forked. For Django 2028, the previous release is Django 6.2, so that branch is ``stable/6.2.x``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Arbetet med funktionsversionen ``YYYY`` börjar efter funktionsfrysningen för föregående version, det vill säga när grenen ``stable/YYYY-1.x`` skapas. För Django 2028 är föregående version Django 6.2, så grenen är ``stable/6.2.x``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:6b0bddb0a5a346ad08b8e6f0d4a5b2cb:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>At this point, the ``stable/YYYY.x`` branch will be forked from ``main``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Då skapas grenen ``stable/YYYY.x`` från ``main``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:8a77c704b9ea03a1dab25ef870f4349d:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>After the alpha, all bug fixes merged in ``main`` are also backported to ``stable/YYYY.x``. Refactors are backported at the discretion of the merger. Mergers will be more and more conservative with backports, to avoid introducing regressions.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Efter alfa-versionen förs alla felrättningar som sammanfogats i ``main`` även över till ``stable/YYYY.x``. Den som sammanfogar en ändring avgör om omstruktureringar ska föras över. Efter hand blir de allt försiktigare med att föra över ändringar för att undvika regressioner.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:84e9d6f3fbf73ba885c7fef781238bf0:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>In parallel to this phase, ``main`` can continue to receive new features, to be released in the ``YYYY+1`` cycle.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Samtidigt kan ``main`` fortsätta att få nya funktioner som ges ut i ``YYYY+1``-cykeln.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:975fac8f2231d86092ad6d841c3471db:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>Ideally, the final release will ship in approximately the second week of January.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Slutversionen ges helst ut ungefär den andra veckan i januari.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:7b5b76765f57d0f835ce693f068cc5a8:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>For example, the following is **not considered valid** because ``filename`` has not been sanitized::</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Exemplet nedan **anses inte giltigt**, eftersom ``filename`` inte har sanerats::</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:django:p:django-docs:r:internals:s:a562f45403dc9c6f940b9a20526f09fe:l:sv">
+      <prop type="project">Django documentation</prop>
+      <prop type="resource">internals</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-11</prop>
+      <prop type="transifex-reviewed">false</prop>
+      <tuv xml:lang="en">
+        <seg>For instance, the following is **not considered valid** because ``function`` has not been sanitized::</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Exemplet nedan **anses inte giltigt**, eftersom ``function`` inte har sanerats::</seg>
+      </tuv>
+    </tu>
   </body>
-<tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:225aa5f60b0b12fc2fee13696c61a392:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Punch</seg></tuv><tuv xml:lang="sv"><seg>Slag</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:9d26baed792772c8ccd29895eb0a4bcf:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Kick</seg></tuv><tuv xml:lang="sv"><seg>Spark</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:528eca11044f68adb043bb9e00599415:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Singulärt fiendenamn. Korrigerat från Gast till den etablerade svenska formen Spöke.</prop><tuv xml:lang="en"><seg>Ghost</seg></tuv><tuv xml:lang="sv"><seg>Spöke</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:1a7e264279cfb06d3eb4ef363f2518b6:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Carcharodon Soldier</seg></tuv><tuv xml:lang="sv"><seg>Carcharodonsoldat</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:ab5615bce48fa573581f8f2c93907506:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Carcharodon Navigator</seg></tuv><tuv xml:lang="sv"><seg>Carcharodonnavigatör</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:4115cb71d14bf9d1b72f1a22f5660b07:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Carcharodon</seg></tuv><tuv xml:lang="sv"><seg>Carcharodon</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:56251f129fd5ac7945aa4e7a73f7da55:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Carcharodon Corpse</seg></tuv><tuv xml:lang="sv"><seg>Carcharodonlik</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:227954556bc856637ff86a00796df9a1:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Hotkeys: Geoscape</seg></tuv><tuv xml:lang="sv"><seg>Snabbtangenter: Geoscape</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:21b0149ff9a4a9b4129a677f1fa701c2:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Hotkeys: Battlescape</seg></tuv><tuv xml:lang="sv"><seg>Snabbtangenter: Battlescape</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:db70d0751d33fd5cc3e1d26c50eb80e2:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Cargo Ship</seg></tuv><tuv xml:lang="sv"><seg>Lastfartyg</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:a7a879776bb93feddfa8a128f395a65d:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>African Desert</seg></tuv><tuv xml:lang="sv"><seg>Afrikansk öken</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:643cebe290f252190580d453fd3f2564:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Built-Ins</seg></tuv><tuv xml:lang="sv"><seg>Inbyggd utrustning</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:b2f933e70e5635fb1b94bc51d0d7a096:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Craft Systems</seg></tuv><tuv xml:lang="sv"><seg>Farkostsystem</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:f6acda073abb848a764e498d5f478437:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Alien Life Forms</seg></tuv><tuv xml:lang="sv"><seg>Utomjordiska livsformer</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:ef51ec5077c5e20f86f682bf79d9cb89:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Ghosts</seg></tuv><tuv xml:lang="sv"><seg>Spöken</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:8881ff99401dcd141894e8c57af4cef5:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Outfits</seg></tuv><tuv xml:lang="sv"><seg>Dräkter</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:5c5bd34c4057e0a209f69a2997ad6b40:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Humans</seg></tuv><tuv xml:lang="sv"><seg>Människor</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:a2626bf6007852e93a3bb6e2ec488374:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Beasts</seg></tuv><tuv xml:lang="sv"><seg>Odjur</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:1253b23c0946849293e35741130d4a0e:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Demons</seg></tuv><tuv xml:lang="sv"><seg>Demoner</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:67537aa9014307998e61f9049bc28a36:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Corpses</seg></tuv><tuv xml:lang="sv"><seg>Lik</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:c9ff57713f2874fa3d4f426a3192d521:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Machines</seg></tuv><tuv xml:lang="sv"><seg>Maskiner</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:487088399826d8157796073b7937cfe6:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Wrecks</seg></tuv><tuv xml:lang="sv"><seg>Vrak</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:4d2b409b6a1216a5c3ef6ee8a356e92a:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Evidence</seg></tuv><tuv xml:lang="sv"><seg>Bevismaterial</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:327dcbc21ecb121b3ab62036620dd671:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Accessories</seg></tuv><tuv xml:lang="sv"><seg>Tillbehör</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:453943be3262b10200f380a4648c5ffd:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Floater Combat Analysis</seg></tuv><tuv xml:lang="sv"><seg>Svävarnas stridsanalys</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:1ae95464083631e5d5c3bc47cb813920:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Unarmed Floater Attack</seg></tuv><tuv xml:lang="sv"><seg>Svävarens obeväpnade angrepp</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:160d0ad78682b8599127935abee6ba90:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Chryssalid Combat Analysis</seg></tuv><tuv xml:lang="sv"><seg>Stridsanalys av chryssalider</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:fd6154ee1cd76026e2981ea0d27b7ca8:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Sectoid Guardian Combat Analysis</seg></tuv><tuv xml:lang="sv"><seg>Sektoidväktarens stridsanalys</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:64f1d79229aa9179d8437305ff4f5b70:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Sectoid Combat Analysis</seg></tuv><tuv xml:lang="sv"><seg>Sektoidernas stridsanalys</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:6db7df9797e1e004cdf2c989f0ea0310:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Rättat till OpenXcom Mods TM:s etablerade Ethereal-term och titelordning.</prop><tuv xml:lang="en"><seg>Ethereal Combat Analysis</seg></tuv><tuv xml:lang="sv"><seg>Stridsanalys: Ethereal</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:a48d915a1e510f7cf82afb18a23b1442:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>Snakeman Combat Analysis</seg></tuv><tuv xml:lang="sv"><seg>Ormmänniskans stridsanalys</seg></tuv></tu><tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:bddd220b8863346c0ca308a3dadfcf3b:l:sv"><prop type="project">transifex:openxcom-mods</prop><prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop><prop type="review-status">manually-reviewed</prop><prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop><tuv xml:lang="en"><seg>SPECIAL</seg></tuv><tuv xml:lang="sv"><seg>SÄRSKILD</seg></tuv></tu></tmx>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:225aa5f60b0b12fc2fee13696c61a392:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Punch</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Slag</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:9d26baed792772c8ccd29895eb0a4bcf:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Kick</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Spark</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:528eca11044f68adb043bb9e00599415:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Singulärt fiendenamn. Korrigerat från Gast till den etablerade svenska formen Spöke.</prop>
+    <tuv xml:lang="en">
+      <seg>Ghost</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Spöke</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:1a7e264279cfb06d3eb4ef363f2518b6:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Carcharodon Soldier</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Carcharodonsoldat</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:ab5615bce48fa573581f8f2c93907506:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Carcharodon Navigator</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Carcharodonnavigatör</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:4115cb71d14bf9d1b72f1a22f5660b07:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Carcharodon</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Carcharodon</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:56251f129fd5ac7945aa4e7a73f7da55:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Carcharodon Corpse</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Carcharodonlik</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:227954556bc856637ff86a00796df9a1:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Hotkeys: Geoscape</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Snabbtangenter: Geoscape</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:21b0149ff9a4a9b4129a677f1fa701c2:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Hotkeys: Battlescape</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Snabbtangenter: Battlescape</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:db70d0751d33fd5cc3e1d26c50eb80e2:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Cargo Ship</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Lastfartyg</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:a7a879776bb93feddfa8a128f395a65d:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>African Desert</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Afrikansk öken</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:643cebe290f252190580d453fd3f2564:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Built-Ins</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Inbyggd utrustning</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:b2f933e70e5635fb1b94bc51d0d7a096:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Craft Systems</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Farkostsystem</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:f6acda073abb848a764e498d5f478437:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Alien Life Forms</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Utomjordiska livsformer</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:ef51ec5077c5e20f86f682bf79d9cb89:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Ghosts</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Spöken</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:8881ff99401dcd141894e8c57af4cef5:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Outfits</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Dräkter</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:5c5bd34c4057e0a209f69a2997ad6b40:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Humans</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Människor</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:a2626bf6007852e93a3bb6e2ec488374:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Beasts</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Odjur</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:1253b23c0946849293e35741130d4a0e:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Demons</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Demoner</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:67537aa9014307998e61f9049bc28a36:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Corpses</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Lik</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:c9ff57713f2874fa3d4f426a3192d521:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Machines</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Maskiner</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:487088399826d8157796073b7937cfe6:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Wrecks</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Vrak</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:4d2b409b6a1216a5c3ef6ee8a356e92a:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Evidence</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Bevismaterial</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:327dcbc21ecb121b3ab62036620dd671:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Accessories</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Tillbehör</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:453943be3262b10200f380a4648c5ffd:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Floater Combat Analysis</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Svävarnas stridsanalys</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:1ae95464083631e5d5c3bc47cb813920:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Unarmed Floater Attack</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Svävarens obeväpnade angrepp</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:160d0ad78682b8599127935abee6ba90:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Chryssalid Combat Analysis</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Stridsanalys av chryssalider</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:fd6154ee1cd76026e2981ea0d27b7ca8:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Sectoid Guardian Combat Analysis</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Sektoidväktarens stridsanalys</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:64f1d79229aa9179d8437305ff4f5b70:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Sectoid Combat Analysis</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Sektoidernas stridsanalys</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:6db7df9797e1e004cdf2c989f0ea0310:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Rättat till OpenXcom Mods TM:s etablerade Ethereal-term och titelordning.</prop>
+    <tuv xml:lang="en">
+      <seg>Ethereal Combat Analysis</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Stridsanalys: Ethereal</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:a48d915a1e510f7cf82afb18a23b1442:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>Snakeman Combat Analysis</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>Ormmänniskans stridsanalys</seg>
+    </tuv>
+  </tu>
+  <tu tuid="o:openxcom:p:openxcom-mods:r:xcf:s:bddd220b8863346c0ca308a3dadfcf3b:l:sv">
+    <prop type="project">transifex:openxcom-mods</prop>
+    <prop type="resource">o:openxcom:p:openxcom-mods:r:xcf</prop>
+    <prop type="review-status">manually-reviewed</prop>
+    <prop type="review-comment">Radgranskad; korrekt och förenlig med OpenXcom-terminologin.</prop>
+    <tuv xml:lang="en">
+      <seg>SPECIAL</seg>
+    </tuv>
+    <tuv xml:lang="sv">
+      <seg>SÄRSKILD</seg>
+    </tuv>
+  </tu>
+</tmx>
