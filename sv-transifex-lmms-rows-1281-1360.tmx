@@ -9,8 +9,13 @@
         <seg>Speed at which the compressor ceases to compress the audio</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>Hastighet med vilken kompressorn slutar komprimera ljudet</seg>
+        <seg>Hur snabbt kompressorn slutar komprimera ljudet</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">Instruktionstexten frågar hur snabbt kompressorn slutar verka; Hur snabbt är naturligare än Hastighet med vilken.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:5730b90b34869aebb4e1db692b550caf:l:sv">
       <prop type="context">lmms\:\:gui\:\:CompressorControlDialog</prop>
@@ -29,8 +34,13 @@
         <seg>Smooth out the gain reduction curve around the threshold</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>Jämna ut förstärkningsreduktionen nära tröskelvärdet</seg>
+        <seg>Jämna ut kurvan för förstärkningsreduktionen nära tröskelvärdet</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">Källtexten avser att jämna ut själva kurvan för förstärkningsreduktion; den explicita kurvan saknades i den äldre måltexten.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:39e7117795714697ed7bbbfb42907225:l:sv">
       <prop type="context">lmms\:\:gui\:\:CompressorControlDialog</prop>
@@ -49,8 +59,13 @@
         <seg>Maximum gain reduction</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>Maximal dämpning</seg>
+        <seg>Maximal nivåminskning</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">Gain reduction är en minskning av signalnivån; Maximal nivåminskning är tydligare än den tvetydiga dämpning.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:b758ddaa141a0f602aac0b745dcd5c8e:l:sv">
       <prop type="context">lmms\:\:gui\:\:CompressorControlDialog</prop>
@@ -99,8 +114,13 @@
         <seg>RMS Size:</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>RMS-fönster:</seg>
+        <seg>RMS-fönstrets storlek:</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">Reglaget styr storleken på RMS-fönstret; den tidigare etiketten utelämnade storleken.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:27ebe920128841373221ec8574661d6a:l:sv">
       <prop type="context">lmms\:\:gui\:\:CompressorControlDialog</prop>
@@ -209,8 +229,13 @@
         <seg>Bias the sidechain signal to the low or high frequencies.  -6 db is lowpass, 6 db is highpass.</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>Justera sidokedjesignalens låga eller höga frekvenser. −6 dB ger lågpass och 6 dB ger högpass.</seg>
+        <seg>Styr sidokedjesignalens tonvikt mot låga eller höga frekvenser. −6 dB ger lågpass och 6 dB ger högpass.</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">Bias beskriver en lutning som ger större vikt åt låga eller höga frekvenser; tonvikt återger det tydligt. dB och filtertyper bevaras.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:59d1e7581815cb0a16f7fa0405e5a94b:l:sv">
       <prop type="context">lmms\:\:gui\:\:CompressorControlDialog</prop>
@@ -359,8 +384,13 @@
         <seg>Use RMS of the input</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>Använd insignalen RMS</seg>
+        <seg>Använd RMS för insignalen</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">RMS för insignalen är idiomatisk svensk ordföljd.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:615542933122e138bdf1f78ddc96a3a2:l:sv">
       <prop type="context">lmms\:\:gui\:\:CompressorControlDialog</prop>
@@ -369,8 +399,13 @@
         <seg>Peak</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>Topp</seg>
+        <seg>Toppvärde</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">Peak är ett toppvärde i kontrast till RMS, inte en allmän topp.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:a55a8594c0c0ecd5fa2ed1056c4ee16e:l:sv">
       <prop type="context">lmms\:\:gui\:\:CompressorControlDialog</prop>
@@ -399,8 +434,13 @@
         <seg>Compress left and right audio</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>Komprimera vänster och höger ljud</seg>
+        <seg>Komprimera vänster- och högerkanalens ljud</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">Vänster- och högerkanalens ljud uttrycker tydligt de två kanalerna.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:4b4e8f41d9f71a8707cbd4e0729f94f3:l:sv">
       <prop type="context">lmms\:\:gui\:\:CompressorControlDialog</prop>
@@ -459,8 +499,13 @@
         <seg>Set Ratio to infinity (is not guaranteed to limit audio volume)</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>Ställ in förhållandet till oändlighet (ljudnivån begränsas inte garanterat)</seg>
+        <seg>Ställ in kompressionsförhållandet på oändligt (det garanterar inte att ljudnivån begränsas)</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">Kompressionsförhållande är den precisa kompressortermen. Måltexten bevarar källans varning om att oändligt ratio inte garanterar limitering.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:7b58e4585b03948618ff87ab5f638607:l:sv">
       <prop type="context">lmms\:\:gui\:\:CompressorControlDialog</prop>
@@ -579,8 +624,13 @@
         <seg>Automatically change makeup gain depending on threshold, knee, and ratio settings</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>Justera nivåkompenseringen automatiskt utifrån tröskelvärde, knäpunkt och förhållande</seg>
+        <seg>Justera nivåkompenseringen automatiskt utifrån tröskelvärdet, knäpunkten och kompressionsförhållandet</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">Källan avser threshold, knee och ratio-inställningarna; kompressionsförhållande och de två bestämda formerna gör referenserna tydliga.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:d30c32838c6a9ba8995014bfb78f8052:l:sv">
       <prop type="context">lmms\:\:gui\:\:CompressorControlDialog</prop>
@@ -639,8 +689,13 @@
         <seg>Connection Settings</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>Kopplingsinställningar</seg>
+        <seg>Anslutningsinställningar</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">Anslutningsinställningar är idiomatisk nutida UI-svenska för controlleranslutningar.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:5593f0cc26f7c3f2d9d1f81710678717:l:sv">
       <prop type="context">lmms\:\:gui\:\:ControllerConnectionDialog</prop>
@@ -709,8 +764,13 @@
         <seg>MIDI-devices to receive MIDI-events from</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>MIDI-enheter för att ta emot MIDI-händelser från</seg>
+        <seg>MIDI-enheter att ta emot MIDI-händelser från</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">MIDI-enheter att ta emot händelser från uttrycker riktningen naturligare än för att ta emot.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:16041a4a560901de7d9f97f8685c9a41:l:sv">
       <prop type="context">lmms\:\:gui\:\:ControllerConnectionDialog</prop>
@@ -769,8 +829,13 @@
         <seg>Cycle Detected.</seg>
       </tuv>
       <tuv xml:lang="SV">
-        <seg>Cykel upptäckt.</seg>
+        <seg>Återkopplingsslinga upptäckt.</seg>
       </tuv>
+      <prop type="review_date">2026-12-12</prop>
+      <prop type="manual_review">true</prop>
+      <prop type="decision">keep-live-after-rereview</prop>
+      <prop type="transifex_reviewed">false</prop>
+      <prop type="rationale">Dialogen upptäcker en återkopplingsslinga i controlleranslutningarna; den tekniska termen förklarar vilken sorts cykel.</prop>
     </tu>
     <tu tuid="o:lmms:p:lmms:r:lmms:s:91c53fbbf4051cee673d9100c9bd6a12:l:sv">
       <prop type="context">lmms\:\:gui\:\:ControllerRackView</prop>
