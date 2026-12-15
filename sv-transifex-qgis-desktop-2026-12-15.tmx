@@ -5181,6 +5181,744 @@ Tätheten beräknas utifrån antalet punkter på en plats. Fler samlade punkter 
         <seg>Punktmoln för jämförelse</seg>
       </tuv>
     </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:436d74c0c577119f6717437b2d430e1e:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm takes a point layer and a polygon layer and counts the number of points from the first layer in each polygon from the second layer. Points falling exactly on the boundary of polygons are ignored.
+
+A new polygons layer is generated, with the exact same content as the input polygons layer, but containing an additional field with the points count corresponding to each polygon.
+
+An optional weight field can be used to assign weights to each point. If set, the count generated will be the sum of the weight field for each point contained by the polygon.
+
+Alternatively, a unique class field can be specified. If set, points are classified based on the selected attribute, and if several points with the same attribute value are within the polygon, only one of them is counted. The final count of the point in a polygon is, therefore, the count of different classes that are found in it.
+
+Both the weight field and unique class field cannot be specified. If they are, the weight field will take precedence and the unique class field will be ignored.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här algoritmen använder ett punktlager och ett polygonlager och räknar antalet punkter från det första lagret i varje polygon i det andra lagret. Punkter som faller exakt på polygonernas gräns ignoreras.
+
+Ett nytt polygonlager skapas med exakt samma innehåll som polygonlagret i indata, men med ett ytterligare fält som innehåller antalet punkter för varje polygon.
+
+Ett valfritt viktfält kan användas för att tilldela varje punkt en vikt. Om det anges blir antalet summan av viktfältet för varje punkt som ingår i polygonen.
+
+Alternativt kan ett fält med unik klass anges. Om det anges klassificeras punkter utifrån det valda attributet, och om flera punkter med samma attributvärde ligger inom polygonen räknas endast en av dem. Det slutliga antalet punkter i en polygon blir därför antalet olika klasser som finns i den.
+
+Viktfältet och fältet med unik klass kan inte användas samtidigt. Om båda anges får viktfältet företräde och fältet med unik klass ignoreras.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:42c6ef3d07c6fc0e4c8569529d485f57:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>GRASS %1 (deprecated plugin)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GRASS %1 (föråldrad insticksmodul)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:540e5f6a7fd5ecbc031a5a59db8c21e4:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Extracts points from the input point cloud which match specific conditions.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Extraherar punkter från indatapunktmolnet som uppfyller angivna villkor.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:11660336f4cd43527a996453a1be07b1:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Annotations</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Annoteringar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:29269ab06bea79fc009deb15884f355c:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Found unresolved ref '%1'</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Hittade olöst referens '%1'</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:a80c3bdd20c07e41478802c410b21395:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>attributes,sum,mean,median,count,collect,dissolve,statistics,merge,combine,concatenate</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>attribut,summa,medelvärde,median,antal,samla,lös upp,statistik,slå ihop,kombinera,sammanfoga</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:14994564699762bff3267f7a645a0f1a:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>%n feature(s) from input layer were successfully matched</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>%n objekt från indatalagret matchades</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:b30fba4a9a1e801b026753bda1000fcd:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm computes the distance between features from the source layer to the closest feature from the destination layer.
+
+Distance calculations are based on the feature's bounding box center.
+
+The resulting line layer contains lines linking each origin point with its nearest destination feature.
+
+The resulting point layer contains each origin feature's center point with additional fields indicating the identifier of the nearest destination feature and the distance to it.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här algoritmen beräknar avståndet från objekt i källagret till det närmaste objektet i mållagret.
+
+Avstånden beräknas utifrån mittpunkten i objektens begränsningsrutor.
+
+Det resulterande linjelagret innehåller linjer som förbinder varje källpunkt med dess närmaste målobjekt.
+
+Det resulterande punktlagret innehåller varje källobjekts mittpunkt med extra fält som anger det närmaste målobjektets identifierare och avståndet till det.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:5a658b75aee05999d5613ecdd8650ca1:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The same layer was specified for both the hubs and spokes. The hubs and spoke layers must be different layers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Samma lager angavs för både nav och ekrar. Lagren för nav och ekrar måste vara olika.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:bc328cab12501e9ebce0ee06860b7ead:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Feature %1 does not have any neighbour hubs.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Objekt %1 har inga närliggande nav.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:84cd95de8ea31469fbfc5620d4491186:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Merges multiple point clouds to a single one.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Slår ihop flera punktmoln till ett enda.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:1200d61ecf2019803f12c2c900001bf4:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Maximum width/height of tiled overviews</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Största bredd och höjd för rutindelade översikter</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:59bc65b2552f8fa7c28d4b903006e07d:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Defines the maximum width and height that overview files may have in source layer CRS units.
+Multiple tiled overviews of that size will be generated covering the whole extent of the output VPC.
+If this value is not set or is larger than the extent of the output VPC, a single overview file will be generated.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anger största bredd och höjd för översiktsfiler i källagrets CRS-enheter.
+Flera rutindelade översikter av denna storlek skapas och täcker hela utsträckningen för utdata-VPC:n.
+Om värdet inte anges eller är större än utsträckningen för utdata-VPC:n skapas en enda översiktsfil.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:3caca6d4f6c1a67dd4761a08b6170e17:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The input layers contain LAZ or LAS files. The resulting VPC layer data will be not displayed in QGIS.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Indatalagren innehåller LAZ- eller LAS-filer. Data i det resulterande VPC-lagret kommer inte att visas i QGIS.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:6f20f93d536f598b1d4a6e3303c4114d:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm computes hypsometric curves for an input Digital Elevation Model (DEM) clipped to the boundaries of features from a vector layer.
+
+A hypsometric curve is a cumulative distribution function of elevations within a geographic area. It illustrates the relationship between altitude and area, providing insight into the geomorphological maturity of a catchment or landscape. The curve plots the total area (either absolute or percentage) found at or below a specific elevation.
+
+The algorithm generates one CSV file for each feature in the boundary layer. These files contain two columns: the cumulative area and the corresponding elevation level.
+
+Note: Only raster pixels whose centroids are located within the boundary of a feature are considered in the calculation for that feature.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Denna algoritm beräknar hypsometriska kurvor för en digital höjdmodell (DEM) klippt till gränserna för objekt från ett vektorlager.
+
+En hypsometrisk kurva är en kumulativ fördelningsfunktion av nivåer inom ett geografiskt område. Den illustrerar förhållandet mellan höjd och area som ger insikt i den geomorfologiska mognaden i ett avrinningsområde eller landskap. Kurvan visar den totala arean (antingen absolut eller procentuellt) som finns vid eller under en specifik höjd.
+
+Algoritmen skapar en CSV-fil för varje objekt i gränslagret. Dessa filer innehåller två kolumner: den kumulativa arean och motsvarande höjdnivå.
+
+Obs: Endast rasterpixlar vars centroider finns inom gränsen för ett objekt används i beräkningen för det objektet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:acfabb86d19680d2f89239f49dda6528:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Boundary layer</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gränslager</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:311ef053855334d5febac66565c07da2:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The vertical interval (elevation increment) used to group data. A smaller step results in a smoother, more detailed curve.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Det vertikala intervallet (höjdsteget) som används för att gruppera data. Ett mindre steg ger en jämnare och mer detaljerad kurva.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:893fafda7a0951678de730403ae3c397:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Feature %1 does not intersect the raster or is entirely in a NODATA area.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Objekt %1 skär inte rastret eller ligger helt i ett område utan data.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:f9a8156c7bf715ed7a4ad798561253dc:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The combination of elevation range %1 – %2 and step %3 requires too many histograms bins. Please use a larger step value.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kombinationen av höjdintervall %1–%2 och steg %3 kräver för många histogramklasser. Använd ett större steg.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:08714fa60411e7ba235241ed98fd92a6:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Maximum gap width</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Största mellanrumsbredd</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:10af9840b374fce84d1cf3ef620f8b00:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Gaps which are narrower than this distance are merged with an adjacent polygon. Polygon width is determined as twice the radius of the maximum inscribed circle of the gap polygon. Empty holes in input polygons are treated as gaps, and may be filled in. Gaps which are not fully enclosed ('inlets') are not removed.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Mellanrum som är smalare än detta avstånd slås samman med en angränsande polygon. Polygonens bredd bestäms som två gånger radien för mellanrumspolygonens största inskrivna cirkel. Tomma hål i indatapolygoner behandlas som mellanrum och kan fyllas. Mellanrum som inte är helt inneslutna ('inlopp') tas inte bort.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:b584c6976d9b3d58688ba8471c3adc6b:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Determines the strategy used to merge gaps with adjacent polygons. Strategies include merging with the polygon sharing the longest border, the polygon with the maximum or minimum area, or the first encountered polygon (Minimum Index).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anger vilken strategi som används för att slå samman mellanrum med angränsande polygoner. Strategierna omfattar sammanslagning med polygonen som delar den längsta gränsen, polygonen med största eller minsta area eller den första påträffade polygonen (lägsta index).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:12108ad7bdb27252b31f713840033340:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm operates on a coverage (represented as a list of polygon features) to fix cases where the geometry does not in fact exactly match, repairing small overlaps and gaps to restore a valid topological coverage.
+
+It uses a combination of snapping and gap/overlap merging. Snapping to nearby vertices and line segments improves noding robustness and eliminates small errors. If the snapping distance is not specified, an automatic distance based on the data extent is used. A distance of 0 disables snapping.
+
+Gaps and holes that are narrower than the Maximum Gap Width are merged with an adjacent polygon. Gaps which are not fully enclosed ('inlets') are not removed.
+
+When repairing overlaps and gaps, the Overlap Merge Strategy determines which adjacent polygon the problematic area is merged into (e.g., merging with the polygon that shares the longest border, or the one with the maximum/minimum area).
+
+Polygons that have collapsed during cleaning will be returned as empty polygons.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här algoritmen arbetar med en täckning (representerad som en lista med polygonobjekt) för att åtgärda fall där geometrierna inte sammanfaller exakt. Små överlappningar och mellanrum repareras för att återställa en giltig topologisk täckning.
+
+Den använder en kombination av snäppning samt sammanslagning av mellanrum och överlappningar. Snäppning till närliggande hörn och linjesegment förbättrar nodningsrobustheten och eliminerar små fel. Om snäppningsavståndet inte anges används ett automatiskt avstånd baserat på datautsträckningen. Ett avstånd på 0 inaktiverar snäppning.
+
+Mellanrum och hål som är smalare än maximal bredd på mellanrum slås samman med en angränsande polygon. Mellanrum som inte är helt inneslutna ('inlopp') tas inte bort.
+
+Vid reparation av överlappningar och mellanrum avgör strategin för sammanslagning av överlappningar vilken angränsande polygon det problematiska området ska slås samman med, till exempel polygonen som delar den längsta gränsen eller den med största/minsta area.
+
+Polygoner som har kollapsat under rensningen returneras som tomma polygoner.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:b8cd7e051ce3366eaa4c40fe684b6351:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Errors collected successfully.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Felen samlades in.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:5c86bad166490d3126f571e930e90d75:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Operation was canceled.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Åtgärden avbröts.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:5e5159c6a39b8629a9022834b848f132:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Field '%1' contains non-unique values and can not be used as unique ID.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Fältet '%1' innehåller värden som inte är unika och kan inte användas som unik identifierare.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:16e587ef1cc98537dbbc4e26dd82e2dc:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Creates transects for (multi)linestrings.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skapar transekter för (multi)linjesträngar.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:2e85d259d8cbf803467e4ed96f960c6f:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>If checked, the z coordinates will also be transformed. This requires that the z coordinates in the geometries represent height relative to the vertical datum of the source CRS (generally ellipsoidal heights) and are expressed in its vertical units (generally meters). If unchecked, then z coordinates will not be changed by the transform.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om alternativet markeras transformeras även z-koordinaterna. Det kräver att z-koordinaterna i geometrierna anger höjd relativt källsystemets vertikala datum (vanligen ellipsoidhöjder) och uttrycks i dess vertikala enheter (vanligen meter). Om alternativet inte markeras ändras inte z-koordinaterna vid transformationen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:756de39dd10949d8c675821c0ebea3be:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm transforms point cloud coordinates using translation, rotation, and scaling operations using a 4x4 transformation matrix.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här algoritmen transformerar punktmolnskoordinater genom förskjutning, rotation och skalning med en 4×4-transformationsmatris.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:9773f6e19c3d6e38109cd239dcaf9162:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The algorithm applies transformations in the following order: scaling, rotation (using Euler angles), then translation.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Algoritmen tillämpar transformationerna i följande ordning. Först skalning, sedan rotation med Euler-vinklar och sist förskjutning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:30d092365432458dd77d8e6f99c2b0fe:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Rotation angles are specified in degrees around the X, Y, and Z axes.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rotationsvinklarna anges i grader runt X-, Y- och Z-axlarna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:9ba4b1f8439c777cc7de455a55811677:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Transforms point cloud coordinates using translation, rotation, and scaling using 4x4 matrix.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Transformerar punktmolnskoordinater med förskjutning, rotation och skalning i en 4×4-matris.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:2d2472dd93779b7ac51f2b755dc1fb30:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>X Translation</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X-förskjutning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:40979fc66323b5ab8e372a7f109f903b:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Y Translation</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Y-förskjutning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:9072433d02f3044b182ab2585aa3b21a:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Z Translation</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Z-förskjutning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:85ea11f8f740052db230c30cfa10eebe:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Spatial extent of the area for tile generation.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Geografisk utsträckning för rutgenereringen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:605d88197af7d9fe7c540a55f5be6646:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Minimum zoom level for generated tiles (0–25). Lower zoom levels cover broader geographic areas at lower spatial resolution. Must be less than or equal to the maximum zoom level.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lägsta zoomnivå för de skapade rutorna (0–25). Lägre zoomnivåer täcker större geografiska ytor med lägre upplösning. Måste vara mindre än eller lika med den högsta zoomnivån.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:1ec88a5ee8ae055810d518c8dab138e1:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Maximum zoom level for generated tiles (0–25). Higher zoom levels capture finer map details and higher resolution, but exponentially increase total tile count, storage requirements, and rendering time. Must be greater than or equal to the minimum zoom level.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Högsta zoomnivå för de skapade rutorna (0–25). Högre zoomnivåer ger finare kartdetaljer och högre upplösning, men ökar det totala antalet rutor, lagringsbehovet och renderingstiden exponentiellt. Måste vara större än eller lika med den lägsta zoomnivån.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:f5cd203d3495b918d23b36ea522fac22:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Background color used when rendering map tiles.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bakgrundsfärg som används vid rendering av kartrutor.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:7defea01d84176f0724d2152c63e1b97:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Image quality percentage used when tile format is set to JPG (1–100).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bildkvalitet i procent när rutformatet är JPG (1–100).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:98df02f79cc026ae9dc1672a3e180b4c:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Size of metatiles (in tile units) used during rendering.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Storlek på metarutorna (i rutenheter) som används vid rendering.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:4a84645d7c963bc834b85c5c25896b26:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Coordinate reference system used for the output tile matrix set.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Koordinatreferenssystem för utdatans rutmatrisuppsättning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:4cc86b325e1371a4e0663773226fbba1:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Zoom 0 extent</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utsträckning för zoomnivå 0</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:e9fbad714298713c0c7edb2ed4d8846d:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Extent of zoom level 0 in target CRS coordinates. Required when target CRS is not EPSG:3857. If the target CRS is EPSG:3857 then this parameter will be ignored and a standard Web Mercator tile matrix will be used instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utsträckning för zoomnivå 0 i mål-CRS:ets koordinater. Krävs när mål-CRS inte är EPSG:3857. Om mål-CRS är EPSG:3857 ignoreras parametern och en standardmatris för Web Mercator används.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:aa832c719097a87997db8b4edc5404ee:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Zoom 0 matrix width</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Matrisbredd för zoomnivå 0</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:7b23a216cb4ea6cd26e4b66b8925c834:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Number of tile columns at zoom level 0 (matrix width).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Antal rutkolumner vid zoomnivå 0 (matrisbredd).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:d5afc418a0b24d2c0b4d426b261c96fe:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Zoom 0 matrix height</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Matrishöjd för zoomnivå 0</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:91883e5dc04ce7d05ab563c465a2b879:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Number of tile rows at zoom level 0 (matrix height).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Antal rader med rutor vid zoomnivå 0 (matrishöjd).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:609f417771f3279a4259c6ee622482f4:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Zoom 0 extent must be specified when using a custom target CRS (%1)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utsträckningen för zoomnivå 0 måste anges när ett anpassat mål-CRS används (%1)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:5715b8bc31fd9e2d98f94f518b0ee976:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>A semi-transparent background color was set, but the JPG format only supports fully opaque colors. The background color setting will be ignored. Please use a fully opaque background color instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En halvtransparent bakgrundsfärg har angetts, men JPG-formatet stöder bara helt opaka färger. Inställningen ignoreras. Använd en helt opak bakgrundsfärg i stället.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:ae3903ebab575504fc1de1a5c2963d57:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Generates XYZ tiles from the project as a structured directory hierarchy ({z}/{x}/{y}.png/jpg).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Genererar XYZ-rutor från projektet i en strukturerad kataloghierarki ({z}/{x}/{y}.png/jpg).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:effa59fbcad58f6636bfc6ea4077fa0c:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Destination folder where the generated directory structure and tile files will be stored.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Målmapp för den genererade katalogstrukturen och rutorna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:0918b8590a208a0eb772f528f881a1fb:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Generates XYZ tiles from the project as a single, portable MBTiles (SQLite) database.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Genererar XYZ-rutor från projektet i en enda portabel MBTiles-databas (SQLite).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:171acdadbcd74f45aa764f46828ca103:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Output MBTiles raster layer</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utdata som MBTiles-rasterlager</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:1fb8bc9bf1920fee43a1640f0386f900:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Generate XYZ tiles (GeoPackage)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Generera XYZ-rutor (GeoPackage)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:a1de4605b37a42bc25fff9e93a0afdeb:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Tile width</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rutbredd</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:48153d47f846f78acc9e0cd1201065b4:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Tile height</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ruthöjd</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:37ff9ade79e54cdad107fcfe8fddcefd:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Inverts the Y tile coordinate naming convention to follow TMS format.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Inverterar namngivningskonventionen för rutornas Y-koordinater så att den följer TMS-formatet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:a0795167051848d646be64e3f17b7c66:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>%1 metatiles (%2 tiles) will be created for zoom level %3</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>%1 metarutor (%2 rutor) skapas för zoomnivå %3</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:399986e0b5ad507a8e09838c5de500ea:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>No metatiles will be created -- please check the extent and zoom limits</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Inga metarutor skapas. Kontrollera utsträckningen och zoomgränserna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:eab0cdfc3bfb34d9d4e0898f2b888b92:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>A total of %1 metatiles (%2 tiles) will be created</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Totalt skapas %1 metarutor (%2 rutor)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:7759dd82322441aca7f8380da63f94fc:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Wrote %1 total tiles, skipped %2 empty tiles</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skrev totalt %1 rutor och hoppade över %2 tomma rutor</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:74bb4fa94674fd7102dc24d459bd0d41:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Generates an Inverse Distance Weighted (IDW) interpolation from vector layers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Genererar en interpolering med invers avståndsviktning (IDW) från vektorlager.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:13df47e217585a9768d1df4eb14f7f51:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm generates an Inverse Distance Weighted (IDW) interpolation surface raster from one or more vector layers.
+
+IDW calculates cell values using a linearly weighted combination of sample points. The weighting is an inverse function of distance, meaning closer sample points exert greater influence on the target cell value than more distant points.
+
+Input layers can supply sample values from feature attributes or feature Z coordinates. Features can be specified as discrete points, structure lines, or breaklines.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här algoritmen genererar ett interpolerat ytraster med invers avståndsviktning (IDW) från ett eller flera vektorlager.
+
+IDW beräknar cellvärden med en linjärt viktad kombination av provpunkter. Viktningen är en invers funktion av avståndet, vilket innebär att närliggande provpunkter påverkar målcellens värde mer än avlägsna punkter.
+
+Indatalager kan ge provvärden från objektattribut eller objektens z-koordinater. Objekt kan anges som enskilda punkter, strukturlinjer eller brytlinjer.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:d939bbd1b0779d31a32d2a7c1387860f:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The raster creation options for the output raster. These options control things like colorimetry, compression, etc.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Alternativen för att skapa utdatarastret. De styr exempelvis kolorimetri och komprimering.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:9069c8b7c72c97153758dc6d9c06d989:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Model processed OK. Executed %n algorithm(s) total in %1 s.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Modellen kördes korrekt. Totalt kördes %n algoritmer på %1 s.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:2578bd210ee0192e2e825401484d3eb7:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Invalid CRS</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ogiltigt CRS</seg>
+      </tuv>
+    </tu>
     <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:a81e1bf7682cf2a03844c66794ecd9d1:l:sv">
       <prop type="project">transifex:qgis</prop>
       <prop type="review-status">reviewed-and-api-verified</prop>
@@ -5189,6 +5927,16 @@ Tätheten beräknas utifrån antalet punkter på en plats. Fler samlade punkter 
       </tuv>
       <tuv xml:lang="sv">
         <seg>Visa ljuseffekt för glöd</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:6f702e501847f52d04f160469c0dbfaa:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Annotations</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Annoteringar</seg>
       </tuv>
     </tu>
     <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:22306d7af9036fcabab739e1d02d296e:l:sv">
@@ -9385,6 +10133,116 @@ Tätheten beräknas utifrån antalet punkter på en plats. Fler samlade punkter 
       </tuv>
       <tuv xml:lang="sv">
         <seg>Paketering av tilläggslager stöds inte.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:42c6ef3d07c6fc0e4c8569529d485f57:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>GRASS %1 (deprecated plugin)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GRASS %1 (föråldrad insticksmodul)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:5c72786c3c664b25e898c019dadfa61d:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Delete Table</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ta bort tabell</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:11660336f4cd43527a996453a1be07b1:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Annotations</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Annoteringar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:14994564699762bff3267f7a645a0f1a:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>%n feature(s) from input layer were successfully matched</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>%n objekt från indatalagret matchades</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:b8cd7e051ce3366eaa4c40fe684b6351:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Errors collected successfully.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Felen samlades in.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:5c86bad166490d3126f571e930e90d75:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Operation was canceled.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Åtgärden avbröts.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:5e5159c6a39b8629a9022834b848f132:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Field '%1' contains non-unique values and can not be used as unique ID.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Fältet '%1' innehåller värden som inte är unika och kan inte användas som unik identifierare.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:a1de4605b37a42bc25fff9e93a0afdeb:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Tile width</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rutbredd</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:48153d47f846f78acc9e0cd1201065b4:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Tile height</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ruthöjd</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:9069c8b7c72c97153758dc6d9c06d989:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Model processed OK. Executed %n algorithm(s) total in %1 s.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Modellen kördes korrekt. Totalt kördes %n algoritmer på %1 s.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:6f702e501847f52d04f160469c0dbfaa:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Annotations</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Annoteringar</seg>
       </tuv>
     </tu>
     <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:0f5fcc722c6e2539209ccee11768f30b:l:sv">
@@ -14396,6 +15254,754 @@ Tätheten beräknas utifrån antalet punkter på en plats. Fler samlade punkter 
         <seg>Punktmoln för jämförelse</seg>
       </tuv>
     </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:436d74c0c577119f6717437b2d430e1e:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm takes a point layer and a polygon layer and counts the number of points from the first layer in each polygon from the second layer. Points falling exactly on the boundary of polygons are ignored.
+
+A new polygons layer is generated, with the exact same content as the input polygons layer, but containing an additional field with the points count corresponding to each polygon.
+
+An optional weight field can be used to assign weights to each point. If set, the count generated will be the sum of the weight field for each point contained by the polygon.
+
+Alternatively, a unique class field can be specified. If set, points are classified based on the selected attribute, and if several points with the same attribute value are within the polygon, only one of them is counted. The final count of the point in a polygon is, therefore, the count of different classes that are found in it.
+
+Both the weight field and unique class field cannot be specified. If they are, the weight field will take precedence and the unique class field will be ignored.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här algoritmen använder ett punktlager och ett polygonlager och räknar antalet punkter från det första lagret i varje polygon i det andra lagret. Punkter som faller exakt på polygonernas gräns ignoreras.
+
+Ett nytt polygonlager skapas med exakt samma innehåll som polygonlagret i indata, men med ett ytterligare fält som innehåller antalet punkter för varje polygon.
+
+Ett valfritt viktfält kan användas för att tilldela varje punkt en vikt. Om det anges blir antalet summan av viktfältet för varje punkt som ingår i polygonen.
+
+Alternativt kan ett fält med unik klass anges. Om det anges klassificeras punkter utifrån det valda attributet, och om flera punkter med samma attributvärde ligger inom polygonen räknas endast en av dem. Det slutliga antalet punkter i en polygon blir därför antalet olika klasser som finns i den.
+
+Viktfältet och fältet med unik klass kan inte användas samtidigt. Om båda anges får viktfältet företräde och fältet med unik klass ignoreras.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:42c6ef3d07c6fc0e4c8569529d485f57:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>GRASS %1 (deprecated plugin)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GRASS %1 (föråldrad insticksmodul)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:540e5f6a7fd5ecbc031a5a59db8c21e4:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Extracts points from the input point cloud which match specific conditions.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Extraherar punkter från indatapunktmolnet som uppfyller angivna villkor.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:5c72786c3c664b25e898c019dadfa61d:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Delete Table</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ta bort tabell</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:11660336f4cd43527a996453a1be07b1:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Annotations</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Annoteringar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:a80c3bdd20c07e41478802c410b21395:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>attributes,sum,mean,median,count,collect,dissolve,statistics,merge,combine,concatenate</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>attribut,summa,medelvärde,median,antal,samla,lös upp,statistik,slå ihop,kombinera,sammanfoga</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:14994564699762bff3267f7a645a0f1a:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>%n feature(s) from input layer were successfully matched</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>%n objekt från indatalagret matchades</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:b30fba4a9a1e801b026753bda1000fcd:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm computes the distance between features from the source layer to the closest feature from the destination layer.
+
+Distance calculations are based on the feature's bounding box center.
+
+The resulting line layer contains lines linking each origin point with its nearest destination feature.
+
+The resulting point layer contains each origin feature's center point with additional fields indicating the identifier of the nearest destination feature and the distance to it.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här algoritmen beräknar avståndet från objekt i källagret till det närmaste objektet i mållagret.
+
+Avstånden beräknas utifrån mittpunkten i objektens begränsningsrutor.
+
+Det resulterande linjelagret innehåller linjer som förbinder varje källpunkt med dess närmaste målobjekt.
+
+Det resulterande punktlagret innehåller varje källobjekts mittpunkt med extra fält som anger det närmaste målobjektets identifierare och avståndet till det.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:5a658b75aee05999d5613ecdd8650ca1:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The same layer was specified for both the hubs and spokes. The hubs and spoke layers must be different layers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Samma lager angavs för både nav och ekrar. Lagren för nav och ekrar måste vara olika.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:bc328cab12501e9ebce0ee06860b7ead:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Feature %1 does not have any neighbour hubs.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Objekt %1 har inga närliggande nav.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:84cd95de8ea31469fbfc5620d4491186:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Merges multiple point clouds to a single one.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Slår ihop flera punktmoln till ett enda.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:1200d61ecf2019803f12c2c900001bf4:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Maximum width/height of tiled overviews</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Största bredd och höjd för rutindelade översikter</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:59bc65b2552f8fa7c28d4b903006e07d:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Defines the maximum width and height that overview files may have in source layer CRS units.
+Multiple tiled overviews of that size will be generated covering the whole extent of the output VPC.
+If this value is not set or is larger than the extent of the output VPC, a single overview file will be generated.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anger största bredd och höjd för översiktsfiler i källagrets CRS-enheter.
+Flera rutindelade översikter av denna storlek skapas och täcker hela utsträckningen för utdata-VPC:n.
+Om värdet inte anges eller är större än utsträckningen för utdata-VPC:n skapas en enda översiktsfil.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:3caca6d4f6c1a67dd4761a08b6170e17:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The input layers contain LAZ or LAS files. The resulting VPC layer data will be not displayed in QGIS.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Indatalagren innehåller LAZ- eller LAS-filer. Data i det resulterande VPC-lagret kommer inte att visas i QGIS.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:6f20f93d536f598b1d4a6e3303c4114d:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm computes hypsometric curves for an input Digital Elevation Model (DEM) clipped to the boundaries of features from a vector layer.
+
+A hypsometric curve is a cumulative distribution function of elevations within a geographic area. It illustrates the relationship between altitude and area, providing insight into the geomorphological maturity of a catchment or landscape. The curve plots the total area (either absolute or percentage) found at or below a specific elevation.
+
+The algorithm generates one CSV file for each feature in the boundary layer. These files contain two columns: the cumulative area and the corresponding elevation level.
+
+Note: Only raster pixels whose centroids are located within the boundary of a feature are considered in the calculation for that feature.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Denna algoritm beräknar hypsometriska kurvor för en digital höjdmodell (DEM) klippt till gränserna för objekt från ett vektorlager.
+
+En hypsometrisk kurva är en kumulativ fördelningsfunktion av nivåer inom ett geografiskt område. Den illustrerar förhållandet mellan höjd och area som ger insikt i den geomorfologiska mognaden i ett avrinningsområde eller landskap. Kurvan visar den totala arean (antingen absolut eller procentuellt) som finns vid eller under en specifik höjd.
+
+Algoritmen skapar en CSV-fil för varje objekt i gränslagret. Dessa filer innehåller två kolumner: den kumulativa arean och motsvarande höjdnivå.
+
+Obs: Endast rasterpixlar vars centroider finns inom gränsen för ett objekt används i beräkningen för det objektet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:acfabb86d19680d2f89239f49dda6528:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Boundary layer</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gränslager</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:311ef053855334d5febac66565c07da2:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The vertical interval (elevation increment) used to group data. A smaller step results in a smoother, more detailed curve.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Det vertikala intervallet (höjdsteget) som används för att gruppera data. Ett mindre steg ger en jämnare och mer detaljerad kurva.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:893fafda7a0951678de730403ae3c397:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Feature %1 does not intersect the raster or is entirely in a NODATA area.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Objekt %1 skär inte rastret eller ligger helt i ett område utan data.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:f9a8156c7bf715ed7a4ad798561253dc:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The combination of elevation range %1 – %2 and step %3 requires too many histograms bins. Please use a larger step value.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kombinationen av höjdintervall %1–%2 och steg %3 kräver för många histogramklasser. Använd ett större steg.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:08714fa60411e7ba235241ed98fd92a6:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Maximum gap width</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Största mellanrumsbredd</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:10af9840b374fce84d1cf3ef620f8b00:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Gaps which are narrower than this distance are merged with an adjacent polygon. Polygon width is determined as twice the radius of the maximum inscribed circle of the gap polygon. Empty holes in input polygons are treated as gaps, and may be filled in. Gaps which are not fully enclosed ('inlets') are not removed.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Mellanrum som är smalare än detta avstånd slås samman med en angränsande polygon. Polygonens bredd bestäms som två gånger radien för mellanrumspolygonens största inskrivna cirkel. Tomma hål i indatapolygoner behandlas som mellanrum och kan fyllas. Mellanrum som inte är helt inneslutna ('inlopp') tas inte bort.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:b584c6976d9b3d58688ba8471c3adc6b:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Determines the strategy used to merge gaps with adjacent polygons. Strategies include merging with the polygon sharing the longest border, the polygon with the maximum or minimum area, or the first encountered polygon (Minimum Index).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anger vilken strategi som används för att slå samman mellanrum med angränsande polygoner. Strategierna omfattar sammanslagning med polygonen som delar den längsta gränsen, polygonen med största eller minsta area eller den första påträffade polygonen (lägsta index).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:12108ad7bdb27252b31f713840033340:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm operates on a coverage (represented as a list of polygon features) to fix cases where the geometry does not in fact exactly match, repairing small overlaps and gaps to restore a valid topological coverage.
+
+It uses a combination of snapping and gap/overlap merging. Snapping to nearby vertices and line segments improves noding robustness and eliminates small errors. If the snapping distance is not specified, an automatic distance based on the data extent is used. A distance of 0 disables snapping.
+
+Gaps and holes that are narrower than the Maximum Gap Width are merged with an adjacent polygon. Gaps which are not fully enclosed ('inlets') are not removed.
+
+When repairing overlaps and gaps, the Overlap Merge Strategy determines which adjacent polygon the problematic area is merged into (e.g., merging with the polygon that shares the longest border, or the one with the maximum/minimum area).
+
+Polygons that have collapsed during cleaning will be returned as empty polygons.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här algoritmen arbetar med en täckning (representerad som en lista med polygonobjekt) för att åtgärda fall där geometrierna inte sammanfaller exakt. Små överlappningar och mellanrum repareras för att återställa en giltig topologisk täckning.
+
+Den använder en kombination av snäppning samt sammanslagning av mellanrum och överlappningar. Snäppning till närliggande hörn och linjesegment förbättrar nodningsrobustheten och eliminerar små fel. Om snäppningsavståndet inte anges används ett automatiskt avstånd baserat på datautsträckningen. Ett avstånd på 0 inaktiverar snäppning.
+
+Mellanrum och hål som är smalare än maximal bredd på mellanrum slås samman med en angränsande polygon. Mellanrum som inte är helt inneslutna ('inlopp') tas inte bort.
+
+Vid reparation av överlappningar och mellanrum avgör strategin för sammanslagning av överlappningar vilken angränsande polygon det problematiska området ska slås samman med, till exempel polygonen som delar den längsta gränsen eller den med största/minsta area.
+
+Polygoner som har kollapsat under rensningen returneras som tomma polygoner.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:b8cd7e051ce3366eaa4c40fe684b6351:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Errors collected successfully.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Felen samlades in.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:5c86bad166490d3126f571e930e90d75:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Operation was canceled.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Åtgärden avbröts.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:5e5159c6a39b8629a9022834b848f132:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Field '%1' contains non-unique values and can not be used as unique ID.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Fältet '%1' innehåller värden som inte är unika och kan inte användas som unik identifierare.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:16e587ef1cc98537dbbc4e26dd82e2dc:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Creates transects for (multi)linestrings.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skapar transekter för (multi)linjesträngar.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:2e85d259d8cbf803467e4ed96f960c6f:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>If checked, the z coordinates will also be transformed. This requires that the z coordinates in the geometries represent height relative to the vertical datum of the source CRS (generally ellipsoidal heights) and are expressed in its vertical units (generally meters). If unchecked, then z coordinates will not be changed by the transform.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om alternativet markeras transformeras även z-koordinaterna. Det kräver att z-koordinaterna i geometrierna anger höjd relativt källsystemets vertikala datum (vanligen ellipsoidhöjder) och uttrycks i dess vertikala enheter (vanligen meter). Om alternativet inte markeras ändras inte z-koordinaterna vid transformationen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:756de39dd10949d8c675821c0ebea3be:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm transforms point cloud coordinates using translation, rotation, and scaling operations using a 4x4 transformation matrix.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här algoritmen transformerar punktmolnskoordinater genom förskjutning, rotation och skalning med en 4×4-transformationsmatris.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:9773f6e19c3d6e38109cd239dcaf9162:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The algorithm applies transformations in the following order: scaling, rotation (using Euler angles), then translation.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Algoritmen tillämpar transformationerna i följande ordning. Först skalning, sedan rotation med Euler-vinklar och sist förskjutning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:30d092365432458dd77d8e6f99c2b0fe:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Rotation angles are specified in degrees around the X, Y, and Z axes.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rotationsvinklarna anges i grader runt X-, Y- och Z-axlarna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:9ba4b1f8439c777cc7de455a55811677:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Transforms point cloud coordinates using translation, rotation, and scaling using 4x4 matrix.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Transformerar punktmolnskoordinater med förskjutning, rotation och skalning i en 4×4-matris.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:2d2472dd93779b7ac51f2b755dc1fb30:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>X Translation</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X-förskjutning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:40979fc66323b5ab8e372a7f109f903b:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Y Translation</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Y-förskjutning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:9072433d02f3044b182ab2585aa3b21a:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Z Translation</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Z-förskjutning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:85ea11f8f740052db230c30cfa10eebe:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Spatial extent of the area for tile generation.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Geografisk utsträckning för rutgenereringen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:605d88197af7d9fe7c540a55f5be6646:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Minimum zoom level for generated tiles (0–25). Lower zoom levels cover broader geographic areas at lower spatial resolution. Must be less than or equal to the maximum zoom level.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lägsta zoomnivå för de skapade rutorna (0–25). Lägre zoomnivåer täcker större geografiska ytor med lägre upplösning. Måste vara mindre än eller lika med den högsta zoomnivån.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:1ec88a5ee8ae055810d518c8dab138e1:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Maximum zoom level for generated tiles (0–25). Higher zoom levels capture finer map details and higher resolution, but exponentially increase total tile count, storage requirements, and rendering time. Must be greater than or equal to the minimum zoom level.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Högsta zoomnivå för de skapade rutorna (0–25). Högre zoomnivåer ger finare kartdetaljer och högre upplösning, men ökar det totala antalet rutor, lagringsbehovet och renderingstiden exponentiellt. Måste vara större än eller lika med den lägsta zoomnivån.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:f5cd203d3495b918d23b36ea522fac22:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Background color used when rendering map tiles.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bakgrundsfärg som används vid rendering av kartrutor.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:7defea01d84176f0724d2152c63e1b97:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Image quality percentage used when tile format is set to JPG (1–100).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bildkvalitet i procent när rutformatet är JPG (1–100).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:98df02f79cc026ae9dc1672a3e180b4c:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Size of metatiles (in tile units) used during rendering.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Storlek på metarutorna (i rutenheter) som används vid rendering.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:4a84645d7c963bc834b85c5c25896b26:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Coordinate reference system used for the output tile matrix set.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Koordinatreferenssystem för utdatans rutmatrisuppsättning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:4cc86b325e1371a4e0663773226fbba1:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Zoom 0 extent</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utsträckning för zoomnivå 0</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:e9fbad714298713c0c7edb2ed4d8846d:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Extent of zoom level 0 in target CRS coordinates. Required when target CRS is not EPSG:3857. If the target CRS is EPSG:3857 then this parameter will be ignored and a standard Web Mercator tile matrix will be used instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utsträckning för zoomnivå 0 i mål-CRS:ets koordinater. Krävs när mål-CRS inte är EPSG:3857. Om mål-CRS är EPSG:3857 ignoreras parametern och en standardmatris för Web Mercator används.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:aa832c719097a87997db8b4edc5404ee:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Zoom 0 matrix width</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Matrisbredd för zoomnivå 0</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:7b23a216cb4ea6cd26e4b66b8925c834:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Number of tile columns at zoom level 0 (matrix width).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Antal rutkolumner vid zoomnivå 0 (matrisbredd).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:d5afc418a0b24d2c0b4d426b261c96fe:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Zoom 0 matrix height</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Matrishöjd för zoomnivå 0</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:91883e5dc04ce7d05ab563c465a2b879:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Number of tile rows at zoom level 0 (matrix height).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Antal rader med rutor vid zoomnivå 0 (matrishöjd).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:609f417771f3279a4259c6ee622482f4:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Zoom 0 extent must be specified when using a custom target CRS (%1)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utsträckningen för zoomnivå 0 måste anges när ett anpassat mål-CRS används (%1)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:5715b8bc31fd9e2d98f94f518b0ee976:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>A semi-transparent background color was set, but the JPG format only supports fully opaque colors. The background color setting will be ignored. Please use a fully opaque background color instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En halvtransparent bakgrundsfärg har angetts, men JPG-formatet stöder bara helt opaka färger. Inställningen ignoreras. Använd en helt opak bakgrundsfärg i stället.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:ae3903ebab575504fc1de1a5c2963d57:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Generates XYZ tiles from the project as a structured directory hierarchy ({z}/{x}/{y}.png/jpg).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Genererar XYZ-rutor från projektet i en strukturerad kataloghierarki ({z}/{x}/{y}.png/jpg).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:a1de4605b37a42bc25fff9e93a0afdeb:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Tile width</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rutbredd</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:48153d47f846f78acc9e0cd1201065b4:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Tile height</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ruthöjd</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:37ff9ade79e54cdad107fcfe8fddcefd:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Inverts the Y tile coordinate naming convention to follow TMS format.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Inverterar namngivningskonventionen för rutornas Y-koordinater så att den följer TMS-formatet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:effa59fbcad58f6636bfc6ea4077fa0c:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Destination folder where the generated directory structure and tile files will be stored.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Målmapp för den genererade katalogstrukturen och rutorna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:a0795167051848d646be64e3f17b7c66:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>%1 metatiles (%2 tiles) will be created for zoom level %3</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>%1 metarutor (%2 rutor) skapas för zoomnivå %3</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:399986e0b5ad507a8e09838c5de500ea:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>No metatiles will be created -- please check the extent and zoom limits</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Inga metarutor skapas. Kontrollera utsträckningen och zoomgränserna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:eab0cdfc3bfb34d9d4e0898f2b888b92:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>A total of %1 metatiles (%2 tiles) will be created</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Totalt skapas %1 metarutor (%2 rutor)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:7759dd82322441aca7f8380da63f94fc:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Wrote %1 total tiles, skipped %2 empty tiles</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skrev totalt %1 rutor och hoppade över %2 tomma rutor</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:0918b8590a208a0eb772f528f881a1fb:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Generates XYZ tiles from the project as a single, portable MBTiles (SQLite) database.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Genererar XYZ-rutor från projektet i en enda portabel MBTiles-databas (SQLite).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:171acdadbcd74f45aa764f46828ca103:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Output MBTiles raster layer</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utdata som MBTiles-rasterlager</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:1fb8bc9bf1920fee43a1640f0386f900:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Generate XYZ tiles (GeoPackage)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Generera XYZ-rutor (GeoPackage)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:74bb4fa94674fd7102dc24d459bd0d41:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Generates an Inverse Distance Weighted (IDW) interpolation from vector layers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Genererar en interpolering med invers avståndsviktning (IDW) från vektorlager.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:13df47e217585a9768d1df4eb14f7f51:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>This algorithm generates an Inverse Distance Weighted (IDW) interpolation surface raster from one or more vector layers.
+
+IDW calculates cell values using a linearly weighted combination of sample points. The weighting is an inverse function of distance, meaning closer sample points exert greater influence on the target cell value than more distant points.
+
+Input layers can supply sample values from feature attributes or feature Z coordinates. Features can be specified as discrete points, structure lines, or breaklines.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den här algoritmen genererar ett interpolerat ytraster med invers avståndsviktning (IDW) från ett eller flera vektorlager.
+
+IDW beräknar cellvärden med en linjärt viktad kombination av provpunkter. Viktningen är en invers funktion av avståndet, vilket innebär att närliggande provpunkter påverkar målcellens värde mer än avlägsna punkter.
+
+Indatalager kan ge provvärden från objektattribut eller objektens z-koordinater. Objekt kan anges som enskilda punkter, strukturlinjer eller brytlinjer.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:9069c8b7c72c97153758dc6d9c06d989:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Model processed OK. Executed %n algorithm(s) total in %1 s.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Modellen kördes korrekt. Totalt kördes %n algoritmer på %1 s.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:2578bd210ee0192e2e825401484d3eb7:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Invalid CRS</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ogiltigt CRS</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:d939bbd1b0779d31a32d2a7c1387860f:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>The raster creation options for the output raster. These options control things like colorimetry, compression, etc.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Alternativen för att skapa utdatarastret. De styr exempelvis kolorimetri och komprimering.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:29269ab06bea79fc009deb15884f355c:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Found unresolved ref '%1'</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Hittade olöst referens '%1'</seg>
+      </tuv>
+    </tu>
     <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:a81e1bf7682cf2a03844c66794ecd9d1:l:sv">
       <prop type="project">transifex:qgis</prop>
       <prop type="review-status">reviewed-and-api-verified</prop>
@@ -14404,6 +16010,16 @@ Tätheten beräknas utifrån antalet punkter på en plats. Fler samlade punkter 
       </tuv>
       <tuv xml:lang="sv">
         <seg>Visa ljuseffekt för glöd</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:6f702e501847f52d04f160469c0dbfaa:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Annotations</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Annoteringar</seg>
       </tuv>
     </tu>
   </body>
