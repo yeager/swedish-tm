@@ -9920,6 +9920,186 @@ Tolkningsfel:
         <seg>Returnerar huruvida det aktuella objektet rumsligt är skiljt från alla objekt i mållagret, eller returnerar en array av uttrycksbaserade resultat för objekten i mållagret som är skilda från det aktuella objektet.&lt;br&gt;&lt;br&gt;Läs mer om underliggande GEOS "Disjoint", som den beskrivs i PostGIS &lt;a href='https://postgis.net/docs/ST_Disjoint.html'&gt;ST_Disjoint&lt;/a&gt; funktionen.</seg>
       </tuv>
     </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:98922e97e743f4454b58559ce3ece20a:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Joins two values together into a string.&lt;br&gt;&lt;br&gt;If one of the values is NULL the result will be NULL. See the &lt;b&gt;concat&lt;/b&gt; function for an alternative concatenation behavior.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Slår ihop två värden till en textsträng.&lt;br&gt;&lt;br&gt;Om ett av värdena är NULL blir resultatet NULL. Se &lt;b&gt;concat&lt;/b&gt;-funktionen för en annan hantering av sammanfogning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:fddb2d6f4a5182de63082faec115073f:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Division of two values.&lt;br&gt;&lt;br&gt;When used with two colors, performs component-wise division on the color components (not alpha), clamping results to [0, 1]. The alpha channel of the left color is used. HSL and HSV colors are converted to RGB for the operation, and the result is an RGB color. CMYK colors produce a CMYK result.&lt;br&gt;&lt;br&gt;When used with a color and a number, divides each color component (excluding alpha) by the number, clamping results to [0, 1]. The color must be on the left side. Division by zero returns NULL. The alpha channel is preserved.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Division av två värden.&lt;br&gt;&lt;br&gt;Med två färger divideras färgkomponenterna (utom alfa) var för sig och resultatet begränsas till [0, 1]. Alfakanalen från den vänstra färgen används. HSL- och HSV-färger konverteras till RGB för beräkningen och resultatet blir en RGB-färg. CMYK-färger ger ett CMYK-resultat.&lt;br&gt;&lt;br&gt;Med en färg och ett tal divideras varje färgkomponent (utom alfa) med talet och resultatet begränsas till [0, 1]. Färgen måste stå till vänster. Division med noll ger NULL. Alfakanalen bevaras.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:a56bbb5159e9a6dff7efd711d6c862ac:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Subtraction of two values. If one of the values is NULL the result will be NULL.&lt;br&gt;&lt;br&gt;When used with two colors, performs component-wise subtraction on the color components (not alpha), clamping results to [0, 1]. The alpha channel of the left color is used. HSL and HSV colors are converted to RGB for the operation, and the result is an RGB color. CMYK colors produce a CMYK result.&lt;br&gt;&lt;br&gt;When used with a color and a number (in any order), subtracts one from the other per color component (excluding alpha), clamping results to [0, 1]. The alpha channel is preserved.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Subtraktion av två värden. Om något av värdena är NULL blir resultatet NULL.&lt;br&gt;&lt;br&gt;Med två färger subtraheras färgkomponenterna (utom alfa) var för sig och resultatet begränsas till [0, 1]. Alfakanalen från den vänstra färgen används. HSL- och HSV-färger konverteras till RGB för beräkningen och resultatet blir en RGB-färg. CMYK-färger ger ett CMYK-resultat.&lt;br&gt;&lt;br&gt;Med en färg och ett tal (i valfri ordning) subtraheras det ena från det andra för varje färgkomponent (utom alfa) och resultatet begränsas till [0, 1]. Alfakanalen bevaras.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:aac7e78ec0e4cbccfb91a6011bbe90e9:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Addition of two values or concatenation of two strings.&lt;br&gt;&lt;br&gt;For numeric and datetime operations if either value is NULL the result will be NULL.&lt;br&gt;&lt;br&gt;For string concatenation NULL values from fields are treated as empty strings. Use the || operator instead if NULL propagation for strings is required.&lt;br&gt;&lt;br&gt;When used with two colors, performs component-wise addition on the color components (not alpha), clamping results to [0, 1]. The alpha channel of the left color is used. HSL and HSV colors are converted to RGB for the operation, and the result is an RGB color. CMYK colors produce a CMYK result.&lt;br&gt;&lt;br&gt;When used with a color and a number (in any order), adds the number to each color component (excluding alpha), clamping results to [0, 1]. The alpha channel is preserved.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Addition av två värden eller sammanfogning av två strängar.&lt;br&gt;&lt;br&gt;För tal och datum- och tidsvärden blir resultatet NULL om något av värdena är NULL.&lt;br&gt;&lt;br&gt;Vid sammanfogning av strängar behandlas NULL-värden från fält som tomma strängar. Använd operatorn || om NULL ska föras vidare vid sammanfogning av strängar.&lt;br&gt;&lt;br&gt;Med två färger adderas färgkomponenterna (utom alfa) var för sig och resultatet begränsas till [0, 1]. Alfakanalen från den vänstra färgen används. HSL- och HSV-färger konverteras till RGB för beräkningen och resultatet blir en RGB-färg. CMYK-färger ger ett CMYK-resultat.&lt;br&gt;&lt;br&gt;Med en färg och ett tal (i valfri ordning) adderas talet till varje färgkomponent (utom alfa) och resultatet begränsas till [0, 1]. Alfakanalen bevaras.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:1698a1f34b1ccb1fe9d3fbcc1f03f1fc:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Calculates how close a polygon shape is to a circle. The function returns 1 when the polygon shape is a perfect circle and 0 when it is completely flat.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Beräknar hur nära en polygons form är en cirkel. Funktionen returnerar 1 om polygonen är en perfekt cirkel och 0 om den är helt platt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:391d819b041b349d0bcce0f9149faac4:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Transforms a given value from an input domain to an output range using a cubic Bézier curve. This function can be used to ease values in or out of the specified output range using custom control points.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Omvandlar ett värde från ett indataintervall till ett utdataintervall med en kubisk Bézier-kurva. Funktionen kan användas för att mjukt närma sig eller lämna värden i det angivna utdataintervallet med hjälp av anpassade kontrollpunkter.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:3ed7a80ac46c988e3f9c987087145e99:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>easing in and out using a symmetrical cubic Bézier curve</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>mjuk start och inbromsning med en symmetrisk kubisk Bézier-kurva</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:2462f537450fa78496245b3049782671:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>a standard ease curve, accelerating quickly before decelerating gradually</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>en standardkurva med snabb acceleration följd av gradvis inbromsning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:04e9c91c08b998267beb318e6dc45675:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>a string corresponding to the color component to set. Valid options are:&lt;ul&gt;&lt;li&gt;red: RGB red component (0-255)&lt;/li&gt;&lt;li&gt;green: RGB green component (0-255)&lt;/li&gt;&lt;li&gt;blue: RGB blue component (0-255)&lt;/li&gt;&lt;li&gt;alpha: alpha (transparency) value (0-255)&lt;/li&gt;&lt;li&gt;hue: HSV hue (0-360)&lt;/li&gt;&lt;li&gt;saturation: HSV saturation (0-100)&lt;/li&gt;&lt;li&gt;value: HSV value (0-100)&lt;/li&gt;&lt;li&gt;hsl_hue: HSL hue (0-360)&lt;/li&gt;&lt;li&gt;hsl_saturation: HSL saturation (0-100)&lt;/li&gt;&lt;li&gt;lightness: HSL lightness (0-100)&lt;/li&gt;&lt;li&gt;cyan: CMYK cyan component (0-100)&lt;/li&gt;&lt;li&gt;magenta: CMYK magenta component (0-100)&lt;/li&gt;&lt;li&gt;yellow: CMYK yellow component (0-100)&lt;/li&gt;&lt;li&gt;black: CMYK black component (0-100)&lt;/li&gt;&lt;/ul&gt;</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>en textsträng som motsvarar färgkomponenten som ska ställas in. Giltiga alternativ är:&lt;ul&gt;&lt;li&gt;red: röd RGB-komponent (0-255)&lt;/li&gt;&lt;li&gt;green: grön RGB-komponent (0-255)&lt;/li&gt;&lt;li&gt;blue: blå RGB-komponent (0-255)&lt;/li&gt;&lt;li&gt;alpha: alfavärde (transparens) (0-255)&lt;/li&gt;&lt;li&gt;hue: HSV-nyans (0-360)&lt;/li&gt;&lt;li&gt;saturation: HSV-mättnad (0-100)&lt;/li&gt;&lt;li&gt;value: HSV-värde (0-100)&lt;/li&gt;&lt;li&gt;hsl_hue: HSL-nyans (0-360)&lt;/li&gt;&lt;li&gt;hsl_saturation: HSL-mättnad (0-100)&lt;/li&gt;&lt;li&gt;lightness: HSL-ljushet (0-100)&lt;/li&gt;&lt;li&gt;cyan: cyan CMYK-komponent (0-100)&lt;/li&gt;&lt;li&gt;magenta: magenta CMYK-komponent (0-100)&lt;/li&gt;&lt;li&gt;yellow: gul CMYK-komponent (0-100)&lt;/li&gt;&lt;li&gt;black: svart CMYK-komponent (0-100)&lt;/li&gt;&lt;/ul&gt;</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:5d93b4416afc8579519744d0ff75cd47:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>new timezone for datetime</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>ny tidszon för datum och tid</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:c1f084f906123585b194db366fba4bc6:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Counts overlapping occurrences of 'aa' in 'aaaaa'. The substring 'aa' appears four times in an overlapping fashion.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Räknar överlappande förekomster av ”aa” i ”aaaaa”. Delsträngen ”aa” förekommer fyra gånger med överlappning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:38885824d4992fa1df29a4dd215872f1:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Creates a timezone object from a string ID (from the IANA timezone database). The ID must be one of the available system IDs or a valid UTC-with-offset ID.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skapar ett tidszonsobjekt från ett text-ID i IANA:s tidszonsdatabas. ID:t måste vara ett av de tillgängliga system-ID:na eller ett giltigt UTC-ID med tidsförskjutning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:8fd9c276a4ee2f7dc2afc702f2dbceea:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>string containing the time zone ID</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Text som innehåller tidszons-ID</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:7e441d23d410f9aa05eeebee500dcbf7:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>AEST timezone object</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tidszonsobjekt för AEST</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:4e97bacc02ac8dba33e20d889a3df7aa:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>UTC+10:30 timezone object</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tidszonsobjekt för UTC+10:30</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:0515c3e11aa03596951c5dffbece2cff:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>UTC-03 timezone object</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tidszonsobjekt för UTC-03</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:b43bc606e5f346b7c56f65f160fc6bfe:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Returns the ID string for a timezone object, using IDs from the IANA timezone database.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Returnerar ID:t som text för ett tidszonsobjekt med ID:n från IANA:s tidszonsdatabas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:7e0507aa7700773f53bb2285ce80885d:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>a valid timezone object</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>ett giltigt tidszonsobjekt</seg>
+      </tuv>
+    </tu>
     <tu tuid="o:qgis:p:QGIS:r:qgis-application:s:919786bff738ff77a675c1bd543a1c9a:l:sv">
       <prop type="project">transifex:qgis</prop>
       <prop type="review-status">reviewed-and-api-verified</prop>
@@ -14990,6 +15170,16 @@ Tolkningsfel:
       <tuv xml:lang="sv">
         <seg>Kursiv text
 (endast datadefinierat, åsidosätter stil)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:1698a1f34b1ccb1fe9d3fbcc1f03f1fc:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Calculates how close a polygon shape is to a circle. The function returns 1 when the polygon shape is a perfect circle and 0 when it is completely flat.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Beräknar hur nära en polygons form är en cirkel. Funktionen returnerar 1 om polygonen är en perfekt cirkel och 0 om den är helt platt.</seg>
       </tuv>
     </tu>
     <tu tuid="o:qgis:p:QGIS:r:release-3_44-qgis-application:s:919786bff738ff77a675c1bd543a1c9a:l:sv">
@@ -24826,6 +25016,46 @@ Tolkningsfel:
         <seg>en text motsvarande den egenskap som skall returneras. Giltiga alternativ är:&lt;ul&gt;&lt;li&gt;name: lagernamn&lt;/li&gt;&lt;li&gt;id: lager-ID&lt;/li&gt;&lt;li&gt;title: metadatasträng med titel&lt;/li&gt;&lt;li&gt;abstract: metadatasträng med abstrakt/beskrivning&lt;/li&gt;&lt;li&gt;keywords: nyckelord i metadata&lt;/li&gt;&lt;li&gt;data_url: metadata URL&lt;/li&gt;&lt;li&gt;attribution: metadatasträng med tillskrivning&lt;/li&gt;&lt;li&gt;attribution_url: metadata URL för tillskrivning&lt;/li&gt;&lt;li&gt;source: lagerkälla&lt;/li&gt;&lt;li&gt;min_scale: minsta visningsskala för lager&lt;/li&gt;&lt;li&gt;max_scale: maximal visningsskala för lager&lt;/li&gt;&lt;li&gt;is_editable: om lager är i redigeringsläge&lt;/li&gt;&lt;li&gt;crs: koordinatsystem för lager&lt;/li&gt;&lt;li&gt;crs_definition: lagrets fullständiga koordinatsystemdefinition&lt;/li&gt;&lt;li&gt;crs_description: lagrets koordinatsystem-beskrivning&lt;/li&gt;&lt;li&gt;crs_ellipsoid: akronym för ellipsoiden för lagrets koordinatsystem&lt;/li&gt;&lt;li&gt;extent: lagrets utbredning (som geometriobjekt)&lt;/li&gt;&lt;li&gt;distance_units: lagrets avståndsenheter&lt;/li&gt;&lt;li&gt;type: lagertyp, ex Vektor eller Raster&lt;/li&gt;&lt;li&gt;storage_type: lagringsformat (endast för vektorlager)&lt;/li&gt;&lt;li&gt;geometry_type: geometrityp, ex Punkt (endast för vektorlager)&lt;/li&gt;&lt;li&gt;feature_count: uppskattat antal objekt i ett lager (endast för vektorlager)&lt;/li&gt;&lt;li&gt;path: Filsökväg till lagrets datakälla. Endast tillgängligt för filbaserade lager.&lt;/li&gt;&lt;/ul&gt;</seg>
       </tuv>
     </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:98922e97e743f4454b58559ce3ece20a:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Joins two values together into a string.&lt;br&gt;&lt;br&gt;If one of the values is NULL the result will be NULL. See the &lt;b&gt;concat&lt;/b&gt; function for an alternative concatenation behavior.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Slår ihop två värden till en textsträng.&lt;br&gt;&lt;br&gt;Om ett av värdena är NULL blir resultatet NULL. Se &lt;b&gt;concat&lt;/b&gt;-funktionen för en annan hantering av sammanfogning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:fddb2d6f4a5182de63082faec115073f:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Division of two values.&lt;br&gt;&lt;br&gt;When used with two colors, performs component-wise division on the color components (not alpha), clamping results to [0, 1]. The alpha channel of the left color is used. HSL and HSV colors are converted to RGB for the operation, and the result is an RGB color. CMYK colors produce a CMYK result.&lt;br&gt;&lt;br&gt;When used with a color and a number, divides each color component (excluding alpha) by the number, clamping results to [0, 1]. The color must be on the left side. Division by zero returns NULL. The alpha channel is preserved.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Division av två värden.&lt;br&gt;&lt;br&gt;Med två färger divideras färgkomponenterna (utom alfa) var för sig och resultatet begränsas till [0, 1]. Alfakanalen från den vänstra färgen används. HSL- och HSV-färger konverteras till RGB för beräkningen och resultatet blir en RGB-färg. CMYK-färger ger ett CMYK-resultat.&lt;br&gt;&lt;br&gt;Med en färg och ett tal divideras varje färgkomponent (utom alfa) med talet och resultatet begränsas till [0, 1]. Färgen måste stå till vänster. Division med noll ger NULL. Alfakanalen bevaras.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:a56bbb5159e9a6dff7efd711d6c862ac:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Subtraction of two values. If one of the values is NULL the result will be NULL.&lt;br&gt;&lt;br&gt;When used with two colors, performs component-wise subtraction on the color components (not alpha), clamping results to [0, 1]. The alpha channel of the left color is used. HSL and HSV colors are converted to RGB for the operation, and the result is an RGB color. CMYK colors produce a CMYK result.&lt;br&gt;&lt;br&gt;When used with a color and a number (in any order), subtracts one from the other per color component (excluding alpha), clamping results to [0, 1]. The alpha channel is preserved.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Subtraktion av två värden. Om något av värdena är NULL blir resultatet NULL.&lt;br&gt;&lt;br&gt;Med två färger subtraheras färgkomponenterna (utom alfa) var för sig och resultatet begränsas till [0, 1]. Alfakanalen från den vänstra färgen används. HSL- och HSV-färger konverteras till RGB för beräkningen och resultatet blir en RGB-färg. CMYK-färger ger ett CMYK-resultat.&lt;br&gt;&lt;br&gt;Med en färg och ett tal (i valfri ordning) subtraheras det ena från det andra för varje färgkomponent (utom alfa) och resultatet begränsas till [0, 1]. Alfakanalen bevaras.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:aac7e78ec0e4cbccfb91a6011bbe90e9:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Addition of two values or concatenation of two strings.&lt;br&gt;&lt;br&gt;For numeric and datetime operations if either value is NULL the result will be NULL.&lt;br&gt;&lt;br&gt;For string concatenation NULL values from fields are treated as empty strings. Use the || operator instead if NULL propagation for strings is required.&lt;br&gt;&lt;br&gt;When used with two colors, performs component-wise addition on the color components (not alpha), clamping results to [0, 1]. The alpha channel of the left color is used. HSL and HSV colors are converted to RGB for the operation, and the result is an RGB color. CMYK colors produce a CMYK result.&lt;br&gt;&lt;br&gt;When used with a color and a number (in any order), adds the number to each color component (excluding alpha), clamping results to [0, 1]. The alpha channel is preserved.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Addition av två värden eller sammanfogning av två strängar.&lt;br&gt;&lt;br&gt;För tal och datum- och tidsvärden blir resultatet NULL om något av värdena är NULL.&lt;br&gt;&lt;br&gt;Vid sammanfogning av strängar behandlas NULL-värden från fält som tomma strängar. Använd operatorn || om NULL ska föras vidare vid sammanfogning av strängar.&lt;br&gt;&lt;br&gt;Med två färger adderas färgkomponenterna (utom alfa) var för sig och resultatet begränsas till [0, 1]. Alfakanalen från den vänstra färgen används. HSL- och HSV-färger konverteras till RGB för beräkningen och resultatet blir en RGB-färg. CMYK-färger ger ett CMYK-resultat.&lt;br&gt;&lt;br&gt;Med en färg och ett tal (i valfri ordning) adderas talet till varje färgkomponent (utom alfa) och resultatet begränsas till [0, 1]. Alfakanalen bevaras.</seg>
+      </tuv>
+    </tu>
     <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:f8c518f4159f420ec9697ff5cb3916e5:l:sv">
       <prop type="project">transifex:qgis</prop>
       <prop type="review-status">reviewed-and-api-verified</prop>
@@ -24854,6 +25084,146 @@ Tolkningsfel:
       </tuv>
       <tuv xml:lang="sv">
         <seg>Returnerar huruvida det aktuella objektet rumsligt är skiljt från alla objekt i mållagret, eller returnerar en array av uttrycksbaserade resultat för objekten i mållagret som är skilda från det aktuella objektet.&lt;br&gt;&lt;br&gt;Läs mer om underliggande GEOS "Disjoint", som den beskrivs i PostGIS &lt;a href='https://postgis.net/docs/ST_Disjoint.html'&gt;ST_Disjoint&lt;/a&gt; funktionen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:1698a1f34b1ccb1fe9d3fbcc1f03f1fc:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Calculates how close a polygon shape is to a circle. The function returns 1 when the polygon shape is a perfect circle and 0 when it is completely flat.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Beräknar hur nära en polygons form är en cirkel. Funktionen returnerar 1 om polygonen är en perfekt cirkel och 0 om den är helt platt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:391d819b041b349d0bcce0f9149faac4:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Transforms a given value from an input domain to an output range using a cubic Bézier curve. This function can be used to ease values in or out of the specified output range using custom control points.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Omvandlar ett värde från ett indataintervall till ett utdataintervall med en kubisk Bézier-kurva. Funktionen kan användas för att mjukt närma sig eller lämna värden i det angivna utdataintervallet med hjälp av anpassade kontrollpunkter.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:3ed7a80ac46c988e3f9c987087145e99:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>easing in and out using a symmetrical cubic Bézier curve</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>mjuk start och inbromsning med en symmetrisk kubisk Bézier-kurva</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:2462f537450fa78496245b3049782671:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>a standard ease curve, accelerating quickly before decelerating gradually</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>en standardkurva med snabb acceleration följd av gradvis inbromsning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:04e9c91c08b998267beb318e6dc45675:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>a string corresponding to the color component to set. Valid options are:&lt;ul&gt;&lt;li&gt;red: RGB red component (0-255)&lt;/li&gt;&lt;li&gt;green: RGB green component (0-255)&lt;/li&gt;&lt;li&gt;blue: RGB blue component (0-255)&lt;/li&gt;&lt;li&gt;alpha: alpha (transparency) value (0-255)&lt;/li&gt;&lt;li&gt;hue: HSV hue (0-360)&lt;/li&gt;&lt;li&gt;saturation: HSV saturation (0-100)&lt;/li&gt;&lt;li&gt;value: HSV value (0-100)&lt;/li&gt;&lt;li&gt;hsl_hue: HSL hue (0-360)&lt;/li&gt;&lt;li&gt;hsl_saturation: HSL saturation (0-100)&lt;/li&gt;&lt;li&gt;lightness: HSL lightness (0-100)&lt;/li&gt;&lt;li&gt;cyan: CMYK cyan component (0-100)&lt;/li&gt;&lt;li&gt;magenta: CMYK magenta component (0-100)&lt;/li&gt;&lt;li&gt;yellow: CMYK yellow component (0-100)&lt;/li&gt;&lt;li&gt;black: CMYK black component (0-100)&lt;/li&gt;&lt;/ul&gt;</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>en textsträng som motsvarar färgkomponenten som ska ställas in. Giltiga alternativ är:&lt;ul&gt;&lt;li&gt;red: röd RGB-komponent (0-255)&lt;/li&gt;&lt;li&gt;green: grön RGB-komponent (0-255)&lt;/li&gt;&lt;li&gt;blue: blå RGB-komponent (0-255)&lt;/li&gt;&lt;li&gt;alpha: alfavärde (transparens) (0-255)&lt;/li&gt;&lt;li&gt;hue: HSV-nyans (0-360)&lt;/li&gt;&lt;li&gt;saturation: HSV-mättnad (0-100)&lt;/li&gt;&lt;li&gt;value: HSV-värde (0-100)&lt;/li&gt;&lt;li&gt;hsl_hue: HSL-nyans (0-360)&lt;/li&gt;&lt;li&gt;hsl_saturation: HSL-mättnad (0-100)&lt;/li&gt;&lt;li&gt;lightness: HSL-ljushet (0-100)&lt;/li&gt;&lt;li&gt;cyan: cyan CMYK-komponent (0-100)&lt;/li&gt;&lt;li&gt;magenta: magenta CMYK-komponent (0-100)&lt;/li&gt;&lt;li&gt;yellow: gul CMYK-komponent (0-100)&lt;/li&gt;&lt;li&gt;black: svart CMYK-komponent (0-100)&lt;/li&gt;&lt;/ul&gt;</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:5d93b4416afc8579519744d0ff75cd47:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>new timezone for datetime</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>ny tidszon för datum och tid</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:c1f084f906123585b194db366fba4bc6:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Counts overlapping occurrences of 'aa' in 'aaaaa'. The substring 'aa' appears four times in an overlapping fashion.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Räknar överlappande förekomster av ”aa” i ”aaaaa”. Delsträngen ”aa” förekommer fyra gånger med överlappning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:38885824d4992fa1df29a4dd215872f1:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Creates a timezone object from a string ID (from the IANA timezone database). The ID must be one of the available system IDs or a valid UTC-with-offset ID.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skapar ett tidszonsobjekt från ett text-ID i IANA:s tidszonsdatabas. ID:t måste vara ett av de tillgängliga system-ID:na eller ett giltigt UTC-ID med tidsförskjutning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:8fd9c276a4ee2f7dc2afc702f2dbceea:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>string containing the time zone ID</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Text som innehåller tidszons-ID</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:7e441d23d410f9aa05eeebee500dcbf7:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>AEST timezone object</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tidszonsobjekt för AEST</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:4e97bacc02ac8dba33e20d889a3df7aa:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>UTC+10:30 timezone object</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tidszonsobjekt för UTC+10:30</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:0515c3e11aa03596951c5dffbece2cff:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>UTC-03 timezone object</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tidszonsobjekt för UTC-03</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:b43bc606e5f346b7c56f65f160fc6bfe:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>Returns the ID string for a timezone object, using IDs from the IANA timezone database.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Returnerar ID:t som text för ett tidszonsobjekt med ID:n från IANA:s tidszonsdatabas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:7e0507aa7700773f53bb2285ce80885d:l:sv">
+      <prop type="project">transifex:qgis</prop>
+      <prop type="review-status">reviewed-and-api-verified</prop>
+      <tuv xml:lang="en">
+        <seg>a valid timezone object</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>ett giltigt tidszonsobjekt</seg>
       </tuv>
     </tu>
     <tu tuid="o:qgis:p:QGIS:r:release-4_4-qgis-application:s:919786bff738ff77a675c1bd543a1c9a:l:sv">
