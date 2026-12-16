@@ -6218,5 +6218,291 @@ Exempel: (R[0-9]*)-*</seg>
         <seg>När Veyon installeras registreras Veyon Service som en systemtjänst. Den startar Veyon Server automatiskt för användarsessioner. Inaktivera det här alternativet om du vill hindra Veyon Service från att starta. Då måste du starta Veyon Server manuellt i användarsessionerna, och inloggningsskärmen blir inte tillgänglig.</seg>
       </tuv>
     </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:60418d86b7ae67d1ee7aef567e900d81:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:60418d86b7ae67d1ee7aef567e900d81</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Starting with Veyon 4.11.1 the number of simultaneous connections to a Veyon Server instance is limited to protect the server against resource exhaustion. If the limit is reached, further connections are rejected and the message ``rejecting connection from &lt;IP&gt; because the connection limit of &lt;N&gt; has been reached`` is logged. Increase the value if many Veyon Master instances or add-ons access the same computer at the same time. This setting is only visible in advanced view mode.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Från och med Veyon 4.11.1 begränsas antalet samtidiga anslutningar till en Veyon Server-instans för att skydda servern mot överbelastning. Om gränsen nås avvisas fler anslutningar, och meddelandet ``rejecting connection from &lt;IP&gt; because the connection limit of &lt;N&gt; has been reached`` skrivs i loggen. Öka värdet om många Veyon Master-instanser eller tillägg ansluter till samma dator samtidigt. Inställningen visas bara i den avancerade vyn.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:5e1b841e7fecbb0bd2e0e5e277826b6a:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:5e1b841e7fecbb0bd2e0e5e277826b6a</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Local session mode (single server instance for primary local session)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lokalt sessionsläge (en serverinstans för datorns primära lokala session)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:557dcbf9bf8ee88e46960be5b23cf2c3:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:557dcbf9bf8ee88e46960be5b23cf2c3</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Choose this option for single-user scenarios, i.e. each user is working locally on a dedicated computer. In this mode the Veyon Service will always start exactly one server instance for the primary session of the computer, e.g. the console session on Windows.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Välj det här alternativet i miljöer med en användare, där varje användare arbetar lokalt på en egen dator. I det här läget startar Veyon Service exakt en serverinstans för datorns primära session, till exempel konsolsessionen i Windows.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:dad2aec24670f7a5a4eed137411f2682:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:dad2aec24670f7a5a4eed137411f2682</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Active session mode (single server instance for active local or remote session)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Aktivt sessionsläge (en serverinstans för den aktiva lokala eller fjärranslutna sessionen)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:d60d8528deedaf9807a8ea9da5e0f466:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:d60d8528deedaf9807a8ea9da5e0f466</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Choose this option if you always want to view or access the active session, no matter if it's a local or remote session or the session type changes in inbetween. If e.g. a local session is being taken over via Remote Desktop, the Veyon Server instance is restarted inside the remote session and switches back to the local session as soon as the remote session is terminated.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Välj det här alternativet om du alltid vill visa eller få åtkomst till den aktiva sessionen, oavsett om den är lokal eller fjärransluten. Det gäller även om sessionstypen ändras. Om till exempel en lokal session tas över via Fjärrskrivbord startas Veyon Server-instansen om i fjärrsessionen. När fjärrsessionen avslutas växlar den tillbaka till den lokala sessionen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:d080cb23304378ee38e001e86386d6d6:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:d080cb23304378ee38e001e86386d6d6</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Multi session mode (distinct server instance for each local and remote desktop session)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Fleranvändarläge (separat serverinstans för varje lokal och fjärransluten skrivbordssession)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:1f5045c2445761da14e14ee01ecf3706:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:1f5045c2445761da14e14ee01ecf3706</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Enabling this option makes the Veyon Service launch a Veyon Server process for every user session on a computer. This includes both local and remote (RDP) sessions. Typically this is required to support terminal/remote desktop server scenarios. The server instances listen on individual network port numbers based on the :ref:`Veyon server port number &lt;RefVeyonServerPort&gt;` and the session ID. To access a session other than the default session, the corresponding port number has to be appended to the hostname in the :ref:`ConfLocationsAndComputers` configuration page. You can use e.g. ``myhost.example.org:11101`` to access the first RDP session on a computer. Alternatively consider using the `NetworkDiscovery add-on &lt;https://veyon.io/addons/#networkdiscovery&gt;`_ which scans computers for sessions and makes them available in Veyon Master automatically.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>När det här alternativet är aktiverat startar Veyon Service en Veyon Server-process för varje användarsession på datorn, både lokala sessioner och fjärrsessioner (RDP). Det behövs vanligtvis för terminalservrar och fjärrskrivbordsservrar. Serverinstanserna lyssnar på olika nätverksportar, vars nummer baseras på :ref:`Veyon Servers portnummer &lt;RefVeyonServerPort&gt;` och sessions-ID:t. Om du vill ansluta till en annan session än standardsessionen lägger du till motsvarande portnummer efter värdnamnet på konfigurationssidan :ref:`ConfLocationsAndComputers`. Du kan till exempel använda ``myhost.example.org:11101`` för att ansluta till datorns första RDP-session. Du kan också använda tillägget `NetworkDiscovery &lt;https://veyon.io/addons/#networkdiscovery&gt;`_, som söker efter sessioner på datorer och automatiskt gör dem tillgängliga i Veyon Master.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:567db8a1d96158a64b2c392586db885f:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:567db8a1d96158a64b2c392586db885f</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>In multi session mode the number of server instances can be limited through this setting. Per default up to 100 concurrent sessions are supported on a computer. When using numbers higher than 100, make sure to adjust the :ref:`server port numbers &lt;RefNetworkPortNumbers&gt;` to be more than 100 apart. Otherwise port numbers of different instances and server types would overlap and cause malfunctions.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>I fleranvändarläget kan du begränsa antalet serverinstanser med den här inställningen. Som standard stöds upp till 100 samtidiga sessioner på en dator. Om du anger ett värde över 100 ska du se till att :ref:`serverportnumren &lt;RefNetworkPortNumbers&gt;` skiljer sig åt med mer än 100. Annars kan olika instanser och servertyper få överlappande portnummer och sluta fungera korrekt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:0a7822c5e01ae371464643f8875a97d7:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:0a7822c5e01ae371464643f8875a97d7</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>This setting allows you to specify the network port number used by the internal VNC server. The internal VNC server only listens on ``localhost``, so it is never directly accessible from the network. Only the local Veyon server accesses the internal VNC server and forwards screen data and user input accordingly.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ange portnumret för den interna VNC-servern. Den lyssnar bara på ``localhost`` och är därför inte direkt åtkomlig från nätverket. Endast den lokala Veyon Server-instansen ansluter till den interna VNC-servern och vidarebefordrar bildskärmsdata och användarinmatning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:0774d5f45e687c18af15d10248a8b42e:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:0774d5f45e687c18af15d10248a8b42e</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Feature manager</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Funktionshanterare</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:647b8429554567bef393049d5480bfb3:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:647b8429554567bef393049d5480bfb3</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>This setting allows you to specify the network port number used by the feature manager. This internal component is part of the Veyon Server and listens at ``localhost`` only. It starts/stops processes to provide specific features. In contrast to the Veyon Service these processes in most cases have to run in the context of the logged on user and therefore have to communicate with the Veyon Server through this network port.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ange portnumret som funktionshanteraren använder. Den här interna komponenten ingår i Veyon Server och lyssnar bara på ``localhost``. Den startar och stoppar processer som tillhandahåller olika funktioner. Till skillnad från Veyon Service måste dessa processer oftast köras med den inloggade användarens behörigheter. Därför kommunicerar de med Veyon Server via den här porten.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:1f5f6aeeb29bcc59ee2d12661a01fa16:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:1f5f6aeeb29bcc59ee2d12661a01fa16</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>This setting allows you to specify the network port number used by the demo server. The demo server is a special high-efficiency VNC server that makes the screen data of the demo computer available to all participating computers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ange portnumret som demoservern använder. Demoservern är en högpresterande VNC-server som distribuerar demodatorns skärmbild till alla deltagande datorer.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:62569da0fc23e46a7da28b126135efcd:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:62569da0fc23e46a7da28b126135efcd</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Depending on the system configuration it may be impossible to access listening ports such as the Veyon Server port from the network. On Windows the Windows firewall usually blocks any incoming connections. In order to allow access to the Veyon server port and the demo server port, exceptions for the Windows firewall must be configured. This is done automatically during the installation process. If this behavior is not desired and manual configuration is preferred, this option can be disabled.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Beroende på systemkonfigurationen kan portar som lyssnar efter anslutningar, till exempel Veyon Servers port, vara oåtkomliga från nätverket. I Windows blockerar brandväggen vanligtvis inkommande anslutningar. För att tillåta anslutningar till Veyon Servers port och demoserverns port måste du konfigurera undantag i Windows-brandväggen. Det görs automatiskt när Veyon installeras. Inaktivera det här alternativet om du inte vill att installationen ska skapa undantagen och föredrar att konfigurera dem manuellt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:d52d9f2d77116f7c51d1ed087b44cfad:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:d52d9f2d77116f7c51d1ed087b44cfad</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>If you do not want the Veyon Server to be available to other computers in the network, you can use this option. This option must not be activated for normal computers that should be accessible from the Veyon Master application. However, this option can be useful for teacher computers to provide additional security beyond the access control functionality. Access to the demo server is not affected by this option.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Aktivera det här alternativet om Veyon Server inte ska vara tillgänglig för andra datorer i nätverket. Det ska vara inaktiverat på vanliga datorer som behöver kunna nås från Veyon Master. På lärardatorer kan det däremot ge ett extra säkerhetslager utöver åtkomstkontrollen. Alternativet påverkar inte åtkomsten till demoservern.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:2e42846ac026fca8d465169d5c1e5b82:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:2e42846ac026fca8d465169d5c1e5b82</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>By default Veyon uses an internal platform-specific VNC server implementation to provide the screen data of a computer. In some cases, however, it may be desirable to use a plugin with a different implementation. If a separate VNC server is already running on the computer, this server instance can be used instead of the internal VNC server by choosing the plugin :guilabel:`External VNC server`. In this case the password and network port of the installed VNC server have to be supplied.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Som standard använder Veyon en inbyggd, plattformsspecifik VNC-server för att hämta skärmbilden från en dator. I vissa fall kan du i stället behöva en annan implementation. Om en separat VNC-server redan körs på datorn kan du använda den i stället för den inbyggda genom att välja insticksmodulen :guilabel:`Extern VNC-server`. Ange då lösenordet och nätverksporten för den installerade VNC-servern.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:a5735f602abce9cdd1b948c27fbd8a82:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:a5735f602abce9cdd1b948c27fbd8a82</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>On Windows the builtin VNC server is :guilabel:`Builtin VNC server (UltraVNC)`. On Linux :guilabel:`Builtin VNC server (x11vnc)` is used for X11 sessions and, starting with Veyon 4.11, :guilabel:`Wayland VNC server (PipeWire/XDG Desktop Portal)` for Wayland sessions. The Veyon Server only uses plugins which support the type of the current session. If the configured plugin does not support it, a suitable default plugin is used instead. The settings of the selected plugin are displayed below the plugin selection.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>I Windows är den inbyggda VNC-servern :guilabel:`Inbyggd VNC-server (UltraVNC)`. I Linux används :guilabel:`Inbyggd VNC-server (x11vnc)` i X11-sessioner och, från och med Veyon 4.11, :guilabel:`Wayland VNC-server (PipeWire/XDG Desktop Portal)` i Wayland-sessioner. Veyon Server använder bara insticksmoduler som stöder den aktuella sessionstypen. Om den valda insticksmodulen saknar stöd används en lämplig standardinsticksmodul i stället. Inställningarna för den valda insticksmodulen visas under listan över insticksmoduler.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:3d4825e4637ebc935ed17b547d8c55a3:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:3d4825e4637ebc935ed17b547d8c55a3</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>**Default:** *Builtin VNC server*</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>**Förval:** *Inbyggd VNC-server*</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:b5d4854fdabfb32ae40a0b295ddbe23c:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:b5d4854fdabfb32ae40a0b295ddbe23c</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Platform-specific information on how to configure the individual internal VNC server can be found in chapter :ref:`PlatformNotes` (sections :ref:`PlatformWindows` and :ref:`PlatformLinux`).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Plattformsspecifik information om hur du konfigurerar de interna VNC-servrarna finns i kapitlet :ref:`Plattformsspecifika anvisningar &lt;PlatformNotes&gt;` (avsnitten :ref:`Windows &lt;PlatformWindows&gt;` och :ref:`Linux &lt;PlatformLinux&gt;`).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:4c6403c3e04e555dd37214cd7ad8dc7b:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:4c6403c3e04e555dd37214cd7ad8dc7b</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>This section (only visible in advanced view mode) allows configuring what kind of additional session-specific information the Veyon Service provides as so called *session metadata*. This metadata can be used by Veyon Master for example as computer name or as computer UID role (see :guilabel:`Advanced settings` in :ref:`RefMaster`).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>I det här avsnittet, som bara visas i den avancerade vyn, kan du ange vilken ytterligare information om en session Veyon Service ska tillhandahålla som *sessionsmetadata*. Veyon Master kan till exempel använda dessa metadata som datornamn eller UID-roll för datorn (se :guilabel:`Avancerade inställningar` i :ref:`RefMaster`).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:ff4125ef844bcfd505a77d9f74734058:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:ff4125ef844bcfd505a77d9f74734058</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Environment variable name</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Miljövariabelns namn</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:4d5a687d19c7b314846e3c659c8a3d2c:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:4d5a687d19c7b314846e3c659c8a3d2c</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Registry key name</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Registernyckelns namn</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:650dca8724146fe0447d9e01a1a0b37c:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:650dca8724146fe0447d9e01a1a0b37c</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Master</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Veyon Master</seg>
+      </tuv>
+    </tu>
   </body>
 </tmx>
