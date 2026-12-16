@@ -8038,5 +8038,252 @@ Exempel: (R[0-9]*)-*</seg>
         <seg>Öppna Veyon Configurator och klicka på :guilabel:`Tillämpa` för att spara konfigurationen som migrerats under körning och tillämpa den permanent.</seg>
       </tuv>
     </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:f8035c5f524aaab56756dfd6650e28a2:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:f8035c5f524aaab56756dfd6650e28a2</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Use the :ref:`CommandLineInterface` to upgrade the configuration through the :ref:`upgrade command of the config module &lt;CLIConfigUpgrade&gt;`.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Använd :ref:`kommandoradsgränssnittet &lt;CommandLineInterface&gt;` för att uppgradera konfigurationen med :ref:`uppgraderingskommandot i config-modulen &lt;CLIConfigUpgrade&gt;`.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:62b08615d4018dcb3c29d8164b222971:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:62b08615d4018dcb3c29d8164b222971</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>If configuration keys are renamed, the old keys are always kept for compatibility reasons allowing to switch back to a previous version more easily. There'll be a clean up mechanism in a future release which will remove all legacy configuration keys.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om konfigurationsnycklar byter namn behålls de gamla av kompatibilitetsskäl. Det gör det enklare att återgå till en tidigare version. En framtida version får en rensningsfunktion som tar bort alla föråldrade konfigurationsnycklar.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:74fd5559ac4d953d1b014a884bbdbd60:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:74fd5559ac4d953d1b014a884bbdbd60</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Veyon 4.11 adds support for Wayland sessions on Linux through the new PipeWire VNC server plugin. Besides that, the 4.11 series contains numerous improvements for Veyon Master and the file transfer feature as well as extensive security hardening. The most notable changes up to Veyon 4.11.6 are:</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Veyon 4.11 ger Linux stöd för Wayland-sessioner via en ny PipeWire-insticksmodul för VNC-servern. Version 4.11 innehåller också många förbättringar av Veyon Master och filöverföringen samt omfattande säkerhetsförstärkningar. De viktigaste ändringarna till och med Veyon 4.11.6 är:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:d2061e83a133c58264b75d38082a22aa:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:d2061e83a133c58264b75d38082a22aa</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Wayland sessions are supported through the new VNC server plugin :guilabel:`Wayland VNC server (PipeWire/XDG Desktop Portal)` (4.11.0). Veyon Server automatically uses the VNC server plugin matching the session type (x11vnc for X11 sessions, PipeWire for Wayland sessions). The user's approval for sharing the screen can optionally be remembered across restarts (4.11.4). On KDE Plasma 6.3 or newer the approval can be granted in advance with the script ``/usr/share/veyon/veyon-preauth-kde.sh``.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Wayland-sessioner stöds via den nya VNC-serverinsticksmodulen :guilabel:`Wayland VNC-server (PipeWire/XDG Desktop Portal)` (4.11.0). Veyon Server väljer automatiskt en VNC-serverinsticksmodul som passar sessionstypen: x11vnc för X11-sessioner och PipeWire för Wayland-sessioner. Användarens godkännande av skärmdelning kan sparas mellan omstarter (4.11.4). I KDE Plasma 6.3 och senare kan du ge godkännandet i förväg genom att köra skriptet ``/usr/share/veyon/veyon-preauth-kde.sh``.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:7cc7e598da4fab680a01dd4975a0754d:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:7cc7e598da4fab680a01dd4975a0754d</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>The authentication of users (logon authentication) no longer uses a setuid helper program. Instead Veyon Server sends the request to Veyon Service via D-Bus, which passes it to the D-Bus-activated systemd service ``veyon-auth-helper.service`` (4.11.5). Since Veyon 4.11.6 authentication requests are limited per calling user.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Användarautentiseringen (inloggningsautentiseringen) använder inte längre ett setuid-hjälpprogram. I stället skickar Veyon Server begäran till Veyon Service via D-Bus. Tjänsten vidarebefordrar den till den D-Bus-aktiverade systemd-tjänsten ``veyon-auth-helper.service`` (4.11.5). Från och med Veyon 4.11.6 begränsas antalet autentiseringsbegäranden per användare som anropar tjänsten.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:bcca9f207587da38f28f31140dbc74fc:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:bcca9f207587da38f28f31140dbc74fc</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>The new :guilabel:`Grid sizing mode` setting allows choosing between full-length labels and maximized thumbnails with truncated labels (4.11.4).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den nya inställningen :guilabel:`Rutnätsstorlek` låter dig välja mellan att visa fullständiga namn, vilket förminskar miniatyrbilderna, och att visa största möjliga miniatyrbilder med förkortade namn (4.11.4).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:2d7275e2f2da75759e507dc826117b77:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:2d7275e2f2da75759e507dc826117b77</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>The new display label :guilabel:`Computer and user name` is available (4.11.5).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Från och med Veyon 4.11.5 kan texten :guilabel:`Dator- och användarnamn` visas under miniatyrbilden.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:c2a4e89ac63dc230a626e6f83f80a870:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:c2a4e89ac63dc230a626e6f83f80a870</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>The identity entered by a user in a guest session is cached by Veyon Server until the session ends or the server is restarted. The new action :guilabel:`Identify users` asks users in guest sessions to identify themselves again (4.11.5).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Veyon Server lagrar tillfälligt den identitet som en användare anger i en gästsession. Identiteten behålls tills sessionen avslutas eller servern startas om. Den nya åtgärden :guilabel:`Identifiera användare` ber användare i gästsessioner att identifiera sig igen (4.11.5).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:92c80666799e26ebd10c377acc15d401:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:92c80666799e26ebd10c377acc15d401</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Source and destination directories can be chosen at runtime in the file transfer and file collect dialogs (4.11.0). The new option :guilabel:`Allow master to choose the destination directory` allows disabling this for distributed files (4.11.5).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>I dialogrutorna för filöverföring och filinsamling kan du välja käll- och målkatalog vid körning (4.11.0). Med det nya alternativet :guilabel:`Tillåt Veyon Master att välja målkatalog` kan du inaktivera valet av målkatalog för distribuerade filer (4.11.5).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:060f1b4ff44d706315731bb5f0ae3cbc:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:060f1b4ff44d706315731bb5f0ae3cbc</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>The synchronization of demo clients has been reworked and the default framebuffer update interval of the demo server has been reduced to 50 ms (4.11.1).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Synkroniseringen av demoklienterna har gjorts om, och demoserverns standardintervall för uppdatering av bildrutebufferten har kortats till 50 ms (4.11.1).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:db8bf229a49af7429588a68d887619f7:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:db8bf229a49af7429588a68d887619f7</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Rich text is sanitized before it is displayed: only allowed tags, only http(s) and mailto links and a limited length are accepted (4.11.6).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Formaterad text saneras innan den visas. Endast tillåtna taggar och länkar av typen http(s) eller mailto godtas, och textlängden är begränsad (4.11.6).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:0320e98f55e6e399e97b5df0ad88fd82:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:0320e98f55e6e399e97b5df0ad88fd82</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>The installer no longer blocks silent installations with message boxes and returns exit code 1 if importing the configuration via ``/ApplyConfig`` failed and 740 if it is run without administrator privileges (4.11.6).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Installationsprogrammet blockerar inte längre tysta installationer med meddelanderutor. Det returnerar avslutningskod 1 om konfigurationen inte kunde importeras via ``/ApplyConfig`` och kod 740 om installationsprogrammet körs utan administratörsbehörighet (4.11.6).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:872e230400c739aeb03721e8f7801beb:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:872e230400c739aeb03721e8f7801beb</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>HTTPS with Qt 6.8 or newer has been fixed. TLS 1.3 is enforced and the full certificate chain is loaded (4.11.6).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>HTTPS-stödet för Qt 6.8 och senare har rättats. TLS 1.3 används alltid och hela certifikatkedjan läses in (4.11.6).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:4359fa1e7c2c104baf8301e94a604c7e:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:4359fa1e7c2c104baf8301e94a604c7e</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>The VNC and Veyon protocol handling has been hardened, e.g. through size limits for authentication messages.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Säkerheten i hanteringen av VNC- och Veyon-protokollen har stärkts, till exempel med storleksgränser för autentiseringsmeddelanden.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:c4c53dbc89cd2e8543661b119981f3e7:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:c4c53dbc89cd2e8543661b119981f3e7</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Feature workers have to authenticate when connecting to Veyon Server.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Funktionsprocesser måste autentisera sig när de ansluter till Veyon Server.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:8c2ce6cb1fb2bcf624ebefe794b1034a:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:8c2ce6cb1fb2bcf624ebefe794b1034a</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Path traversal in file transfers and unsafe truncation of files via symbolic links or reparse points are prevented (4.11.5).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Katalogtraversering vid filöverföring förhindras, liksom osäker trunkering av filer via symboliska länkar eller omdirigeringspunkter (4.11.5).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:777acae194fe7b608ef5280fd91c45f6:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:777acae194fe7b608ef5280fd91c45f6</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Since Veyon 4.11.5 plugins and add-ons are only loaded if they have been built for exactly the same Veyon version (major, minor and patch version). Otherwise the message "plugin … is incompatible with this Veyon version and was not loaded" is logged. Therefore always upgrade add-ons together with Veyon.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Från och med Veyon 4.11.5 läses insticksmoduler och tillägg bara in om de har byggts för exakt samma Veyon-version, inklusive huvud-, del- och korrigeringsversion. Annars loggas meddelandet "plugin … is incompatible with this Veyon version and was not loaded". Uppgradera därför alltid tilläggen samtidigt med Veyon.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:998aa005cd6f91e9b392453ba7bc1902:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:998aa005cd6f91e9b392453ba7bc1902</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Since Veyon 4.11.1 all configuration migration steps are executed when upgrading across several minor versions. Previously only the first step was executed.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Från och med Veyon 4.11.1 utförs alla konfigurationsmigreringar när du uppgraderar över flera delversioner. Tidigare utfördes bara det första migreringssteget.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="o:veyon-solutions:p:veyon:r:admin-manual:s:7645a9990df8daced92bfbbd59d4d3e9:l:sv">
+      <prop type="project">Veyon</prop>
+      <prop type="resource">admin-manual</prop>
+      <prop type="source-string-id">o:veyon-solutions:p:veyon:r:admin-manual:s:7645a9990df8daced92bfbbd59d4d3e9</prop>
+      <prop type="verification-status">reviewed-and-read-back</prop>
+      <prop type="verified-date">2026-12-16</prop>
+      <tuv xml:lang="en">
+        <seg>Since</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Från</seg>
+      </tuv>
+    </tu>
   </body>
 </tmx>
