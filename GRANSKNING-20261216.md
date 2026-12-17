@@ -1,13 +1,15 @@
 # Granskade svenska ord den 16 december 2026
 
+> Filnamnen nedan gäller den ursprungliga granskningen. Hitta de sammanslagna filerna i [projektregistret](projekt/README.md) eller [filkartan](projekt/filkarta.tsv).
+
 **Uppdatering den 17 december**
 Efter 18 ersatta översättningar återstår 1 339 ordpar i dessa filer, varav 251 i Veyon och 82 i OctoPrint. [Se det nya urvalet](GRANSKNING-20261217.md). Antalen nedan avser ursprungsutgåvan.
 
-Samlingen innehöll 1 357 engelska källtexter med svenska enordsöversättningar i 16 projekt. Engelskan används för uppslag. Projektnamn och gransknings-ID hör till metadata. Importera antingen PO eller TMX för respektive projekt i Ordverk. Varje format innehåller samma par och projektkontext.
+Samlingen innehöll 1 357 engelska källtexter med svenska enordsöversättningar i 16 projekt. Engelskan används för uppslag. Projektnamn och gransknings-ID hör till metadata.
 
 Underlaget är [yeager/translations vid 6f7137701](https://github.com/yeager/translations/tree/6f7137701a8dee3f067daa135d273346d094cea0/Transifex). 712 par har statusen `manually-reviewed` i TMX. För de övriga 645 stämmer den svenska texten i granskningsbeslutet med den efterföljande avläsningen. Kontrollsumman avser källfilen vid den angivna revisionen. Vid upprepningar sparas ett belägg per ordpar och projekt. Inga automatiska konsensusvärden har tilldelats.
 
-| Filnamn utan ändelse | Ordpar |
+| Tidigare filnamn utan ändelse | Ordpar |
 | --- | ---: |
 | `sv-transifex-deepin-album-ord-20261216` | 3 |
 | `sv-transifex-deepin-editor-ord-20261216` | 13 |

@@ -1,12 +1,14 @@
 # Granskade svenska översättningar den 17 december 2026
 
-Nedan finns 3 013 ordpar i 25 minnen. Importera varje fil som antingen PO eller TMX. Samma par och kontexter finns i CSV och TBX under reviewed/glossaries i swedish-foss-terminology. Välj kontext om källtexten har flera betydelser.
+> Filnamnen nedan gäller den ursprungliga granskningen. Hitta de sammanslagna filerna i [projektregistret](projekt/README.md) eller [filkartan](projekt/filkarta.tsv).
+
+Nedan finns 3 013 ordpar i 25 minnen. Samma par och kontexter finns i CSV och TBX under reviewed/glossaries i swedish-foss-terminology. Välj kontext om källtexten har flera betydelser.
 
 Urvalet kommer från [yeager/translations](https://github.com/yeager/translations/tree/3bfb3e1c99d1c25595c7101a18a721f7644fa9db) och [senare granskningar](https://github.com/yeager/translations/tree/79997ca9e2c295533ace6d7f2d97bbd6d65cb7be). Varje ordpar hänvisar till en granskningspost. Statusen reviewed-source avser underlaget, inte plattformens formella godkännande.
 
 I äldre enordsminnen har 18 översatta strängar utgått efter nya beslut för Veyon och OctoPrint. Därmed återstår 1 339 äldre ordpar och det sammanlagda antalet är 4 352. Dessutom har 977 segment i nio befintliga minnen uppdaterats efter kontroll av källtext, ID och den nya svenska texten. Daterade historiska ögonblicksbilder från tidigare omgångar har lämnats kvar.
 
-| Filnamn utan ändelse | Ordpar |
+| Tidigare filnamn utan ändelse | Ordpar |
 | --- | ---: |
 | `sv-granskning-0ad-tillagg-20261217` | 68 |
 | `sv-granskning-audacity4-20261217` | 478 |
