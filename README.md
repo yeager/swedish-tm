@@ -1,63 +1,61 @@
-# Svenska översättningsminnen
+# Swedish translation memories
 
-Här finns engelska källtexter och svenska översättningar för fri programvara.
-Använd minnena i [Ordverk](https://github.com/yeager/ordverk) för att hitta
-tidigare översättningar och jämföra hur en term används i olika program.
+Use these English–Swedish translation memories to look up previous translations
+and compare how projects translate the same source text in different contexts.
 
-## [Hitta ditt projekt i registret](projekt/README.md)
+## [Find a project](projekt/README.md)
 
-Varje projekt har ett samlat TMX-minne. Välj exempelvis
-[Stellarium](sv-stellarium.tmx), [LMMS](projekt/sv-lmms.tmx),
-[OpenCloud](projekt/sv-opencloud.tmx), [0 A.D.](projekt/sv-0ad.tmx)
-eller [Home Assistant](projekt/sv-home-assistant.tmx).
+Choose a TMX file for the full project memory, or a PO file for a smaller
+selection of reviewed word pairs. In [Ordverk](https://github.com/yeager/ordverk),
+open the import menu and select the file as a translation memory.
 
-- I projektroten ligger de 15 filer som Ordverk hämtar automatiskt.
-  Övriga minnen ligger i [projekt/](projekt/). Där finns också en
-  [filkarta för äldre filnamn](projekt/filkarta.tsv).
-- I [po/](po/) finns de 4 352 granskade ordparen som separata PO-exporter,
-  en per projekt. Välj TMX för hela minnet eller PO för enbart urvalet.
-  [CSV och TBX](https://github.com/yeager/swedish-foss-terminology/tree/main/reviewed)
-  finns i termbanken.
-- Öppna importmenyn i Ordverk och välj filen som översättningsminne.
-  Samma källtext kan behöva olika svenska översättningar beroende på
-  sammanhang och pluralform.
+| Project | Translation memory |
+| --- | --- |
+| Stellarium | [sv-stellarium.tmx](sv-stellarium.tmx) |
+| LMMS | [sv-lmms.tmx](projekt/sv-lmms.tmx) |
+| OpenCloud | [sv-opencloud.tmx](projekt/sv-opencloud.tmx) |
+| 0 A.D. | [sv-0ad.tmx](projekt/sv-0ad.tmx) |
+| Home Assistant | [sv-home-assistant.tmx](projekt/sv-home-assistant.tmx) |
 
-## Sammanslagning efter version 1.1.36
+## [Version 1.1.37](https://github.com/yeager/swedish-tm/releases/tag/v1.1.37)
 
-De 596 TMX-filerna har samlats i **179 TMX-filer** och de 41 PO-filerna i
-**31 PO-filer**. Stellariums 84 filer har blivit en med 54 361 unika
-uppslag i Ordverk. Totalt 77 projektminnen har fått ytterligare poster från det gemensamma
-[Transifex-minnet](sv-transifex-reviewed.tmx). Samlingsminnen och
-projektminnen kan därför överlappa.
+The project layout replaces 596 TMX files with **179 TMX files** and 41 PO
+files with **31 PO files**. The [file map](projekt/filkarta.tsv) lists all
+previous paths and their replacements. For example, the 84 Stellarium files
+now form one memory with 54,361 distinct entries in Ordverk.
 
-Identiska översättningsenheter i de sammanslagna filerna har rensats bort som dubbletter.
-Olika översättningar och sammanhang finns kvar. Vid ID-krockar anger
-`x-original-tuid` det tidigare ID:t. Äldre översättningar kan förekomma
-bredvid senare rättelser. Kontrollera källan när flera alternativ finns.
+- The 15 memories that Ordverk downloads automatically keep their original
+  paths in the repository root.
+- [projekt/](projekt/) contains the other 164 memories. We added missing
+  entries from the [shared Transifex memory](sv-transifex-reviewed.tmx) to
+  77 project memories, so the collections overlap.
+- [po/](po/) contains 4,352 reviewed word pairs. For CSV and TBX glossaries,
+  see [Swedish FOSS Terminology](https://github.com/yeager/swedish-foss-terminology/tree/main/reviewed).
 
-Lägg framtida rättelser och tillägg i projektets befintliga fil.
-[De ursprungliga filerna](https://github.com/yeager/swedish-tm/tree/4f686f9eab357fbd4494b9c284218e2638cc4f57)
-finns kvar i historiken.
+The merge removed duplicate translation units and retained alternative
+translations, contexts and plural forms. Where IDs collided, the original ID
+is available in `x-original-tuid`. Check the source and context before choosing
+between historical translations and later corrections.
 
-## [Utgåva 1.1.36](https://github.com/yeager/swedish-tm/releases/tag/v1.1.36) · 17 december 2026
+## Installation
 
-- De 41 samlingarna från 16–17 december innehåller 4 352 granskade ordpar.
-  Av dessa tillkom 3 013 i 25 samlingar den 17 december.
-- Ytterligare 977 översättningar i nio äldre minnen uppdaterades mot
-  [granskade översättningar](https://github.com/yeager/translations).
-- Vid prov med Ordverk 0.7 lästes 1 322 832 poster ur 588 TMX-filer.
-  Siffran inkluderar överlappningar mellan filer och historiska versioner.
-  Åtta tomma TMX-filer saknade översättningsenheter.
+With the [Debian repository](https://github.com/yeager/debian-repo) enabled,
+run `sudo apt update` followed by `sudo apt install swedish-tm`. On Fedora,
+enable the [RPM repository](https://github.com/yeager/rpm-repo) and run
+`sudo dnf install --refresh swedish-tm`.
 
-Efter utgåvan har [minnet för 0 A.D.](projekt/sv-0ad.tmx)
-uppdaterats till och med rad 3 300 i granskningsunderlaget.
-Vid [den uppdateringen](https://github.com/yeager/swedish-tm/commit/3056318e0d9867e12368d9a64f61ed476329dec8)
-läste Ordverk in 3 291 poster ur filen.
+Both packages use revision **20261217-2** and install the new layout under
+`/usr/share/swedish-tm/`. Update any custom import paths using the file map.
+If you previously imported several batches manually, check for overlapping
+entries before importing the consolidated memory.
 
-## Installation av version 1.1.36
+## Review history
 
-Med [Debianförrådet](https://github.com/yeager/debian-repo) aktiverat kör du
-`sudo apt install swedish-tm`. På Fedora 44 använder du
-[RPM-förrådet](https://github.com/yeager/rpm-repo) och `sudo dnf install swedish-tm`.
-Paketen innehåller den äldre filindelningen i `/usr/share/swedish-tm/`.
-Hämta de sammanslagna filerna från [projektregistret](projekt/README.md).
+The [December 16](GRANSKNING-20261216.md) and [December 17](GRANSKNING-20261217.md)
+reviews document the sources of the word pairs and 977 corrections across nine
+existing memories. The [0 A.D. update](https://github.com/yeager/swedish-tm/commit/3056318e0d9867e12368d9a64f61ed476329dec8)
+covers review rows through 3,300.
+
+For earlier filenames and snapshots, see the
+[tree before consolidation](https://github.com/yeager/swedish-tm/tree/4f686f9eab357fbd4494b9c284218e2638cc4f57).
+Please add future corrections to the existing project file.

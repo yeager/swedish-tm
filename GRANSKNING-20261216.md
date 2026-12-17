@@ -1,15 +1,20 @@
-# Granskade svenska ord den 16 december 2026
+# Swedish translation review, December 16, 2026
 
-> Filnamnen nedan gäller den ursprungliga granskningen. Hitta de sammanslagna filerna i [projektregistret](projekt/README.md) eller [filkartan](projekt/filkarta.tsv).
+The table uses the original filenames. See the [project index](projekt/README.md)
+or the [file map](projekt/filkarta.tsv) for the consolidated files.
 
-**Uppdatering den 17 december**
-Efter 18 ersatta översättningar återstår 1 339 ordpar i dessa filer, varav 251 i Veyon och 82 i OctoPrint. [Se det nya urvalet](GRANSKNING-20261217.md). Antalen nedan avser ursprungsutgåvan.
+The original selection contained 1,357 English source strings with single-word
+Swedish translations from 16 projects. The [December 17 review](GRANSKNING-20261217.md)
+superseded 18 translations, leaving 1,339 pairs, including 251 for Veyon and
+82 for OctoPrint. The table shows the original counts.
 
-Samlingen innehöll 1 357 engelska källtexter med svenska enordsöversättningar i 16 projekt. Engelskan används för uppslag. Projektnamn och gransknings-ID hör till metadata.
+The [source snapshot](https://github.com/yeager/translations/tree/6f7137701a8dee3f067daa135d273346d094cea0/Transifex)
+contains 712 pairs marked `manually-reviewed` in TMX. For the other 645,
+the Swedish review decision matched the subsequent readback. The checksum
+identifies the source file at that revision. We kept one reference per pair
+and project and assigned no automatic consensus scores.
 
-Underlaget är [yeager/translations vid 6f7137701](https://github.com/yeager/translations/tree/6f7137701a8dee3f067daa135d273346d094cea0/Transifex). 712 par har statusen `manually-reviewed` i TMX. För de övriga 645 stämmer den svenska texten i granskningsbeslutet med den efterföljande avläsningen. Kontrollsumman avser källfilen vid den angivna revisionen. Vid upprepningar sparas ett belägg per ordpar och projekt. Inga automatiska konsensusvärden har tilldelats.
-
-| Tidigare filnamn utan ändelse | Ordpar |
+| Original filename without extension | Word pairs |
 | --- | ---: |
 | `sv-transifex-deepin-album-ord-20261216` | 3 |
 | `sv-transifex-deepin-editor-ord-20261216` | 13 |
@@ -28,15 +33,24 @@ Underlaget är [yeager/translations vid 6f7137701](https://github.com/yeager/tra
 | `sv-transifex-qgis-ord-20261216` | 44 |
 | `sv-transifex-veyon-ord-20261216` | 268 |
 
-Tre tidigare tomma granskningsminnen har fått belagda ordpar för eopkg, Midnight Commander och qBittorrent. Åtta tomma granskningsfiler utan lämpliga verifierade ordpar har lämnats oförändrade.
+We populated three empty review memories for eopkg, Midnight Commander
+and qBittorrent. Eight files had no suitable verified pairs at the time.
+We restored the closing TMX tag in Stellarium and moved the closing body
+tag past the final 300 entries in the shared Transifex memory. These structural
+repairs left the segment text unchanged.
 
-I Stellariums samlade granskning har sluttaggen för TMX återställts. I det gemensamma Transifex-minnet har sluttaggen för innehållsdelen flyttats efter de sista 300 posterna. Befintliga segmenttexter är oförändrade.
+## Existing memories
 
+We repaired character encoding in 13,456 Swedish Weblate segments. One also
+needed a factual correction. Another 109 local edits fixed wording, placeholders
+and closing tags. The `x-local-review` property distinguishes these edits from
+earlier platform readbacks. We did not submit the corrections to Weblate.
 
-## Granskning av befintliga minnen
+We followed [Språkrådet’s guidance on triple consonants](https://frageladan.isof.se/faqs/31080)
+at compound boundaries. For example, *källistan* has two consecutive l’s.
+Codes, tags, date formats and names require separate checks.
 
-I Weblate-minnet har 13 456 svenska segment med felaktigt avkodade tecken reparerats. Av de reparerade segmenten har ett också fått en separat sakrättning. Ytterligare 109 segment har rättats lokalt, bland annat för ordfel, trasiga platshållare och felaktiga sluttaggar i översatt text. Egenskapen `x-local-review` skiljer rättningen från en äldre avläsning hos översättningstjänsten. Rättningarna har inte skickats till tjänsten.
-
-[Språkrådets regel för tre lika konsonanter](https://frageladan.isof.se/faqs/31080) tillämpas vid ordledsgränser. Till exempel skrivs källistan med två l. Koder, taggar, datumformat och namn granskas separat.
-
-Samtliga 645 par från JSON har även kontrollerats mot respektive projekts `current-rows.json` vid samma revision. Fem äldre MuseScore-beslut utgick eftersom de hade ersatts. Återläsning visar att en text sparats. Det innebär inte att texten fått formell granskningsstatus i Transifex.
+We compared all 645 JSON pairs with each project's `current-rows.json` at
+the same revision and excluded five superseded MuseScore decisions.
+A readback confirms that the platform saved a translation. Formal Transifex
+review status requires separate confirmation.

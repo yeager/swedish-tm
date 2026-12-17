@@ -1,135 +1,135 @@
-# Retroaktiv synkning av Victron-termer
+# Synchronizing shared Victron terms
 
-Datum: 2026-11-28 · Home Assistant Core revision `1d07105b760c73093145526a51758938e87cc658` · samtliga mål API-sparade och återlästa.
+November 28, 2026 · Home Assistant Core 1d07105b760c73093145526a51758938e87cc658 · Verified through the Lokalise API.
 
-Victrons svenska manual använder **BatterySafe-läge** och **bulkladdning**. De två gemensamma termerna och samtliga åtta statusägare för varje term är synkade. Victrons svenska BMV-manual använder **djupaste urladdning** för batteriövervakningens historikvärde. Källorna: [BatterySafe-läge](https://www.victronenergy.com/media/pg/Quattro-II_2x_120V/sv/configuration.html), [bulkladdning](https://www.victronenergy.com/media/pg/Quattro-II_230V/sv/operation.html), [djupaste urladdning](https://www.victronenergy.com/upload/documents/Manual-VBC-12-24-48-EN-NL-FR-DE-ES-SE.pdf).
+Victron’s Swedish manual uses **BatterySafe-läge** and **bulkladdning**. Each shared term has eight synchronized state keys. The Swedish BMV manual uses **djupaste urladdning** for the historical battery monitor reading. See [BatterySafe-läge](https://www.victronenergy.com/media/pg/Quattro-II_2x_120V/sv/configuration.html), [bulkladdning](https://www.victronenergy.com/media/pg/Quattro-II_230V/sv/operation.html), [djupaste urladdning](https://www.victronenergy.com/upload/documents/Manual-VBC-12-24-48-EN-NL-FR-DE-ES-SE.pdf).
 
-## Fullnycklar
+## Full keys
 
 ### 828725945 · `component::victron_gx::entity::sensor::charger_state::state::battery_safe`
 
-- Källa: Battery Safe
-- Före: Battery Safe
-- Efter: BatterySafe-läge
-- Lokalise mål-ID: `8123038947`
-- Kommentar: BatteriSafe-läge är belagt i Victrons svenska manual; denna laddarstatus använder samma gemensamma term som alternator state.
+- Source: Battery Safe
+- Before: Battery Safe
+- After: BatterySafe-läge
+- Lokalise target ID: `8123038947`
+- **Review note** — The charger and alternator states use the same BatterySafe term from Victron’s Swedish manual.
 
 ### 828725974 · `component::victron_gx::entity::sensor::dcdc_state::state::battery_safe`
 
-- Källa: Battery Safe
-- Före: Battery Safe
-- Efter: BatterySafe-läge
-- Lokalise mål-ID: `8123040803`
-- Kommentar: BatteriSafe-läge är belagt i Victrons svenska manual; denna DC/DC-laddarstatus använder samma gemensamma term.
+- Source: Battery Safe
+- Before: Battery Safe
+- After: BatterySafe-läge
+- Lokalise target ID: `8123040803`
+- **Review note** — The DC/DC charger state uses the shared BatterySafe term from Victron’s Swedish manual.
 
 ### 828725946 · `component::victron_gx::entity::sensor::charger_state::state::bulk`
 
-- Källa: Bulk
-- Före: Bulkfas
-- Efter: Bulkladdning
-- Lokalise mål-ID: `8123039011`
-- Kommentar: Bulkladdning är Victrons svenska term för Bulk-steget; denna laddarstatus använder samma gemensamma term.
+- Source: Bulk
+- Before: Bulkfas
+- After: Bulkladdning
+- Lokalise target ID: `8123039011`
+- **Review note** — The charger state uses Victron’s Swedish term for the Bulk stage.
 
 ### 828725975 · `component::victron_gx::entity::sensor::dcdc_state::state::bulk`
 
-- Källa: Bulk
-- Före: Bulkfas
-- Efter: Bulkladdning
-- Lokalise mål-ID: `8123040867`
-- Kommentar: Bulkladdning är Victrons svenska term för Bulk-steget; denna DC/DC-laddarstatus använder samma gemensamma term.
+- Source: Bulk
+- Before: Bulkfas
+- After: Bulkladdning
+- Lokalise target ID: `8123040867`
+- **Review note** — The DC/DC charger state uses Victron’s Swedish term for the Bulk stage.
 
 ### 828726161 · `component::victron_gx::entity::sensor::inverter_state::state::battery_safe`
 
-- Källa: Battery Safe
-- Före: Battery Safe
-- Efter: BatterySafe-läge
-- Lokalise mål-ID: `8123052771`
-- Kommentar: Victrons svenska manual benämner funktionen BatterySafe-läge. Gemensam term synkas till alla åtta tillståndsägare.
+- Source: Battery Safe
+- Before: Battery Safe
+- After: BatterySafe-läge
+- Lokalise target ID: `8123052771`
+- **Review note** — Victron calls the feature BatterySafe-läge in Swedish. All eight state keys use the same term.
 
 ### 828726228 · `component::victron_gx::entity::sensor::multi_state::state::battery_safe`
 
-- Källa: Battery Safe
-- Före: Battery Safe
-- Efter: BatterySafe-läge
-- Lokalise mål-ID: `8123057059`
-- Kommentar: Victrons svenska manual benämner funktionen BatterySafe-läge. Gemensam term synkas till alla åtta tillståndsägare.
+- Source: Battery Safe
+- Before: Battery Safe
+- After: BatterySafe-läge
+- Lokalise target ID: `8123057059`
+- **Review note** — Victron calls the feature BatterySafe-läge in Swedish. All eight state keys use the same term.
 
 ### 828726313 · `component::victron_gx::entity::sensor::solarcharger_state::state::battery_safe`
 
-- Källa: Battery Safe
-- Före: Battery Safe
-- Efter: BatterySafe-läge
-- Lokalise mål-ID: `8123062499`
-- Kommentar: Victrons svenska manual benämner funktionen BatterySafe-läge. Gemensam term synkas till alla åtta tillståndsägare.
+- Source: Battery Safe
+- Before: Battery Safe
+- After: BatterySafe-läge
+- Lokalise target ID: `8123062499`
+- **Review note** — Victron calls the feature BatterySafe-läge in Swedish. All eight state keys use the same term.
 
 ### 828726508 · `component::victron_gx::entity::sensor::system_state::state::battery_safe`
 
-- Källa: Battery Safe
-- Före: Battery Safe
-- Efter: BatterySafe-läge
-- Lokalise mål-ID: `8123074979`
-- Kommentar: Victrons svenska manual benämner funktionen BatterySafe-läge. Gemensam term synkas till alla åtta tillståndsägare.
+- Source: Battery Safe
+- Before: Battery Safe
+- After: BatterySafe-läge
+- Lokalise target ID: `8123074979`
+- **Review note** — Victron calls the feature BatterySafe-läge in Swedish. All eight state keys use the same term.
 
 ### 828726658 · `component::victron_gx::entity::sensor::vebus_inverter_state::state::battery_safe`
 
-- Källa: Battery Safe
-- Före: Battery Safe
-- Efter: BatterySafe-läge
-- Lokalise mål-ID: `8123084579`
-- Kommentar: Victrons svenska manual benämner funktionen BatterySafe-läge. Gemensam term synkas till alla åtta tillståndsägare.
+- Source: Battery Safe
+- Before: Battery Safe
+- After: BatterySafe-läge
+- Lokalise target ID: `8123084579`
+- **Review note** — Victron calls the feature BatterySafe-läge in Swedish. All eight state keys use the same term.
 
 ### 836505136 · `component::victron_gx::common::battery_safe`
 
-- Källa: Battery Safe
-- Före: Battery Safe
-- Efter: BatterySafe-läge
-- Lokalise mål-ID: `8264144710`
-- Kommentar: Victrons svenska manual benämner funktionen BatterySafe-läge. Gemensam term synkas till alla åtta tillståndsägare.
+- Source: Battery Safe
+- Before: Battery Safe
+- After: BatterySafe-läge
+- Lokalise target ID: `8264144710`
+- **Review note** — Victron calls the feature BatterySafe-läge in Swedish. All eight state keys use the same term.
 
 ### 828726162 · `component::victron_gx::entity::sensor::inverter_state::state::bulk`
 
-- Källa: Bulk
-- Före: Bulkfas
-- Efter: Bulkladdning
-- Lokalise mål-ID: `8123052835`
-- Kommentar: Victrons svenska manual använder bulkladdning/bulkläge för laddarens Bulk-steg. Bulkladdning är mer etablerat och begripligt än blandformen Bulkfas; gemensam term synkas till alla åtta tillståndsägare.
+- Source: Bulk
+- Before: Bulkfas
+- After: Bulkladdning
+- Lokalise target ID: `8123052835`
+- **Review note** — Victron uses bulkladdning and bulkläge in Swedish. Bulkladdning is clearer than Bulkfas. All eight state keys use the same term.
 
 ### 828726229 · `component::victron_gx::entity::sensor::multi_state::state::bulk`
 
-- Källa: Bulk
-- Före: Bulkfas
-- Efter: Bulkladdning
-- Lokalise mål-ID: `8123057123`
-- Kommentar: Victrons svenska manual använder bulkladdning/bulkläge för laddarens Bulk-steg. Bulkladdning är mer etablerat och begripligt än blandformen Bulkfas; gemensam term synkas till alla åtta tillståndsägare.
+- Source: Bulk
+- Before: Bulkfas
+- After: Bulkladdning
+- Lokalise target ID: `8123057123`
+- **Review note** — Victron uses bulkladdning and bulkläge in Swedish. Bulkladdning is clearer than Bulkfas. All eight state keys use the same term.
 
 ### 828726314 · `component::victron_gx::entity::sensor::solarcharger_state::state::bulk`
 
-- Källa: Bulk
-- Före: Bulkfas
-- Efter: Bulkladdning
-- Lokalise mål-ID: `8123062563`
-- Kommentar: Victrons svenska manual använder bulkladdning/bulkläge för laddarens Bulk-steg. Bulkladdning är mer etablerat och begripligt än blandformen Bulkfas; gemensam term synkas till alla åtta tillståndsägare.
+- Source: Bulk
+- Before: Bulkfas
+- After: Bulkladdning
+- Lokalise target ID: `8123062563`
+- **Review note** — Victron uses bulkladdning and bulkläge in Swedish. Bulkladdning is clearer than Bulkfas. All eight state keys use the same term.
 
 ### 828726509 · `component::victron_gx::entity::sensor::system_state::state::bulk`
 
-- Källa: Bulk
-- Före: Bulkfas
-- Efter: Bulkladdning
-- Lokalise mål-ID: `8123075043`
-- Kommentar: Victrons svenska manual använder bulkladdning/bulkläge för laddarens Bulk-steg. Bulkladdning är mer etablerat och begripligt än blandformen Bulkfas; gemensam term synkas till alla åtta tillståndsägare.
+- Source: Bulk
+- Before: Bulkfas
+- After: Bulkladdning
+- Lokalise target ID: `8123075043`
+- **Review note** — Victron uses bulkladdning and bulkläge in Swedish. Bulkladdning is clearer than Bulkfas. All eight state keys use the same term.
 
 ### 828726659 · `component::victron_gx::entity::sensor::vebus_inverter_state::state::bulk`
 
-- Källa: Bulk
-- Före: Bulkfas
-- Efter: Bulkladdning
-- Lokalise mål-ID: `8123084643`
-- Kommentar: Victrons svenska manual använder bulkladdning/bulkläge för laddarens Bulk-steg. Bulkladdning är mer etablerat och begripligt än blandformen Bulkfas; gemensam term synkas till alla åtta tillståndsägare.
+- Source: Bulk
+- Before: Bulkfas
+- After: Bulkladdning
+- Lokalise target ID: `8123084643`
+- **Review note** — Victron uses bulkladdning and bulkläge in Swedish. Bulkladdning is clearer than Bulkfas. All eight state keys use the same term.
 
 ### 836505139 · `component::victron_gx::common::bulk`
 
-- Källa: Bulk
-- Före: Bulkfas
-- Efter: Bulkladdning
-- Lokalise mål-ID: `8264144902`
-- Kommentar: Victrons svenska manual använder bulkladdning/bulkläge för laddarens Bulk-steg. Bulkladdning är mer etablerat och begripligt än blandformen Bulkfas; gemensam term synkas till alla åtta tillståndsägare.
+- Source: Bulk
+- Before: Bulkfas
+- After: Bulkladdning
+- Lokalise target ID: `8264144902`
+- **Review note** — Victron uses bulkladdning and bulkläge in Swedish. Bulkladdning is clearer than Bulkfas. All eight state keys use the same term.

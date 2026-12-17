@@ -1,14 +1,23 @@
-# Granskade svenska översättningar den 17 december 2026
+# Swedish translation review, December 17, 2026
 
-> Filnamnen nedan gäller den ursprungliga granskningen. Hitta de sammanslagna filerna i [projektregistret](projekt/README.md) eller [filkartan](projekt/filkarta.tsv).
+The table uses the original filenames. See the [project index](projekt/README.md)
+or the [file map](projekt/filkarta.tsv) for the consolidated files.
 
-Nedan finns 3 013 ordpar i 25 minnen. Samma par och kontexter finns i CSV och TBX under reviewed/glossaries i swedish-foss-terminology. Välj kontext om källtexten har flera betydelser.
+The 25 batches contain 3,013 word pairs. The same pairs and contexts are
+available in [CSV and TBX](https://github.com/yeager/swedish-foss-terminology/tree/main/reviewed/glossaries).
+Use the context to distinguish different meanings of the same source string.
 
-Urvalet kommer från [yeager/translations](https://github.com/yeager/translations/tree/3bfb3e1c99d1c25595c7101a18a721f7644fa9db) och [senare granskningar](https://github.com/yeager/translations/tree/79997ca9e2c295533ace6d7f2d97bbd6d65cb7be). Varje ordpar hänvisar till en granskningspost. Statusen reviewed-source avser underlaget, inte plattformens formella godkännande.
+The selection draws on the [first review](https://github.com/yeager/translations/tree/3bfb3e1c99d1c25595c7101a18a721f7644fa9db)
+and [later reviews](https://github.com/yeager/translations/tree/79997ca9e2c295533ace6d7f2d97bbd6d65cb7be).
+Each pair links to a review record. The `reviewed-source` label describes
+the evidence used for the selection. Platform approval is a separate status.
 
-I äldre enordsminnen har 18 översatta strängar utgått efter nya beslut för Veyon och OctoPrint. Därmed återstår 1 339 äldre ordpar och det sammanlagda antalet är 4 352. Dessutom har 977 segment i nio befintliga minnen uppdaterats efter kontroll av källtext, ID och den nya svenska texten. Daterade historiska ögonblicksbilder från tidigare omgångar har lämnats kvar.
+New Veyon and OctoPrint decisions superseded 18 earlier entries. The remaining
+1,339 pairs bring the combined total to 4,352. We also verified source text,
+ID and Swedish target for 977 updates in nine existing memories. Dated snapshots
+were preserved at the time of review.
 
-| Tidigare filnamn utan ändelse | Ordpar |
+| Original filename without extension | Word pairs |
 | --- | ---: |
 | `sv-granskning-0ad-tillagg-20261217` | 68 |
 | `sv-granskning-audacity4-20261217` | 478 |
@@ -36,4 +45,6 @@ I äldre enordsminnen har 18 översatta strängar utgått efter nya beslut för 
 | `sv-granskning-0ad-slut-20261217` | 191 |
 | `sv-granskning-parted-slut-20261217` | 36 |
 
-De två sista filerna hämtar ord från [granskningar vid eca31f2](https://github.com/yeager/translations/tree/eca31f2bcc7caf3caf2f77c850f1e55537cb0a6f). För 0 A.D. har ID och båda segmenten jämförts med projektets TMX. För Parted används kontrollerade rader som även förekommer i den granskade PO-filen.
+The last two batches use [the final review snapshot](https://github.com/yeager/translations/tree/eca31f2bcc7caf3caf2f77c850f1e55537cb0a6f).
+For 0 A.D. we checked the ID and both segments against the project TMX.
+The Parted selection uses verified rows also present in the reviewed PO file.

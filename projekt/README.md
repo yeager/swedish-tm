@@ -1,9 +1,9 @@
-# Projektregister
+# Project index
 
-Välj TMX för hela projektminnet. PO innehåller ett mindre urval granskade ordpar.
-[Filkartan](filkarta.tsv) visar var varje tidigare fil hamnade.
+Choose TMX for the full project memory or PO for a selection of reviewed word pairs.
+Use the [file map](filkarta.tsv) to look up previous filenames.
 
-| Projekt eller samling | Minne | Ordpar |
+| Project or collection | Memory | Word pairs |
 | --- | --- | --- |
 | 0ad | [TMX](sv-0ad.tmx) | [PO](../po/sv-0ad.po) |
 | ampache | [TMX](sv-ampache.tmx) | – |
