@@ -1,10 +1,10 @@
 # Granskade svenska översättningar den 17 december 2026
 
-Nedan finns 2 786 ordpar i 23 minnen. Importera varje fil som antingen PO eller TMX. Samma par och kontexter finns i CSV och TBX under reviewed/glossaries i swedish-foss-terminology. Välj kontext om källtexten har flera betydelser.
+Nedan finns 3 013 ordpar i 25 minnen. Importera varje fil som antingen PO eller TMX. Samma par och kontexter finns i CSV och TBX under reviewed/glossaries i swedish-foss-terminology. Välj kontext om källtexten har flera betydelser.
 
 Urvalet kommer från [yeager/translations](https://github.com/yeager/translations/tree/3bfb3e1c99d1c25595c7101a18a721f7644fa9db) och [senare granskningar](https://github.com/yeager/translations/tree/79997ca9e2c295533ace6d7f2d97bbd6d65cb7be). Varje ordpar hänvisar till en granskningspost. Statusen reviewed-source avser underlaget, inte plattformens formella godkännande.
 
-I äldre enordsminnen har 18 översatta strängar utgått efter nya beslut för Veyon och OctoPrint. Därmed återstår 1 339 äldre ordpar och det sammanlagda antalet är 4 125. Dessutom har 977 segment i nio befintliga minnen uppdaterats efter kontroll av källtext, ID och den nya svenska texten. Daterade historiska ögonblicksbilder från tidigare omgångar har lämnats kvar.
+I äldre enordsminnen har 18 översatta strängar utgått efter nya beslut för Veyon och OctoPrint. Därmed återstår 1 339 äldre ordpar och det sammanlagda antalet är 4 352. Dessutom har 977 segment i nio befintliga minnen uppdaterats efter kontroll av källtext, ID och den nya svenska texten. Daterade historiska ögonblicksbilder från tidigare omgångar har lämnats kvar.
 
 | Filnamn utan ändelse | Ordpar |
 | --- | ---: |
@@ -31,3 +31,7 @@ I äldre enordsminnen har 18 översatta strängar utgått efter nya beslut för 
 | `sv-granskning-veyon-20261217` | 77 |
 | `sv-granskning-wikijs-20261217` | 114 |
 | `sv-granskning-wikijs-tillagg-20261217` | 135 |
+| `sv-granskning-0ad-slut-20261217` | 191 |
+| `sv-granskning-parted-slut-20261217` | 36 |
+
+De två sista filerna hämtar ord från [granskningar vid eca31f2](https://github.com/yeager/translations/tree/eca31f2bcc7caf3caf2f77c850f1e55537cb0a6f). För 0 A.D. har ID och båda segmenten jämförts med projektets TMX. För Parted används kontrollerade rader som även förekommer i den granskade PO-filen.
