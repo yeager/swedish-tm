@@ -18192,5 +18192,265 @@
         <seg>Kräv att användaren utför en åtgärd vid inloggning. ”Verifiera e-postadress” skickar ett verifieringsmeddelande. ”Uppdatera profil” kräver att användaren anger nya personuppgifter. ”Uppdatera lösenord” kräver att användaren anger ett nytt lösenord. ”Konfigurera engångslösenord (OTP)” kräver att användaren konfigurerar en mobil engångslösenordsgenerator.</seg>
       </tuv>
     </tu>
+    <tu tuid="6d8aebe4e275e2ed54975322">
+      <prop type="context">Keycloak Admin UI · requestObjectSignatureAlgorithmHelp</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235145990</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">6d8aebe4e275e2ed549753224a04d86900ee6996914bb32cfcffc19d98595fa7</prop>
+      <tuv xml:lang="en">
+        <seg>JWA algorithm used to sign/authenticate an OIDC request object sent in the 'request' or 'request_uri' parameter. Asymmetric algorithms use a client private key to sign the request object; HS algorithms use the client secret to create an HMAC of the request object. If set to 'any', the request object can use any algorithm (including 'none').</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>JWA-algoritm som används för att signera eller autentisera ett OIDC-förfrågningsobjekt som skickas i parametern ”request” eller ”request_uri”. Asymmetriska algoritmer använder klientens privata nyckel för att signera förfrågningsobjektet, medan HS-algoritmer använder klienthemligheten för att skapa en HMAC av det. Om värdet är ”any” kan förfrågningsobjektet använda vilken algoritm som helst, även ”none”.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e0f9a4e44123e487f0e27993">
+      <prop type="context">Keycloak Admin UI · deleteEvents</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235145992</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">e0f9a4e44123e487f0e279933e4b65d6408dfc3eb4a52a61cce6b7f089b8dd6b</prop>
+      <tuv xml:lang="en">
+        <seg>Clear events</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rensa händelser</seg>
+      </tuv>
+    </tu>
+    <tu tuid="72f14e98838edee626bf5478">
+      <prop type="context">Keycloak Admin UI · termsOfServiceUrlHelp</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235145993</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">72f14e98838edee626bf5478a43372843328de74aeb481467c4ed5a299887624</prop>
+      <tuv xml:lang="en">
+        <seg>URL that the Relying Party Client provides to the End-User to read about the Relying Party's terms of service</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>URL som den förlitande parten tillhandahåller slutanvändaren för att läsa om den förlitande partens användarvillkor</seg>
+      </tuv>
+    </tu>
+    <tu tuid="24c0eb934dfdd43d4276ebc6">
+      <prop type="context">Keycloak Admin UI · useJwksUrlHelp</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235145996</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">24c0eb934dfdd43d4276ebc63f506afce70a6e15949e8e8a5ecb5cd30a2759a8</prop>
+      <tuv xml:lang="en">
+        <seg>If the switch is ON, identity provider public keys are downloaded from a given JWKS URL. The result is great flexibility because new keys are downloaded again when the identity provider generates a new keypair. If the switch is OFF, a public key (or certificate) from the Keycloak database is used; therefore, when the identity provider keypair changes, you again need to import the new key to the Keycloak database.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Om alternativet är aktiverat hämtas identitetsleverantörens publika nycklar från en angiven JWKS-URL. Det ger stor flexibilitet eftersom nya nycklar hämtas när identitetsleverantören skapar ett nytt nyckelpar. Om alternativet är inaktiverat används en publik nyckel eller ett certifikat från Keycloaks databas. När identitetsleverantörens nyckelpar ändras måste du därför importera den nya nyckeln till Keycloaks databas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e648702f29dc164ef28c7984">
+      <prop type="context">Keycloak Admin UI · downloadAdaptorTitle</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235145997</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">e648702f29dc164ef28c79844d715581ab931d15da417bf589823153f149296f</prop>
+      <tuv xml:lang="en">
+        <seg>Download adaptor configs</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Hämta adapterkonfigurationer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f7220e66e7064bfe6e2ba390">
+      <prop type="context">Keycloak Admin UI · keysFilter.PASSIVE</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235145999</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">f7220e66e7064bfe6e2ba390f43d70accf2085b8a2b53f48b2ffbaa8e758fcc3</prop>
+      <tuv xml:lang="en">
+        <seg>Passive keys</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Passiva nycklar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="06b4d49c80b95290a8680aeb">
+      <prop type="context">Keycloak Admin UI · scopeTypeHelp</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146001</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">06b4d49c80b95290a8680aeb1b9fde77416c1c673c5ce4032d0da94cf809a864</prop>
+      <tuv xml:lang="en">
+        <seg>Determines how the client scope is assigned to new clients. Default scopes are automatically included in token requests. Optional scopes are only included when explicitly requested. None means the scope must be manually added to each client.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Avgör hur klientomfånget tilldelas nya klienter. Standardomfång inkluderas automatiskt i tokenbegäranden. Valfria omfång inkluderas endast när de uttryckligen begärs. ”Inget” innebär att omfånget måste läggas till manuellt för varje klient.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="00bb87bedc83f99a8f201e1d">
+      <prop type="context">Keycloak Admin UI · copyFlowSuccess</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146004</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">00bb87bedc83f99a8f201e1d719c2478f84537ec9bf44802c885f76f0481538f</prop>
+      <tuv xml:lang="en">
+        <seg>Flow successfully duplicated</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Flödet har duplicerats</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d4a8176a47b976a21eef0db6">
+      <prop type="context">Keycloak Admin UI · realmId</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146010</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">d4a8176a47b976a21eef0db687fd987be9520fb72cc90556983ac947cd7672ad</prop>
+      <tuv xml:lang="en">
+        <seg>Realm ID</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Realm-ID</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b07a93ae9984514ed90b4cd4">
+      <prop type="context">Keycloak Admin UI · eventTypes.PERMISSION_TOKEN_ERROR.description</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146011</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">b07a93ae9984514ed90b4cd4c1dff23d685a870b66a5d5c4e39ca2b5969700fc</prop>
+      <tuv xml:lang="en">
+        <seg>Permission token error</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Fel i behörighetstoken</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c6d4e4ccb6ba4ac7bd5c5e23">
+      <prop type="context">Keycloak Admin UI · ldapRolesDn</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146015</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">c6d4e4ccb6ba4ac7bd5c5e230bb9958a13cbe81c0256f0d1211eccc31dfc296c</prop>
+      <tuv xml:lang="en">
+        <seg>LDAP roles DN</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>DN för LDAP-roller</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3a2924b911ce98d9d1da223c">
+      <prop type="context">Keycloak Admin UI · requestObjectRequired</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146017</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">3a2924b911ce98d9d1da223c3a3d1a4b0817879b15216acd8807f0b781db7685</prop>
+      <tuv xml:lang="en">
+        <seg>Request object required</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Förfrågningsobjekt krävs</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4b3cfe29dcc5a4fbe39b5033">
+      <prop type="context">Keycloak Admin UI · protocolHelp</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146018</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">4b3cfe29dcc5a4fbe39b5033d4f23c8658c84b82c08d81b75ff2421ca970f739</prop>
+      <tuv xml:lang="en">
+        <seg>SSO protocol configuration supplied by this client scope</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>SSO-protokollkonfiguration som tillhandahålls av det här klientomfånget</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3fa16d444a84554d2caf969d">
+      <prop type="context">Keycloak Admin UI · aggregate.attrs.tooltip</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146022</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">3fa16d444a84554d2caf969d2a7a562890c74d1d42a3d71efb096bec741a4d94</prop>
+      <tuv xml:lang="en">
+        <seg>Indicates if attribute values should be aggregated with the group attributes. If using OpenID Connect mapper the multivalued option needs to be enabled too in order to get all the values. Duplicated values are discarded and the order of values is not guaranteed with this option.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anger om attributvärden ska aggregeras med gruppattributen. Om du använder en OpenID Connect-mappare måste även alternativet för flervärdesattribut vara aktiverat för att alla värden ska hämtas. Dubblettvärden tas bort och värdenas ordning garanteras inte när det här alternativet används.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9305bd2eda0e9dda91e43ed2">
+      <prop type="context">Keycloak Admin UI · tokenDeleteError</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146028</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">9305bd2eda0e9dda91e43ed2b9ce81c5de0f38a93a9e895f8b6884c38df54274</prop>
+      <tuv xml:lang="en">
+        <seg>Could not delete initial access token: '{{error}}'</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Det gick inte att ta bort token för initial åtkomst: '{{error}}'</seg>
+      </tuv>
+    </tu>
+    <tu tuid="27835e88ba70a8fbc5ed6957">
+      <prop type="context">Keycloak Admin UI · eventTypes.REGISTER_NODE_ERROR.name</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146029</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">27835e88ba70a8fbc5ed695778b37965be9f6b8b0e2f419b02056da5630422b6</prop>
+      <tuv xml:lang="en">
+        <seg>Register node error</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Fel vid registrering av nod</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5fce7e7dc3e325ec96bb436f">
+      <prop type="context">Keycloak Admin UI · claimValue</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146032</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">5fce7e7dc3e325ec96bb436f939af961ca5a6440c891d9f749e7ac6da415f9f6</prop>
+      <tuv xml:lang="en">
+        <seg>Claim Value</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anspråksvärde</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f1d1ecb84dcfae33865289a2">
+      <prop type="context">Keycloak Admin UI · authenticationHelp</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146034</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">f1d1ecb84dcfae33865289a29405e92042d619bb9d5d32315d74a78556d71255</prop>
+      <tuv xml:lang="en">
+        <seg>This switch defines the type of OIDC client. When it is ON, the type is confidential access. When it is OFF, the type is public access.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Det här alternativet anger vilken typ av OIDC-klient det är. När det är aktiverat är klienten konfidentiell. När det är inaktiverat är klienten publik.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a3b00586a6fbde61aa63e4dc">
+      <prop type="context">Keycloak Admin UI · couldNotLinkIdP</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146037</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">a3b00586a6fbde61aa63e4dc229968e01ec7682832090f864e57d6fa670a01f3</prop>
+      <tuv xml:lang="en">
+        <seg>Could not link identity provider {{error}}</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Det gick inte att länka identitetsleverantören: {{error}}</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f86d0c5b49af1d050f0ebcaa">
+      <prop type="context">Keycloak Admin UI · otpPolicyPeriod</prop>
+      <prop type="review-status">reviewed-source</prop>
+      <prop type="x-review-id">235146038</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/main/Weblate/2026-12-19/keycloak/admin-ui-positions-2451-2500-review.json</prop>
+      <prop type="x-sha256">f86d0c5b49af1d050f0ebcaa4570b80d945d774566f958d1d8f8bbad7992181e</prop>
+      <tuv xml:lang="en">
+        <seg>OTP Token period</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>OTP-tokenperiod</seg>
+      </tuv>
+    </tu>
   </body>
 </tmx>
