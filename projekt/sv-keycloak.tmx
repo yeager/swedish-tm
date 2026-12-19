@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <tmx version="1.4">
-  <header creationtool="Svensk språkgranskning" creationtoolversion="1" datatype="PlainText" segtype="sentence" adminlang="sv" srclang="en" o-tmf="TMX"/>
+  <header creationtool="Svensk språkgranskning" creationtoolversion="1" datatype="PlainText" segtype="sentence" adminlang="sv" srclang="en" o-tmf="TMX" />
   <body>
     <tu tuid="3899424b5fa3fc940542db9d">
       <prop type="context">keycloak · createdAt</prop>
@@ -54,7 +54,7 @@
         <seg>Omfång</seg>
       </tuv>
     </tu>
-      <tu tuid="235145379">
+    <tu tuid="235145379">
       <prop type="context">keycloak · accountLinkingOnlyHelp</prop>
       <prop type="review-status">reviewed-source</prop>
       <prop type="x-review-id">235145379</prop>
@@ -68,7 +68,7 @@
         <seg>När alternativet är aktiverat kan användare inte logga in via den här identitetsleverantören. Det gäller även auktoriseringsflöden som utfärdar token till användare via leverantören, till exempel JWT-auktoriseringsflödet. Användare kan bara länka sina konton till leverantören. Det här är användbart om du vill integrera med leverantören utan att tillåta inloggning via den, till exempel för att hämta dess token via API:er för identitetsförmedling eller använda den för federerad klientautentisering.</seg>
       </tuv>
     </tu>
-      <tu tuid="235143844">
+    <tu tuid="235143844">
       <prop type="context">keycloak · storeTokenInSessionHelp</prop>
       <prop type="review-status">reviewed-source</prop>
       <prop type="x-review-id">235143844</prop>
@@ -94,6 +94,357 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>En renare och modernare version 3 med automatisk växling mellan ljust och mörkt läge. (Standard för inloggning)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e7e7971319746cc8b1e0f86d">
+      <prop type="context">keycloak · registration-web-origins.label</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143534</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">beeaa654c616839744b9d0a095b9fa50e2d52ef59409d5837221fbaf6a35b6b1</prop>
+      <tuv xml:lang="en">
+        <seg>Allowed Registration Web Origins</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tillåtna ursprung för registrering</seg>
+      </tuv>
+    </tu>
+    <tu tuid="24bff87bc62aba2f70fafe74">
+      <prop type="context">keycloak · registration-web-origins.tooltip</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143535</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">0753e2f422fb43127ceee86531155c7fa84449f5ba62de3c86d449fa4e6eb49f</prop>
+      <tuv xml:lang="en">
+        <seg>Allows CORS requests from the specified web origins</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tillåter CORS-begäranden från de angivna ursprungen</seg>
+      </tuv>
+    </tu>
+    <tu tuid="04f322c1e853133377d6f63e">
+      <prop type="context">keycloak · deletedSuccess</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143536</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">e0d8d5a52a49b88ff5aae48b3c2f9ac70014864bff260a4af14080bf6fe72c6a</prop>
+      <tuv xml:lang="en">
+        <seg>Provider successfully deleted.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Leverantören har tagits bort.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f56336ee3405750a94cc256c">
+      <prop type="context">keycloak · searchAttributes</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143537</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">2f43a6bdaf460b3d967c182986c01ed3d4deade79906a330928ff30ec2510ff2</prop>
+      <tuv xml:lang="en">
+        <seg>Search attributes</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sök efter attribut</seg>
+      </tuv>
+    </tu>
+    <tu tuid="19e05ce25935f4cefff67679">
+      <prop type="context">keycloak · clientSignature</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143542</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">3d88b621413f7b39db996d9c55313903cfa804ead7c6f29fab002a0ba3d5b01f</prop>
+      <tuv xml:lang="en">
+        <seg>Client signature required</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Klientsignatur krävs</seg>
+      </tuv>
+    </tu>
+    <tu tuid="819508a9e8a66cb10977f572">
+      <prop type="context">keycloak · eventTypes.FEDERATED_IDENTITY_LINK_ERROR.description</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143547</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">0a09dd1103e63843a0f1aeeff494ffe19698f1e77512f547ff3564682b8a5215</prop>
+      <tuv xml:lang="en">
+        <seg>Federated identity link error</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Fel vid länkning av federerad identitet</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f41b0d1f945d9bc72de0a071">
+      <prop type="context">keycloak · secretHasExpired</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143548</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">11b170d904c8b8ac716ac48b29acbda797a8a8c59f20bbdcb168d77ccf12bdab</prop>
+      <tuv xml:lang="en">
+        <seg>Secret has expired, please generate a new one by clicking the "Regenerate" button above</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Hemligheten har löpt ut; skapa en ny genom att klicka på knappen ”Regenerera” ovan</seg>
+      </tuv>
+    </tu>
+    <tu tuid="36402f74e9e9c965446d01b4">
+      <prop type="context">keycloak · policyRolesHelp</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143549</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">32807bc904b59ce090746878babfc6ff4aa3a9992646727f76a4e530c7efdd89</prop>
+      <tuv xml:lang="en">
+        <seg>Click on 'Add roles' to include accepted roles for this policy. Checking the 'required field' checkbox on a role indicates that the selected role MUST be present while evaluating policy, regardless of other roles. Leaving all relevant roles for the policy unchecked is the equivalent of setting a decision strategy of 'Affirmative'.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Klicka på ”Lägg till roller” för att lägga till de roller som godtas för policyn. Om du markerar kryssrutan ”obligatoriskt fält” för en roll måste rollen finnas när policyn utvärderas, oavsett övriga roller. Om du lämnar alla relevanta roller omarkerade motsvarar det beslutsstrategin ”Bekräftande”.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="95a3721da7f2b25fa233f992">
+      <prop type="context">keycloak · addLdapWizardTitle</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143550</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">efd417ccfd78c3fe0e71df63e6939d314184638284993ef4863ad0e58c71a51d</prop>
+      <tuv xml:lang="en">
+        <seg>Add LDAP user federation provider</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lägg till LDAP-leverantör för användarfederering</seg>
+      </tuv>
+    </tu>
+    <tu tuid="34e68b3ebdb27b419946d5d2">
+      <prop type="context">keycloak · wantAssertionsSignedHelp</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143551</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">84b598740ac8b63c5be2e0089112db81e3ed9b6f9d8ea41c848baae1dd443bbd</prop>
+      <tuv xml:lang="en">
+        <seg>Indicates whether this service provider expects a signed Assertion.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anger om tjänsteleverantören förväntar sig ett signerat påstående.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="eb49a9836c79f9156abd8a80">
+      <prop type="context">keycloak · disableConfirm</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143552</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">d6de3d9c61f4041620b649704ae5cb531b05a765485ae5dfafd25d4c3bb195f1</prop>
+      <tuv xml:lang="en">
+        <seg>Are you sure you want to disable '{{name}}'</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Är du säker på att du vill inaktivera '{{name}}'?</seg>
+      </tuv>
+    </tu>
+    <tu tuid="87f199ae623cecc0ce978d66">
+      <prop type="context">keycloak · eventTypes.CUSTOM_REQUIRED_ACTION.description</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143553</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">f15cb9cf0c133cccf02a5c1110d78645f4e5fd4f0315c0cf9f4c74d18aafc54a</prop>
+      <tuv xml:lang="en">
+        <seg>Custom required action</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anpassad obligatorisk åtgärd</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ca8c67358d62423188cbf9b1">
+      <prop type="context">keycloak · userInfoResponseEncryptionContentEncryptionAlgorithm</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143555</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">c1e3998dd21a1d8e1dcc08887cdb6c3e7708b5e99bd98d2df0152d5828bcf892</prop>
+      <tuv xml:lang="en">
+        <seg>User info response encryption content encryption algorithm</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Algoritm för innehållskryptering i svaret med användarinformation</seg>
+      </tuv>
+    </tu>
+    <tu tuid="96d0ddaa9b8c49f23b07b725">
+      <prop type="context">keycloak · passLoginHint</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143559</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">e706a48b7e3208beada6cc383daaa8b8e708991bd97a77439a4bb367583f0fd5</prop>
+      <tuv xml:lang="en">
+        <seg>Pass login_hint</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Vidarebefordra login_hint</seg>
+      </tuv>
+    </tu>
+    <tu tuid="38fd66294436ca937b022a7d">
+      <prop type="context">keycloak · openIdConnectCompatibilityModesHelp</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143560</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">cc4ee170939ef4e8a1b3a3cf4627dac68965869490b309a971e88161c5d5771f</prop>
+      <tuv xml:lang="en">
+        <seg>This section is used to configure settings for backward compatibility with older OpenID Connect / OAuth 2 adaptors. It is useful especially if your client uses an older version of Keycloak / RH-SSO adapter.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Det här avsnittet används för att konfigurera inställningar för bakåtkompatibilitet med äldre OpenID Connect- och OAuth 2-adaptrar. Det är särskilt användbart om din klient använder en äldre version av Keycloak- eller RH-SSO-adaptern.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ef2bc191c148ffe9cb3d202d">
+      <prop type="context">keycloak · httpPostBindingAuthnRequestHelp</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143562</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">2d6c0651127b1fbfa1717d571b3575e25d8d49a917bae3944080371318825f9f</prop>
+      <tuv xml:lang="en">
+        <seg>Indicates whether the AuthnRequest must be sent using HTTP-POST binding. If false, HTTP-REDIRECT binding will be used.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anger om AuthnRequest måste skickas med HTTP-POST-bindning. Om värdet är falskt används HTTP-REDIRECT-bindning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="54a5b1e6a0da91e5c0224002">
+      <prop type="context">keycloak · policyEnforcementMode</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143563</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">92edd0f110001429f57606e70c3c447159726725dc9b1fe1beb9e327c72918a7</prop>
+      <tuv xml:lang="en">
+        <seg>Policy enforcement mode</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Policyns tillämpningsläge</seg>
+      </tuv>
+    </tu>
+    <tu tuid="418cbe7de673d2af8b914b7c">
+      <prop type="context">keycloak · eventTypes.CLIENT_UPDATE.name</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143564</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">3b55070ed25aa79d2fdc0e1422ce79357afbdfc779a94cef7f9797f05ab714ae</prop>
+      <tuv xml:lang="en">
+        <seg>Client update</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Klientuppdatering</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a97f60d8eb9ae6645e51fac5">
+      <prop type="context">keycloak · notRepeat</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143566</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">e4efe4d76de7dad6222e7d1681b2da13dc7aa2fbae972bf49891e97e12d53965</prop>
+      <tuv xml:lang="en">
+        <seg>Not repeat</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Upprepa inte</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9be97b7343d3c484dd3446aa">
+      <prop type="context">keycloak · secretRotated</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143567</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">900721a70a66e589744f15fc32f93f105a215596f87bfe7192bca6db99363d84</prop>
+      <tuv xml:lang="en">
+        <seg>Secret rotated</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Hemligheten har roterats</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2aeec9b7b301d92b8bd559aa">
+      <prop type="context">keycloak · userFedDeleteConfirmTitle</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143568</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">10219dfc3567157674a262137c01315539afbb03564ef48a18c3ff650e9c69f9</prop>
+      <tuv xml:lang="en">
+        <seg>Delete user federation provider?</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ta bort leverantören för användarfederering?</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ab5fec8841ff379001bc0a17">
+      <prop type="context">keycloak · userCredentialsHelpTextLabel</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143569</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">c6edc85a8412bd6d0629ae2c71ca1e872830a5cec80901768a18d82978527fcd</prop>
+      <tuv xml:lang="en">
+        <seg>User Credentials Help Text</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Hjälptext för användarens autentiseringsuppgifter</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0dd7c1731a2891d4bc6f6f07">
+      <prop type="context">keycloak · displayName</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143571</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">04b55f2bb033939926dc47a6c5358ed1aacf3de6b39916f5fdf85fa28f90ec89</prop>
+      <tuv xml:lang="en">
+        <seg>Display name</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Visningsnamn</seg>
+      </tuv>
+    </tu>
+    <tu tuid="7c548ae33d69e26882b6b56c">
+      <prop type="context">keycloak · cibaIntervalHelp</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143573</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">26378645322ee500f06c247f3612fb8178213de33f30734fee9cbd308cc0cf50</prop>
+      <tuv xml:lang="en">
+        <seg>The minimum amount of time in seconds that the CD (Consumption Device) must wait between polling requests to the token endpoint. If set to 0, the CD must use 5 as the default value according to the CIBA specification.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Den kortaste tiden i sekunder som CD (Consumption Device) måste vänta mellan avfrågningar till token-slutpunkten. Om värdet är 0 måste CD använda 5 som standardvärde enligt CIBA-specifikationen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e6d5c6855bcebdcb00304d0e">
+      <prop type="context">keycloak · envelopeFrom</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143574</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">f0a9d12d7b7c75d33db3c78fa764a968ab80af90e252fa6bbfe2f71a31d844f0</prop>
+      <tuv xml:lang="en">
+        <seg>Envelope from</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kuvertavsändare</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d219f364dfe9512374bc225f">
+      <prop type="context">keycloak · eventTypes.UPDATE_TOTP.name</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143576</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">5e396ab3160dcbc9c7fa388ead870764261e8b89c1e137cdff6c02138025538b</prop>
+      <tuv xml:lang="en">
+        <seg>Update totp</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>TOTP-uppdatering</seg>
+      </tuv>
+    </tu>
+    <tu tuid="fc2d1bf377177548582b4633">
+      <prop type="context">keycloak · clientDescriptionHelp</prop>
+      <prop type="review-status">reviewed</prop>
+      <prop type="x-review-id">235143579</prop>
+      <prop type="x-source">https://github.com/yeager/translations/blob/edbbfdb9/Weblate/2026-12-19/keycloak/admin-ui-positions-001-050-review.json</prop>
+      <prop type="x-sha256">385113a28f0bdead332e317b48ef9b897f85d475349ac44dcfeb8c06a08530cb</prop>
+      <tuv xml:lang="en">
+        <seg>Specifies description of the client. For example 'My Client for TimeSheets'. Supports keys for localized values as well. For example: ${my_client_description}.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anger klientens beskrivning, till exempel ”Min klient för tidrapporter”. Stöder även nycklar för lokaliserade värden, till exempel ${my_client_description}.</seg>
       </tuv>
     </tu>
   </body>
