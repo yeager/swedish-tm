@@ -55,11 +55,9 @@ installed list will be removed.
 
 Användning: remove-orphans
 
-Ta bort oanvända paket som installerades automatiskt som
-beroenden till andra paket.
+Ta bort oanvända överflödiga paket som installerades automatiskt som beroenden till andra paket.
 
-Endast paket utan omvända beroenden utanför listan över automatiskt
-installerade paket tas bort.
+Endast paket utan omvända beroenden utanför listan över automatiskt installerade paket tas bort.
 </seg></tuv></tu>
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:2740dfa3a904c7c92ad4ab39c627e096:l:sv:other"><tuv xml:lang="en"><seg>remove-orphans options</seg></tuv><tuv xml:lang="sv"><seg>Alternativ för remove-orphans</seg></tuv></tu>
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:56c834e3df662a60879df50e6a308433:l:sv:other"><tuv xml:lang="en"><seg>Removes everything including changed config files of the package</seg></tuv><tuv xml:lang="sv"><seg>Tar bort allt, inklusive ändrade konfigurationsfiler för paketet</seg></tuv></tu>
@@ -131,13 +129,13 @@ utökas till paketnamn.
 </seg></tuv></tu>
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:60c5eaa1337ab78c336d85baf7bc4bf5:l:sv:other"><tuv xml:lang="en"><seg>Reinstall already installed packages</seg></tuv><tuv xml:lang="sv"><seg>Installera om redan installerade paket</seg></tuv></tu>
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:007f043c5b09a2e642d0a569248d7c10:l:sv:other"><tuv xml:lang="en"><seg>Skip distribution release and architecture check</seg></tuv><tuv xml:lang="sv"><seg>Hoppa över kontroll av distributionsutgåva och arkitektur</seg></tuv></tu>
-<tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:7aeb266c48e691173ec28e10f2e16968:l:sv:other"><tuv xml:lang="en"><seg>Don't check for updates in reverse dependencies of runtime dependencies when updates are available</seg></tuv><tuv xml:lang="sv"><seg>Kontrollera inte efter uppdateringar av körberoendenas omvända beroenden när uppdateringar finns</seg></tuv></tu>
+<tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:7aeb266c48e691173ec28e10f2e16968:l:sv:other"><tuv xml:lang="en"><seg>Don't check for updates in reverse dependencies of runtime dependencies when updates are available</seg></tuv><tuv xml:lang="sv"><seg>Kontrollera inte uppdateringar av omvända beroenden till beroenden vid körning när uppdateringar finns tillgängliga.</seg></tuv></tu>
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:405abf268f7d531a3eea031785670abd:l:sv:other"><tuv xml:lang="en"><seg>Install component's and recursive components' packages</seg></tuv><tuv xml:lang="sv"><seg>Installera paketen för komponenten och dess rekursiva komponenter</seg></tuv></tu>
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:54a4a2b46f0630a11eadd326ddb73ac6:l:sv:other"><tuv xml:lang="en"><seg>Name of the component's repository</seg></tuv><tuv xml:lang="sv"><seg>Namn på komponentens förråd</seg></tuv></tu>
-<tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:6a7d83ed7ffc00184418aeee377bc108:l:sv:other"><tuv xml:lang="en"><seg>When installing packages, ignore packages and components whose basenames match pattern.</seg></tuv><tuv xml:lang="sv"><seg>Ignorera paket och komponenter vars basnamn matchar mönstret vid installation.</seg></tuv></tu>
-<tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:69431b875c3dda459607ebe6dff6a9ea:l:sv:other"><tuv xml:lang="en"><seg>When installing packages, ignore packages and components whose basenames match any pattern contained in file.</seg></tuv><tuv xml:lang="sv"><seg>Ignorera paket och komponenter vars basnamn matchar något mönster i filen vid installation.</seg></tuv></tu>
+<tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:6a7d83ed7ffc00184418aeee377bc108:l:sv:other"><tuv xml:lang="en"><seg>When installing packages, ignore packages and components whose basenames match pattern.</seg></tuv><tuv xml:lang="sv"><seg>Vid installation av paket: ignorera paket och komponenter vars basnamn motsvarar mönstret.</seg></tuv></tu>
+<tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:69431b875c3dda459607ebe6dff6a9ea:l:sv:other"><tuv xml:lang="en"><seg>When installing packages, ignore packages and components whose basenames match any pattern contained in file.</seg></tuv><tuv xml:lang="sv"><seg>Vid installation av paket: ignorera paket och komponenter vars basnamn motsvarar något av mönstren i filen.</seg></tuv></tu>
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:e6e5a8aaa193a8378e2d963c93608680:l:sv:other"><tuv xml:lang="en"><seg>There is no component named %s</seg></tuv><tuv xml:lang="sv"><seg>Det finns ingen komponent med namnet %s</seg></tuv></tu>
-<tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:aa927deca112387cc5d7a93a1fbf610e:l:sv:other"><tuv xml:lang="en"><seg>Updates available, checking reverse dependencies of runtime dependencies for safety.</seg></tuv><tuv xml:lang="sv"><seg>Uppdateringar finns. Kontrollerar omvända beroenden för körberoenden för säkerhets skull.</seg></tuv></tu>
+<tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:aa927deca112387cc5d7a93a1fbf610e:l:sv:other"><tuv xml:lang="en"><seg>Updates available, checking reverse dependencies of runtime dependencies for safety.</seg></tuv><tuv xml:lang="sv"><seg>Uppdateringar finns. Kontrollerar omvända beroenden till beroenden vid körning av säkerhetsskäl.</seg></tuv></tu>
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:127b257085deb8f4b0fc824f2e29cb96:l:sv:other"><tuv xml:lang="en"><seg>Enable repository
 
 Usage: enable-repo [&lt;repo1&gt; &lt;repo2&gt; ... &lt;repon&gt;]
@@ -616,7 +614,7 @@ Användning: list-installed
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:a3dd017301a0e564745670562589d130:l:sv:other"><tuv xml:lang="en"><seg>Only list the installed packages built by the given host</seg></tuv><tuv xml:lang="sv"><seg>Visa endast installerade paket som byggts av den angivna värden</seg></tuv></tu>
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:bfdf8a56a12e1e8f40ab31abdf44b898:l:sv:other"><tuv xml:lang="en"><seg>List installed packages under given component</seg></tuv><tuv xml:lang="sv"><seg>Visa installerade paket i den angivna komponenten</seg></tuv></tu>
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:0a337a8ad66f3f31ad369bcb16d00f39:l:sv:other"><tuv xml:lang="en"><seg>You cannot specify both --explicit and --automatic</seg></tuv><tuv xml:lang="sv"><seg>Du kan inte ange både --explicit och --automatic</seg></tuv></tu>
-<tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:48752046bd92a3a24193b2938577a863:l:sv:other"><tuv xml:lang="en"><seg>Orphaned package</seg></tuv><tuv xml:lang="sv"><seg>Övergivet paket</seg></tuv></tu>
+<tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:48752046bd92a3a24193b2938577a863:l:sv:other"><tuv xml:lang="en"><seg>Orphaned package</seg></tuv><tuv xml:lang="sv"><seg>Överflödigt paket</seg></tuv></tu>
 <tu tuid="o:solus:p:eopkg:r:3fde0d521edfa5cbfa7c3b7d0bb768fa:s:732f6aa8b1bd1dd112c0c3a6ac9b17c2:l:sv:other"><tuv xml:lang="en"><seg>Remove eopkg packages
 
 Usage: remove &lt;package1&gt; &lt;package2&gt; ... &lt;packagen&gt;
