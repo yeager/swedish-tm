@@ -275,4 +275,72 @@ The first expression is used to find a string referring to an issue,
 the second expression is used to extract the bare bug ID from that string.</seg></tuv><tuv xml:lang="sv"><seg>bugtraq:logregex
 två reguljära uttryck åtskilda av en radbrytning.
 Det första uttrycket hittar en sträng som hänvisar till ett ärende,
-och det andra extraherar själva ärende-ID:t ur strängen.</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:8e85396521e566a1cd04f64ac211d982:other"><tuv xml:lang="en"><seg>leave username and password empty if the repository allows anonymous access, or if the authentication is stored already</seg></tuv><tuv xml:lang="sv"><seg>lämna användarnamn och lösenord tomma om arkivet tillåter anonym åtkomst eller om autentiseringsuppgifterna redan har sparats</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:ac4ba665e6b36c4a25534d0425332e3f:other"><tuv xml:lang="en"><seg>log text &amp;editor</seg></tuv><tuv xml:lang="sv"><seg>loggtextens &amp;redigerare</seg></tuv></tu></body></tmx>
+och det andra extraherar själva ärende-ID:t ur strängen.</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:8e85396521e566a1cd04f64ac211d982:other"><tuv xml:lang="en"><seg>leave username and password empty if the repository allows anonymous access, or if the authentication is stored already</seg></tuv><tuv xml:lang="sv"><seg>lämna användarnamn och lösenord tomma om arkivet tillåter anonym åtkomst eller om autentiseringsuppgifterna redan har sparats</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:ac4ba665e6b36c4a25534d0425332e3f:other"><tuv xml:lang="en"><seg>log text &amp;editor</seg></tuv><tuv xml:lang="sv"><seg>loggtextens &amp;redigerare</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:d33ab53c10f3aecb98b716735a8ce67e:other"><tuv xml:lang="en"><seg>merged</seg></tuv><tuv xml:lang="sv"><seg>sammanslagen</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:bcabfda63c64b02592246dc38e24397d:other"><tuv xml:lang="en"><seg>merges total: </seg></tuv><tuv xml:lang="sv"><seg>antal sammanslagningar: </seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:bc2caf73227b98cbb062dd383b2e0d18:other"><tuv xml:lang="en"><seg>min. committed revision</seg></tuv><tuv xml:lang="sv"><seg>min. incheckade revision</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:81ca79ed133ad25050cb2b9e96cd6bab:other"><tuv xml:lang="en"><seg>non-versioned</seg></tuv><tuv xml:lang="sv"><seg>utan versionshantering</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:92d2fcdc279dbe8f99a8e86085b06fdc:other"><tuv xml:lang="en"><seg>non-versioned item</seg></tuv><tuv xml:lang="sv"><seg>objekt utan versionshantering</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:ccedff3df25b3021518d2d0e616b2113:other"><tuv xml:lang="en"><seg>possible or real conflict / obstructed</seg></tuv><tuv xml:lang="sv"><seg>möjlig eller faktisk konflikt / blockerad</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:491f0401540752abc3e0716075b74c37:other"><tuv xml:lang="en"><seg>revision has already been merged</seg></tuv><tuv xml:lang="sv"><seg>Revisionen har redan slagits samman</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:33cb0006985692ffbffd80ad43078207:other"><tuv xml:lang="en"><seg>root project</seg></tuv><tuv xml:lang="sv"><seg>rotprojekt</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:46394e6f67a6c4f2863fded206b657b0:other"><tuv xml:lang="en"><seg>scanning path:</seg></tuv><tuv xml:lang="sv"><seg>söker igenom sökväg:</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:a74c699b516502f1b7a47272c7d4a0c9:other"><tuv xml:lang="en"><seg>svn:executable
+If present, make the file executable. This property cannot be set on a directory.
+A non-recursive attempt will fail, and a recursive attempt will set the property only on the file children of the directory.</seg></tuv><tuv xml:lang="sv"><seg>svn:executable
+Om egenskapen är angiven görs filen körbar. Egenskapen kan inte anges för en katalog.
+Utan rekursion misslyckas åtgärden. Med rekursion anges egenskapen endast för filerna i katalogen.</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:2ac90ad3b9ff579daeca592692f76ff3:other"><tuv xml:lang="en"><seg>svn:externals
+A newline separated list of module specifiers, each of which consists of
+an optional revision, an URL with an optional peg revision and a relative directory path. For example
+http://example.com/repos/zig foo
+-r 1234 http://example.com/repos/zag@1234 foo/bar
+
+The URLs can either be full URLs or relative. The format for
+the relative URLs is:
+../ relative to the parent directory of the external
+^/ relative to the repository root
+// relative to the URL scheme
+/ relative to the server's hostname</seg></tuv><tuv xml:lang="sv"><seg>svn:externals
+En lista med en extern referens per rad. Varje rad består av en valfri revision, en URL med en valfri peg-revision och en relativ katalogsökväg. Exempel:
+http://example.com/repos/zig foo
+-r 1234 http://example.com/repos/zag@1234 foo/bar
+
+URL:erna kan vara fullständiga eller relativa. Relativa URL:er anges så här.
+../ relativt den externa referensens överordnade katalog
+^/ relativt arkivets rot
+// relativt URL-schemat
+/ relativt serverns värdnamn</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:137c4dafc1a33b5a9b6c8aee33187ba4:other"><tuv xml:lang="en"><seg>svn:ignore
+A newline separated list of file patterns to ignore.</seg></tuv><tuv xml:lang="sv"><seg>svn:ignore
+En lista med filmönster som ska ignoreras, ett per rad.</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:8a4c2e26c71facf49e9d34e363462dc1:other"><tuv xml:lang="en"><seg>svn:keywords
+Keywords to be expanded. Valid keywords are:
+URL, HeadURL : The URL for the head revision of the object.
+Author, LastChangedBy : The last person to modify the file.
+Date, LastChangedDate : The date/time the object was last modified.
+Rev, LastChangedRevision : The last revision the object changed.
+Id : A compressed summary of the previous 4 keywords.</seg></tuv><tuv xml:lang="sv"><seg>svn:keywords
+Nyckelord som ska expanderas. Giltiga nyckelord är:
+URL, HeadURL : URL:en för objektets senaste revision.
+Author, LastChangedBy : Den person som senast ändrade filen.
+Date, LastChangedDate : Datum och tid då objektet senast ändrades.
+Rev, LastChangedRevision : Den senaste revision där objektet ändrades.
+Id : En komprimerad sammanfattning av de fyra föregående nyckelorden.</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:c4856f608142aae3ba3b5e2978385f54:other"><tuv xml:lang="en"><seg>svn:mergeinfo
+A newline separated list of merge tracking info. Each line consists of an absolute
+path followed by a colon and a list of comma separated revision numbers.
+For example
+/trunk:123-125,129</seg></tuv><tuv xml:lang="sv"><seg>svn:mergeinfo
+En lista med information om tidigare sammanslagningar, en per rad. Varje rad består av en absolut
+sökväg följd av ett kolon och en kommaseparerad lista med revisionsnummer.
+Till exempel
+/trunk:123-125,129</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:065b1f5446c48bd664355528532ade85:other"><tuv xml:lang="en"><seg>svn:mime-type
+The mime type of the file. Used to determine whether to merge the file, and how to serve it from Apache.
+A mime type beginning with 'text/' (or an absent mime type) is treated as text.
+Anything else is treated as binary.</seg></tuv><tuv xml:lang="sv"><seg>svn:mime-type
+Filens MIME-typ. Används för att avgöra om filen ska slås samman och hur den ska levereras av Apache.
+En MIME-typ som börjar med ”text/”, eller en saknad MIME-typ, behandlas som text.
+Allt annat behandlas som binärdata.</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:90704d707e3f33a9ee45a7a78dda3f74:other"><tuv xml:lang="en"><seg>tsvn:autoprops
+A list of properties separated by newlines which get applied automatically when adding/importing files.
+Format: &lt;filemask&gt; = property=value;property=value
+Example: *.xml = svn:eol-style=native;svn:mime-type=text/xml</seg></tuv><tuv xml:lang="sv"><seg>tsvn:autoprops
+En lista med egenskaper, en per rad, som tillämpas automatiskt när filer läggs till eller importeras.
+Format: &lt;filmask&gt; = egenskap=värde;egenskap=värde
+Exempel: *.xml = svn:eol-style=native;svn:mime-type=text/xml</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:bab63de520db8164c2e4d2927a5039bf:other"><tuv xml:lang="en"><seg>tsvn:logfilelistenglish
+Set to 'false' if you don't want the list of changed files to be pasted in English
+in the commit dialog.</seg></tuv><tuv xml:lang="sv"><seg>tsvn:logfilelistenglish
+Sätt till ”false” om listan med ändrade filer i incheckningsdialogen inte ska infogas
+på engelska.</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:1dc0ac01f57164be23796a587378a92c:other"><tuv xml:lang="en"><seg>tsvn:logrevregex
+A regular expression matching revision numbers in a log message</seg></tuv><tuv xml:lang="sv"><seg>tsvn:logrevregex
+Ett reguljärt uttryck som matchar revisionsnummer i ett loggmeddelande</seg></tuv></tu><tu tuid="o:luebbe:p:tortoisesvn:r:trunk-gui:s:112d663ec6ee656834639fb77f69b2ef:other"><tuv xml:lang="en"><seg>webviewer:revision
+URL pointing to the web viewer for the repository for a specific revision.
+The string %REVISION% in that URL is replaced with the revision number.</seg></tuv><tuv xml:lang="sv"><seg>webviewer:revision
+URL till en specifik revision i den webbaserade arkivutforskaren.
+Strängen %REVISION% i URL:en ersätts med revisionsnumret.</seg></tuv></tu></body></tmx>
