@@ -15970,7 +15970,7 @@ p, li { white-space: pre-wrap; }
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Do you really want to remove stored expressions '%1'?</seg></tuv><tuv xml:lang="sv"><seg>Vill du verkligen ta bort det sparade uttrycket '%1'?</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Export user expressions</seg></tuv><tuv xml:lang="sv"><seg>Exportera användaruttryck</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Error while creating the expressions file.</seg></tuv><tuv xml:lang="sv"><seg>Fel när uttrycksfilen skapades.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Error while reading the expressions file.</seg></tuv><tuv xml:lang="sv"><seg>Fel vid läsning av uttrycks-filen.</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Error while reading the expressions file.</seg></tuv><tuv xml:lang="sv"><seg>Fel när uttrycksfilen lästes in.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Load First 10 Unique Used Values</seg></tuv><tuv xml:lang="sv"><seg>Läs in de 10 första unika använda värdena</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Load All Unique Used Values</seg></tuv><tuv xml:lang="sv"><seg>Läs in alla unika använda värden</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Load First 10 Unique Values</seg></tuv><tuv xml:lang="sv"><seg>Läs in de 10 första unika värdena</seg></tuv></tu>
@@ -16001,35 +16001,33 @@ p, li { white-space: pre-wrap; }
                              this function. Defaults to [QgsFeatureRequest.ALL_ATTRIBUTES].
  : param params_as_list : Set this to True to pass the function parameters as a list. Can be used to mimic 
                         behavior before 3.32, when args was not "auto". Defaults to False.
-"""</seg></tuv><tuv xml:lang="sv"><seg>"""Definiera en ny funktion med @qgsfunction decorator.
+"""</seg></tuv><tuv xml:lang="sv"><seg>"""Definiera en ny funktion med dekoratören @qgsfunction.
 
- Förutom dess vanliga argument, kan funktionen specificera följande argument i dess signatur
- Dessa behöver inte anges när funktionen kallas på, men kommer att läggas till automatiskt 
+Utöver sina vanliga argument kan funktionen ange följande argument i sin signatur.
+De behöver inte anges när funktionen anropas utan tillförs automatiskt.
 
- : param feature: Aktuellt objekt
- : param parent: Objektet för QgsExpression
- : param context: Objektet för ``QgsExpressionContext``, som ger åtkomst till ytterligare olika information som
-                  uttrycksvariabler. T.ex. ``context.variable( 'layer_id' )``
- : returns: Resultatet för uttrycket.
+:param feature: Det aktuella objektet
+:param parent: QgsExpression-objektet
+:param context: Ett ``QgsExpressionContext``-objekt som ger åtkomst till ytterligare information,
+                exempelvis uttrycksvariabler. Till exempel ``context.variable( 'layer_id' )``
+:returns: Uttryckets resultat.
 
+Dekoratören @qgsfunction godtar följande argument:
 
-
- @qgsfunction decorator accepterar följande argument:
-
-
- : param group: Namnet på gruppen under vilken uttrycket kommer listas
- : param handlesnull: Sätt detta till True om din funktion har anpassad hantering av NULL-värden.
-                     Om den är False, kommer resultatet alltid att bli NULL så fort som någon parameter är NULLt.
-                     Standard False.
- : param usesgeometry : Sätt detta till True om din funktion kräver åtkomst till
-                        feature.geometry(). Standard  False.
- : param referenced_columns: En array med attributnamn som krävs för att köra
-                             denna funktion. Standard  [QgsFeatureRequest.ALL_ATTRIBUTES].
- : param params_as_list : Sätt detta till True för att skicka funktionens parametrar som en lista. Kan användas för att härma 
-                        beteendet före 3.32, när args inte var "auto". Standard False.
-"""</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Remove Project Functions</seg></tuv><tuv xml:lang="sv"><seg>Ta bort projketfunktioner</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Are you sure you want to remove the project functions?</seg></tuv><tuv xml:lang="sv"><seg>Är du säker på att du vill ta bort projektfunktioner?</seg></tuv></tu>
+:param group: Namnet på gruppen där uttrycksfunktionen ska listas.
+:param handlesnull: Sätt till True om funktionen har särskild hantering av NULL-värden.
+                    Om värdet är False blir resultatet alltid NULL så snart någon parameter är NULL.
+                    Standardvärdet är False.
+:param usesgeometry: Sätt till True om funktionen kräver åtkomst till
+                     feature.geometry(). Standardvärdet är False.
+:param referenced_columns: En array med attributnamn som krävs för att köra
+                           funktionen. Standardvärdet är [QgsFeatureRequest.ALL_ATTRIBUTES].
+:param params_as_list: Sätt till True för att skicka funktionens parametrar som en lista.
+                       Kan användas för att efterlikna beteendet före 3.32, när args
+                       inte var "auto". Standardvärdet är False.
+"""</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Remove Project Functions</seg></tuv><tuv xml:lang="sv"><seg>Ta bort projektfunktioner</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Are you sure you want to remove the project functions?</seg></tuv><tuv xml:lang="sv"><seg>Vill du ta bort projektfunktionerna?</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Load All Unique Values</seg></tuv><tuv xml:lang="sv"><seg>Läs in alla unika värden</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Saving…</seg></tuv><tuv xml:lang="sv"><seg>Sparar…</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Equal operator</seg></tuv><tuv xml:lang="sv"><seg>'Lika med'-operator</seg></tuv></tu>
@@ -16054,8 +16052,8 @@ Använd denna när du testar dina funktioner.
 
 Sparade skript autoladdas vid start av QGIS.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Save and Load Functions</seg></tuv><tuv xml:lang="sv"><seg>Spara och läs in funktioner</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>All Unique</seg></tuv><tuv xml:lang="sv"><seg>alla unika</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>10 Samples</seg></tuv><tuv xml:lang="sv"><seg>10 testvärden</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>All Unique</seg></tuv><tuv xml:lang="sv"><seg>Alla unika</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>10 Samples</seg></tuv><tuv xml:lang="sv"><seg>10 exempel</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Function Editor</seg></tuv><tuv xml:lang="sv"><seg>Funktionsredigeraren</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Create a new function file based on the template file.
 
@@ -16063,27 +16061,27 @@ Change the name of the script and save to allow QGIS to auto load on startup.</s
 
 Ändra namnet på skriptet och spara så att QGIS kan autoladda det vid uppstart.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Clear the expression editor</seg></tuv><tuv xml:lang="sv"><seg>Rensa uttrycksredigeraren</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Add current expression to user expressions</seg></tuv><tuv xml:lang="sv"><seg>Lägg till aktuellt uttryck i användaruttryck</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Edit selected expression from user expressions</seg></tuv><tuv xml:lang="sv"><seg>Redigera valt uttryck från användaruttryck</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Remove selected expression from user expressions</seg></tuv><tuv xml:lang="sv"><seg>Ta bort valt uttryck från användaruttryck</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Add current expression to user expressions</seg></tuv><tuv xml:lang="sv"><seg>Lägg till det aktuella uttrycket bland användaruttrycken</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Edit selected expression from user expressions</seg></tuv><tuv xml:lang="sv"><seg>Redigera det markerade användaruttrycket</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Remove selected expression from user expressions</seg></tuv><tuv xml:lang="sv"><seg>Ta bort det markerade användaruttrycket</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Import User Expressions</seg></tuv><tuv xml:lang="sv"><seg>Importera användaruttryck</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Export User Expressions</seg></tuv><tuv xml:lang="sv"><seg>Exportera användaruttryck</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Expected format:</seg></tuv><tuv xml:lang="sv"><seg>Förväntat format:</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Only show values used in this layer and not all the possible values you could choose.</seg></tuv><tuv xml:lang="sv"><seg>Visa bara värden som används i lagret och inte alla möjliga värden som kan väljas.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Only show values in use</seg></tuv><tuv xml:lang="sv"><seg>Visa bara värden som används</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove selected functions file.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</seg></tuv><tuv xml:lang="sv"><seg>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;T bort vald fil med funktioner.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Toggle Comment on Selected Lines</seg></tuv><tuv xml:lang="sv"><seg>Växla kommentarer på valda rader</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove selected functions file.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</seg></tuv><tuv xml:lang="sv"><seg>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ta bort den markerade funktionsfilen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Toggle Comment on Selected Lines</seg></tuv><tuv xml:lang="sv"><seg>Kommentera eller avkommentera markerade rader</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Copy “%1” to clipboard</seg></tuv><tuv xml:lang="sv"><seg>Kopiera “%1” till urklipp</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Calculator</seg></tuv><tuv xml:lang="sv"><seg>Kalkylator</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Can't perform /, *, or % on DateTime and Interval</seg></tuv><tuv xml:lang="sv"><seg>Kan inte utföra /, * eller % på DateTime och Intervall</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>No feature available for field '%1' evaluation</seg></tuv><tuv xml:lang="sv"><seg>Inget objekt tillgängligt för utvärdering av fält '%1'</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Can't perform /, *, or % on DateTime and Interval</seg></tuv><tuv xml:lang="sv"><seg>Det går inte att utföra /, * eller % på DateTime och Interval</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>No feature available for field '%1' evaluation</seg></tuv><tuv xml:lang="sv"><seg>Inget objekt är tillgängligt för att utvärdera fältet '%1'</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Field '%1' not found</seg></tuv><tuv xml:lang="sv"><seg>Fält '%1' hittades inte</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>[] can only be used with map or array values, not %1</seg></tuv><tuv xml:lang="sv"><seg>[] kan endast användas med karta eller array-värden, inte %1</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unary minus only for numeric values.</seg></tuv><tuv xml:lang="sv"><seg>Unära minus endast för numeriska värden.</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Copy Expression Value</seg></tuv><tuv xml:lang="sv"><seg>Kopiera värde från uttryck</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>[] can only be used with map or array values, not %1</seg></tuv><tuv xml:lang="sv"><seg>[] kan endast användas med värdekartor eller arrayer, inte %1</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unary minus only for numeric values.</seg></tuv><tuv xml:lang="sv"><seg>Unärt minus kan endast användas för numeriska värden.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Copy Expression Value</seg></tuv><tuv xml:lang="sv"><seg>Kopiera uttrycksvärde</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>No feature was found on this layer to evaluate the expression.</seg></tuv><tuv xml:lang="sv"><seg>Inget objekt hittades i detta lager för utvärdering av uttrycket.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Parser Errors</seg></tuv><tuv xml:lang="sv"><seg>Tolkningsfel</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Eval Error</seg></tuv><tuv xml:lang="sv"><seg>Evalueringsfel</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Eval Error</seg></tuv><tuv xml:lang="sv"><seg>Utvärderingsfel</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Expression is invalid &lt;a href=more&gt;(more info)&lt;/a&gt;</seg></tuv><tuv xml:lang="sv"><seg>Uttrycket är ogiltigt &lt;a href=more&gt;(mer information)&lt;/a&gt;</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>More Info on Expression Error</seg></tuv><tuv xml:lang="sv"><seg>Mer information om fel i uttryck</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Right-click to copy</seg></tuv><tuv xml:lang="sv"><seg>Högerklicka för att kopiera</seg></tuv></tu>
