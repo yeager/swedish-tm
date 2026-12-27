@@ -3224,19 +3224,19 @@ A 5 % confidence interval (&lt;i&gt;ci = 1.65 * sqrt( 2 * stddev )&lt;/i&gt;) ma
 
 References: Vosselman, G. (2000): Slope based filtering of laser altimetry data. IAPRS, Vol. XXXIII, Part B3, Amsterdam, The Netherlands, 935-942
 
-This algorithm is a port of the SAGA 'DTM Filter (slope-based)' tool.</seg></tuv><tuv xml:lang="sv"><seg>Denna algoritm kan användas till att filtrera en digital höjdmodell (DEM) för att klassificera dess celler i mark- och objekt- (icke mark) celler.
+This algorithm is a port of the SAGA 'DTM Filter (slope-based)' tool.</seg></tuv><tuv xml:lang="sv"><seg>Den här algoritmen filtrerar en digital höjdmodell för att klassificera cellerna som mark eller objekt (icke-mark).
 
-Verktyget använder konceptet beskrivet av Vosselman (2000) och baserar sig på antagandet att en stor höjdskillnad mellan två närliggande celler osannolikt beror på en brant lutning i terrängen. Sannolikheten att en högre cell skulle kunna vara icke mark ökar då avståndet mellan de två cellerna minskar. Därför definierar filtret en största höjdskillnad (dz_max) mellan två celler som en funktion av avståndet (d) mellan cellerna (dz_max( d ) = d).
+Verktyget bygger på Vosselman (2000) och antagandet att en stor höjdskillnad mellan två närliggande celler sannolikt inte beror på en brant terränglutning. Sannolikheten att den högre cellen är ett objekt ökar när avståndet mellan cellerna minskar. Filtret anger därför en maximal höjdskillnad (&lt;i&gt;dz_max&lt;/i&gt;) mellan två celler som en funktion av avståndet (&lt;i&gt;d&lt;/i&gt;) mellan dem (&lt;i&gt;dz_max( d ) = d&lt;/i&gt;).
 
-En cell klassificeras som terräng om det inte finns några celler inom kärnradien till vilken höjdskillnaden är större än det tillåtna största höjdskillnaden vid avståndet mellan dessa två celler.
+En cell klassificeras som mark om det inte finns någon cell inom kärnradien där höjdskillnaden överskrider den tillåtna maximala höjdskillnaden vid avståndet mellan cellerna.
 
-Den approximativa terränglutningsparametern (s) används för att modifiera filterfunktionen så den passar den generella lutningen i studieområdet ( dz_max( d ) = d * s ).
+Parametern för ungefärlig terränglutning (&lt;i&gt;s&lt;/i&gt;) används för att anpassa filterfunktionen till den övergripande lutningen i studieområdet (&lt;i&gt;dz_max( d ) = d * s&lt;/i&gt;).
 
-Ett 5 % konfidensintervall (ci = 1.65 * sqrt( 2 * stddev )) kan användas för att modifiera filterfunktionen ytterligare genom att antingen försvaga (dz_max( d ) = d * s + ci) eller förstärka (dz_max( d ) = d * s - ci) filterkriteriet.
+Ett konfidensintervall på 5 % (&lt;i&gt;ci = 1.65 * sqrt( 2 * stddev )&lt;/i&gt;) kan användas för att ytterligare ändra filterfunktionen genom att antingen försvaga (&lt;i&gt;dz_max( d ) = d * s + ci&lt;/i&gt;) eller förstärka (&lt;i&gt;dz_max( d ) = d * s - ci&lt;/i&gt;) filterkriteriet.
 
 Referenser: Vosselman, G. (2000): Slope based filtering of laser altimetry data. IAPRS, Vol. XXXIII, Part B3, Amsterdam, The Netherlands, 935-942
 
-Denna algoritm är en portning av SAGA-verktyget 'DTM Filter (slope-based)' .</seg></tuv></tu>
+Den här algoritmen är en portning av SAGA-verktyget 'DTM Filter (slope-based)'.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Filters a Digital Elevation Model in order to classify its cells into ground and object (non-ground) cells.</seg></tuv><tuv xml:lang="sv"><seg>Filtrerar en digital höjdmodell (DEM) för att klassificera cellerna som markceller eller objektceller (icke-mark).</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Kernel radius (pixels)</seg></tuv><tuv xml:lang="sv"><seg>Kärnradie (pixel)</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>The radius of the filter kernel (in pixels). Must be large enough to reach ground cells next to non-ground objects.</seg></tuv><tuv xml:lang="sv"><seg>Filterkärnans radie i pixlar. Den måste vara tillräckligt stor för att nå markceller intill objekt som inte tillhör marken.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
@@ -3253,17 +3253,17 @@ Denna algoritm är en portning av SAGA-verktyget 'DTM Filter (slope-based)' .</s
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>The non-ground objects removed by the filter.</seg></tuv><tuv xml:lang="sv"><seg>De objekt som inte tillhör marken och som filtret tar bort.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Couldn't open the data source: %1</seg></tuv><tuv xml:lang="sv"><seg>Kunde inte öppna datakällan: %1</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Parse error at line %1 : %2</seg></tuv><tuv xml:lang="sv"><seg>Tolkningsfel på rad %1 : %2</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>GPS eXchange format provider</seg></tuv><tuv xml:lang="sv"><seg>GPS eXchange format datakälla</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Choose GRASS installation path (GISBASE)</seg></tuv><tuv xml:lang="sv"><seg>Välj sökväg till GRASS installation (GISBASE)</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>GPS eXchange format provider</seg></tuv><tuv xml:lang="sv"><seg>Datakälla för GPS eXchange Format</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Choose GRASS installation path (GISBASE)</seg></tuv><tuv xml:lang="sv"><seg>Välj sökväg till GRASS-installationen (GISBASE)</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>GISBASE is not set.</seg></tuv><tuv xml:lang="sv"><seg>GISBASE är inte satt.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>%1 is not a GRASS mapset.</seg></tuv><tuv xml:lang="sv"><seg>%1 är inte ett GRASS kartset.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot start %1</seg></tuv><tuv xml:lang="sv"><seg>Kan inte starta %1</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Mapset is already in use.</seg></tuv><tuv xml:lang="sv"><seg>Kartset används redan.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Mapset lock failed (%1)</seg></tuv><tuv xml:lang="sv"><seg>Låsning av kartset misslyckades (%1)</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Temporary directory %1 exists but is not writable</seg></tuv><tuv xml:lang="sv"><seg>Temporärbibliotek %1 finns men är ej skrivbart</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot create temporary directory %1</seg></tuv><tuv xml:lang="sv"><seg>Kan inte skapa temporärbilbiotek %1</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Temporary directory %1 exists but is not writable</seg></tuv><tuv xml:lang="sv"><seg>Den tillfälliga katalogen %1 finns men är inte skrivbar</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot create temporary directory %1</seg></tuv><tuv xml:lang="sv"><seg>Kan inte skapa den tillfälliga katalogen %1</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot create %1</seg></tuv><tuv xml:lang="sv"><seg>Kan inte skapa %1</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot remove mapset lock: %1</seg></tuv><tuv xml:lang="sv"><seg>Kan inte ta bort låsning för kartset: %1</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot remove mapset lock: %1</seg></tuv><tuv xml:lang="sv"><seg>Kan inte ta bort låset för kartuppsättningen: %1</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot create table: %1</seg></tuv><tuv xml:lang="sv"><seg>Kan inte skapa tabell: %1</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot read vector map region</seg></tuv><tuv xml:lang="sv"><seg>Kan inte läsa vektorkartans region</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot open GISRC file</seg></tuv><tuv xml:lang="sv"><seg>Kan inte öppna GISRC-fil</seg></tuv></tu>
@@ -3274,13 +3274,13 @@ stderr: %4</seg></tuv><tuv xml:lang="sv"><seg>kommando: %1 %2
 stdout: %3
 stderr: %4</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Attempt to copy from different location.</seg></tuv><tuv xml:lang="sv"><seg>Försöker kopiera från annan plats.</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Delete confirmation</seg></tuv><tuv xml:lang="sv"><seg>Radera bekräftelse</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Are you sure you want to delete %1 %2?</seg></tuv><tuv xml:lang="sv"><seg>Är du säker att du vill radera %1 %2?</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Delete confirmation</seg></tuv><tuv xml:lang="sv"><seg>Bekräfta borttagning</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Are you sure you want to delete %1 %2?</seg></tuv><tuv xml:lang="sv"><seg>Är du säker på att du vill radera %1 %2?</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot insert, statement: '%1' error: '%2'</seg></tuv><tuv xml:lang="sv"><seg>Kan inte infoga, uttryck: '%1' fel: '%2'</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Loading of the MSSQL provider failed</seg></tuv><tuv xml:lang="sv"><seg>Laddning av MSSQL-datapluginet misslyckades</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Loading of the MSSQL provider failed</seg></tuv><tuv xml:lang="sv"><seg>Inläsningen av MSSQL-leverantören misslyckades</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Error connecting to database: %1</seg></tuv><tuv xml:lang="sv"><seg>Fel vid anslutning till databas: %1</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Checking for style failed: %1</seg></tuv><tuv xml:lang="sv"><seg>Kontrollen av stil misslyckades: %1</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unsupported type for field %1</seg></tuv><tuv xml:lang="sv"><seg>Fälttyp för fält %1 ej stödd</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unsupported type for field %1</seg></tuv><tuv xml:lang="sv"><seg>Fälttypen för fält %1 stöds inte</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to create a new unit of measure. Unit of measure with name '%1' and different type already exist.</seg></tuv><tuv xml:lang="sv"><seg>Kan inte skapa en ny måttenhet. Det finns redan en måttenhet med namnet '%1' och en annan typ.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to retrieve the authority identifier for an CRS with id = %1.</seg></tuv><tuv xml:lang="sv"><seg>Kunde inte hämta auktoritetsidentifieraren för ett koordinatsystem med id = %1.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>SAP HANA database</seg></tuv><tuv xml:lang="sv"><seg>SAP HANA-databas</seg></tuv></tu>
@@ -3288,8 +3288,8 @@ stderr: %4</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Geometry type '%1' is not supported</seg></tuv><tuv xml:lang="sv"><seg>Geometritypen '%1' stöds inte</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Table %1.%2 already exists</seg></tuv><tuv xml:lang="sv"><seg>Tabellen %1.%2 finns redan.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Creation of fields failed</seg></tuv><tuv xml:lang="sv"><seg>Skapandet av fält misslyckades</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to create the datasource. %1 exists and overwrite flag is false.</seg></tuv><tuv xml:lang="sv"><seg>Kan inte skapa datakällan. %1 existerar och överskrivningsflaggan är satt till nej.</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to get driver %1</seg></tuv><tuv xml:lang="sv"><seg>Kan inte hämta dataplugin %1</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to create the datasource. %1 exists and overwrite flag is false.</seg></tuv><tuv xml:lang="sv"><seg>Kan inte skapa datakällan. %1 finns redan och överskrivningsflaggan är falsk.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to get driver %1</seg></tuv><tuv xml:lang="sv"><seg>Kan inte hämta drivrutinen %1</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Arc/Info Binary Coverage</seg></tuv><tuv xml:lang="sv"><seg>Arc/Info Binary Coverage</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>DODS</seg></tuv><tuv xml:lang="sv"><seg>DODS</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>CouchDB</seg></tuv><tuv xml:lang="sv"><seg>CouchDB</seg></tuv></tu>
@@ -3300,7 +3300,7 @@ stderr: %4</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>ESRI ArcSDE</seg></tuv><tuv xml:lang="sv"><seg>ESRI ArcSDE</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>ESRI Shapefiles</seg></tuv><tuv xml:lang="sv"><seg>ESRI Shapefiler</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>GeoJSON Newline Delimited JSON</seg></tuv><tuv xml:lang="sv"><seg>GeoJSON – radavgränsad JSON</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Grass Vector</seg></tuv><tuv xml:lang="sv"><seg>Grass Vektor</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Grass Vector</seg></tuv><tuv xml:lang="sv"><seg>GRASS-vektor</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Informix DataBlade</seg></tuv><tuv xml:lang="sv"><seg>Informix DataBlade</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Ingres</seg></tuv><tuv xml:lang="sv"><seg>Ingres</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>MySQL</seg></tuv><tuv xml:lang="sv"><seg>MySQL</seg></tuv></tu>
@@ -3313,8 +3313,8 @@ stderr: %4</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>U.S. Census TIGER/Line</seg></tuv><tuv xml:lang="sv"><seg>U.S. Census TIGER/Line</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>VRT - Virtual Datasource</seg></tuv><tuv xml:lang="sv"><seg>VRT - Virtuell datakälla</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>X-Plane/Flightgear</seg></tuv><tuv xml:lang="sv"><seg>X-Plane/Flightgear</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Open Document Spreadsheet</seg></tuv><tuv xml:lang="sv"><seg>Open Document Kalkylark</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>MS Office Open XML spreadsheet</seg></tuv><tuv xml:lang="sv"><seg>MS Office Open XML kalkylark</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Open Document Spreadsheet</seg></tuv><tuv xml:lang="sv"><seg>OpenDocument-kalkylark</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>MS Office Open XML spreadsheet</seg></tuv><tuv xml:lang="sv"><seg>MS Office Open XML-kalkylark</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>MS Excel format</seg></tuv><tuv xml:lang="sv"><seg>MS Excel-format</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>EDIGEO</seg></tuv><tuv xml:lang="sv"><seg>EDIGEO</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>NAS - ALKIS</seg></tuv><tuv xml:lang="sv"><seg>NAS - ALKIS</seg></tuv></tu>
@@ -3338,7 +3338,7 @@ stderr: %4</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Open %1</seg></tuv><tuv xml:lang="sv"><seg>Öppna %1</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Error updating style</seg></tuv><tuv xml:lang="sv"><seg>Fel vid uppdatering av stil</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Error executing the delete query.</seg></tuv><tuv xml:lang="sv"><seg>Fel vid körning av raderingsfrågan.</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Invalid style identifier</seg></tuv><tuv xml:lang="sv"><seg>Otillåten lageridentifierare</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Invalid style identifier</seg></tuv><tuv xml:lang="sv"><seg>Ogiltig stilidentifierare</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>No style corresponding to style identifier</seg></tuv><tuv xml:lang="sv"><seg>Ingen stil överensstämmer med stilidentifieraren</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Error exporting metadata to XML</seg></tuv><tuv xml:lang="sv"><seg>Fel vid export av metadata till XML</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Storing metadata for the specified uri is not supported</seg></tuv><tuv xml:lang="sv"><seg>Lagring av metadata för angiven URI stöds inte</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
@@ -3355,46 +3355,46 @@ stderr: %4</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>GDAL result code: %1</seg></tuv><tuv xml:lang="sv"><seg>GDAL-resultatkod: %1</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Layer not found: %1</seg></tuv><tuv xml:lang="sv"><seg>Lagret hittades inte: %1</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>GeoPackage Database (*.gpkg)</seg></tuv><tuv xml:lang="sv"><seg>GeoPackage-databas (*.gpkg)</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Duplicate field (10 significant characters): %1</seg></tuv><tuv xml:lang="sv"><seg>Duplicerat fält (10 signifikanta tecken): %1</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Duplicate field (10 significant characters): %1</seg></tuv><tuv xml:lang="sv"><seg>Dubblettfält (10 signifikanta tecken): %1</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Creating the data source %1 failed: %2</seg></tuv><tuv xml:lang="sv"><seg>Skapandet av datakällan %1 misslyckades: %2</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unknown vector type of %1</seg></tuv><tuv xml:lang="sv"><seg>Okänd vektortyp av %1</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>field %1 with unsupported type %2 skipped</seg></tuv><tuv xml:lang="sv"><seg>fält %1 med en icke stödd typ %2 hoppades över</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unknown vector type of %1</seg></tuv><tuv xml:lang="sv"><seg>Okänd vektortyp för %1</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>field %1 with unsupported type %2 skipped</seg></tuv><tuv xml:lang="sv"><seg>fält %1 med typen %2, som inte stöds, hoppas över</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>creation of field %1 failed</seg></tuv><tuv xml:lang="sv"><seg>skapandet av fält %1 misslyckades</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Fetching features failed.
 SQL: %1
 Error: %2</seg></tuv><tuv xml:lang="sv"><seg>Hämtning av objekt misslyckades.
 SQL: %1
 Fel: %2</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>No owner name found</seg></tuv><tuv xml:lang="sv"><seg>Inget ägarnamn funnit</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>No owner name found</seg></tuv><tuv xml:lang="sv"><seg>Inget ägarnamn hittades</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Creation of data source %1 failed: 
 %2</seg></tuv><tuv xml:lang="sv"><seg>Skapandet av datakälla %1 misslyckades:
 %2</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Loading of the layer %1 failed</seg></tuv><tuv xml:lang="sv"><seg>Inladdning av lagret %1 misslyckades</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Field name clash found (%1 not remappable)</seg></tuv><tuv xml:lang="sv"><seg>Fältnamnskollision funnen (%1 kan inte återmappas)</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>%1 not owner of the table %2.</seg></tuv><tuv xml:lang="sv"><seg>%1 inte ägare av tabellen %2.</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Field name clash found (%1 not remappable)</seg></tuv><tuv xml:lang="sv"><seg>Fältnamnskollision hittades (%1 kan inte mappas om)</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>%1 not owner of the table %2.</seg></tuv><tuv xml:lang="sv"><seg>%1 äger inte tabellen %2.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to determine number of geometry columns of layer %1.%2: 
-%3</seg></tuv><tuv xml:lang="sv"><seg>Kan inte bestämma antal geometrikolumner för lagret %1. %2:
-%3</seg></tuv></tu>
+%3</seg></tuv><tuv xml:lang="sv"><seg>Kan inte bestämma antalet geometrikolumner för lagret %1.%2:
+%3</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to delete layer %1.%2: 
-%3</seg></tuv><tuv xml:lang="sv"><seg>Kan inte radera lager %1. %2:
-%3</seg></tuv></tu>
+%3</seg></tuv><tuv xml:lang="sv"><seg>Kan inte radera lager %1.%2:
+%3</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to clean metadata %1.%2: 
-%3</seg></tuv><tuv xml:lang="sv"><seg>Kan inte rensa metadata %1. %2:
-%3</seg></tuv></tu>
+%3</seg></tuv><tuv xml:lang="sv"><seg>Kan inte rensa metadata %1.%2:
+%3</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Could not connect to database</seg></tuv><tuv xml:lang="sv"><seg>Kunde inte ansluta till databas</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to create layer style table [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kan inte skapa lagerstilstabell [%1]</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to check style existence [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kan inte kontrollera om stilen existerar [%1]</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to create layer style table [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kan inte skapa tabellen för lagerstilar [%1]</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to check style existence [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kan inte kontrollera om stilen finns [%1]</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to find layer style table [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kan inte hitta lagerstilstabell [%1]</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Could not load layer style table [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kunde inte ladda lagerstiltabell [%1]</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Could not load layer style table [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kunde inte läsa in tabellen för lagerstilar [%1]</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot fetch new layer style id.</seg></tuv><tuv xml:lang="sv"><seg>Kan inte hämta nytt lagerstil-id.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Cannot create a table with no columns</seg></tuv><tuv xml:lang="sv"><seg>Det går inte att skapa tabell utan kolumner</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Remove of temporary column '%1' failed</seg></tuv><tuv xml:lang="sv"><seg>Borttagning av temporär kolumn '%1' misslyckades</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Could not execute insert/update [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kunde inte exekvera skapa/uppdatera [%1]</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Could not execute insert/update [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kunde inte köra infogning/uppdatering [%1]</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Could not reset default status [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kunde inte återställa standardstatus [%1]</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Could not retrieve style [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kunde inte hämta stil [%1]</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Style not found</seg></tuv><tuv xml:lang="sv"><seg>Stil hittades inte</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Could not execute select [%1]</seg></tuv><tuv xml:lang="sv"><seg>Kunde inte utföra SELECT [%1]</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>No styles found in layer table [%1]</seg></tuv><tuv xml:lang="sv"><seg>Ingen stil hittad i lagertabell [%1]</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>No styles found in layer table [%1]</seg></tuv><tuv xml:lang="sv"><seg>Inga stilar hittades i lagertabellen [%1]</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>no result buffer</seg></tuv><tuv xml:lang="sv"><seg>ingen resultatbuffer</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Fetching from cursor %1 failed
 Database error: %2</seg></tuv><tuv xml:lang="sv"><seg>Hämtning från %1 misslyckades
