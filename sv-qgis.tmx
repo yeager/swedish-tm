@@ -3477,14 +3477,15 @@ An optional weight field can be used to assign weights to each point. If set, th
 
 Alternatively, a unique class field can be specified. If set, points are classified based on the selected attribute, and if several points with the same attribute value are within the polygon, only one of them is counted. The final count of the point in a polygon is, therefore, the count of different classes that are found in it.
 
-Both the weight field and unique class field cannot be specified. If they are, the weight field will take precedence and the unique class field will be ignored.</seg></tuv><tuv xml:lang="sv"><seg>Denna algoritm tar ett punktlager och ett polygonlager och räknar antalet punkter i varje polygon.
+Both the weight field and unique class field cannot be specified. If they are, the weight field will take precedence and the unique class field will be ignored.</seg></tuv><tuv xml:lang="sv"><seg>Den här algoritmen räknar antalet punkter från ett punktlager i varje objekt i ett polygonlager.
 
-Ett nytt polygonlager skapas, med exakt samma innehåll som indatas polygonlager, men med ett extra fält med antalet punkter för varje polygon.
-Det går att använda ett fält för att vikta varje punkt. Om detta är angett blir det genererade antalet summan av detta viktfält för alla punkter inom varje polygon.
+Ett nytt polygonlager skapas med samma innehåll som indatalagret och ett extra fält med antalet punkter för varje polygon.
 
-Alternativt kan ett fält med unika klasser anges. Om detta är angett, klassificeras punkterna enligt det valda attributet, och om flera punkter med samma attribut finns inom polygonen räknas bara den första. Det redovisade antalet punkter i polygonen bli därför antalet olika klasser som hittats i den.
+Ett valfritt viktfält kan användas för att vikta varje punkt. Då blir antalet summan av viktfältets värden för punkterna i polygonen.
 
-Både viktfält och unikt klassningsfält kan inte användas samtidigt. Om de ändå anges båda, tar viktfältet överhanden och det unika klassningsfältet ignoreras.</seg></tuv></tu>
+Alternativt kan ett fält för unika klasser anges. Punkterna klassificeras då efter det valda attributet. Om flera punkter med samma attributvärde finns i polygonen räknas bara en av dem. Antalet blir därmed antalet olika klasser i polygonen.
+
+Viktfältet och fältet för unika klasser kan inte anges samtidigt. Om båda anges används viktfältet och fältet för unika klasser ignoreras.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Counts point features located within polygon features.</seg></tuv><tuv xml:lang="sv"><seg>Räknar punktobjekt som befinner sig inom polygonobjekt.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Convert geometry type</seg></tuv><tuv xml:lang="sv"><seg>Konvertera geometrityp</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>polygon,line,point,centroids,nodes,convert,type,geometry</seg></tuv><tuv xml:lang="sv"><seg>polygon,linje,punkt,centroid,noder,konvertera,typ,geometri</seg></tuv></tu>
@@ -3510,8 +3511,8 @@ Se algoritmerna "Polygonisera" eller "Linjer till polygoner" för andra alternat
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Subgroup</seg></tuv><tuv xml:lang="sv"><seg>Undergrupp</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Symbol label</seg></tuv><tuv xml:lang="sv"><seg>Symboltext</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Topology Checker</seg></tuv><tuv xml:lang="sv"><seg>Topologikontroll</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>A Plugin for finding topological errors in vector layers</seg></tuv><tuv xml:lang="sv"><seg>Ett plugin för att hitta topologiska fel i vektorlager</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Using fix %1.</seg></tuv><tuv xml:lang="sv"><seg>Använd lösning %1.</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>A Plugin for finding topological errors in vector layers</seg></tuv><tuv xml:lang="sv"><seg>En insticksmodul för att hitta topologiska fel i vektorlager</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Using fix %1.</seg></tuv><tuv xml:lang="sv"><seg>Använder korrigering %1.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>intersecting geometries</seg></tuv><tuv xml:lang="sv"><seg>skärande geometrier</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Move blue feature</seg></tuv><tuv xml:lang="sv"><seg>Flytta blått objekt</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Move red feature</seg></tuv><tuv xml:lang="sv"><seg>Flytta rött objekt</seg></tuv></tu>
@@ -3525,7 +3526,7 @@ Se algoritmerna "Polygonisera" eller "Linjer till polygoner" för andra alternat
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Delete point</seg></tuv><tuv xml:lang="sv"><seg>Ta bort punkt</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>segment too short</seg></tuv><tuv xml:lang="sv"><seg>för kort segment</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>invalid geometry</seg></tuv><tuv xml:lang="sv"><seg>ogiltig geometri</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>dangling end</seg></tuv><tuv xml:lang="sv"><seg>dinglande slut</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>dangling end</seg></tuv><tuv xml:lang="sv"><seg>löst linjeändslut</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>duplicate geometry</seg></tuv><tuv xml:lang="sv"><seg>duplicerad geometri</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>pseudo node</seg></tuv><tuv xml:lang="sv"><seg>pseudonod</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Join to features in</seg></tuv><tuv xml:lang="sv"><seg>Slå samman objekt i</seg></tuv></tu>
@@ -3547,7 +3548,7 @@ De tillagda attributen och deras värden tas från ett andra vektorlager. Ett ru
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>line ends not covered by point</seg></tuv><tuv xml:lang="sv"><seg>linjeslut inte täckta av punkt</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>point not in polygon</seg></tuv><tuv xml:lang="sv"><seg>punkt inte i polygon</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>polygon does not contain point</seg></tuv><tuv xml:lang="sv"><seg>polygon innehåller inte punkt</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>multipart feature</seg></tuv><tuv xml:lang="sv"><seg>multipart objekt</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>multipart feature</seg></tuv><tuv xml:lang="sv"><seg>flerdelat objekt</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Save Default Metadata</seg></tuv><tuv xml:lang="sv"><seg>Spara standardmetadata</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>A matching style already exists in the database for this layer. Do you want to overwrite it?</seg></tuv><tuv xml:lang="sv"><seg>En matchande stil finns redan i databasen för detta lager. Vill du skriva över den?</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Save style to DB (%1)</seg></tuv><tuv xml:lang="sv"><seg>Spara stil till databas (%1)</seg></tuv></tu>
@@ -26167,7 +26168,7 @@ Du kan till exempel spara ett virtuellt lager med inbäddade lager i en QLR-fil 
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Load each selected layer as an individual layer</seg></tuv><tuv xml:lang="sv"><seg>Läs in varje valt lager som ett separat lager</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Load as separate layers</seg></tuv><tuv xml:lang="sv"><seg>Läs in som separata lager</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Request step size</seg></tuv><tuv xml:lang="sv"><seg>Stegstorlek för begäran</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>empty capabilities document</seg></tuv><tuv xml:lang="sv"><seg>Tomt dokument med egenskaper</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>empty capabilities document</seg></tuv><tuv xml:lang="sv"><seg>tomt kapabilitetsdokument</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>
 Tried URL: %1</seg></tuv><tuv xml:lang="sv"><seg>
 Försökte med URL: %1</seg></tuv></tu>
@@ -26328,7 +26329,7 @@ nätverkssvaret kunde inte uppdateras för autentiseringskonfigurationen</seg></
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Creative Commons Attribution-ShareAlike (CC-BY-SA)</seg></tuv><tuv xml:lang="sv"><seg>Creative Commons Erkännande-DelaLika (CC-BY-SA)</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>© OpenStreetMap and contributors (https://www.openstreetmap.org/copyright).</seg></tuv><tuv xml:lang="sv"><seg>© OpenStreetMap och bidragsgivarna (https://www.openstreetmap.org/copyright).</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Source</seg></tuv><tuv xml:lang="sv"><seg>Källa</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Dom Exception</seg></tuv><tuv xml:lang="sv"><seg>DOM fel</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Dom Exception</seg></tuv><tuv xml:lang="sv"><seg>DOM-undantag</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Service Exception</seg></tuv><tuv xml:lang="sv"><seg>Fel på tjänst</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Request contains a format not offered by the server.</seg></tuv><tuv xml:lang="sv"><seg>Förfrågan innehåller ett format som inte erbjuds av servern.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Request contains a CRS not offered by the server for one or more of the Layers in the request.</seg></tuv><tuv xml:lang="sv"><seg>Förfrågan innehåller ett referenskoordinatsystem för ett eller flera lager i anropet, som servern inte tillhandahåller.</seg></tuv></tu>
@@ -27873,7 +27874,7 @@ Algoritmen gör det också möjligt att ordna om banden för det nyskapade rastr
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Current symbol layer index.</seg></tuv><tuv xml:lang="sv"><seg>Index för det aktuella symbollagret.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Column number for marker (valid for point pattern fills only).</seg></tuv><tuv xml:lang="sv"><seg>Kolumnnummer för markören (gäller endast fyllningar med punktmönster).</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Row number for marker (valid for point pattern fills only).</seg></tuv><tuv xml:lang="sv"><seg>Radnummer för markören (gäller endast fyllningar med punktmönster).</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Topology plugin</seg></tuv><tuv xml:lang="sv"><seg>Topologi-plugin</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Topology plugin</seg></tuv><tuv xml:lang="sv"><seg>Topologiinsticksmodul</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>First geometry invalid in dangling line test.</seg></tuv><tuv xml:lang="sv"><seg>Första geometrin i dinglande linje-test är ogiltig.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Failed to import first geometry into GEOS in dangling line test.</seg></tuv><tuv xml:lang="sv"><seg>Misslyckades med att importera första geometrin till GEOS i dinglande linje-test.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Invalid second geometry in duplicate geometry test.</seg></tuv><tuv xml:lang="sv"><seg>Ogiltig andra geometri i duplicerad geometritest.</seg></tuv></tu>
