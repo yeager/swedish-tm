@@ -37,6 +37,21 @@ translations, contexts and plural forms. Where IDs collided, the original ID
 is available in `x-original-tuid`. Check the source and context before choosing
 between historical translations and later corrections.
 
+## KDE Swedish
+
+[sv-kde.tmx](sv-kde.tmx) contains the Swedish KDE Frameworks 6 trunk GUI and
+documentation translations from [KDE localization](https://invent.kde.org/localization/l10n-sv)
+at revision `32b5ed4c78bffe04056f48ac0a7a6c2c8ca976c2`. It includes 221,567 GUI
+and 63,233 documentation translation units. Plural forms are stored separately.
+Catalog paths, gettext contexts and plural indices are retained in properties.
+Fuzzy units are marked with `x-gettext-fuzzy=true` and need review before use.
+Untranslated entries have no Swedish target and are omitted. See
+[kde-import-stats.json](kde-import-stats.json) for counts.
+
+To regenerate, install Python's `polib` package and run
+`python3 scripts/import_kde_sv.py`. The script downloads the pinned KDE
+archives. Earlier KDE memory versions remain in Git history.
+
 ## Installation
 
 With the [Debian repository](https://github.com/yeager/debian-repo) enabled,
