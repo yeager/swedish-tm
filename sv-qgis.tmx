@@ -4283,7 +4283,7 @@ Attributen ändras inte av denna algoritm.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>See the 'Minimum bounding geometry' algorithm for a bounding box calculation which covers the whole layer or grouped subsets of features.</seg></tuv><tuv xml:lang="sv"><seg>Se algoritmen ”Minsta omslutande geometri” för beräkning av en begränsningsram för hela lagret eller grupper av objekt.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Calculates the bounding box (envelope) for each feature in an input layer.</seg></tuv><tuv xml:lang="sv"><seg>Beräknar begränsningsramen för varje objekt i ett indatalager.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>buffer,grow,fixed,variable,distance</seg></tuv><tuv xml:lang="sv"><seg>buffert,öka,fast,variabelt,avstånd</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Aggregate</seg></tuv><tuv xml:lang="sv"><seg>Slå ihop</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Aggregate</seg></tuv><tuv xml:lang="sv"><seg>Aggregera</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>attributes,sum,mean,collect,dissolve,statistics</seg></tuv><tuv xml:lang="sv"><seg>attribut,summa,medel,samla,lös upp,statistik</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>This algorithm takes a vector or table layer and aggregates features based on a group by expression. Features for which group by expression return the same value are grouped together.
 
@@ -4303,9 +4303,9 @@ Geometrier (om de finns) kombineras ihop till flerdelade(multi) geometrier för 
 
 Attribut i utdata kombineras beroende på varje vald aggregatdefinition.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Aggregates features based on a group by expression, combining geometries (if present) into one multipart geometry for each group.</seg></tuv><tuv xml:lang="sv"><seg>Aggregerar objekt baserat på ett uttryck att gruppera efter, kombinerar geometrier (om de finns) till en flerdelad geometri för varje grupp.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Group by expression (NULL to group all features)</seg></tuv><tuv xml:lang="sv"><seg>Gruppera med uttryck (NULL för att gruppera alla objekt)</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Group by expression (NULL to group all features)</seg></tuv><tuv xml:lang="sv"><seg>Gruppera efter uttryck (NULL för att gruppera alla objekt)</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Aggregated</seg></tuv><tuv xml:lang="sv"><seg>Aggregerad</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Evaluation error in group by expression "%1": %2</seg></tuv><tuv xml:lang="sv"><seg>Utvärderingsfel i grupperingsuttrycket "%1": %2</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Evaluation error in group by expression "%1": %2</seg></tuv><tuv xml:lang="sv"><seg>Utvärderingsfel i grupperingsuttrycket ”%1”: %2</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Evaluation error in geometry expression "%1": %2</seg></tuv><tuv xml:lang="sv"><seg>Utvärderingsfel i uttryck för geometri "%1": %2</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Impossible to combine geometries for %1 = %2</seg></tuv><tuv xml:lang="sv"><seg>Omöjligt att kombinera geometrier för %1 = %2</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Evaluation error in expression "%1": %2</seg></tuv><tuv xml:lang="sv"><seg>Utvärderingsfel i uttryck "%1": %2</seg></tuv></tu>
@@ -4339,9 +4339,9 @@ Geringsgränsen gäller endast vid sammanfogning med gering och styr det störst
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>centroid,center,average,point,middle</seg></tuv><tuv xml:lang="sv"><seg>centroid,centrum,medel,punkt,mitten</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>This algorithm creates a new point layer with points representing the centroid of the geometries in an input layer.
 
-The attributes associated to each point in the output layer are the same ones associated to the original features.</seg></tuv><tuv xml:lang="sv"><seg>Denna algoritm skapar ett nytt punktlager där punkterna representerar centroider för geometrierna i det ursprungliga lagret.
+The attributes associated to each point in the output layer are the same ones associated to the original features.</seg></tuv><tuv xml:lang="sv"><seg>Denna algoritm skapar ett nytt punktlager med punkter som representerar geometrierna i indatalagrets centroider.
 
-Punkternas attribut är de samma som hos de ursprungliga objekten.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+Varje punkt i utdatalagret får samma attribut som det ursprungliga objektet.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Creates a new point layer with points representing the centroid of the geometries in an input layer.</seg></tuv><tuv xml:lang="sv"><seg>Skapar ett nytt punktlager med punkter som representerar centroiden för geometrier i ett indatalager.</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Create centroid for each part</seg></tuv><tuv xml:lang="sv"><seg>Skapa centroid för varje del</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Create point on surface for each part</seg></tuv><tuv xml:lang="sv"><seg>Skapa punkt i polygon för varje del</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
