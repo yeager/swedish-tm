@@ -10895,7 +10895,7 @@ Referera till funktionen med namnet my_form_open
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Load from External File</seg></tuv><tuv xml:lang="sv"><seg>Läs in från extern fil</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Provide Code in this Dialog</seg></tuv><tuv xml:lang="sv"><seg>Ange kod i det här dialogfönstret</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Load from the Environment</seg></tuv><tuv xml:lang="sv"><seg>Läs in från miljön</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Select Python File</seg></tuv><tuv xml:lang="sv"><seg>Välj Pythonfil</seg></tuv></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Select Python File</seg></tuv><tuv xml:lang="sv"><seg>Välj Python-fil</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Python files (*.py *.PY)</seg></tuv><tuv xml:lang="sv"><seg>Python-filer (*.py *.PY)</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Form Layout</seg></tuv><tuv xml:lang="sv"><seg>Formulärlayout</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Invalid relation</seg></tuv><tuv xml:lang="sv"><seg>Ogiltig relation</seg></tuv></tu>
@@ -10940,12 +10940,12 @@ def my_form_open(dialog, layer, feature):
     control = dialog.findChild(QWidget, "MyLineEdit")
 </seg></tuv><tuv xml:lang="sv"><seg># -*- coding: utf-8 -*-
 """
-QGIS formulär kan ha en Pythonfunktion som anropas när formuläret öppnas.
+QGIS-formulär kan ha en Python-funktion som anropas när formuläret öppnas.
 
-Använd denna funktion för att lägga till extra logik till dina formulär.
+Använd funktionen för att lägga till extra logik i formulären.
 
-Skriv in namnet på funktionen i fältet "Python Init function".
-Ett exempel nedan:
+Ange funktionens namn i fältet "Python Init function".
+Här följer ett exempel.
 """
 from qgis.PyQt.QtWidgets import QWidget
 
@@ -10953,9 +10953,9 @@ def my_form_open(dialog, layer, feature):
     geom = feature.geometry()
     control = dialog.findChild(QWidget, "MyLineEdit")
 </seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>This configuration is available in the Drag and Drop Designer</seg></tuv><tuv xml:lang="sv"><seg>Denna konfiguration är tillgänglig i "Dra och släpp"-designer</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>This configuration is available with double-click in the Drag and Drop Designer</seg></tuv><tuv xml:lang="sv"><seg>Denna konfiguration är tillgänglig med dubbelklick i "Dra och släpp"-designer</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>This configuration is available with double-click in the Form Layout panel</seg></tuv><tuv xml:lang="sv"><seg>Denna konfiguration är tillgänglig med dubbelklick i panelen formulärlayout</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>This configuration is available in the Drag and Drop Designer</seg></tuv><tuv xml:lang="sv"><seg>Den här konfigurationen är tillgänglig i redigeraren för dra och släpp</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>This configuration is available with double-click in the Drag and Drop Designer</seg></tuv><tuv xml:lang="sv"><seg>Den här konfigurationen är tillgänglig genom att dubbelklicka i redigeraren för dra och släpp</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>This configuration is available with double-click in the Form Layout panel</seg></tuv><tuv xml:lang="sv"><seg>Den här konfigurationen är tillgänglig genom att dubbelklicka i panelen Formulärlayout</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Select edit form</seg></tuv><tuv xml:lang="sv"><seg>Välj redigeringsformulär</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>UI file</seg></tuv><tuv xml:lang="sv"><seg>UI-fil</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Unable to paste widget configuration. The target field (%1) does not support the %2 widget type.</seg></tuv><tuv xml:lang="sv"><seg>Det gick inte att klistra in komponentkonfigurationen. Målfältet (%1) stöder inte komponenttypen %2.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
@@ -10971,12 +10971,12 @@ def my_form_open(dialog, layer, feature):
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Certificates file</seg></tuv><tuv xml:lang="sv"><seg>Certifikatfil</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>File of concatenated CAs and/or Issuers</seg></tuv><tuv xml:lang="sv"><seg>Fil med sammanfogade certifikatutfärdare och/eller utgivare</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Refresh certificate tree view</seg></tuv><tuv xml:lang="sv"><seg>Uppdatera certifikatlista</seg></tuv></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Trust Policy</seg></tuv><tuv xml:lang="sv"><seg>Tillitsprincip</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>ERROR storing CA(s) in authentication storage</seg></tuv><tuv xml:lang="sv"><seg>FEL vid lagring av certifikatutfärdare i autentiseringslagringen</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Trust Policy</seg></tuv><tuv xml:lang="sv"><seg>Förtroendepolicy</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>ERROR storing CA(s) in authentication storage</seg></tuv><tuv xml:lang="sv"><seg>FEL vid lagring av CA i autentiseringslagringen</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Certificate could not be found in the authentication storage for id %1:</seg></tuv><tuv xml:lang="sv"><seg>Certifikat kunde inte hittas i autentiseringslagringen för id %1:</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>ERROR removing CA from the authentication storage for id %1:</seg></tuv><tuv xml:lang="sv"><seg>FEL vid borttagning av CA från autentiseringslagringen för id %1:</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>ERROR removing cert trust policy from the authentication storage for id %1:</seg></tuv><tuv xml:lang="sv"><seg>FEL vid borttagning av certifikatets förtroendepolicy från autentiseringslagringen för ID %1:</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>ERROR removing cert(s) trust policy from authentication storage.</seg></tuv><tuv xml:lang="sv"><seg>FEL vid borttagning av certifikatens tillitsprincip från autentiseringslagringen.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>ERROR removing cert(s) trust policy from authentication storage.</seg></tuv><tuv xml:lang="sv"><seg>FEL vid borttagning av certifikatens förtroendepolicy från autentiseringslagringen.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Certificate id missing</seg></tuv><tuv xml:lang="sv"><seg>Certifikat-ID saknas</seg></tuv></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Remove Certificate Authority</seg></tuv><tuv xml:lang="sv"><seg>Ta bort certifikatutfärdare</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Are you sure you want to remove the selected Certificate Authority from the database?
@@ -10984,7 +10984,7 @@ def my_form_open(dialog, layer, feature):
 Operation can NOT be undone!</seg></tuv><tuv xml:lang="sv"><seg>Är du säker på att du vill ta bort de valda certifikatutfärdarna från databasen?
 
 Åtgärden kan INTE ångras!</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Default Trust Policy</seg></tuv><tuv xml:lang="sv"><seg>Standardprincip för tillit</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Default Trust Policy</seg></tuv><tuv xml:lang="sv"><seg>Standardpolicy för förtroende</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Changing the default certificate authority trust policy to 'Untrusted' can cause unexpected SSL network connection results.</seg></tuv><tuv xml:lang="sv"><seg>Om standardpolicyn för certifikatutfärdares förtroende ändras till ”Ej betrodd” kan det ge oväntade resultat för SSL-nätverksanslutningar.</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Default policy</seg></tuv><tuv xml:lang="sv"><seg>Standardpolicy</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Import certificate(s) to authentication storage</seg></tuv><tuv xml:lang="sv"><seg>Importera certifikat till autentiseringslagring</seg></tuv></tu>
@@ -18093,7 +18093,7 @@ Tolkningsfel:
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>&amp;Select All</seg></tuv><tuv xml:lang="sv"><seg>&amp;Markera alla</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Select all items</seg></tuv><tuv xml:lang="sv"><seg>Markera alla element</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>&amp;Invert Selection</seg></tuv><tuv xml:lang="sv"><seg>&amp;Invertera urval</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
-<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Invert selection</seg></tuv><tuv xml:lang="sv"><seg>Invertera urval</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
+<tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Invert selection</seg></tuv><tuv xml:lang="sv"><seg>Invertera markeringen</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Select Next Item &amp;Below</seg></tuv><tuv xml:lang="sv"><seg>Välj nästa element &amp;nedåt</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Select next item below</seg></tuv><tuv xml:lang="sv"><seg>Välj nästa element nedåt</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Ctrl+Alt+[</seg></tuv><tuv xml:lang="sv"><seg>Ctrl+Alt+[</seg></tuv></tu>
