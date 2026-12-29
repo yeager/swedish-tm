@@ -15989,32 +15989,34 @@ p, li { white-space: pre-wrap; }
                              this function. Defaults to [QgsFeatureRequest.ALL_ATTRIBUTES].
  : param params_as_list : Set this to True to pass the function parameters as a list. Can be used to mimic 
                         behavior before 3.32, when args was not "auto". Defaults to False.
-"""</seg></tuv><tuv xml:lang="sv"><seg>"""Definiera en ny funktion med @qgsfunction decorator.
+"""</seg></tuv><tuv xml:lang="sv"><seg>"""Definiera en ny funktion med dekoratorn @qgsfunction.
 
- Förutom dess vanliga argument, kan funktionen specificera följande argument i dess signatur
- Dessa behöver inte anges när funktionen kallas på, men kommer att läggas till automatiskt 
+Utöver sina vanliga argument kan funktionen ange följande argument i sin
+signatur. De behöver inte anges när funktionen anropas, utan läggs till
+automatiskt.
 
- : param feature: Aktuellt objekt
- : param parent: Objektet för QgsExpression
- : param context: Objektet för ``QgsExpressionContext``, som ger åtkomst till ytterligare olika information som
-                  uttrycksvariabler. T.ex. ``context.variable( 'layer_id' )``
- : returns: Resultatet för uttrycket.
+: param feature: Det aktuella objektet
+: param parent: QgsExpression-objektet
+: param context: Ett ``QgsExpressionContext``-objekt som ger tillgång till
+                 ytterligare information, t.ex. uttrycksvariabler.
+                 Exempelvis ``context.variable( 'layer_id' )``
+: returns: Uttryckets resultat.
 
+Dekoratorn @qgsfunction accepterar följande argument:
 
-
- @qgsfunction decorator accepterar följande argument:
-
-
- : param group: Namnet på gruppen under vilken uttrycket kommer listas
- : param handlesnull: Sätt detta till True om din funktion har anpassad hantering av NULL-värden.
-                     Om den är False, kommer resultatet alltid att bli NULL så fort som någon parameter är NULLt.
-                     Standard False.
- : param usesgeometry : Sätt detta till True om din funktion kräver åtkomst till
-                        feature.geometry(). Standard  False.
- : param referenced_columns: En array med attributnamn som krävs för att köra
-                             denna funktion. Standard  [QgsFeatureRequest.ALL_ATTRIBUTES].
- : param params_as_list : Sätt detta till True för att skicka funktionens parametrar som en lista. Kan användas för att härma 
-                        beteendet före 3.32, när args inte var "auto". Standard False.
+: param group: Namnet på gruppen där uttrycksfunktionen listas.
+: param handlesnull: Sätt till True om funktionen har egen hantering av
+                     NULL-värden. Om värdet är False blir resultatet alltid
+                     NULL så snart någon parameter är NULL. Standard är False.
+: param usesgeometry : Sätt till True om funktionen kräver tillgång till
+                       feature.geometry(). Standard är False.
+: param referenced_columns: En array med namn på attribut som krävs för
+                            att köra funktionen. Standard är
+                            [QgsFeatureRequest.ALL_ATTRIBUTES].
+: param params_as_list : Sätt till True för att skicka funktionens
+                         parametrar som en lista. Detta kan användas för att
+                         efterlikna beteendet före 3.32, när args inte var
+                         "auto". Standard är False.
 """</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Remove Project Functions</seg></tuv><tuv xml:lang="sv"><seg>Ta bort projektfunktioner</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
 <tu><prop type="project">yeager:qgis</prop><tuv xml:lang="en"><seg>Are you sure you want to remove the project functions?</seg></tuv><tuv xml:lang="sv"><seg>Är du säker på att du vill ta bort projektfunktioner?</seg></tuv><prop type="review-source">Transifex QGIS exact source match</prop></tu>
