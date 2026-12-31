@@ -1673,7 +1673,7 @@
  för IRI:er och URI-mallar.</seg>
       </tuv>
     </tu>
-    <tu tuid="77ba2b004e46ae48a8d6e5b350e1f8e31f81bb4ac3345221bc7d740a050a7e2d">
+    <tu tuid="53e5de399ad6e162458596fff97ea11f950ed1c5350f6489496b11fda46972ef">
       <prop type="x-ddtp-package">libairspyhf1</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -1684,11 +1684,11 @@
  This package contains the shared library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Airspy HF+ är en öppen källkodsdefinierad radio som kan ta emot 9 kHZ till 31
- MHz och 60 MHz till 260 MHz. Det är en USB-enhet med hög hastighet som drivs
- av USB-bussen.
+        <seg> Airspy HF+ är en programvarudefinierad radio med öppen källkod som kan ta emot
+ 9 kHz till 31 MHz och 60 MHz till 260 MHz. Den är en höghastighetsenhet för
+ USB som får ström från USB-bussen.
  .
- Paketet innehåller det delade biblioteket.</seg>
+ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="f59adff0d7a03a42fe8a7e44d87d6f6fd7f781148a5a75286f93780aba5244e3">
@@ -5841,7 +5841,7 @@
  Lua-modul.</seg>
       </tuv>
     </tu>
-    <tu tuid="679d9f743c6059da66ba257e852f18301be0ef6eb7b98edafc8b412257d3a6e9">
+    <tu tuid="b7cd531ad0786b46e7cb2cbdb27a826246411e404c29d67ea60d79c3cf0f1f33">
       <prop type="x-ddtp-package">fcitx5-frontend-gtk3</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -5861,19 +5861,18 @@
  for better input method support.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Fcitx5 är nästa generations indatametodramverk för fcitx. Det ger trevlig och
- modern indataupplevelse med intuitiva grafiska konfigurationsverktyg.
- Ramverket är mycket uttänjbart med stöd för GTK+- och Qt-verktygskit,
- DBus-gränssnitt, ett stort utbud av skrivbordsmiljöer och ett utvecklarvänligt
- API.
+        <seg> Fcitx5 är nästa generation av fcitx ramverk för inmatningsmetoder. Det ger en
+ behaglig och modern inmatningsupplevelse med intuitiva grafiska
+ konfigurationsverktyg. Ramverket är mycket utbyggbart och stöder GTK+ och Qt,
+ DBus-gränssnitt, en mängd skrivbordsmiljöer och ett utvecklarvänligt API.
  .
- Några av dess nya funktioner inkluderar stöd för både Wayland och Xorg och
- förmågan att efterlikna IBus Input Method Framework för att ge bättre
- kompatibilitet mellan olika Linuxdistributioner och skrivbordsmiljöer.
+ Bland de nya funktionerna finns stöd för både Wayland och Xorg samt
+ möjligheten att efterlikna IBus Input Method Framework för att ge bättre
+ kompatibilitet mellan olika Linux-distributioner och skrivbordsmiljöer.
  .
- Detta paket tillhandahåller im modulen fcitx5. Användare av GTK3-baserade
- program rekommenderas starkt att ha detta paket installerat för bättre
- inmatningsmetodstöd.</seg>
+ Detta paket tillhandahåller fcitx5:s inmatningsmodul. Användare av
+ GTK3-baserade program rekommenderas starkt att installera paketet för bättre
+ stöd för inmatningsmetoder.</seg>
       </tuv>
     </tu>
     <tu tuid="e92cccff071db42175322a643506982de530adc4b3c9acf60ae08206316d6127">
@@ -9300,39 +9299,6 @@
  Intel/AMD x86/x86_64, Arm/Arm64, ArmThumb, Sparc, PPC och IA64.</seg>
       </tuv>
     </tu>
-    <tu tuid="cc3877121a4e08a876d09202a1273895dc67b54d1ebcd2a7bed0f2acb23e2662">
-      <prop type="x-ddtp-package">libencode-locale-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> In many applications it's wise to let Perl use Unicode for the strings it
- processes. Most of the interfaces Perl has to the outside world are still byte
- based. Programs therefore need to decode byte strings that enter the program
- from the outside and encode them again on the way out.
- .
- The POSIX locale system is used to specify both the language conventions
- requested by the user and the preferred character set to consume and output.
- The Encode::Locale module looks up the charset and encoding (called a CODESET
- in the locale jargon) and arranges for the Encode module to know this encoding
- under the name "locale". It means bytes obtained from the environment can be
- converted to Unicode strings by calling Encode::encode(locale =&gt; $bytes) and
- converted back again with Encode::decode(locale =&gt; $string).</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> I många tillämpningar är det klokt att låta Perl använda Unicode för de
- strängar som det bearbetar. De flesta av Perls gränssnitt mot omvärlden är
- fortfarande bytebaserade. Programmen måste därför avkoda byte-strängar som
- kommer in i programmet från omvärlden och koda om dem igen när de lämnar
- programmet.
- .
- POSIX-lokalsystemet används för att ange både de språkkrav som användaren
- begär och den teckenuppsättning som ska användas för inmatning och utmatning.
- Modulen Encode::Locale söker upp teckenuppsättningen och kodningen (kallad
- CODESET i locale-jargongen) och ser till att modulen Encode känner till denna
- kodning under namnet "locale". Det innebär att byte som hämtas från miljön kan
- konverteras till Unicode-strängar genom att anropa Encode::encode(locale =&gt;
- $bytes) och konverteras tillbaka igen med Encode::decode(locale =&gt; $string).</seg>
-      </tuv>
-    </tu>
     <tu tuid="f1d4d1d6243f5282a32acc90508f8bc0c566b45342c953c2e6acee07ac636ffb">
       <prop type="x-ddtp-package">libregexp-wildcards-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -9717,7 +9683,7 @@
  Detta paket innehåller de delade biblioteken.</seg>
       </tuv>
     </tu>
-    <tu tuid="cc70b1d2de8909422b337d0d76fc35ae9d2874c1dce119c8725f92675f517b10">
+    <tu tuid="515e994bd209fc93e6c6e7f063ff8eb3fdefefe52879e9915350005885c42be7">
       <prop type="x-ddtp-package">libjbig-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -9736,11 +9702,11 @@
  komprimering och dekomprimering och ett dokumenterat gränssnitt som enkelt kan
  inkluderas i program för bild- eller dokumentbehandling.
  .
- Paketet innehåller bibliotekets rubriker.
+ Detta paket innehåller bibliotekets headerfiler.
  .
- Observera: Det finns inget statiskt länkat bibliotek i detta paket, och det
- som tidigare var två bibliotek med en enda gemensam fil har slagits samman
- till ett bibliotek (libjbig).</seg>
+ Observera att paketet inte innehåller något statiskt länkat bibliotek. Det som
+ tidigare var två bibliotek med en gemensam fil har slagits samman till ett
+ bibliotek (libjbig).</seg>
       </tuv>
     </tu>
     <tu tuid="874304280fecea27513b4496c85e340fc261ef69be230d527c61b7459eddc334">
@@ -12149,7 +12115,7 @@
  Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
-    <tu tuid="93a06b4022d70e59de492ae4a01678350de84660f2dfc6dd5513cf16521077bb">
+    <tu tuid="c1f43c6675567f254326521eb875b3e89208166545df7e9cca9aacf4b6c1b3e9">
       <prop type="x-ddtp-package">libime-data-language-model</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -12159,8 +12125,9 @@
  This package provides architecture-dependent language models.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Libime är ett generiskt implementationsbibliotek för inmatningsmetoder. Det
- används främst av fcitx5, nästa generations ramverk för fcitx input method.
+        <seg> Libime är ett generellt bibliotek för att implementera inmatningsmetoder. Det
+ används främst av fcitx5, nästa generation av fcitx ramverk för
+ inmatningsmetoder.
  .
  Detta paket tillhandahåller arkitekturberoende språkmodeller.</seg>
       </tuv>
@@ -12513,7 +12480,7 @@
  installeras genom andra paket.</seg>
       </tuv>
     </tu>
-    <tu tuid="960e70be55fd17db108acbeb679d85933dcb8bb717a5208f9504d20943a9f5d0">
+    <tu tuid="468c8cf5c8be64d2d22c0543df603369de04ffe70b899dc73aeb00355aad00dd">
       <prop type="x-ddtp-package">libreoffice-plasma</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -12524,11 +12491,11 @@
  and "Create New..." integration) .</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> LibreOffice är en fullfjädrad kontors produktivitet svit som ger en nära
- drop-in ersättning för Microsoft(R) Office.
+        <seg> LibreOffice är en fullfjädrad kontorsprogramsvit som ger en närmast direkt
+ ersättning för Microsoft(R) Office.
  .
- Detta paket innehåller några mindre plasmaintegration (som AppData och "Skapa
- ny..." integration).</seg>
+ Detta paket innehåller viss mindre Plasma-integrering, såsom AppData och
+ integrering av ”Skapa ny...”.</seg>
       </tuv>
     </tu>
     <tu tuid="e11a9e6d074cd0750f15efa0ecf662bb386d73f7a4ca33f192d18eb6f59ba9ae">
@@ -14511,18 +14478,6 @@
  blockerande och icke-blockerande lägen med olika läs- och skrivlägen, en byte
  i taget, blockvis, radvis och i specialformat som IP-adresser i
  nätverksbyteordning.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="e7478d0f81a25c5324b9a050343f40772032fd10dabbc1a86864663949738331">
-      <prop type="x-ddtp-package">netavark</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> Netavark is designed to work with but is also applicable
- for other OCI container management applications.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Netavark är utformat för att fungera med, men kan även användas för andra
- OCI-containerhanteringsapplikationer.</seg>
       </tuv>
     </tu>
     <tu tuid="faa79ebd667806051c7e0bcff18606963ed863c2fc88ea02a76d134d1af1a367">
@@ -27492,7 +27447,7 @@
  Detta paket tillhandahåller endast bindningar för Python 3.</seg>
       </tuv>
     </tu>
-    <tu tuid="6f8410a98fe0da566798253eb5929abd09fc37c0620bfe20870f9007217a692e">
+    <tu tuid="098043f78398320c92fba1373f09322102b8871f1f547991682c55b87b29834c">
       <prop type="x-ddtp-package">python3-img2pdf</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -27509,17 +27464,16 @@
  This package contains the Python library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Den här modulen tar en lista med rasterbilder och producerar en PDF-fil med
- bilderna inbäddade i den. JPEG och JPEG2000 bilder kommer att inkluderas utan
- rekompression. Raster bilder i andra format kommer att inkluderas med
- zip/flate kodning som vanligtvis leder till en ökning av den resulterande
- storleken eftersom format som png komprimera bättre än PDF som bara zip/flate
- komprimerar RGB-data. Som ett resultat, denna modul kan förlustfritt svepa in
- bilder i en PDF-behållare med en kvalitet för filstorlek förhållande som är
- typiskt bättre (i fallet med JPEG och JPEG2000 bilder) eller lika (i fallet
- med andra format) än för befintliga verktyg.
+        <seg> Modulen tar en lista med rasterbilder och skapar en PDF-fil där bilderna
+ bäddas in. JPEG- och JPEG2000-bilder inkluderas utan omkomprimering.
+ Rasterbilder i andra format inkluderas med zip/flate-kodning, vilket vanligen
+ ökar den resulterande storleken eftersom format som PNG komprimeras bättre än
+ PDF, som bara zip/flate-komprimerar RGB-data. Modulen kan därför förlustfritt
+ lägga in bilder i en PDF-behållare med ett förhållande mellan kvalitet och
+ filstorlek som vanligen är bättre för JPEG och JPEG2000 eller lika bra för
+ andra format som med befintliga verktyg.
  .
- Detta paket innehåller Pythonbiblioteket.</seg>
+ Detta paket innehåller Python-biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="b7510992908ea224c2c1f68a00c755318d2a6e1d805d7f4270f0e0c0bf2f887a">
@@ -29109,18 +29063,6 @@
  TinyXml är en enkel och liten C++-parser för XML som enkelt kan integreras i
  andra program. Den läser XML och skapar C++-objekt som representerar
  XML-dokumentet. Objekten kan manipuleras, ändras och sparas igen som XML.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="c0b05d2ecc96ff6e68e98eb2f246fe044961695c7f4fdcc52d79da5b472bc1c0">
-      <prop type="x-ddtp-package">qml6-module-org-kde-kirigamiaddons-formcard</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> This package contains the treeview QML module.
- A runtime QML module providing formcard utilities.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Detta paket innehåller QML-modulen treeview. En QML-modul för körning som
- tillhandahåller formkortverktyg.</seg>
       </tuv>
     </tu>
     <tu tuid="6690de9916423b593254b0b57a35d97396df947c7dff1bc874d037bdc1eaf480">
@@ -42685,14 +42627,14 @@
         <seg>Tidszonskartwidget för GTK+3 – datafiler</seg>
       </tuv>
     </tu>
-    <tu tuid="34a30dfbf010917e6ad634ed6c127284c606da5aa5db8be038e4a010cc0d9d57">
+    <tu tuid="753c5f18a9566fde41a15064dac9b69d5dadf402cf54bdaddd3c7362dec77d4c">
       <prop type="x-ddtp-package">fcitx5-frontend-gtk3</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>GTK3 IM Module for fcitx5</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>GTK3 IM-modul för fcitx5</seg>
+        <seg>Inmatningsmodul för GTK3 till fcitx5</seg>
       </tuv>
     </tu>
     <tu tuid="fbd02c5e7828e212498786908433815055427d9855b0ddd96b3af0587d52af3c">
@@ -42855,14 +42797,14 @@
         <seg>Allmän implementation av inmatningsmetoder (datafiler)</seg>
       </tuv>
     </tu>
-    <tu tuid="ec48ea83162966b2e3a1f80312b7b62a18d5fc847c4f56cda2c708d9437d8c46">
+    <tu tuid="05b44b9e81bca972374441b848d70592eaf001cc4cd0af0a486e47c9a7c2638f">
       <prop type="x-ddtp-package">libime-data-language-model</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Generic Input Method Implementation (language model)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Generell Inmatningsmetod Genomförande (språkmodell)</seg>
+        <seg>Generell implementation av inmatningsmetoder (språkmodell)</seg>
       </tuv>
     </tu>
     <tu tuid="0e7915f5165d9134f891c2187ef6285ca49f8bf988b096278ef81502dd849c89">
@@ -43257,14 +43199,14 @@
         <seg>HEVC-kodare – delat bibliotek</seg>
       </tuv>
     </tu>
-    <tu tuid="4603fde113f3a89ea7418817a1628c6dbca6621ec5cc33cd414f66fa56892f5f">
+    <tu tuid="d553820fbb5b49570cd4b31b5ca63aeed0393454f2ec2497908c1a0e7d09603b">
       <prop type="x-ddtp-package">libairspyhf1</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>HF+VHF software defined radio receiver - library</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>HF+VHF-programvara definierad radiomottagare - bibliotek</seg>
+        <seg>HF+VHF-mjukvarudefinierad radiomottagare – bibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="8c4a16fe92282e6afd46abfbdfcd703f888ad5da574a7f7ba76737dec609a7b4">
@@ -43997,14 +43939,14 @@
         <seg>JACK Audio Connection Kit (delade bibliotek)</seg>
       </tuv>
     </tu>
-    <tu tuid="d13e806527f48e8468424da88a74b896b6772262996974abf15746a560642732">
+    <tu tuid="04bf125d66430dbdd9f7be74deb9581b16b99518d18bf9f115b94b3804164ea1">
       <prop type="x-ddtp-package">libjbig-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>JBIGkit development files</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>JBIGkit utvecklingsfiler</seg>
+        <seg>Utvecklingsfiler för JBIGkit</seg>
       </tuv>
     </tu>
     <tu tuid="19149d47d1ef96553a24fa2004a49c695eb0f3a5c606e2d400effdbfbc605f17">
@@ -49043,16 +48985,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>LLVM-integrering för Rust</seg>
-      </tuv>
-    </tu>
-    <tu tuid="0c2a4d082a8623051b94a825a5b928b1912a4c1d3e262b3ef8ee51ff54f572b8">
-      <prop type="x-ddtp-package">netavark</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Rust based network stack for containers</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Rust-baserad nätverksstack för containrar</seg>
       </tuv>
     </tu>
     <tu tuid="e1c853157c36c5f20278534a4eafe7f67c09772ce2446e842869afc50b9c7acb">
@@ -55083,16 +55015,6 @@
         <seg>Formatoberoende bildbehandling – delat C++-bibliotek</seg>
       </tuv>
     </tu>
-    <tu tuid="be5a38ef6b68651f404c87e169a345fce5f8278998b0495ebfa141ec842bf033">
-      <prop type="x-ddtp-package">qml6-module-org-kde-kirigamiaddons-formcard</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>formcard module for QML</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>formkortmodul för QML</seg>
-      </tuv>
-    </tu>
     <tu tuid="bcb6b06b81ed4d3f315ce51e4759ff2dc70fb2de8bce69b49d2c0bc2be5fc87e">
       <prop type="x-ddtp-package">fswatch</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -57524,14 +57446,14 @@
         <seg>Kontorssvit – databas</seg>
       </tuv>
     </tu>
-    <tu tuid="3dd6833672e98d4d03014107780d8d9bbf1658ddfdb3f0a90c2145b5007cfc77">
+    <tu tuid="662e4f6f42b9148bc566687a872d9a41df5d31997fd2457566723be4e40565e1">
       <prop type="x-ddtp-package">libreoffice-plasma</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>office productivity suite -- some Plasma integration</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>kontors produktivitetssvit – viss plasmaintegration</seg>
+        <seg>Kontorsprogramsvit – viss Plasma-integrering</seg>
       </tuv>
     </tu>
     <tu tuid="62d86a61180bd848f6c6b81822eb008dda2c0ebef0e2fdbd41cbdd4b4881be17">
@@ -59848,16 +59770,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>verktyg för att styra mediespelare via MPRIS (bibliotek)</seg>
-      </tuv>
-    </tu>
-    <tu tuid="7d10235cc0ddfc5a42494446eb92896d6b5aabf7167b4fe87ea7dfac44e36aab">
-      <prop type="x-ddtp-package">libencode-locale-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>utility to determine the locale encoding</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>verktyg för att bestämma lokal kodning</seg>
       </tuv>
     </tu>
     <tu tuid="fbd834e76b454cd0332d80873b2e3dae952bce11551d4ac56a8dbbbb302280d0">
