@@ -125,6 +125,52 @@
  Detta paket ingår i KDE Frameworks 6.</seg>
       </tuv>
     </tu>
+    <tu tuid="3666bbf3a541363c23a5d088f760d39c9c22e072c5c520a67d9ffc2bc4e22598">
+      <prop type="x-ddtp-package">libfuture-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> A Future object represents an operation that is currently in progress, or
+ has recently completed. It can be used in a variety of ways to manage the
+ flow of control, and data, through an asynchronous program.
+ .
+ Some futures represent a single operation and are explicitly marked as ready
+ by calling the done or fail methods. These are called "leaf" futures here,
+ and are returned by the new constructor.
+ .
+ Other futures represent a collection sub-tasks, and are implicitly marked as
+ ready depending on the readiness of their component futures as required.
+ These are called "dependent" futures here, and are returned by the various
+ wait_* and need_* constructors.
+ .
+ It is intended that library functions that perform asynchronous operations
+ would use Future objects to represent outstanding operations, and allow their
+ calling programs to control or wait for these operations to complete. The
+ implementation and the user of such an interface would typically make use of
+ different methods on the class. The methods below are documented in two
+ sections; those of interest to each side of the interface.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ett Future-objekt representerar en operation som pågår eller nyligen har
+ slutförts. Det kan användas på flera sätt för att styra flöde, data och fel i
+ ett asynkront program.
+ .
+ Vissa futures representerar en enda operation och markeras uttryckligen som
+ klara genom anrop till metoderna done eller fail. Dessa kallas här
+ ”bladfutures” och returneras av konstruktorn new.
+ .
+ Andra futures representerar en samling deluppgifter och markeras implicit som
+ klara beroende på hur de ingående objekten behöver vara klara. Dessa kallas
+ ”beroende futures” och returneras av de olika konstruktorerna wait_* och
+ need_*.
+ .
+ Tanken är att biblioteksfunktioner som utför asynkrona operationer ska använda
+ Future-objekt för att representera pågående arbete och låta anropsprogrammen
+ styra eller vänta på att arbetet slutförs. Implementationen och användaren av
+ ett sådant gränssnitt behöver ofta använda olika metoder i klassen. Metoderna
+ nedan dokumenteras i två avsnitt, med dem som är av intresse för respektive
+ sida av gränssnittet.</seg>
+      </tuv>
+    </tu>
     <tu tuid="45d32b59987538726a27c1b0fd5e7a4994a6857d70e622629cb3b8cfdaeef90c">
       <prop type="x-ddtp-package">libgupnp-1.6-0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -219,6 +265,33 @@
  HD-audio kommandon till Intel HDA-enheter sbiload - OPL2/3 FM
  instrumentladdare för ALSA sekvenser us428control - Controller verktyg för
  Tascam US-X2Y</seg>
+      </tuv>
+    </tu>
+    <tu tuid="60aef8b4ec8d5519e1a683c323d4ffeb931f6e215b36c465ebc61094014b834a">
+      <prop type="x-ddtp-package">alsa-firmware-loaders</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> A collection of software loaders for specific hardware:
+ .
+  cspctl - Sound Blaster 16 ASP/CSP control program
+  hdsploader - firmware loader for the RME Hammerfall DSP cards
+  mixartloader - firmware loader for Digigram's miXart board sound drivers
+  pcxhrloader - firmware loader for Digigram pcxhr compatible soundcards
+  sscape_ctl - SoundScape control utility and firmware loader
+  usx2yloader - firmware loader for Tascam USX2Y USB soundcards
+  vxloader - firmware loader for Digigram VX soundcards</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En samling program för inläsning av programvara till särskild maskinvara:
+ .
+  cspctl – kontrollprogram för Sound Blaster 16 ASP/CSP
+  hdsploader – fast programvaruinläsare för RME Hammerfall DSP-kort
+  mixartloader – fast programvaruinläsare för Digigram miXart-drivrutiner
+  pcxhrloader – fast programvaruinläsare för Digigram pcxhr-kompatibla
+  ljudkort
+  sscape_ctl – kontrollverktyg och fast programvaruinläsare för SoundScape
+  usx2yloader – fast programvaruinläsare för Tascam USX2Y USB-ljudkort
+  vxloader – fast programvaruinläsare för Digigram VX-ljudkort</seg>
       </tuv>
     </tu>
     <tu tuid="3a6f22fbf97d2148c5602cfa73dda562fa4b2d51dcea0de19816def770206021">
@@ -1731,6 +1804,30 @@
  systemomfattande tjänst.</seg>
       </tuv>
     </tu>
+    <tu tuid="4d4f4ba0e84f0b4201866d6075e38f77ada0faed8769e0c9012e7cb4ba78d055">
+      <prop type="x-ddtp-package">tinyproxy-bin</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> An anonymizing HTTP proxy which is very light on system resources,
+ ideal for smaller networks and similar situations where other proxies
+ (such as Squid) may be overkill and/or a security risk. Tinyproxy can
+ also be configured to anonymize HTTP requests (allowing for exceptions
+ on a per-header basis).
+ .
+ This package contains the minimal set of files required for running
+ the tinyproxy executable.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En anonymiserande HTTP-proxy som är mycket lätt på systemresurser, idealisk
+ för mindre nätverk och liknande situationer där andra proxyservrar (som Squid)
+ kan vara överdrivna och/eller utgöra en säkerhetsrisk. Tinyproxy kan också
+ konfigureras för att anonymisera HTTP-förfrågningar (med möjlighet till
+ undantag per header).
+ .
+ Detta paket innehåller den minsta uppsättning filer som krävs för att köra den
+ körbara filen tinyproxy.</seg>
+      </tuv>
+    </tu>
     <tu tuid="9530f4a122e741bfbd8851cde503484155e8489eb36689a12beaba10d36eadd1">
       <prop type="x-ddtp-package">pim-sieve-editor</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -2009,6 +2106,22 @@
  en fungerande internetanslutning.</seg>
       </tuv>
     </tu>
+    <tu tuid="5e84da4f9323d36047ed38174c270901f1d6f95ee95a4f00a6410b2d309f1014">
+      <prop type="x-ddtp-package">liblist-allutils-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Are you sick of trying to remember whether a particular helper is defined in
+ `List::Util' or `List::MoreUtils'? The author sure is. Now you don't have to
+ remember. List::AllUtils will export all of the functions that either of
+ those two modules defines.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Är du trött på att försöka komma ihåg om en viss hjälpfunktion finns i
+ List::Util eller List::MoreUtils? Det är åtminstone författaren. Nu behöver du
+ inte komma ihåg det. List::AllUtils exporterar alla funktioner som någon av de
+ två modulerna definierar.</seg>
+      </tuv>
+    </tu>
     <tu tuid="87883b07731059894900e56209ff1efae28187310843b949eca8d07def8810f6">
       <prop type="x-ddtp-package">aria2</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -2039,6 +2152,28 @@
  arkiv.
  .
  Detta paket ingår i KDE SC:s verktygsmodul.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b8117c1f4b930d431901cff28f96c1652207af8d1f6f0fa8bc5c163a0ed5f940">
+      <prop type="x-ddtp-package">arpwatch</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Arpwatch maintains a database of Ethernet MAC addresses seen on the
+ network, with their associated IP pairs.  Alerts the system administrator
+ via e-mail if any change happens, such as new station/activity,
+ flip-flops, changed and re-used old addresses.
+ .
+ If you want to maintain a list authorized MAC addresses manually, take a look
+ at the arpalert package which may fit your needs better.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Arpwatch underhåller en databas med Ethernet MAC-adresser som syns på
+ nätverket, med tillhörande IP-par. Varnar systemadministratören via e-post om
+ någon förändring inträffar, till exempel ny station/aktivitet, flip-flops,
+ ändrade och återanvända gamla adresser.
+ .
+ Om du vill underhålla en lista med godkända MAC-adresser manuellt, ta en titt
+ på arpalert-paketet som kanske passar dina behov bättre.</seg>
       </tuv>
     </tu>
     <tu tuid="846c5ad73314189ba03416af96ab2f3cc1710eb8885e51e20705931251591be7">
@@ -2080,6 +2215,25 @@
  .
  Asterisk innehåller en uppsättning standardljudfiler i olika format. Detta
  paket innehåller flera musikfiler för telefonköer i WAV-format (8 kHz, mono).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="79d6fcaa19b6f996f1e9bedcb6d999d71b2348b45367c0ec44461e2987d709e0">
+      <prop type="x-ddtp-package">libatinject-jsr330-api-java</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> AtInject is the Java API build by the JSR-330 Expert Group:
+ &lt;http://jcp.org/en/jsr/detail?id=330&gt;.
+ .
+ It's a set of API aiming to standardize an extensible dependency injection
+ paradigm, as those provided by Guice, Spring or Plexus projects.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> AtInject är Java-API:t som tagits fram av expertgruppen för JSR-330:
+ &lt;http://jcp.org/en/jsr/detail?id=330&gt;.
+ .
+ Det är en uppsättning API:er som syftar till att standardisera ett
+ utökningsbart paradigm för beroendeinjektion, liknande dem som tillhandahålls
+ av projekten Guice, Spring eller Plexus.</seg>
       </tuv>
     </tu>
     <tu tuid="6ae3d24263a58c14470db42bc6e07f18586ac0b2ae669808f546beb2472fc895">
@@ -2775,6 +2929,22 @@
  de skrivare som stöds.</seg>
       </tuv>
     </tu>
+    <tu tuid="5ef7b8433c6303dadba1930079ff4f5e910abdcf41083a0ffe4eff343e19e78d">
+      <prop type="x-ddtp-package">caffeine</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Caffeine prevents the desktop from becoming idle when an application
+ is running full-screen. A desktop indicator ‘caffeine-indicator’
+ supplies a manual toggle, and the command ‘caffeinate’ can be used
+ to prevent idleness for the duration of any command.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Caffeine förhindrar att skrivbordet blir inaktivt när ett program körs i
+ helskärmsläge. En skrivbordsindikator, ’caffeine-indicator’, tillhandahåller
+ en manuell omkopplare, och kommandot ’caffeinate’ kan användas för att
+ förhindra inaktivitet under den tid ett valfritt kommando körs.</seg>
+      </tuv>
+    </tu>
     <tu tuid="05d8abdc4557f3a6de898d69563f4c8b3c7fdb46380c62c702e0e2a323b5bb9b">
       <prop type="x-ddtp-package">libcairo2-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -3016,6 +3186,26 @@
  prestanda, tillförlitlighet och skalbarhet. Detta är ett delat bibliotek som
  gör det möjligt för applikationer att komma åt ett distribuerat Ceph-filsystem
  via ett POSIX-liknande gränssnitt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9742a016e827dce048fe752ef255d8b6e787d7770a1e1b34f4c2992790d7bad1">
+      <prop type="x-ddtp-package">ceph-volume</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Ceph is a distributed storage and network file system designed to provide
+ excellent performance, reliability, and scalability.
+ .
+ This package contains a tool to deploy OSD with different devices like
+ lvm or physical disks, and trying to follow a predictable, and robust
+ way of preparing, activating, and starting the deployed OSD.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ceph är ett distribuerat lagrings- och nätverksfilsystem som är utformat för
+ att ge god prestanda, tillförlitlighet och skalbarhet.
+ .
+ Detta paket innehåller ett verktyg för att driftsätta OSD på olika enheter,
+ såsom LVM eller fysiska diskar. Det strävar efter ett förutsägbart och robust
+ sätt att förbereda, aktivera och starta de driftsatta OSD:erna.</seg>
       </tuv>
     </tu>
     <tu tuid="b80796957889e4159a9ece1509ffc0d0857d578952bac5604ddd86da149c8bf4">
@@ -3642,6 +3832,23 @@
  Detta paket innehåller biblioteket kpipewiredmabuf.</seg>
       </tuv>
     </tu>
+    <tu tuid="b0ca89138c7e6f3c2ad58b407e6eeab36d53d49ada77ade938b24b4e1bbf074f">
+      <prop type="x-ddtp-package">libcompress-raw-zlib-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Compress::Raw::Zlib is a Perl module that provides low-level interface to the
+ zlib compression library. It provides the core compression and decompression
+ functionality useful for supporting other higher-level modules. Other modules
+ provide support for file and stream compression.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Compress::Raw::Zlib är en Perl-modul som tillhandahåller ett lågnivågränssnitt
+ till komprimeringsbiblioteket zlib. Den tillhandahåller de grundläggande
+ funktionerna för komprimering och dekomprimering som andra moduler på högre
+ nivå kan använda. Andra moduler ger stöd för komprimering av filer och
+ strömmar.</seg>
+      </tuv>
+    </tu>
     <tu tuid="5cfce91d7f8f995e57d24e6b8141e2f5305ef1fe991966d039fc61eb30eeb0c8">
       <prop type="x-ddtp-package">context</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -4222,6 +4429,20 @@
  filtreras utifrån den skrivbordsmiljö som anges i .desktop-filen.
  .
  dex kan också skapa en minimal .desktop-fil för ett angivet program.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="befcf5e0e6086aa77de4bcb0b79387415d11bfb04aee84092847c8943552832e">
+      <prop type="x-ddtp-package">libdevel-overloadinfo-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Devel::OverloadInfo returns information about overloaded operators for a
+ given class (or object), including where in the inheritance hierarchy the
+ overloads are declared and where the code implementing it is.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Devel::OverloadInfo returnerar information om överlagrade operatorer för en
+ given klass (eller ett objekt), däribland var i arvshierarkin överlagringarna
+ deklareras och var koden som implementerar dem finns.</seg>
       </tuv>
     </tu>
     <tu tuid="26860cc9892c079c2d5b8213527c7caf669cb223a2e1221f28291edafe48ca82">
@@ -4983,6 +5204,17 @@
  adressböcker från Novell, Inc.
  .
  Detta paket är ett klientbibliotek för Evolutions kalender.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="be500e0d38b4b8d96066ce52a7f51ef8b67d7d5f6a360141f76938ce1a98ed34">
+      <prop type="x-ddtp-package">djvulibre-bin</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Executables including utilities for conversion between DjVu and other
+ formats.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Körbara program med verktyg för konvertering mellan DjVu och andra format.</seg>
       </tuv>
     </tu>
     <tu tuid="b1972bd41a59f80a940778f2f7eb4a9b2fac80b004937248bef2709ddfd7e911">
@@ -5869,6 +6101,22 @@
  Detta paket innehåller översättningen av Firefox ESR till italienska.</seg>
       </tuv>
     </tu>
+    <tu tuid="a04ae8df230c5e34842140b5929226b18caec0bd4553f734ff30cfb4660c2701">
+      <prop type="x-ddtp-package">firefox-esr-l10n-ja</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Firefox ESR is a powerful, extensible web browser with support for modern
+ web application technologies.
+ .
+ This package contains the localization of Firefox ESR in Japanese.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Firefox ESR är en kraftfull och utbyggbar webbläsare med stöd för modern
+ webbteknik.
+ .
+ Detta paket innehåller lokaliseringen av Firefox ESR till japanska.</seg>
+      </tuv>
+    </tu>
     <tu tuid="f067bd51bc7b8d855fa134482274576215aa8879b261c0ea25e1fa12bd7fc56b">
       <prop type="x-ddtp-package">firefox-esr-l10n-pt-br</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -6413,6 +6661,22 @@
  Times och Courier.</seg>
       </tuv>
     </tu>
+    <tu tuid="a16e6612b854bd7a13b4b9d91c7c9bdddfc7abead98105fe1fbf68ea3a867728">
+      <prop type="x-ddtp-package">libfreezethaw-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> FreezeThaw is a Perl module designed to convert data to and from a serialized
+ string format, appropriate for saving to and reading from permanent storage.
+ It is capable of dealing with objects, circular lists and repeated appearance
+ of the same reference.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> FreezeThaw är en Perl-modul som är utformad för att omvandla data till och
+ från ett serialiserat strängformat som lämpar sig för att spara till och läsa
+ från beständig lagring. Den kan hantera objekt, cirkulära listor och upprepade
+ förekomster av samma referens.</seg>
+      </tuv>
+    </tu>
     <tu tuid="01ddce195bc1110f3ef64ca9fd961123af2de4113c79d7c565d5917681664fa4">
       <prop type="x-ddtp-package">libfribidi-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -6693,6 +6957,24 @@
  Flytta brickorna med någon av tangentbordets fyra piltangenter. När två
  brickor med samma tal rör vid varandra slås de ihop till en enda bricka och
  talen läggs ihop.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="496e13180319f8fdb5f1c6a50f8316cc5191b61495e3216eb183d8956348394e">
+      <prop type="x-ddtp-package">libgnome-panel3</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> GNOME Flashback continues the traditional desktop interface which was used
+ in GNOME 2.x, but using modern GNOME technologies.
+ .
+ This package contains the shared library, that is used by GNOME Panel
+ modules.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GNOME Flashback fortsätter att tillhandahålla det traditionella
+ skrivbordsgränssnitt som användes i GNOME 2.x, men med modern GNOME-teknik.
+ .
+ Detta paket innehåller det delade bibliotek som används av GNOME
+ Panel-moduler.</seg>
       </tuv>
     </tu>
     <tu tuid="2d11b7467507dff2878baa723d49b9afb68774c094d0b555a156cf81aabcd7ff">
@@ -7153,6 +7435,30 @@
  paket är beroende av det.</seg>
       </tuv>
     </tu>
+    <tu tuid="e66bd7e0d3c4e8bb8c9b106b4ea26961fbe605d437d7fd16d3f20a7c8d4095ac">
+      <prop type="x-ddtp-package">geoip-bin</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> GeoIP is a C library that enables the user to find the country that any
+ IP address or hostname originates from. It uses a file based database.
+ .
+ This database simply contains IP blocks as keys, and countries as values and
+ it should be more complete and accurate than using reverse DNS lookups.
+ .
+ This package contains the command line utilities to resolve the IP numbers
+ using the GeoIP library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GeoIP är ett C-bibliotek som gör det möjligt att hitta vilket land en
+ IP-adress eller ett värdnamn kommer från. Det använder en filbaserad databas.
+ .
+ Databasen innehåller helt enkelt IP-block som nycklar och länder som värden
+ och bör vara fullständigare och mer korrekt än uppslagning med omvänd DNS.
+ .
+ Detta paket innehåller kommandoradsverktygen för att slå upp IP-nummer med
+ GeoIP-biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="c0ab98a30ae418df56323bc5e64171634ffa938f2fbd5b6c2901ad37eb9b219c">
       <prop type="x-ddtp-package">libgeoip1t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -7312,6 +7618,25 @@
  .
  Detta paket innehåller ett delat biblioteksgränssnitt för glycin som ger
  integration med GDK och GTK4.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="18a6847a2c0953b2c7533fff8d7efe956b71ec107fe3866d89687f7106160fb6">
+      <prop type="x-ddtp-package">libglycin-2-0</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Glycin provides sandboxed modular image loaders for decoding
+ images as GDK textures, editing images, and extracting image
+ metadata. Glycin is a newer generation of image loading
+ compared to gdk-pixbuf.
+ .
+ This package contains a shared library interface for glycin.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Glycin tillhandahåller sandlådeisolerade, modulära bildinläsare för att avkoda
+ bilder till GDK-texturer, redigera bilder och extrahera bildmetadata. Glycin
+ är en nyare generation av bildinläsning jämfört med gdk-pixbuf.
+ .
+ Detta paket innehåller ett delat biblioteksgränssnitt för glycin.</seg>
       </tuv>
     </tu>
     <tu tuid="7de30596b3e10b288cc5220e79263b084e2215cb7493955a16efc4e2e4c94950">
@@ -7994,6 +8319,40 @@
  .
  Detta paket innehåller sidhuvudfiler och statiska bibliotek för biblioteket
  HarfBuzz.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="7e084cf40989f1013cee47243727d10e6c37057860626779c2a5f8fcf6ea7a33">
+      <prop type="x-ddtp-package">libhash-merge-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Hash::Merge merges two arbitrarily deep hashes into a single hash.  That
+ is, at any level, it will add non-conflicting key-value pairs from one
+ hash to the other, and follows a set of specific rules when there are key
+ value conflicts (as outlined below).  The hash is followed recursively,
+ so that deeply nested hashes that are at the same level will be merged
+ when the parent hashes are merged.  Please note that self-referencing
+ hashes, or recursive references, are not handled well by this method.
+ .
+ Values in hashes are considered to be either ARRAY references,
+ HASH references, or otherwise are treated as SCALARs.  By default, the
+ data passed to the merge function will be cloned using the Clone module;
+ however, if necessary, this behavior can be changed to use as many of
+ the original values as possible.  (See set_clone_behavior).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Hash::Merge slår ihop två hashstrukturer med godtyckligt djup till en enda. På
+ varje nivå lägger den till nyckel–värde-par utan konflikter från den ena
+ strukturen till den andra och följer en uppsättning särskilda regler när
+ nyckelvärden står i konflikt, enligt beskrivningen nedan. Hashstrukturen följs
+ rekursivt så att djupt nästlade hashstrukturer på samma nivå slås ihop när
+ deras överordnade strukturer slås ihop. Observera att självrefererande
+ hashstrukturer eller rekursiva referenser inte hanteras väl av metoden.
+ .
+ Värden i hashstrukturer betraktas antingen som ARRAY-referenser,
+ HASH-referenser eller som SCALAR-värden. Som standard klonas data som skickas
+ till sammanslagningsfunktionen med modulen Clone. Vid behov kan detta beteende
+ ändras så att så många av originalvärdena som möjligt används. Se
+ set_clone_behavior.</seg>
       </tuv>
     </tu>
     <tu tuid="1f3060f2f860baea6fe6d42e37e546df4b99a5fd4ad33a56f3c55d0990a67fda">
@@ -8849,6 +9208,39 @@
  Detta paket innehåller arkitekturoberoende filer som delas av paketet lynx på
  alla arkitekturer som finns tillgängliga i Debian. Exempel på sådana filer är
  manualsidor, definitioner av lokaler och MIME-typer samt konfigurationsfiler.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d013b2e3aae218e467c5d2fd2f19021ab839a6388ee28e3eaa14b1400155f1f0">
+      <prop type="x-ddtp-package">python3-bcj</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> In data compression, BCJ, short for Branch-Call-Jump, refers to a
+ technique that improves the compression of machine code of executable
+ binaries by replacing relative branch addresses with absolute ones.
+ This allows a LZMA compressor to identify duplicate targets and
+ archive higher compression rate.
+ .
+ BCJ is used in 7-zip compression utility as default filter for
+ executable binaries.
+ .
+ pybcj is a Python bindings with BCJ implementation by C language. The
+ C codes are derived from p7zip, portable 7-zip implementation. pybcj
+ support Intel/Amd x86/x86_64, Arm/Arm64, ArmThumb, Sparc, PPC, and
+ IA64.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Inom datakomprimering syftar BCJ, en förkortning av Branch-Call-Jump, på en
+ teknik som förbättrar komprimeringen av maskinkod i körbara binärfiler genom
+ att ersätta relativa grenadresser med absoluta. Det gör att en
+ LZMA-komprimerare kan identifiera duplicerade mål och uppnå en högre
+ komprimeringsgrad.
+ .
+ BCJ används som standardfilter för körbara binärfiler i komprimeringsverktyget
+ 7-zip.
+ .
+ pybcj tillhandahåller Python-bindningar till en BCJ-implementation i C.
+ C-koden härrör från p7zip, en portabel implementation av 7-zip. pybcj stöder
+ Intel/AMD x86/x86_64, Arm/Arm64, ArmThumb, Sparc, PPC och IA64.</seg>
       </tuv>
     </tu>
     <tu tuid="cc3877121a4e08a876d09202a1273895dc67b54d1ebcd2a7bed0f2acb23e2662">
@@ -10269,6 +10661,20 @@
  Detta paket ingår i KDE:s utbildningsmodul.</seg>
       </tuv>
     </tu>
+    <tu tuid="3ccea46f04cd9d58786565b6f911b37c0d9d0643e3cdf39f5417ec5e14d246f1">
+      <prop type="x-ddtp-package">kate-libs</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Kate is a powerful text editor that can open multiple files simultaneously.
+ .
+ This package contains the internal libs used by Kate and KWrite.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Kate är en kraftfull textredigerare som kan öppna flera filer samtidigt.
+ .
+ Detta paket innehåller de interna biblioteken som används av Kate och KWrite.</seg>
+      </tuv>
+    </tu>
     <tu tuid="d6c8eba867025213a09343899a2dcd52cc3cdc3ce8944ee0c3b688b40cb51d2d">
       <prop type="x-ddtp-package">kazam</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -10767,6 +11173,37 @@
  ska fungera.</seg>
       </tuv>
     </tu>
+    <tu tuid="f505dd5b1d979ddbff74d8a531aa02c64b345293b3d3e1c38c79c20298b0982e">
+      <prop type="x-ddtp-package">libkf6konq7</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Konqueror is the KDE web browser and an advanced file manager.
+ .
+ This library contains some core features of konqueror that used to be shared
+ with other KDE applications. It’s currently only used by Konqueror.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Konqueror är KDE:s webbläsare och en avancerad filhanterare.
+ .
+ Detta paket innehåller vissa kärnfunktioner i Konqueror som tidigare delades
+ med andra KDE-program. Det används för närvarande bara av Konqueror.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="416507aeb0c6cb1963107033c2f5185c91bc2200af613499230338825fc3920d">
+      <prop type="x-ddtp-package">libkf6konqsettings7</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Konqueror is the KDE web browser and an advanced file manager.
+ .
+ This library contains the settings management features of Konqueror.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Konqueror är KDE:s webbläsare och en avancerad filhanterare.
+ .
+ Detta paket innehåller funktionerna för hantering av inställningar i
+ Konqueror.</seg>
+      </tuv>
+    </tu>
     <tu tuid="dca4451950f1645d53322fd9a5b545d80eb1b7b22cb19af237bdc7b4b18adb03">
       <prop type="x-ddtp-package">konqueror-data</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -10929,6 +11366,26 @@
  ARM.
  .
  Detta paket innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5fc0a570dbef784798c6a00ca920228a9c7707f5c43207a2d524bc2e28a393af">
+      <prop type="x-ddtp-package">ladspa-sdk</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> LADSPA is a free standard specification for audio effect plugins.
+ .
+ Contains sample plugins, and analyseplugin, listplugin, applyplugin
+ programs, and the ladspa.h, the LADSPA specification.
+ .
+ Please build-depend on this package if you need ladspa.h</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> LADSPA är en fri standardspecifikation för insticksprogram för ljudeffekter.
+ .
+ Innehåller exempelinsticksprogram och programmen analyseplugin, listplugin och
+ applyplugin samt ladspa.h, LADSPA-specifikationen.
+ .
+ Ange detta paket som byggberoende om du behöver ladspa.h.</seg>
       </tuv>
     </tu>
     <tu tuid="3fe53054ef104aa9914df830772c601425f5bf3632c9b45b10d42c12aa1bf1c2">
@@ -13233,6 +13690,24 @@
  program. Den främsta skillnaden är att det är mer inriktat på sökning.</seg>
       </tuv>
     </tu>
+    <tu tuid="c5976d1d36bb0cf1c0a1a4b5175a9669a9739c584229436e61c668d54eb9d0af">
+      <prop type="x-ddtp-package">mingw-w64-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> MinGW-w64 provides a development and runtime environment for 32- and
+ 64-bit (x86 and x64) Windows applications using the Windows API and
+ the GNU Compiler Collection (gcc).
+ .
+ This package contains files common to all targets.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> MinGW-w64 tillhandahåller en utvecklings- och körningsmiljö för 32- och
+ 64-bitars Windows-program (x86 och x64) som använder Windows-API:t och GNU
+ Compiler Collection (gcc).
+ .
+ Detta paket innehåller filer som är gemensamma för alla mål.</seg>
+      </tuv>
+    </tu>
     <tu tuid="c4ec890b55c4ef103cca76a509a3dfe1018c8c679c04e6f9a86dc9bc663544cf">
       <prop type="x-ddtp-package">mingw-w64-x86-64-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -13356,7 +13831,7 @@
  kortare ord eller en enda bokstav. Detta paket implementerar sådana lägen.</seg>
       </tuv>
     </tu>
-    <tu tuid="4fa7dd4d1b9433af9849829ca05b5ce274b3a853022d202b07eb47ba3059d85c">
+    <tu tuid="894fb90859a81e1afe514263c11f3f0f3d929548ae9650db0e0de3fc2da73141">
       <prop type="x-ddtp-package">libmatemixer-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -13367,7 +13842,7 @@
  This package contains the architecture-independent files.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Mixerbibliotek för MATE-skrivbordet. Det tillhandahåller ett abstrakt API för
+        <seg> Mixerbibliotek för MATE Desktop. Det tillhandahåller ett abstrakt API för
  åtkomst till mixerfunktioner i ljudsystemen PulseAudio, ALSA och OSS.
  .
  Detta paket innehåller de arkitekturoberoende filerna.</seg>
@@ -13966,6 +14441,22 @@
  speciell kärnmodul laddas.</seg>
       </tuv>
     </tu>
+    <tu tuid="1a7983faba2b5fca27d66ae0bb5c98b803cb5a35c655c85c5c3a3b17c141443a">
+      <prop type="x-ddtp-package">php-net-socket</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Net_Socket is a class interface to TCP sockets. It provides blocking
+ and non-blocking operation, with different reading and writing modes
+ (byte-wise, block-wise, line-wise and special formats like network
+ byte-order ip addresses).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Net_Socket är ett klassgränssnitt till TCP-uttag. Det tillhandahåller
+ blockerande och icke-blockerande lägen med olika läs- och skrivlägen, en byte
+ i taget, blockvis, radvis och i specialformat som IP-adresser i
+ nätverksbyteordning.</seg>
+      </tuv>
+    </tu>
     <tu tuid="e7478d0f81a25c5324b9a050343f40772032fd10dabbc1a86864663949738331">
       <prop type="x-ddtp-package">netavark</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -14146,6 +14637,28 @@
  förfrågningar eller verifiera signaturer.
  .
  Detta paket innehåller de delade biblioteken.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="72142471f4dd5e867eedeadb3b5541fec2adacf7d08b012e7697d39476a4b065">
+      <prop type="x-ddtp-package">ocaml-base</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> OCaml is a functional, statically-typed programming language from the ML
+ family, offering a powerful module system extending that of Standard ML and
+ a feature-rich, class-based object system.
+ .
+ This package contains only the runtime system needed to run bytecode
+ executables. The 'ocaml' package contains the full development suite of
+ Objective Caml.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> OCaml är ett funktionellt, statiskt typat programspråk i ML-familjen som
+ erbjuder ett kraftfullt modulsystem som utökar Standard ML och ett
+ funktionsrikt, klassbaserat objektsystem.
+ .
+ Detta paket innehåller endast körningssystemet som behövs för att köra
+ bytekodsprogram. Paketet 'ocaml' innehåller hela utvecklingssviten för
+ Objective Caml.</seg>
       </tuv>
     </tu>
     <tu tuid="c5d4227e453813c01417e1241cb0d813f9fb543926e4d22128e4ee70593ca470">
@@ -16938,6 +17451,26 @@
  rena, URL-säkra sluggar från Unicode-strängar.</seg>
       </tuv>
     </tu>
+    <tu tuid="a773d20b3ca0ba444d9cf2b4db0e41fbc7fadbf253bd3dbb0bbe2c2b3964e4f2">
+      <prop type="x-ddtp-package">python3-pythran</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Pythran is an ahead of time compiler for a subset of the Python
+ language, with a focus on scientific computing. It takes a Python
+ module annotated with a few interface descriptions and turns it into a
+ native Python module with the same interface, but (hopefully) faster.
+ .
+ This package contains the Python 3 version of the library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Pythran är en kompilator som i förväg kompilerar en delmängd av språket
+ Python, med fokus på vetenskapliga beräkningar. Den tar en Python-modul som
+ annoterats med några gränssnittsbeskrivningar och omvandlar den till en
+ inbyggd Python-modul med samma gränssnitt, men förhoppningsvis snabbare.
+ .
+ Detta paket innehåller Python 3-versionen av biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="c6e5dbef162f74c0fdd86d363e6b2210c1c8c7d42f8af387fba277e37a0c25dc">
       <prop type="x-ddtp-package">pyzor</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -18359,6 +18892,40 @@
  använda detta kompatibilitetslager.</seg>
       </tuv>
     </tu>
+    <tu tuid="7891f39107d801854af26d290905099a9f0f680664a0cd45fb752a034ceb6419">
+      <prop type="x-ddtp-package">libxsimd-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> SIMD (Single Instruction, Multiple Data) is a feature of microprocessors
+ that has been available for many years. SIMD instructions perform a
+ single operation on a batch of values at once, and thus provide a way to
+ significantly accelerate code execution. However, these instructions
+ differ between microprocessor vendors and compilers.
+ .
+ xsimd provides a unified means for using these features for library
+ authors. Namely, it enables manipulation of batches of numbers with the
+ same arithmetic operators as for single values. It also provides
+ accelerated implementation of common mathematical functions operating
+ on batches.
+ .
+ This package provides the header-only library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> SIMD (Single Instruction, Multiple Data) är en funktion hos mikroprocessorer
+ som har funnits i många år. SIMD-instruktioner utför en enda operation på en
+ grupp värden samtidigt och kan därmed påskynda kodkörningen avsevärt.
+ Instruktionerna skiljer sig dock mellan mikroprocessortillverkare och
+ kompilatorer.
+ .
+ xsimd erbjuder ett enhetligt sätt för biblioteksutvecklare att använda dessa
+ funktioner. Det gör det möjligt att manipulera grupper av tal med samma
+ aritmetiska operatorer som för enskilda värden. Det tillhandahåller också
+ accelererade implementationer av vanliga matematiska funktioner som arbetar på
+ grupper av värden.
+ .
+ Detta paket tillhandahåller biblioteket som enbart består av headerfiler.</seg>
+      </tuv>
+    </tu>
     <tu tuid="4b30c5c81dfe41388cac6a18b63be03a3d9d941a6a39e72d02f4aa0ac40bf910">
       <prop type="x-ddtp-package">libsixel1</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -18772,6 +19339,27 @@
  gatewaytillämpningar, trafikformning och nästan alla typer av VPN.
  .
  Detta paket innehåller IPv6-stöd.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="765566c1129175a641a2bbc994a750550dc26924f196c5797ddb80d1ea5d3dea">
+      <prop type="x-ddtp-package">python3-unidiff</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Simple Python library to parse and interact with unified diff data
+ .
+ Python's standard library has a difflib module which generates diffs, but
+ cannot read or apply existing patch files. This module can do that.
+ .
+ This package installs the library for Python 3.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Enkelt Python-bibliotek för att tolka och arbeta med data i unified
+ diff-format.
+ .
+ Pythons standardbibliotek har modulen difflib som skapar diffar men inte kan
+ läsa eller tillämpa befintliga patchfiler. Det kan denna modul göra.
+ .
+ Detta paket installerar biblioteket för Python 3.</seg>
       </tuv>
     </tu>
     <tu tuid="adcc9c8675b381a48b85a0d4cf99cf0649373a89efbdccedc893b5570fe36961">
@@ -21244,6 +21832,18 @@
  gränssnitt liknande gzip.</seg>
       </tuv>
     </tu>
+    <tu tuid="14acc1801bcb4f385f0fa58068248414e1890e46779eb184cdcfcb0ace56d98e">
+      <prop type="x-ddtp-package">fonts-liberation-sans-narrow</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The Liberation Sans Narrow Fonts are intended to be replacements for
+ the Arial Narrow.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Typsnitten Liberation Sans Narrow är avsedda att ersätta det vanligt använda
+ Arial Narrow.</seg>
+      </tuv>
+    </tu>
     <tu tuid="d412967a5a6e84130b419db4861bdedeaf0372ebc981e566fce31cfad263bc23">
       <prop type="x-ddtp-package">libvulkan-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -21274,7 +21874,7 @@
         <seg> Lua 5.3-biblioteket så som det används i LuaTeX.</seg>
       </tuv>
     </tu>
-    <tu tuid="151b2004cb61173d912d69c49f88b6940059f27da95166991307384d38217e0d">
+    <tu tuid="fcda9d8d9ad896e60a4d689ae000156e0d8304b8202983e6e350da1918f35f97">
       <prop type="x-ddtp-package">libmate-panel-applet-4-1</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -21288,14 +21888,14 @@
  This package contains the MATE Panel applet library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> MATE Panel är en viktig del av MATE-skrivbordet och tillhandahåller
+        <seg> MATE Panel är en viktig del av MATE Desktop och tillhandahåller
  verktygsfältsliknande ”paneler” som kan fästas vid skrivbordets kanter. De
- används för att starta program och bädda in ett antal andra funktioner, såsom
+ används för att starta program och bädda in en rad andra funktioner, såsom
  snabbstartsikoner, klockan, aviseringsområdet, volymkontroller och
  batteriladdningsindikatorn samt verktyg för allt från väderprognoser till
  systemövervakning.
  .
- Detta paket innehåller biblioteket för MATE-panelens panelprogram.</seg>
+ Detta paket innehåller biblioteket för MATE Panel-panelprogram.</seg>
       </tuv>
     </tu>
     <tu tuid="178ff559e0be15e82270496291e5a7069a48064c445009ff637e7fc8a9b8e2ad">
@@ -21814,6 +22414,43 @@
  Architecture. Se http://www.upnp.org/ för specifikationer.
  .
  Detta paket innehåller körbiblioteket för UPnP.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0673a2c1634ab7d50c666292fd73fa88623919f065eef033e09a6ea1e4fd3597">
+      <prop type="x-ddtp-package">python3-keyrings.alt</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The Python keyring library provides an easy way to access the system keyring
+ service from Python. It can be used in any application that needs safe
+ password storage.
+ .
+ Keyrings.alt module contains the alternate keyring backend implementations
+ for use with python-keyring, most importantly the file backend which does
+ not need any external services to work.
+ .
+ Keyrings in this package may have security risks or other implications.
+ These backends were extracted from the main keyring project to make them
+ available for those who wish to employ them, but are discouraged for general
+ production use. Include this module and use its backends at your own risk.
+ .
+ This package contains the Python 3 version of keyrings.alt.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Python-biblioteket keyring ger enkel åtkomst till systemets nyckelringstjänst
+ från Python. Det kan användas i alla program som behöver säker lagring av
+ lösenord.
+ .
+ Modulen keyrings.alt innehåller alternativa bakändar för python-keyring,
+ framför allt filbakänden som inte behöver några externa tjänster för att
+ fungera.
+ .
+ Nyckelringarna i detta paket kan medföra säkerhetsrisker eller andra
+ konsekvenser. Dessa bakändar separerades från huvudprojektet keyring för att
+ göra dem tillgängliga för dem som vill använda dem, men de avråds för allmän
+ produktionsanvändning. Inkludera modulen och använd dess bakändar på egen
+ risk.
+ .
+ Detta paket innehåller Python 3-versionen av keyrings.alt.</seg>
       </tuv>
     </tu>
     <tu tuid="334a2df5cb40e2424ea9db1426e2385e1db37115be935d69d0d1b01860aeb840">
@@ -22712,6 +23349,85 @@
  I en skenbar chroot-miljö kan du till exempel startinstallera Debian, skapa en
  utvecklarmiljö och bygga paket i ett chroot-system med ett vanligt
  användarkonto utan root-behörighet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="99ef89da7a76c95d8c5497b0558372f227ee843e99c241958a8945349c1f365a">
+      <prop type="x-ddtp-package">gddrescue</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The gddrescue tool copies data from one file or block device
+ (hard disc, cdrom, etc) to another, trying hard to rescue data
+ in case of read errors.
+ .
+ gddrescue does not truncate the output file if not asked to.
+ So, every time you run it on the same output file, it tries to
+ fill in the gaps.
+ .
+ The basic operation of gddrescue is fully automatic. That is,
+ you don't have to wait for an error, stop the program, read the
+ log, run it in reverse mode, etc. If you use the logfile
+ feature of gddrescue, the data is rescued very efficiently (only
+ the needed blocks are read). Also you can interrupt the rescue
+ at any time and resume it later at the same point.
+ .
+ Automatic merging of backups: If you have two or more damaged
+ copies of a file, cdrom, etc, and run gddrescue on all of them,
+ one at a time, with the same output file, you will probably
+ obtain a complete and error-free file. This is so because the
+ probability of having damaged areas at the same places on
+ different input files is very low. Using the logfile, only the
+ needed blocks are read from the second and successive copies.
+ .
+ The logfile is periodically saved to disc. So in case of a crash
+ you can resume the rescue with little recopying. Also, the same
+ logfile can be used for multiple commands that copy different
+ areas of the file, and for multiple recovery attempts over
+ different subsets.
+ .
+ gddrescue aligns its I/O buffer to the sector size so that it
+ can be used to read from raw devices. For efficiency reasons,
+ also aligns it to the memory page size if page size is a
+ multiple of sector size.
+ .
+ Please note that this is the GNU ddrescue version providing the
+ ddrescue executable. The package is named gddrescue because the
+ ddrescue version of Kurt Garloff used to have the ddrescue
+ package name already.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Verktyget gddrescue kopierar data från en fil eller blockenhet (hårddisk,
+ cd-rom med mera) till en annan och försöker så långt som möjligt rädda data
+ vid läsfel.
+ .
+ gddrescue trunkerar inte utdatafilen om det inte uttryckligen begärs. Varje
+ gång du kör det på samma utdatafil försöker det därför fylla i luckorna.
+ .
+ Den grundläggande driften av gddrescue är helt automatisk. Du behöver alltså
+ inte vänta på ett fel, stoppa programmet, läsa loggen, köra det baklänges och
+ så vidare. Om du använder funktionen för loggfil i gddrescue återställs data
+ mycket effektivt eftersom bara de block som behövs läses. Du kan också avbryta
+ återställningen när som helst och senare återuppta den från samma punkt.
+ .
+ Automatisk sammanslagning av säkerhetskopior. Om du har två eller fler skadade
+ kopior av en fil, cd-rom eller liknande och kör gddrescue på dem alla, en i
+ taget, med samma utdatafil, får du troligen en fullständig och felfri fil. Det
+ beror på att sannolikheten för att skadade områden finns på samma ställen i de
+ olika indatafilerna är mycket liten. Med loggfilen läses bara de block som
+ behövs från den andra och följande kopior.
+ .
+ Loggfilen sparas regelbundet på disk. Vid en krasch kan du därför återuppta
+ återställningen med mycket lite omkopiering. Samma loggfil kan också användas
+ för flera kommandon som kopierar olika delar av filen och för flera
+ återställningsförsök över olika delmängder.
+ .
+ gddrescue justerar sin in- och utmatningsbuffert efter sektorstorleken så att
+ den kan användas för läsning från råa enheter. Av effektivitetsskäl justeras
+ den också efter minnets sidstorlek om sidstorleken är en multipel av
+ sektorstorleken.
+ .
+ Observera att detta är GNU-versionen av ddrescue, som tillhandahåller den
+ körbara filen ddrescue. Paketet heter gddrescue eftersom Kurt Garloffs version
+ av ddrescue redan använde paketnamnet ddrescue.</seg>
       </tuv>
     </tu>
     <tu tuid="e8a1812106beb3714b901212ddabf23fa0601b2da257dae7751c0f20093abcf6">
@@ -23633,6 +24349,62 @@
  skickas till standardutdata.</seg>
       </tuv>
     </tu>
+    <tu tuid="361ec5f62e3ee69ba80e3e5be1ecd6bdf4ef1edf201f205899e0596b177a09c6">
+      <prop type="x-ddtp-package">rng-tools-debian</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The rngd daemon acts as a bridge between a Hardware RNG (random
+ number generator), such as the ones in some Intel/AMD/VIA chipsets,
+ and the kernel’s PRNG (pseudo-random number generator).
+ .
+ It tests the data received from the HWRNG using the FIPS 140-2 (2002-10-10)
+ tests to verify that it is indeed random then feeds the random data to the
+ kernel entropy pool.
+ .
+ This increases the bandwidth of the /dev/random device, from a source
+ that does not depend on outside activity. It may also improve the
+ quality (entropy) of the randomness of /dev/random.
+ .
+ An HWRNG kernel module such as hw_random, or some other source of true
+ entropy that is accessible as a device or fifo, is required to use this
+ package. Securely tunneling entropy over the network and feeding it to
+ rngd is also possible.
+ .
+ This is an unofficial version of rng-tools (as classically shipped by
+ Debian up to and including release 10 “buster”), version 2, extensively
+ modified to add multithreading and a lot of new functionality. However,
+ most users of newer or high-bandwidth HWRNGs might wish to install the
+ latest version of upstream rng-tools (packaged as rng-tools5) instead;
+ that package offers more performant support for those, even if it lacks
+ the new functionality from this version.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Demonen rngd fungerar som en brygga mellan en slumptalsgenerator i maskinvara
+ (HWRNG), såsom de som finns i vissa Intel/AMD/VIA-kretsuppsättningar, och
+ kärnans pseudoslumptalsgenerator (PRNG).
+ .
+ Den testar data som tas emot från HWRNG med testerna i FIPS 140-2 (2002-10-10)
+ för att verifiera att de verkligen är slumpmässiga och matar sedan in
+ slumpdata i kärnans entropipool.
+ .
+ Detta ökar bandbredden för enheten /dev/random med en källa som inte beror på
+ yttre aktivitet. Det kan också förbättra kvaliteten (entropin) hos
+ slumpmässigheten i /dev/random.
+ .
+ En HWRNG-kärnmodul såsom hw_random, eller någon annan källa till äkta entropi
+ som är åtkomlig som en enhet eller FIFO, krävs för att använda paketet. Det är
+ också möjligt att på ett säkert sätt tunnla entropi över nätverket och mata in
+ den i rngd.
+ .
+ Detta är en inofficiell version av rng-tools, version 2, som den traditionellt
+ distribuerades av Debian till och med utgåva 10 ”buster”. Den har ändrats
+ kraftigt för att lägga till flertrådning och många nya funktioner. De flesta
+ användare med nyare HWRNG:er eller HWRNG:er med hög bandbredd kan dock vilja
+ installera den senaste versionen från rng-tools uppströms (paketerad som
+ rng-tools5) i stället. Det paketet erbjuder effektivare stöd för dessa även om
+ det saknar de nya funktionerna i denna version.</seg>
+      </tuv>
+    </tu>
     <tu tuid="b0a04ad6ab1e2ab9e31c868a12627c05fa7b3e8633bf634c970d33a124ee01c5">
       <prop type="x-ddtp-package">sbuild</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -24392,6 +25164,26 @@
   Xen (paravirtualiserat och icke-paravirtualiserat)
  .
  Och många fler.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="dfb2f317c1a4c77d44dd393db29ce25e188e405d79c1225d2ca2229eac874b24">
+      <prop type="x-ddtp-package">python3-binaryornot</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This Python package provides a function to check if a file is a text
+ file or a binary file. It uses the same heuristic as file(1) by
+ looking at the first 1024 bytes of the file and checks that all
+ characters are printable.
+ .
+ This package contains the Python 3 module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta Python-paket tillhandahåller en funktion för att kontrollera om en fil
+ är en textfil eller en binärfil. Det använder samma heuristik som file(1)
+ genom att undersöka filens första 1024 byte och kontrollera att alla tecken är
+ utskrivbara.
+ .
+ Detta paket innehåller Python 3-modulen.</seg>
       </tuv>
     </tu>
     <tu tuid="a5172fcf590ab29128df5ede7b4bfc128ede29a6787c04eefe52314a94877847">
@@ -25176,6 +25968,24 @@
  XWayland via xlib.</seg>
       </tuv>
     </tu>
+    <tu tuid="cd43e470c6a8ed3940aeaa987c137a6d76993ed288ea39af010c348e250beb7f">
+      <prop type="x-ddtp-package">python3-sklearn-lib</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This is an add-on package for python-sklearn. It provides
+ low-level implementations and custom Python bindings for the LIBSVM
+ library.
+ .
+ This package contains the Python 3 version.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är ett tilläggspaket för python-sklearn. Det tillhandahåller
+ lågnivåimplementationer och anpassade Python-bindningar till biblioteket
+ LIBSVM.
+ .
+ Detta paket innehåller Python 3-versionen.</seg>
+      </tuv>
+    </tu>
     <tu tuid="5aceae7f46b4eff71bbcc1aad56edf4e7b52d7d91a12afc6892667d8f93ac6e0">
       <prop type="x-ddtp-package">gnome-sudoku</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -25286,6 +26096,42 @@
  pre-up.d/up.d/down.d/post-down.d.
  .
  Detta paket innehåller bibliotek som används av libnozzle-klienter.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="bba7b0fe05288084907aaeeb63798be9371c5bae96c2d627b93c7c19766013cc">
+      <prop type="x-ddtp-package">fonts-adf-accanthis</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This is the Accanthis font of the Arkandis Digital Foundry. These is a serif
+ font family alternative to Galliard, and Horley oldstyle.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är typsnittet Accanthis från Arkandis Digital Foundry. Det är en antikva
+ som utgör ett alternativ till Galliard och Horley Oldstyle.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f2402427c6af13786584df1a42d039528dcc1db4e4d5f01c7de1776d77f1f221">
+      <prop type="x-ddtp-package">fonts-adf-berenis</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This is the Berenis font of the Arkandis Digital Foundry. Berenis is a
+ didonne font collection (sub to Bodoni-didot typefaces).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är typsnittet Berenis från Arkandis Digital Foundry. Berenis är en
+ samling didone-typsnitt (i stil med Bodoni och Didot).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="25b53b473d36470d9c6ef368c389dfa5ce8440f111de5ae0de72353b86efb6c8">
+      <prop type="x-ddtp-package">gcc-15-x86-64-linux-gnu</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This is the GNU C compiler for the x86_64-linux-gnu architecture,
+ a fairly portable optimizing compiler for C.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är GNU:s C-kompilator för arkitekturen x86_64-linux-gnu, en
+ förhållandevis portabel optimerande kompilator för C.</seg>
       </tuv>
     </tu>
     <tu tuid="ab9861d5427b0a28ce804d2ccbf899575a201147e23ac8ed6835d2c5654a0921">
@@ -25583,6 +26429,30 @@
  Detta paket innehåller Python 3-versionen av biblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="b3737ec2d99519cf113a0bf4a17ab9095cc6fdcd9b244ca866f04a0e687f8cb6">
+      <prop type="x-ddtp-package">python3-intervaltree</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This library contains a mutable, self-balancing interval tree
+ implementation for Python. Queries may be by point, by range overlap,
+ or by range envelopment.
+ .
+ It was designed to allow tagging text and time intervals, where the
+ intervals include the lower bound but not the upper bound.
+ .
+ This package installs the library for Python 3.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta bibliotek innehåller en ändringsbar, självbalanserande
+ intervallträdsimplementation för Python. Sökningar kan göras efter punkt,
+ intervallöverlappning eller intervallinneslutning.
+ .
+ Det utformades för att märka text- och tidsintervall, där den nedre gränsen
+ ingår men den övre inte gör det.
+ .
+ Detta paket installerar biblioteket för Python 3.</seg>
+      </tuv>
+    </tu>
     <tu tuid="49996a54fcf834f1dfbc577adde73c2acc0858a0a2491c1501b665b03afa5be3">
       <prop type="x-ddtp-package">libkpim6akonadiagentbase6</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -25774,7 +26644,7 @@
       </tuv>
     </tu>
     <tu tuid="a151958c25995e9675e49a41c4c205c3a0f481bdee6be69e9d80adf7ccc2fda0">
-      <prop type="x-ddtp-package">libqt6xdg4</prop>
+      <prop type="x-ddtp-package">libqt5xdg3</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg> This library implements functions of the XDG Specifications in Qt.  It is part
@@ -25807,7 +26677,7 @@
       </tuv>
     </tu>
     <tu tuid="be803a6ebdf61b98c2c479d763e11e31b6bd790a6532732737f3e7750732bfa5">
-      <prop type="x-ddtp-package">libqt6xdgiconloader4</prop>
+      <prop type="x-ddtp-package">libqt5xdgiconloader3</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg> This library implements the backend to load icons which are handled according
@@ -25857,6 +26727,27 @@
  skriven i C. Kompressionsgraden är måttlig, 40 till 50 procent för typiska
  binärdata, men dekomprimeringen går i princip lika snabbt som en ooptimerad
  memcpy.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3d2fb03144bb56369049aeb8446a5ce0b6757dd02a043869625eaef79bb3bf92">
+      <prop type="x-ddtp-package">python3-text-unidecode</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This library is an alternative of other Python ports of Text::Unidecode
+ (unidecode and isounidecode).
+ unidecode (in Debian available as python3-unidecode) is licensed under GPL;
+ isounidecode uses too much memory, and it also didn’t support Python 3 while
+ text-unidecode was created.
+ .
+ This package contains the Python 3 version of the library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta bibliotek är ett alternativ till andra Python-portningar av
+ Text::Unidecode (unidecode och isounidecode). unidecode (tillgängligt i Debian
+ som python3-unidecode) har GPL-licens. isounidecode använder för mycket minne
+ och hade inte heller stöd för Python 3 när text-unidecode skapades.
+ .
+ Detta paket innehåller Python 3-versionen av biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="1f6d28a4f6ff8abb6cc62e2730a4237993800904607ae1de52484644ad2b5249">
@@ -26523,6 +27414,19 @@
  Detta paket innehåller Pythonbiblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="b7510992908ea224c2c1f68a00c755318d2a6e1d805d7f4270f0e0c0bf2f887a">
+      <prop type="x-ddtp-package">rsyslog-gnutls</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This netstream plugin allows rsyslog to send and receive encrypted syslog
+ messages via the syslog-transport-tls IETF standard protocol using GnuTLS.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta nätströmsinsticksprogram gör att rsyslog kan skicka och ta emot
+ krypterade syslog-meddelanden via IETF-standardprotokollet
+ syslog-transport-tls med hjälp av GnuTLS.</seg>
+      </tuv>
+    </tu>
     <tu tuid="c4089032d0e3d07da15eb4889c87d18f7b4763a40da28da02f2b91c9045c22d0">
       <prop type="x-ddtp-package">libmagickcore-7.q16-10-extra</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -26582,6 +27486,38 @@
  av libasound2 för viss ljudmaskinvara.
  .
  ALSA står för Advanced Linux Sound Architecture.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ae583ddfd708011e0d7b49fc41d6dff4fcdd619dcb170b19ef52c2588c4841e2">
+      <prop type="x-ddtp-package">python3-opencv</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains Python 3 bindings for the OpenCV (Open Computer Vision)
+ library.
+ .
+ The Open Computer Vision Library is a collection of algorithms and sample
+ code for various computer vision problems. The library is compatible with
+ IPL (Intel's Image Processing Library) and, if available, can use IPP
+ (Intel's Integrated Performance Primitives) for better performance.
+ .
+ OpenCV provides low level portable data types and operators, and a set
+ of high level functionalities for video acquisition, image processing and
+ analysis, structural analysis, motion analysis and object tracking, object
+ recognition, camera calibration and 3D reconstruction.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller Python 3-bindningar till biblioteket OpenCV (Open
+ Computer Vision).
+ .
+ Open Computer Vision Library är en samling algoritmer och exempelkod för olika
+ datorseendeproblem. Biblioteket är kompatibelt med IPL (Intels Image
+ Processing Library) och kan använda IPP (Intels Integrated Performance
+ Primitives), om det finns, för bättre prestanda.
+ .
+ OpenCV tillhandahåller portabla lågnivådatatyper och operatorer samt en
+ uppsättning funktioner på hög nivå för videoinhämtning, bildbehandling och
+ bildanalys, strukturanalys, rörelseanalys och objektspårning,
+ objektrekognition, kamerakalibrering och 3D-rekonstruktion.</seg>
       </tuv>
     </tu>
     <tu tuid="c8af85f02fda2d4e308ad9bc5037f1e93c9ff45119810c66dfb510fa488e39ba">
@@ -26950,6 +27886,38 @@
  använder libarchive för att dekomprimera dem till standardutdata. Det kan
  användas för att visa innehållet i arkiv eller för att skicka det vidare till
  andra verktyg för ytterligare bearbetning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c6d028db083f1e1c5126e20706a8c248a7b3ecbb8f51ba22e95ba8d64ab2f190">
+      <prop type="x-ddtp-package">opencv-data</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains some architecture independent files useful for
+ development with OpenCV.
+ .
+ The Open Computer Vision Library is a collection of algorithms and sample
+ code for various computer vision problems. The library is compatible with
+ IPL (Intel's Image Processing Library) and, if available, can use IPP
+ (Intel's Integrated Performance Primitives) for better performance.
+ .
+ OpenCV provides low level portable data types and operators, and a set
+ of high level functionalities for video acquisition, image processing and
+ analysis, structural analysis, motion analysis and object tracking, object
+ recognition, camera calibration and 3D reconstruction.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller några arkitekturoberoende filer som är användbara vid
+ utveckling med OpenCV.
+ .
+ Open Computer Vision Library är en samling algoritmer och exempelkod för olika
+ datorseendeproblem. Biblioteket är kompatibelt med IPL (Intels Image
+ Processing Library) och kan använda IPP (Intels Integrated Performance
+ Primitives), om det finns, för bättre prestanda.
+ .
+ OpenCV tillhandahåller portabla lågnivådatatyper och operatorer samt
+ funktioner på hög nivå för videoinhämtning, bildbehandling och bildanalys,
+ strukturanalys, rörelseanalys och objektspårning, objektrekognition,
+ kamerakalibrering och 3D-rekonstruktion.</seg>
       </tuv>
     </tu>
     <tu tuid="2a84824e701098710b546ccfb610d34f580729064afbdab82d7b2159549a063d">
@@ -27811,6 +28779,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> Detta paket innehåller programbiblioteket för kirigami-addons.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a72ffc14ce9cbdd9c3f9ddc4c1b196af93b1dbd393d1fa7c3fa5db9e3a4480a7">
+      <prop type="x-ddtp-package">libkirigamiaddonsstatefulapp6</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the kirigami-addons statefulapp library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller biblioteket statefulapp från kirigami-addons.</seg>
       </tuv>
     </tu>
     <tu tuid="5ac4ee0300f4a32bf3879008f8b480d74d6ad8d7eab120e19ed7f9b223d0c62d">
@@ -28932,6 +29910,26 @@
         <seg> Detta paket innehåller en förgrening av standardbiblioteksmodulerna cgi och
  cgitb. De har planerats för borttagning och togs bort från Pythons
  standardbibliotek i Python 3.13 enligt PEP 594.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ce0928bae3e8d5de6a93a27fdb29339621a13f3066909de30cc2904b6d121f55">
+      <prop type="x-ddtp-package">fuseiso</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package provides a module to mount ISO filesystem images
+ using FUSE.
+ With FUSE it is possible to implement a fully functional
+ filesystem in a userspace program.
+ .
+ It can also mount single-tracks .BIN, .MDF, .IMG and .NRG.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket tillhandahåller en modul för att montera ISO-filsystemavbildningar
+ med FUSE.
+ .
+ Med FUSE är det möjligt att implementera ett fullt fungerande filsystem i ett
+ användarlandsprogram. Det kan även montera enspåriga .BIN-, .MDF-, .IMG- och
+ .NRG-avbildningar.</seg>
       </tuv>
     </tu>
     <tu tuid="40eca2022fc13d389fc66bc7912f6f757e6646c2ea9365a97628343854ebfe3b">
@@ -30113,6 +31111,32 @@
  avsett att köras i en container.</seg>
       </tuv>
     </tu>
+    <tu tuid="5b259b2b64066abc36a18439ffeb66bbd6d852548d70bb52875cc71674d66d55">
+      <prop type="x-ddtp-package">tint2</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Tint is a simple panel/taskbar intentionally made for openbox3, but should
+ also work with other window managers. The taskbar includes transparency and
+ color settings for the font, icons, border, and background. It also supports
+ multihead setups, customized mouse actions, and a built-in clock. Tint was
+ originally based on ttm code. Since then, support has also been added
+ for a battery monitor and system tray.
+ .
+ The goal is to keep a clean and unintrusive look with lightweight code and
+ compliance with freedesktop specification.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Tint är en enkel panel eller ett aktivitetsfält som ursprungligen utformades
+ för openbox3 men också bör fungera med andra fönsterhanterare.
+ Aktivitetsfältet har inställningar för transparens och färger för teckensnitt,
+ ikoner, kant och bakgrund. Det stöder även flera bildskärmar, anpassade
+ musåtgärder och en inbyggd klocka. Tint byggde ursprungligen på ttm-kod. Sedan
+ dess har stöd för batteriövervakning och systembricka lagts till.
+ .
+ Målet är att ge ett rent och diskret utseende med resurssnål kod och följa
+ freedesktop-specifikationen.</seg>
+      </tuv>
+    </tu>
     <tu tuid="ca1e99c0d9c40ad2b09a620513223f4140a06d84e943ee0fb46085778098a487">
       <prop type="x-ddtp-package">python3-pil.imagetk</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -31286,6 +32310,41 @@
  GIRepository-formatet för att generera dynamiska bindningar.</seg>
       </tuv>
     </tu>
+    <tu tuid="5484be81bd20c970bec5248097551ffe8556f4d175bec58176cc66124e7ce261">
+      <prop type="x-ddtp-package">fonts-wqy-microhei</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> WenQuanYi Micro Hei font family is a sans-serif style (also known as Hei,
+ Gothic or Dotum among the Chinese/Japanese/Korean users) high quality
+ CJK outline font. It was derived from "Droid Sans Fallback", "Droid
+ Sans" and "Droid Sans Mono" released by Google Corp. This font package
+ contains two faces, "Micro Hei" and "Micro Hei Mono", in form of a
+ TrueType Collection (ttc) file. All the unified CJK Han glyphs, i.e.
+ GBK Hanzi, in the range of U+4E00-U+9FC3 defined in Unicode Standard 5.1
+ are covered, with additional support to many other international
+ languages such as Latin, Extended Latin, Hanguls and Kanas. The font
+ file is extremely compact (~5M) compared with most known CJK fonts.
+ As a result, it can be used for hand-held devices or embedded systems, or
+ used on PC with a significantly small memory footprint. Because both
+ font faces carry hinting and kerning instructions for Latin glyphs,
+ they are excellent choices for desktop fonts.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Typsnittsfamiljen WenQuanYi Micro Hei är ett högkvalitativt konturtypsnitt för
+ CJK i sans serif-stil, även kallad Hei, Gothic eller Dotum bland kinesiska,
+ japanska respektive koreanska användare. Det härleddes från ”Droid Sans
+ Fallback”, ”Droid Sans” och ”Droid Sans Mono”, som gavs ut av Google Corp.
+ Detta typsnittspaket innehåller två snitt, ”Micro Hei” och ”Micro Hei Mono”, i
+ en TrueType Collection-fil (ttc). Alla enhetliga CJK-han-glyfer, det vill säga
+ GBK Hanzi, i intervallet U+4E00–U+9FC3 enligt Unicode Standard 5.1 täcks, med
+ ytterligare stöd för många andra internationella skriftsystem såsom latin,
+ utökat latin, hangul och kana. Typsnittsfilen är mycket kompakt (cirka 5 MB)
+ jämfört med de flesta kända CJK-typsnitt. Därför kan det användas på
+ handhållna enheter eller inbyggda system, eller på PC med ett mycket litet
+ minnesavtryck. Eftersom båda snitten innehåller instruktioner för hintning och
+ kerning av latinska glyfer är de utmärkta som skrivbordstypsnitt.</seg>
+      </tuv>
+    </tu>
     <tu tuid="d37d7675916245399cb13c7931d15d836804ff7ca6c2c7c4280a3e3693886938">
       <prop type="x-ddtp-package">fonts-wqy-zenhei</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -31696,6 +32755,49 @@
  implementerar till efterföljande hanterare som kan vara intresserade av dem.
  .
  Detta paket tillhandahåller även XML::SAX::Exception.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ccb634f7d729b9a27273aa934faf082de807ad126030b79bccef7d46556f056d">
+      <prop type="x-ddtp-package">libxml-writer-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> XML::Writer is a helper module for Perl programs that write an XML
+ document.  The module handles all escaping for attribute values and
+ character data and constructs different types of markup, such as
+ tags, comments, and processing instructions.
+ .
+ By default, the module performs several well-formedness checks to
+ catch errors during output.  This behaviour can be extremely useful
+ during development and debugging, but it can be turned off for
+ production-grade code.
+ .
+ The module can operate either in regular mode in or Namespace
+ processing mode.  In Namespace mode, the module will generate
+ Namespace Declarations itself, and will perform additional checks on
+ the output.
+ .
+ Additional support is available for a simplified data mode with no
+ mixed content: newlines are automatically inserted around elements
+ and elements can optionally be indented based as their nesting
+ level.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> XML::Writer är en hjälpmodul för Perl-program som skriver ett XML-dokument.
+ Modulen hanterar all escapning av attributvärden och teckendata och
+ konstruerar olika typer av markup, såsom taggar, kommentarer och
+ bearbetningsinstruktioner.
+ .
+ Som standard utför modulen flera kontroller av att utdata är välformade för
+ att hitta fel. Detta kan vara mycket användbart vid utveckling och felsökning,
+ men kan stängas av för produktionskod.
+ .
+ Modulen kan köras antingen i normalt läge eller i namnrymdsläge. I
+ namnrymdsläget genererar modulen själv namnrymdsdeklarationerna och utför
+ ytterligare kontroller av utdata.
+ .
+ Det finns också stöd för ett förenklat dataläge utan blandat innehåll.
+ Radbrytningar infogas automatiskt runt element och elementen kan valfritt dras
+ in efter sitt nästlingsdjup.</seg>
       </tuv>
     </tu>
     <tu tuid="aebcb73417a044fb23327e47307623892be418f0fa5a707bf935349fc13a1e3c">
@@ -32634,6 +33736,37 @@
  Detta paket innehåller körningsbiblioteken.</seg>
       </tuv>
     </tu>
+    <tu tuid="8f40ebb8c056734445b0cc54ef384ea6c52d86299ff030fe82df4225403606c1">
+      <prop type="x-ddtp-package">waydroid</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> container-based approach to boot a full Android system on regular
+ GNU/Linux systems running Wayland based desktop environments.
+ .
+ Waydroid uses Linux namespaces (user, pid, uts, net, mount, ipc) to run a full
+ Android system in a container and provide Android applications on any
+ GNU/Linux-based platform (arm, arm64, x86, x86_64).
+ .
+ The Android system inside the container has direct access to needed
+ hardware through LXC and the binder interface.
+ .
+ Note: Waydroid only works under a Wayland session.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En containerbaserad metod för att starta ett fullständigt Android-system på
+ vanliga GNU/Linux-system som kör skrivbordsmiljöer baserade på Wayland.
+ .
+ Waydroid använder Linux-namnrymder (user, pid, uts, net, mount, ipc) för att
+ köra ett fullständigt Android-system i en container och tillhandahålla
+ Android-program på alla GNU/Linux-baserade plattformar (arm, arm64, x86,
+ x86_64).
+ .
+ Android-systemet i containern har direkt åtkomst till nödvändig maskinvara via
+ LXC och binder-gränssnittet.
+ .
+ Observera att Waydroid endast fungerar i en Wayland-session.</seg>
+      </tuv>
+    </tu>
     <tu tuid="23dd3c1185fda83f79dd0313dab06501ea97fdcb0843f865118a1fab1c81c0e0">
       <prop type="x-ddtp-package">libcpp-httplib0.41</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -33117,6 +34250,18 @@
  Detta paket innehåller det grafiska användargränssnittet.</seg>
       </tuv>
     </tu>
+    <tu tuid="2d8a15871814b98069b4503074c716680c400185e9c72d908367959329c490d6">
+      <prop type="x-ddtp-package">python3-gevent</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> gevent uses greenlet to provide a high-level synchronous API on top of
+ libevent event loop.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> gevent använder greenlet för att tillhandahålla ett synkront API på hög nivå
+ ovanpå libevents händelseslinga.</seg>
+      </tuv>
+    </tu>
     <tu tuid="d652ed4e76a287cda07b6992b3f2c06f6f10ab7af849d128d0d81cc1fa00e000">
       <prop type="x-ddtp-package">gir1.2-gexiv2-0.16</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -33161,6 +34306,36 @@
  enheter som stöds av Linux UVC-drivrutin.
  .
  Detta paket innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="737a7544f4de9812059a41a352b5924b78c8df455c1f4b07b3ca51cea7af7472">
+      <prop type="x-ddtp-package">hd-idle</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> hd-idle is a utility program for spinning-down external disks after a period
+ of idle time. Since most external IDE disk enclosures don't support setting
+ the IDE idle timer, a program like hd-idle is required to spin down idle disks
+ automatically.
+ .
+ A word of caution: hard disks don't like spinning up too often. Laptop disks
+ are more robust in this respect than desktop disks but if you set your disks
+ to spin down after a few seconds you may damage the disk over time due to the
+ stress the spin-up causes on the spindle motor and bearings. It seems that
+ manufacturers recommend a minimum idle time of 3-5 minutes, the default in
+ hd-idle is 10 minutes.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> hd-idle är ett verktyg som stoppar externa diskar efter en tids inaktivitet.
+ Eftersom de flesta externa IDE-diskkapslingar inte stöder inställning av IDE:s
+ inaktivitetstimer behövs ett program som hd-idle för att automatiskt stoppa
+ inaktiva diskar.
+ .
+ En varning är på sin plats. Hårddiskar mår inte bra av att starta för ofta.
+ Bärbara datorers diskar är tåligare i detta avseende än stationära datorers,
+ men om du ställer in diskarna på att stanna efter några sekunder kan de skadas
+ med tiden på grund av påfrestningarna på spindelmotorn och lagren vid starten.
+ Tillverkarna verkar rekommendera en minsta inaktivitetstid på 3–5 minuter.
+ Standardvärdet i hd-idle är 10 minuter.</seg>
       </tuv>
     </tu>
     <tu tuid="b6ce91275a96c7855dd55799ad3d2fa8c06c754767dcd11d8d6223b0878dfcbc">
@@ -33421,6 +34596,51 @@
  Paket byggda för Linux har stöd för filsystemet btrfs.</seg>
       </tuv>
     </tu>
+    <tu tuid="b2903dd635d566c0d919a6b24fb01d2b80698ad8cb9944b8bf6d85820959d1e1">
+      <prop type="x-ddtp-package">node-jest-worker</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> jest-worker provides a `Promise` based interface, minimum overhead and
+ bound workers.
+ .
+ The module works by providing an absolute path of the module to be loaded in
+ all forked processes. Files relative to a node module are also accepted. All
+ methods are exposed on the parent process as promises, so they can be
+ `await`'ed. Child (worker) methods can either be synchronous or asynchronous.
+ .
+ The module also implements support for bound workers. Binding a worker means
+ that, based on certain parameters, the same task will always be executed by
+ the same worker. The way bound workers work is by using the returned string
+ of the `computeWorkerKey` method. If the string was used before for a task,
+ the call will be queued to the related worker that processed the task earlier;
+ if not, it will be executed by the first available worker, then sticked to the
+ worker that executed it; so the next time it will be processed by the same
+ worker. If you have no preference on the worker executing the task, but you
+ have defined a `computeWorkerKey` method because you want _some_ of the tasks
+ to be sticked, you can return `null` from it.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> jest-worker tillhandahåller ett gränssnitt baserat på `Promise`, med minimal
+ overhead och bundna arbetare.
+ .
+ Modulen fungerar genom att man anger en absolut sökväg till modulen som ska
+ läsas in i alla underprocesser. Filer med sökvägar relativa till en Node-modul
+ accepteras också. Alla metoder exponeras i föräldraprocessen som promises, så
+ att de kan användas med `await`. Barnprocessernas (arbetarnas) metoder kan
+ vara synkrona eller asynkrona.
+ .
+ Modulen har också stöd för bundna arbetare. Att binda en arbetare innebär att
+ samma uppgift, utifrån vissa parametrar, alltid utförs av samma arbetare.
+ Bundna arbetare fungerar genom att använda strängen som metoden
+ `computeWorkerKey` returnerar. Om strängen har använts tidigare för en uppgift
+ köas anropet hos den arbetare som tidigare behandlade uppgiften. Annars utförs
+ det av den första tillgängliga arbetaren och binds sedan till den arbetare som
+ utförde det, så att samma arbetare behandlar det nästa gång. Om du inte har
+ någon preferens för vilken arbetare som utför uppgiften men har definierat en
+ `computeWorkerKey`-metod eftersom du vill binda _vissa_ uppgifter kan du
+ returnera `null` från den.</seg>
+      </tuv>
+    </tu>
     <tu tuid="b75cd8ed9f65876d998584e8269ee3abb45e5af59ae102202ebb7fb5488c7bec">
       <prop type="x-ddtp-package">libsemver-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -33433,6 +34653,26 @@
         <seg> jsemver tillhandahåller ett API för att tolka, skapa och jämföra
  versionsnummer enligt specifikationen för semantisk versionering
  (http://semver.org).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="88c210190eecd1c58a45fcf1a1148d96cd237139406f1acf4681300b46fa3318">
+      <prop type="x-ddtp-package">libjunixsocket-java</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> junixsocket is a Java/JNI library that allows the use of Unix Domain Sockets
+ (AF_UNIX sockets) from Java. In contrast to other implementations, junixsocket
+ extends the Java Sockets API (java.net.Socket, java.net.SocketAddress etc.)
+ and even supports RMI over AF_UNIX. It is also possible to use it in
+ conjunction with Connector/J to connect to a local MySQL server via Unix domain
+ sockets.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> junixsocket är ett Java/JNI-bibliotek som gör det möjligt att använda
+ Unix-domänuttag (AF_UNIX-uttag) från Java. Till skillnad från andra
+ implementationer utökar junixsocket Javas Socket-API (java.net.Socket,
+ java.net.SocketAddress osv.) och stöder även RMI över AF_UNIX. Det kan också
+ användas tillsammans med Connector/J för att ansluta till en lokal
+ MySQL-server via Unix-domänuttag.</seg>
       </tuv>
     </tu>
     <tu tuid="ede659b8614235e7a3e459baf543d202f6ae952a8342ffeac1a89ac3cae03b87">
@@ -33546,6 +34786,31 @@
  .
  XVideo-tillägget möjliggör accelererad visning av videor. Maskinvaruadaptrar
  exponeras för klienter, som kan rita i ett antal färgrymder, däribland YUV.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="487c19ec621706de716a1ed5c16b06e727db4c6e725af4d3e24266276b6dd964">
+      <prop type="x-ddtp-package">libxv-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> libXv provides an X Window System client interface to the XVideo
+ extension to the X protocol.
+ .
+ The XVideo extension allows for accelerated drawing of videos.  Hardware
+ adaptors are exposed to clients, which may draw in a number of colourspaces,
+ including YUV.
+ .
+ This package contains the development headers for the library found in
+ libxv1.  Non-developers likely have little use for this package.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> libXv tillhandahåller ett klientgränssnitt i X Window System till
+ XVideo-tillägget till X-protokollet.
+ .
+ XVideo-tillägget möjliggör accelererad videovisning. Hårdvaruadaptrar
+ exponeras för klienter som kan rita i flera färgrymder, däribland YUV.
+ .
+ Detta paket innehåller utvecklingsheaderfilerna för biblioteket i libxv1. För
+ den som inte utvecklar programvara har paketet troligen liten nytta.</seg>
       </tuv>
     </tu>
     <tu tuid="f6028b6d9e3bc05087ac9097cd51b99538352e90cb42664d51a0019717dd4e32">
@@ -34050,7 +35315,7 @@
  Detta paket innehåller delade bibliotek.</seg>
       </tuv>
     </tu>
-    <tu tuid="aeb02c0407995167a9c584cbb2606a8db3c369fbe79102603a632a7799be3140">
+    <tu tuid="2e47378e164fa85f0dc380700072177942f2a2c037a6b9b89127d243f301a649">
       <prop type="x-ddtp-package">libmatekbd-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -34064,10 +35329,10 @@
       <tuv xml:lang="sv">
         <seg> libmatekbd erbjuder ett API för att hantera tangentbordet i MATE-program.
  .
- libmatekbdui erbjuder ett API för att visa ett grafiskt gränssnitt för
- libmatekbd-operationer.
+ libmatekbdui erbjuder ett API för att visa ett grafiskt användargränssnitt för
+ libmatekbd:s operationer.
  .
- Detta paket innehåller de arkitekturoberoende filerna.</seg>
+ Detta paket innehåller de filer som är oberoende av maskinarkitekturen.</seg>
       </tuv>
     </tu>
     <tu tuid="3ff637d1a08fd06ad0ad0416c3bca1cdfb0cef4ff840a409c1a2241611aed4e6">
@@ -35213,6 +36478,22 @@
  till exempel http://slashdot.org.</seg>
       </tuv>
     </tu>
+    <tu tuid="4057347e3c89a8b7213383dd78d377b660d573c22d04b745db0e7a0f57b31a81">
+      <prop type="x-ddtp-package">libout123-0t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> mpg123 is a real time MPEG 1.0/2.0/2.5 audio player/decoder for layers
+ 1, 2 and 3 (MPEG 1.0 layer 3 also known as MP3).
+ .
+ This package contains the shared out123 library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> mpg123 är en ljudspelare och avkodare i realtid för MPEG 1.0/2.0/2.5 för lager
+ 1, 2 och 3 (MPEG 1.0 lager 3 kallas även MP3).
+ .
+ Detta paket innehåller det delade out123-biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="890ed2912db1e3d0bd38dd7d661bbbffaa965207ae6c5ed79dec904b2d049f55">
       <prop type="x-ddtp-package">libsyn123-0t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -35531,6 +36812,23 @@
  introducerades i 7-zip.</seg>
       </tuv>
     </tu>
+    <tu tuid="6a264a4076820b79c23f4eab965f11a25868a1c8708eebb321d891dd6f1f6145">
+      <prop type="x-ddtp-package">python3-build</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> python-build will invoke the PEP 517 hooks to build a distribution
+ package. It is a simple build tool and does not perform any
+ dependency management.
+ .
+ This package installs the library for Python 3.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> python-build anropar PEP 517-krokarna för att bygga ett distributionspaket.
+ Det är ett enkelt byggverktyg som inte hanterar beroenden.
+ .
+ Detta paket installerar biblioteket för Python 3.</seg>
+      </tuv>
+    </tu>
     <tu tuid="8e28b661ebd4bcddb9d27831b43d0a96a6e7a1a6ec89270a63d3032431f5720e">
       <prop type="x-ddtp-package">python3-docx</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -35604,6 +36902,26 @@
  detta finns i Pythons biblioteksreferens (datetime.tzinfo).
  .
  Detta paket innehåller versionen för Python 3.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a945d3716d3acf397b0a48c3e332c3182059fb9e144ddd21e760d1c9a0a08a98">
+      <prop type="x-ddtp-package">python3-pyu2f</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> pyu2f is a Python based U2F host library for Linux, Windows, and MacOS. It
+ provides functionality for interacting with a U2F device over USB.
+ .
+ pyu2f uses ctypes to make system calls directly to interface with the USB HID
+ device. This means that no platform specific shared libraries need to be
+ compiled for pyu2f to work.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> pyu2f är ett Python-baserat U2F-värdbibliotek för Linux, Windows och macOS.
+ Det tillhandahåller funktioner för att kommunicera med en U2F-enhet via USB.
+ .
+ pyu2f använder ctypes för att göra systemanrop direkt till USB HID-enheten.
+ Det innebär att inga plattformsspecifika delade bibliotek behöver kompileras
+ för att pyu2f ska fungera.</seg>
       </tuv>
     </tu>
     <tu tuid="827b5789644abfef8b2b87b22d5f341cd85f19f12e0f268c75d69bc472aaaf6b">
@@ -36618,6 +37936,16 @@
         <seg>ADIOS2 Adaptable IO System för simuleringar – kärnbibliotek (MPI)</seg>
       </tuv>
     </tu>
+    <tu tuid="ed6c2902aa05e07b991cf2640e9e2db238cb91cec2540a08b4875ab79c26dce2">
+      <prop type="x-ddtp-package">alsa-firmware-loaders</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>ALSA software loaders for specific hardware</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>ALSA-program för inläsning av programvara till särskild maskinvara</seg>
+      </tuv>
+    </tu>
     <tu tuid="11a00eb6b21a4d18ae5503921acca3913cec6b21dbed2487dabb49280ed0e803">
       <prop type="x-ddtp-package">alsa-topology-conf</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -36736,6 +38064,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Abstraktionslager för systempolicy och autentiseringsfunktioner</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3f7465359346ecb8f2d2ea5500f2e8b8774b283749146eafc30d3e4b4f457893">
+      <prop type="x-ddtp-package">fonts-adf-accanthis</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Accanthis font of the Arkandis Digital Foundry</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Typsnittet Accanthis från Arkandis Digital Foundry</seg>
       </tuv>
     </tu>
     <tu tuid="0049acc415b2183bb15a9f0352785675c5f458def99d590cd0110357048a051c">
@@ -37622,6 +38960,16 @@
         <seg>Automatisk generator för debian/copyright</seg>
       </tuv>
     </tu>
+    <tu tuid="b15ba68f75f91fd4eeab2715eb2c673eec66f02c629c67b23aa493ced2cdc75e">
+      <prop type="x-ddtp-package">python3-bcj</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>BCJ (Branch-Call-Jump) filter for Python</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>BCJ-filter (Branch-Call-Jump) för Python</seg>
+      </tuv>
+    </tu>
     <tu tuid="a43fbc43a63a9b5cf7126cda4556e34a1cb8b788397418465251865fe796dbe5">
       <prop type="x-ddtp-package">mandoc</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -37730,6 +39078,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Stöd för BeanShell-skript i LibreOffices skriptramverk</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9231368e98bac8314df8ffb925830205e96c2cbaf404903ce513d556a534f838">
+      <prop type="x-ddtp-package">fonts-adf-berenis</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Berenis font of the Arkandis Digital Foundry</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Typsnittet Berenis från Arkandis Digital Foundry</seg>
       </tuv>
     </tu>
     <tu tuid="822917722f0efd977b4131e9c303536bb3803fa02914f3e5da92c17cfb1db8c7">
@@ -37990,6 +39348,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>C++-bindningar för GTK+ (delade bibliotek)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4afd57d45e328399deea4924868984c7f1c0ae1a40f54413d7b5ac569c8e93a9">
+      <prop type="x-ddtp-package">libxsimd-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>C++ wrappers for SIMD intrinsics</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>C++-omslag för SIMD-intrinsics</seg>
       </tuv>
     </tu>
     <tu tuid="65e078375516029af494ebd1993e14bab82690cb58621cf4d3907b9067110fc9">
@@ -38369,6 +39737,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>interaktivt ritprogram för kommandoraden – datafiler</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c989b1e6099b7eaee89a870f1a09cbb5f41f12fa5d720209e9463c05fb5a7569">
+      <prop type="x-ddtp-package">mingw-w64-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Common files for Mingw-w64</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gemensamma filer för MinGW-w64</seg>
       </tuv>
     </tu>
     <tu tuid="44ae9382adb8c03645c534aa204dba1941de9eaa60991d6dba48e77b8530de00">
@@ -39447,6 +40825,16 @@
         <seg>Esperantoordlista för /usr/share/dict</seg>
       </tuv>
     </tu>
+    <tu tuid="df1a885c3de0a6f3125079786c02ddd15b6f9d53b4b5057db41a523784e63941">
+      <prop type="x-ddtp-package">arpwatch</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Ethernet/FDDI station activity monitor</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Aktivitetsmonitor för Ethernet/FDDI-station</seg>
+      </tuv>
+    </tu>
     <tu tuid="b1cf57dfb08d0136618c448c526d784dc617b07c3d6d1fc13be8d9f6142b4621">
       <prop type="x-ddtp-package">libcamel-1.2-68</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -39663,6 +41051,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>FFmpeg bibliotek med funktioner för att förenkla programmering - runtime filer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="59d7c02b7a875d80346cf96fc19fcd2544e8a062a3a721214e2c2dbbae9d3f58">
+      <prop type="x-ddtp-package">fuseiso</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>FUSE module to mount ISO filesystem images</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>FUSE-modul för montering av ISO-filsystemavbildningar</seg>
       </tuv>
     </tu>
     <tu tuid="db3bff458265ca709c7599eef98d80692d0405da32064bc7eab8046b88682d59">
@@ -40421,6 +41819,16 @@
         <seg>GNU C-kompilator (korskompilator för avr)</seg>
       </tuv>
     </tu>
+    <tu tuid="f6da91dfdf7772b13cac8c6ef39d57dfb0c20720da5ec6bbd4f07ac8e367f9be">
+      <prop type="x-ddtp-package">gcc-15-x86-64-linux-gnu</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU C compiler for the x86_64-linux-gnu architecture</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU:s C-kompilator för arkitekturen x86_64-linux-gnu</seg>
+      </tuv>
+    </tu>
     <tu tuid="40bf8c4e60e6a989e8616524e3dd127ce8db6c8b0edd0c08e5340873961d8581">
       <prop type="x-ddtp-package">cpp-14</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -40579,6 +41987,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>GNU:s C++-standardbibliotek v3 (x32)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4faa155abc5ec99654cd565948f9a6198f3e4369d51ec7681def35e167411d51">
+      <prop type="x-ddtp-package">gddrescue</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU data recovery tool</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU:s verktyg för dataåterställning</seg>
       </tuv>
     </tu>
     <tu tuid="d7010452c9ff8e67ba7cce1f8da837f290932ea4b1c3465c080301beb9371f21">
@@ -41645,6 +43063,43 @@
         <seg>Bibliotek för maskinvaruidentifiering</seg>
       </tuv>
     </tu>
+    <tu tuid="a42745b18f76478358eae0942e832a65b546b9e97921494fe29ed4932c88d8b7">
+      <prop type="x-ddtp-package">hashrat</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Hashrat is a hash-generation utility that supports the md5, sha1, sha256,
+ sha512, whirlpool, jh-244, jh256, jh-384 and jh-512 hash functions, and
+ also the HMAC versions of those functions. It can output in 'traditional'
+ format (same as md5sum and shasum and the like), or it's own format.
+ .
+ Hashes can be output in octal, decimal, hexadecimal, uppercase hexadecimal
+ or base64.
+ .
+ Hashrat also supports directory recursion, hashing entire devices,
+ generating a hash for an entire directory, operations in remote machines
+ and several other features. It has a 'CGI' mode that can be used as a
+ web-page to lookup hashes.
+ .
+ This tool is useful in forensics investigations and network security.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Hashrat är ett verktyg för hashgenerering som stöder hashfunktionerna md5,
+ sha1, sha256, sha512, whirlpool, jh-244, jh256, jh-384 och jh-512, samt
+ HMAC-versionerna av de här funktioner. Det kan mata ut i "traditionellt"
+ format (samma som md5sum och shasum och liknande) eller i sitt eget format.
+ .
+ Hashar kan visas i oktal, decimal, hexadecimal, versaler hexadecimal eller
+ base64.
+ .
+ Hashrat stöder även katalogrekursion, hashning av hela enheter, generering av
+ en hash för en hel katalog, operationer i fjärrdatorer och flera andra
+ funktioner. Det har ett "CGI"-läge som kan användas som en webbsida för att
+ söka efter hashar.
+ .
+ Det här verktyg är användbart vid kriminaltekniska utredningar och
+ nätverkssäkerhet.</seg>
+      </tuv>
+    </tu>
     <tu tuid="b4b267ae0960061ead03f92f65733e68089b67d94affd027b5cc5dc41864a3b2">
       <prop type="x-ddtp-package">libasn1-8t64-heimdal</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -41795,6 +43250,16 @@
         <seg>IMAP Sieve-filterredigerare</seg>
       </tuv>
     </tu>
+    <tu tuid="b8b55fc5c738b78660896581121cccf59aea210248fe23723d70588055a2114b">
+      <prop type="x-ddtp-package">geoip-bin</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>IP lookup command line tools that use the GeoIP library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kommandoradsverktyg för IP-uppslagning med GeoIP-biblioteket</seg>
+      </tuv>
+    </tu>
     <tu tuid="eccf44dfafc81f1962bba877ceeb0ac1d859bb0d5fa8313ae19c861bc272c1e7">
       <prop type="x-ddtp-package">logtail</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -41856,7 +43321,7 @@
       </tuv>
     </tu>
     <tu tuid="687c410cf688e6834f91bb94fe98b283a11d2ae3f0db5a3078b96b11157785f4">
-      <prop type="x-ddtp-package">libqt6xdgiconloader4</prop>
+      <prop type="x-ddtp-package">libqt5xdgiconloader3</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Implementation of the XDG Iconloader for Qt (shared lib)</seg>
@@ -41866,7 +43331,7 @@
       </tuv>
     </tu>
     <tu tuid="7487fb1d8b131066c928d083a6a79a28caa69c64a9d936b60e4d3f9df6d17a5a">
-      <prop type="x-ddtp-package">libqt6xdg4</prop>
+      <prop type="x-ddtp-package">libqt5xdg3</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Implementation of the XDG Specifications for Qt (shared lib)</seg>
@@ -42225,6 +43690,26 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Japanskt TrueType-typsnitt från Vine Linux</seg>
+      </tuv>
+    </tu>
+    <tu tuid="7e50df0953eaaeacd8744ceb14ecc7acfb792dd2aed1ce37de1cb94b9099387c">
+      <prop type="x-ddtp-package">firefox-esr-l10n-ja</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Japanese language package for Firefox ESR</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Japanskt språkpaket för Firefox ESR</seg>
+      </tuv>
+    </tu>
+    <tu tuid="25a05c8cafea52c33c31c6500e5a3da0e5e024751539d1bbf2dc6058c1935754">
+      <prop type="x-ddtp-package">libatinject-jsr330-api-java</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Java API for JSR-330 Dependency Injection</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Java-API för beroendeinjektion enligt JSR-330</seg>
       </tuv>
     </tu>
     <tu tuid="ecf1e01760dfc4694b7fd907269a885c9b995551e6f453403172f4aa1c10f004">
@@ -42924,6 +44409,16 @@
         <seg>Lättviktig HTTP-proxy utan cache, med valfri anonymisering</seg>
       </tuv>
     </tu>
+    <tu tuid="b8929c56173ffeb46cada62907c308674efb17a6a86b4ba0c055aa65b652d6d4">
+      <prop type="x-ddtp-package">tinyproxy-bin</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Lightweight, non-caching, optionally anonymizing HTTP proxy (executable only)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lättviktig, icke-cachelagrad, valfritt anonymiserande HTTP-proxy (endast körbar)</seg>
+      </tuv>
+    </tu>
     <tu tuid="240269e380602f2492be10d628c396309776a469385b37fc5ca689f3bfe5a698">
       <prop type="x-ddtp-package">liblerc4</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -43248,6 +44743,16 @@
         <seg>Bibliotek för kodning av MPEG Audio Layer 2</seg>
       </tuv>
     </tu>
+    <tu tuid="da4fc7033bcb76f772d86ef4ad0a71c076580ce5a7176ef867628f2f1aaf4d87">
+      <prop type="x-ddtp-package">libout123-0t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>MPEG layer 1/2/3 audio decoder (libout123 shared library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>MPEG-ljudavkodare för lager 1/2/3 (delat libout123-bibliotek)</seg>
+      </tuv>
+    </tu>
     <tu tuid="44738429994939fbb4a3aa2370831103a0a78156aa15bd9e1936870f4f2c9191">
       <prop type="x-ddtp-package">libsyn123-0t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -43486,14 +44991,14 @@
  paketutveckling.</seg>
       </tuv>
     </tu>
-    <tu tuid="895d3142542f3bfbcc807789b2c477dfec033411c3e18301acd2834ab37da192">
+    <tu tuid="d4fb14000366c56acd20c13435d10cf61fc540d11c08e7871b6b7be743babc9f">
       <prop type="x-ddtp-package">libmatemixer-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Mixer library for MATE Desktop (common files)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Mixerbibliotek för MATE-skrivbordet (gemensamma filer)</seg>
+        <seg>Mixerbibliotek för MATE Desktop (gemensamma filer)</seg>
       </tuv>
     </tu>
     <tu tuid="a422c506586987dd414de656cc126cc80ee7ef421d1243de53ef30800421fb79">
@@ -43789,6 +45294,16 @@
  använda den här.</seg>
       </tuv>
     </tu>
+    <tu tuid="6da6b35dc9ee3178970c4339929fe7447dd2ff89ec8c44a454bb91ed40264dab">
+      <prop type="x-ddtp-package">php-net-socket</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Network Socket Interface</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gränssnitt för nätverksuttag</seg>
+      </tuv>
+    </tu>
     <tu tuid="4f1d79e14363e3ae71b4f6d0d364e9863e9fcde0d9bed758252235283d0fbff8">
       <prop type="x-ddtp-package">libnma0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -43863,6 +45378,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3fc2981bc07671d6cb4f9798286130cf5165865f89ca11041627f2ebdf2c63f1">
+      <prop type="x-ddtp-package">node-jest-worker</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Nodejs module for executing heavy tasks under forked processes in parallel</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Node.js-modul för parallell körning av tunga uppgifter i underprocesser</seg>
       </tuv>
     </tu>
     <tu tuid="25ab1b5b00e6ac2740d8373c3fc3d4f017b60e7d0aa1d7fdf1e85601ab8bc544">
@@ -45787,6 +47312,16 @@
         <seg>Perl-modul för konvertering mellan romerska och arabiska siffror</seg>
       </tuv>
     </tu>
+    <tu tuid="fc59f8101e7dc2d906e07f05c4a992c8aed3c47db1dfb764a3986b9fc29cab72">
+      <prop type="x-ddtp-package">libhash-merge-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Perl module for merging arbitrarily deep hashes into a single hash</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Perl-modul för att slå ihop hashstrukturer med godtyckligt djup</seg>
+      </tuv>
+    </tu>
     <tu tuid="7f672d08697bd74f52e3f3cac027887bbba9bfe20150ee0bc8964c1e7a8494d3">
       <prop type="x-ddtp-package">libemail-sender-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -45805,6 +47340,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Perl-modul med stöd för enkla generiska namnutrymmen</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5e538138dd8450ab8b441228b61356835821ec3353a7d6319fa4ee8d0953bc65">
+      <prop type="x-ddtp-package">libxml-writer-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Perl module for writing XML documents</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Perl-modul för att skriva XML-dokument</seg>
       </tuv>
     </tu>
     <tu tuid="0add7b79d17befc170b559d35ea0164d2781eff7ada4276d90d7314afba23d9e">
@@ -45885,6 +47430,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Perl-modul för att läsa TNEF-filer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="346ab29ecb0a0ec8d206e94de356568c4aa4ad7f0e9c6b63f894ee89280d0a00">
+      <prop type="x-ddtp-package">liblist-allutils-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Perl wrapper for modules List::Util and List::MoreUtils</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Perl-omslag för modulerna List::Util och List::MoreUtils</seg>
       </tuv>
     </tu>
     <tu tuid="e27fbc01686acaa8c99de3ba05f60313e3134e8f2a7ce0a65fcb5eb64b69627c">
@@ -46276,6 +47831,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Python 3-bindningar för MusicBrainz NGS-webbtjänstgränssnittet</seg>
+      </tuv>
+    </tu>
+    <tu tuid="614278f2fcffdc03290e9053da8d40d88d22ef9acb23940a54c50272b2d6903d">
+      <prop type="x-ddtp-package">python3-opencv</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Python 3 bindings for the computer vision library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Python 3-bindningar till datorseendebiblioteket</seg>
       </tuv>
     </tu>
     <tu tuid="3bddc2224afb256510c752abb80c3129a0a1aa1a337fd6f550d7557a42d422b5">
@@ -47033,6 +48598,16 @@
         <seg>Körtidsstöd för bildformatet DjVu</seg>
       </tuv>
     </tu>
+    <tu tuid="9ebea3a14a0107dcdb35e95af6d40cfa2e87ad59419a30429a01bf1aff2d4594">
+      <prop type="x-ddtp-package">ocaml-base</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Runtime system for OCaml bytecode executables</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Körningssystem för körbara OCaml-bytekodsprogram</seg>
+      </tuv>
+    </tu>
     <tu tuid="0c38c2192188bc43d9851479df0adf06a47537fb70d78a1856904462330411a9">
       <prop type="x-ddtp-package">rust-llvm</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -47226,6 +48801,16 @@
         <seg>Sambas databas för katalogtjänster</seg>
       </tuv>
     </tu>
+    <tu tuid="ba2ce6e03087fe42ca8a03e7df8438b4ba02abb7b32c15f9719329b39593f5ab">
+      <prop type="x-ddtp-package">fonts-liberation-sans-narrow</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Sans-serif Narrow fonts to replace commonly used Arial Narrow</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sans serif-typsnitt i smal stil som ersättning för Arial Narrow</seg>
+      </tuv>
+    </tu>
     <tu tuid="1e785d901824f8ea08a6ff2a7793ddb79db75adc0e6ef954a9e0958666b444a2">
       <prop type="x-ddtp-package">fonts-crosextra-carlito</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -47234,6 +48819,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Serifritt typsnitt med samma mått som Calibri</seg>
+      </tuv>
+    </tu>
+    <tu tuid="69b2d6647bf83abf361284c89fee421436d8c543c2936007d98d46f7141c4c5a">
+      <prop type="x-ddtp-package">fonts-wqy-microhei</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Sans-serif style CJK font derived from Droid</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sans serif-typsnitt för CJK härlett från Droid</seg>
       </tuv>
     </tu>
     <tu tuid="aaa3605fbd21ee5f88698f90af48d2cd257c319369c9da5f3245383cbbdeb57c">
@@ -47855,6 +49450,16 @@
         <seg>enkelt verktyg för e-post om väntande paketuppdateringar – cron-version</seg>
       </tuv>
     </tu>
+    <tu tuid="ab7aed7c8c6c0ed303962e254ba5ee2fe13d3de4d5f29680fabf23265bba13b9">
+      <prop type="x-ddtp-package">python3-build</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Simple, correct PEP517 package builder (Python 3)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Enkelt och korrekt PEP 517-byggverktyg (Python 3)</seg>
+      </tuv>
+    </tu>
     <tu tuid="3f0d601fc14dfa469a0d7925ee3c4375cb3be2d008888c17a1ca92c79539c077">
       <prop type="x-ddtp-package">signond</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -48074,6 +49679,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>SpiderMonkey JavaScript-bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2ee5cde35abdf23d650b85d160ae475b0d34aa1c05ea89ecacf6c830e201a8cc">
+      <prop type="x-ddtp-package">hd-idle</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Spin down idle [USB] hard disks</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stoppa inaktiva [USB]-hårddiskar</seg>
       </tuv>
     </tu>
     <tu tuid="b5cad755c5ad284f9db1665df48b88cdb4f6807f7a7abb85bfd037f0718ead37">
@@ -48347,6 +49962,37 @@
         <seg>verktyg för att konfigurera SysV-inits körnivåer i terminalen</seg>
       </tuv>
     </tu>
+    <tu tuid="2f385b3317fa02b15b7d5074ca164dd969bf478541eedb2db09dd00873eaf490">
+      <prop type="x-ddtp-package">sysdig</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Sysdig instruments your physical and virtual machines at the OS level
+ by installing into the Linux kernel and capturing system calls and
+ other OS events. Then, using sysdig's command line interface, you can
+ filter and decode these events in order to extract useful information
+ and statistics.
+ .
+ Sysdig can be used to inspect live systems in real-time, or to generate
+ trace files that can be analyzed at a later stage.
+ .
+ This package contains the tool to inspect trace files. If you want to
+ inspect a live system, you also need to install the according kernel
+ module, shipped in the package falcosecurity-scap-dkms.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Sysdig instrumenterar dina fysiska och virtuella maskiner på OS-nivå genom att
+ installeras i Linux-kärnan och fånga systemanrop och andra OS-händelser. Med
+ hjälp av sysdigs kommandoradsgränssnitt kan du sedan filtrera och avkoda dessa
+ händelser för att extrahera användbar information och statistik.
+ .
+ Sysdig kan användas för att inspektera live-system i realtid eller för att
+ generera spårningsfiler som kan analyseras i ett senare skede.
+ .
+ Detta paket innehåller verktyget för att inspektera spårningsfiler. Om du vill
+ inspektera ett live-system måste du också installera motsvarande kärnmodul,
+ som levereras i paketet falcosecurity-scap-dkms.</seg>
+      </tuv>
+    </tu>
     <tu tuid="a29159f5d853b15d3290ad372acf50055db383e675c38aa243ff29a344d45280">
       <prop type="x-ddtp-package">system-tools-backends</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -48424,6 +50070,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Verktyg för bearbetning och konvertering av TIFF-filer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4d68949ed42b99601b2b204c629e8e50933c85c65be3c69a5342fca009d54d6f">
+      <prop type="x-ddtp-package">rsyslog-gnutls</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>TLS protocol support for rsyslog (GnuTLS)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stöd för TLS-protokollet i rsyslog (GnuTLS)</seg>
       </tuv>
     </tu>
     <tu tuid="f0a01faddf86a7d8fcd6c17145ee9c80704cad11898c5feb617881d05f8410b0">
@@ -49748,6 +51404,16 @@
         <seg>bibliotek för Unified Communication X</seg>
       </tuv>
     </tu>
+    <tu tuid="1baf629f2597600949d16fd292a904619a794ae29f539df4151db576db6990ed">
+      <prop type="x-ddtp-package">python3-unidiff</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Unified diff Python parsing/metadata extraction library (Python 3)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Python-bibliotek för tolkning av unified diff (Python 3)</seg>
+      </tuv>
+    </tu>
     <tu tuid="3ac9b325fb18802a6d458c3b79ecafdf4212342bee68a1ccbbed4d8c94a6a81d">
       <prop type="x-ddtp-package">libcppunit-1.15-0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -49818,6 +51484,16 @@
         <seg>universell SSL-tunnel för nätverksdemoner – kompatibilitetspaket</seg>
       </tuv>
     </tu>
+    <tu tuid="8d5c355930a0d467383258d91f13ac119bc46c6be006a078ff0175b313f9887d">
+      <prop type="x-ddtp-package">libjunixsocket-java</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Unix Domain Sockets in Java</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Unix-domänuttag i Java</seg>
+      </tuv>
+    </tu>
     <tu tuid="34344f33228fe807c57fabfc84b2849a6be4bce852f65102d782344d47da111a">
       <prop type="x-ddtp-package">nomarch</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -49866,6 +51542,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Gränssnitt från användarrymden till kärnans DRM-tjänster – körning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="02316e3e6ed624cc441a37dc4e8b84c611c360b8269cb1769470018495a561cf">
+      <prop type="x-ddtp-package">djvulibre-bin</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Utilities for the DjVu image format</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för bildformatet DjVu</seg>
       </tuv>
     </tu>
     <tu tuid="1fd5ff3c84e7a3537cc9acd222a7fadae3211339689456da94f51ef341e7c19b">
@@ -50533,6 +52219,16 @@
         <seg>Bibliotek för X11:s videotillägg</seg>
       </tuv>
     </tu>
+    <tu tuid="87f469bddfaf1728c571083c45963b44059fb2071a8b2dd7069ca875be957ec7">
+      <prop type="x-ddtp-package">libxv-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>X11 Video extension library (development headers)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X11-bibliotek för videotillägget (utvecklingsheaderfiler)</seg>
+      </tuv>
+    </tu>
     <tu tuid="06a9f148df0f66fa31c8fce3a3b1c4620f0f94d0d623b444a852b3684f99e079">
       <prop type="x-ddtp-package">libxxf86vm-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -50905,6 +52601,26 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>flexibel beroendehanterare</seg>
+      </tuv>
+    </tu>
+    <tu tuid="47f694dd7ef7645b6bc717cb410b723a538f7d9835b0449911bc67229a10f4db">
+      <prop type="x-ddtp-package">python3-pythran</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>ahead of time compiler for Python</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Förhandskompilator för Python</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ebf40a95737a4f9a2b810a75f75ae174cbb255a9c35cd4da772e71431a441bdf">
+      <prop type="x-ddtp-package">python3-keyrings.alt</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>alternate backend implementations for python3-keyring</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Alternativa bakändar för python3-keyring</seg>
       </tuv>
     </tu>
     <tu tuid="42e418a2f318059c35451f7d81bdd8906a8a531c29e916cc249ba4c0c8519ca2">
@@ -51310,6 +53026,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Kortlekar för KDE-spel</seg>
+      </tuv>
+    </tu>
+    <tu tuid="432a3a696bd61cc600ccac6331e560d81f670b135068bb431c00d900248086d8">
+      <prop type="x-ddtp-package">python3-binaryornot</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>check if a file is binary or text (Python 3 module)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kontrollera om en fil är binär eller text (Python 3-modul)</seg>
       </tuv>
     </tu>
     <tu tuid="75c52f13e4d4d263e0b00b2272d2e793c723be5d3a37c10055d1a3983d2d5131">
@@ -51912,6 +53638,16 @@
         <seg>Konfigurera nätverksgränssnitt för parallell dirigering (bonding)</seg>
       </tuv>
     </tu>
+    <tu tuid="767027dd0e8802c1e48adea084536845727a5406b733563346b6bf6fea1fd84c">
+      <prop type="x-ddtp-package">waydroid</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>container-based approach to boot a full Android system on GNU/Linux</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Containerbaserad start av Android på GNU/Linux</seg>
+      </tuv>
+    </tu>
     <tu tuid="39569388fa62ea1905b4d31700a8e678c2f4e4fec4c0368b0775e9b613a20500">
       <prop type="x-ddtp-package">libregexp-wildcards-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -51940,6 +53676,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>kärnkomponenter för KDE:s aktivitetssystem – delat bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4e566ad73b04e0bc6fd0ea25da235a57c7db9c39aecc2b494ff6029d52d1e2df">
+      <prop type="x-ddtp-package">libkf6konq7</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>core library for Konqueror</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kärnbibliotek för Konqueror</seg>
       </tuv>
     </tu>
     <tu tuid="92d6b40c1f23ba245fa0ce9514704848aa12edbde718b2706386d8b39d3c71c7">
@@ -52020,6 +53766,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Demon som visar passiva popup-aviseringar (gemensamma filer)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3537582eb608a4ce4c4996763f05e7cf9c6970f7aba05325d95158097b779627">
+      <prop type="x-ddtp-package">rng-tools-debian</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>daemon to use a Hardware RNG (classic version)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Demon för användning av en slumptalsgenerator i maskinvara (klassisk version)</seg>
       </tuv>
     </tu>
     <tu tuid="c09161e64ac20651deb00e9e3d8bbce237ae051b2db55e3b6e86b43b024495ce">
@@ -52150,6 +53906,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>identifierar flera virtualiseringstekniker</seg>
+      </tuv>
+    </tu>
+    <tu tuid="be3cb12f43d42b7f978de043575ddf914afcfe6d6be648a3ba517d0f4db15421">
+      <prop type="x-ddtp-package">opencv-data</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>development data for opencv</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utvecklingsdata för OpenCV</seg>
       </tuv>
     </tu>
     <tu tuid="ecb4716d9ad3b32660ab303417e392565b37ed3da9ad467faeaba10ccd0f61fe">
@@ -52754,6 +54520,16 @@
         <seg>generiskt bibliotek för typsnittskonfiguration – utvecklingsfiler</seg>
       </tuv>
     </tu>
+    <tu tuid="3b6a4852cd367564b85630557eea0c879abfe1b542633d537fda0711772b4416">
+      <prop type="x-ddtp-package">python3-gevent</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>gevent is a coroutine-based Python networking library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Korutinsbaserat nätverksbibliotek för Python</seg>
+      </tuv>
+    </tu>
     <tu tuid="2aefc56d8fa6d5f843d0643c0c24c115283d57301835feefbcdee872b7ecb49a">
       <prop type="x-ddtp-package">gir1.2-gtksource-4</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -52933,6 +54709,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek för maskinvaruidentifiering</seg>
+      </tuv>
+    </tu>
+    <tu tuid="fa7c95c588ad6144d0a7f0eb2b4672dbd4681c0df13dffdcd469e06b825a5a5a">
+      <prop type="x-ddtp-package">hashrat</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>hashing tool supporting several hashes and recursivity</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>hashverktyg som stöder flera hashfunktioner och rekursivitet</seg>
       </tuv>
     </tu>
     <tu tuid="a1c8e6a76fdceb8e207b59931b85d9ec4e51e9fb66e90d639d4ab714b0ccfded">
@@ -53345,6 +55131,20 @@
         <seg>introspektionsdata för geocode-glib</seg>
       </tuv>
     </tu>
+    <tu tuid="12397deb804f2b397830a5ddb0000e6e66a9d32171d841876d7cf48a5eca0d3f">
+      <prop type="x-ddtp-package">ipgrab</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>ipgrab is a network debugging utility not unlike tcpdump except
+ that it prints out detailed header field information for
+ data link, network and transport layers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> ipgrab är ett nätverksfelsökningsverktyg som liknar tcpdump, med den
+ skillnaden att det skriver ut detaljerad information om rubrikfält för
+ datalänk-, nätverks- och transportlager.</seg>
+      </tuv>
+    </tu>
     <tu tuid="3e80c7f724a37e6ac03c72bf330b8bb5822bc54807e23bb5fe077c94f7ff38a2">
       <prop type="x-ddtp-package">libjs-jquery-datatables</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -53571,6 +55371,16 @@
         <seg>Hashfunktioner och algoritmer för libmemcached</seg>
       </tuv>
     </tu>
+    <tu tuid="7cd6fbe1c74dd688ef8d48119007730b4ff30eb471ddb74f04497b98a5511621">
+      <prop type="x-ddtp-package">kate-libs</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>libraries for Kate and Kwrite</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för Kate och KWrite</seg>
+      </tuv>
+    </tu>
     <tu tuid="55588eb9a1808bd8e6e95217a2f78272e8df65bd57e4552971c81ae8e66d4bff">
       <prop type="x-ddtp-package">libsybdb5</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -53611,14 +55421,24 @@
         <seg>Bibliotek som tidigare följde med Perl 4</seg>
       </tuv>
     </tu>
-    <tu tuid="cce96cea50690d16b8de723c76c7ce0e930e60d05476954096431742f19778c5">
+    <tu tuid="e07b66d0e707df402ac1b6cb5b39ba0b6f8893b787b3f5a0fbfa47a41c475dc1">
+      <prop type="x-ddtp-package">libgnome-panel3</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>library for GNOME Panel modules</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för GNOME Panel-moduler</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8b85718c6516c445ec1b48eb949f22d403b2ede5b3ff681835e89be2cda41a3e">
       <prop type="x-ddtp-package">libmate-panel-applet-4-1</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>library for MATE Panel applets</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Bibliotek för MATE-panelens panelprogram</seg>
+        <seg>Bibliotek för MATE Panel-panelprogram</seg>
       </tuv>
     </tu>
     <tu tuid="1f773e5bbeb2a80e5ec80612c3d876e26365642c8c784a32ff0d28d828f10326">
@@ -54077,6 +55897,16 @@
         <seg>Lättviktig kärna för meddelandehantering (delat bibliotek)</seg>
       </tuv>
     </tu>
+    <tu tuid="8df74c7ad36dcf378c6506944e7cc4a82754c648ef00b8202f7ef0f3678f8795">
+      <prop type="x-ddtp-package">tint2</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>lightweight taskbar</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lättviktig aktivitetsfält</seg>
+      </tuv>
+    </tu>
     <tu tuid="30c10977e74e6759ae8aef85bd58e3928c2a35b2779b1ea129c83c2d30e90ccc">
       <prop type="x-ddtp-package">falkon</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -54253,6 +56083,26 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek på låg nivå för bildmanipulering – kvantdjup Q16</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b0856aa2dcee79c396a2c34365115224855adaf2b667e08fe5ec0b67349a2959">
+      <prop type="x-ddtp-package">python3-sklearn-lib</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>low-level implementations and bindings for scikit-learn - Python 3</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lågnivåimplementationer och bindningar för scikit-learn – Python 3</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e14573979d1a8dfb07bff27bc503ea2393267a94a868050fed90693b2f4d31b1">
+      <prop type="x-ddtp-package">libcompress-raw-zlib-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>low-level interface to zlib compression library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lågnivågränssnitt till komprimeringsbiblioteket zlib</seg>
       </tuv>
     </tu>
     <tu tuid="d5eec8b6665c2d770e02d1e6d33af706e17dbf1f8a98e6f1c737d32ff5784750">
@@ -54556,6 +56406,16 @@
         <seg>Modul för att slå samman CIDR-adressintervall för IPv4 eller IPv6</seg>
       </tuv>
     </tu>
+    <tu tuid="d041265371ab1af9781f537e4dbc622361010b999a722b683c5b289f8dc6d545">
+      <prop type="x-ddtp-package">libfuture-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>module for operations awaiting completion</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Modul för operationer som inväntar slutförande</seg>
+      </tuv>
+    </tu>
     <tu tuid="ed6100968e9d554f31484683c5350adec613c215c13adb1a6527d6ba567a107e">
       <prop type="x-ddtp-package">libio-socket-ip-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -54626,6 +56486,16 @@
         <seg>Modul för att avgöra medietyp för en fil eller URL</seg>
       </tuv>
     </tu>
+    <tu tuid="4f27aaa333709c6dfdd54e6c2dfbf035cef4b5a6a349580c3ad7e627d3467bfc">
+      <prop type="x-ddtp-package">libdevel-overloadinfo-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>module to introspect overloaded operators</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Modul för att undersöka överlagrade operatorer</seg>
+      </tuv>
+    </tu>
     <tu tuid="5ec9e58ab871d087b5e88894613fc156c2f99782b2ef42aafcf794784e148708">
       <prop type="x-ddtp-package">libfile-sharedir-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -54656,6 +56526,16 @@
         <seg>Modul för att analysera RFC 2822-huvuden och meddelandeformat</seg>
       </tuv>
     </tu>
+    <tu tuid="3da11d1855ae1c6e87c4c9dce8f6fd42456759a132423339d2b8b4b3cad49a61">
+      <prop type="x-ddtp-package">libfreezethaw-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>module to serialize and deserialize Perl data structures</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Modul för serialisering och deserialisering av Perl-datastrukturer</seg>
+      </tuv>
+    </tu>
     <tu tuid="4c9eb3ce47d6ac91a13e6fe470ba578952dce7fc67a8eebdd9a078dba5e678a7">
       <prop type="x-ddtp-package">ceph-mon</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -54674,6 +56554,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Moose-tillägg för att markera funktioner som metoder</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8d2eef6b0baedf87031a78d8979c87f46ac36bcd831772e4b9d14bfff0deb5b0">
+      <prop type="x-ddtp-package">python3-text-unidecode</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>most basic Python port of the Text::Unidecode Perl library (Python3 version)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Enkel Python-portning av Perl-biblioteket Text::Unidecode (Python 3)</seg>
       </tuv>
     </tu>
     <tu tuid="1cc19873e43592ef7c5ca7b14188297ebf006ff3155afcd77ff1c03d2a3f2201">
@@ -54784,6 +56674,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>musiktaggare och biblioteksorganisatör</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e95ee538393dc5f1940a833f5dc8ce37d81f334ba28ac875c57ee3a0747394d6">
+      <prop type="x-ddtp-package">python3-intervaltree</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>mutable, self-balancing interval tree (Python 3)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ändringsbart, självbalanserande intervallträd (Python 3)</seg>
       </tuv>
     </tu>
     <tu tuid="f74fb8413217cd3a77d19b2d6e8974f8ddb377fa11afafb788d1463b43b4139d">
@@ -55272,6 +57172,16 @@
         <seg>Basfiler för den kraftfulla, effektiva och skalbara e-posttransportagenten</seg>
       </tuv>
     </tu>
+    <tu tuid="3cdc613a44176f7d4ba9ade6c53c2dbe62fbfa3465027a9ba8defb554e76f2ad">
+      <prop type="x-ddtp-package">caffeine</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>prevent the desktop becoming idle in full-screen mode</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Förhindrar att skrivbordet blir inaktivt i helskärmsläge</seg>
+      </tuv>
+    </tu>
     <tu tuid="7cfa536ef7dd764eb2fcd97ea55fda0f6c92651b047c47625fa7df5452e82b81">
       <prop type="x-ddtp-package">printer-driver-cjet</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -55440,6 +57350,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Integrering av QML och KDE-ramverken – kquickcontrols</seg>
+      </tuv>
+    </tu>
+    <tu tuid="1758f1f43a7c7d3b31bd87ac91e1d4f2d1b7e773e17eaedb029949b6414f7eeb">
+      <prop type="x-ddtp-package">python3-pyu2f</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>pure Python 3 U2F host library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>U2F-värdbibliotek helt i Python 3</seg>
       </tuv>
     </tu>
     <tu tuid="af3c20727130fc31235b206606a316101842e3f24ed8fc9d2df8d65c46bc0e7b">
@@ -55743,6 +57663,16 @@
         <seg>Körbibliotek för PDF-omvandling och granskning</seg>
       </tuv>
     </tu>
+    <tu tuid="d81cc14e60127263a2237f802c2e3abf419057b949c5d5d67653e0ffdeeddba3">
+      <prop type="x-ddtp-package">ladspa-sdk</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>sample tools for linux-audio-dev plugin architecture</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Exempelverktyg för insticksarkitekturen linux-audio-dev</seg>
+      </tuv>
+    </tu>
     <tu tuid="ae933bf2479c2558bd2aed0ea4c6fbe96a7c3addec4f4bd40634dfcddd0f2bef">
       <prop type="x-ddtp-package">firejail</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -55751,6 +57681,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>isoleringsmiljö för att begränsa programs körningsmiljö</seg>
+      </tuv>
+    </tu>
+    <tu tuid="63f68697a9b02f680c9ab3b8ca9020d697c6d7df6738be548b485b1631d45155">
+      <prop type="x-ddtp-package">libglycin-2-0</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>sandboxed image loaders for GNOME</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Modulära bildinläsare med sandlådeisolering för GNOME</seg>
       </tuv>
     </tu>
     <tu tuid="8489b436d3e74f40e6eddbdd0e0f19c0655fd606b2bca20aff43670481aa7cd1">
@@ -56001,6 +57941,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>uppsättning test- och kalibreringsverktyg för joysticks</seg>
+      </tuv>
+    </tu>
+    <tu tuid="00feedb96dd20f1f760c8d8f51f03caf9255343f27e0eb3fdd9efa5193eb9cf0">
+      <prop type="x-ddtp-package">libkf6konqsettings7</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>settings management library for Konqueror</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för hantering av inställningar i Konqueror</seg>
       </tuv>
     </tu>
     <tu tuid="3b530a068495055887def8477295f1143714a533a37c6f4443edd1feead8664b">
@@ -56453,6 +58403,16 @@
         <seg>standardisera och centralisera konstruktion av objekt</seg>
       </tuv>
     </tu>
+    <tu tuid="267a97ec1df0892368c5aa2223f8134100bd884cfb6670823234de61f984d41c">
+      <prop type="x-ddtp-package">libkirigamiaddonsstatefulapp6</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>statefulapp library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Biblioteket statefulapp</seg>
+      </tuv>
+    </tu>
     <tu tuid="8b60a28a8e1c351b67a6cf2bc446c3d379932b5cded496cdb6b635557611bd8b">
       <prop type="x-ddtp-package">libfl-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -56592,6 +58552,16 @@
         <seg>systemgränssnitt för paketfångst på användarnivå</seg>
       </tuv>
     </tu>
+    <tu tuid="bb5b09021667eaeaf5a40b306923586958dcb2e9941e83df3a0c4bd0f528a6ec">
+      <prop type="x-ddtp-package">sysdig</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>system-level exploration and troubleshooting tool</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>verktyg för undersökning och felsökning på systemnivå</seg>
+      </tuv>
+    </tu>
     <tu tuid="21ef1e84a642019e68b050a3ec93974731971d80cecf9b7c11a37f2fd16f41e7">
       <prop type="x-ddtp-package">runit</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -56620,6 +58590,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>systemd-hjälpbibliotek – utvecklingsfiler</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2ca08fd65c8c534c0bcd77ee8895c572e44bd644d6ee307469caac0afcfddf4f">
+      <prop type="x-ddtp-package">ipgrab</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>tcpdump-like utility that prints detailed header information</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>tcpdump-liknande verktyg som skriver ut detaljerad headerinformation</seg>
       </tuv>
     </tu>
     <tu tuid="8f2a176957a4f67834ac87d6ab6cad1da5e3b657bef9379d569be46ccf00bc7a">
@@ -56750,6 +58730,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Verktyg för att koppla från och återansluta körande X-program</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b56a1c97a784a87d4dcdb02bff4b90e1cb85b11dcc4b2bba7d0c55780e3b2913">
+      <prop type="x-ddtp-package">ceph-volume</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>tool to facilidate OSD deployment</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för att driftsätta OSD i Ceph</seg>
       </tuv>
     </tu>
     <tu tuid="edf901a1b32548cf6a1735699c767ad10895e9628fb30d3c6facc128b8b43a79">
