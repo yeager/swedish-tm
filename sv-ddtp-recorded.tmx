@@ -722,6 +722,46 @@
  avatarer, filöverföring, ljud- och videosamtal, D-Bus och metakontakter.</seg>
       </tuv>
     </tu>
+    <tu tuid="443de398e549fc6ea2a3155bb535c048f7407eaf25331c61332213e94a5aaafa">
+      <prop type="x-ddtp-package">gh</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> GitHub CLI "gh" is GitHub on the command line.  It brings pull requests,
+ issues, and other GitHub concepts to the terminal next to where you are
+ already working with git and your code.
+ .
+ GitHub CLI is available for repositories hosted on GitHub.com and GitHub
+ Enterprise Server 2.20+, and to install on macOS, Windows, and Linux.
+ .
+ Comparison with hub:
+ .
+ For many years, hub (https://github.com/github/hub) was the unofficial
+ GitHub CLI tool.  gh is a new project that helps us explore what an
+ official GitHub CLI tool can look like with a fundamentally different
+ design.  While both tools bring GitHub to the terminal, hub behaves as a
+ proxy to git, and gh is a standalone tool.  Check out the more detailed
+ explanation at https://github.com/cli/cli/blob/trunk/docs/gh-vs-hub.md
+ to learn more.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GitHub CLI "gh" är GitHub på kommandoraden. Det för pullbegäranden, ärenden
+ och andra GitHub-begrepp till terminalen där du redan arbetar med git och din
+ kod.
+ .
+ GitHub CLI finns för arkiv som finns på GitHub.com och GitHub Enterprise
+ Server 2.20+ och kan installeras på macOS, Windows och Linux.
+ .
+ Jämförelse med hub:
+ .
+ Under många år var hub (https://github.com/github/hub) det inofficiella
+ kommandoradsverktyget för GitHub. gh är ett nytt projekt som hjälper oss att
+ utforska hur ett officiellt kommandoradsverktyg för GitHub kan se ut med en
+ grundläggande annorlunda utformning. Båda verktygen för GitHub till
+ terminalen, men hub fungerar som en proxy för git medan gh är ett fristående
+ verktyg. Läs den utförligare förklaringen på
+ https://github.com/cli/cli/blob/trunk/docs/gh-vs-hub.md för att få veta mer.</seg>
+      </tuv>
+    </tu>
     <tu tuid="26dd39d903ae91867ce65e88ff82a3d70a886cdd56df000a7fcadfd5cf7eb576">
       <prop type="x-ddtp-package">graphicsmagick</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -2096,6 +2136,36 @@
         <seg> String::Random används för att generera slumpmässiga strängar utifrån angivna
  mönster. Den skrevs för att göra det lite enklare att generera slumpmässiga
  lösenord och liknande.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ea26934452ab8a13ee820c7c4b948a4507a40e672ed8c422aa20cdc6a1b2b2de">
+      <prop type="x-ddtp-package">hyperv-daemons</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Suite of daemons for Linux guests running on Hyper-V.
+ .
+ hv_kvp_daemon provides the key-value pair (KVP) service, allowing the host
+ to get and set the IP networking configuration of the guest.  (This
+ requires helper scripts which are not currently included.)
+ .
+ hv_vss_daemon provides the volume shadow copy service (VSS), allowing the
+ host to freeze the guest filesystems while taking a snapshot.
+ .
+ hv_fcopy_uio_daemon provides the file copy service, allowing the host
+ to copy files into the guest.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En samling demoner för Linux-gäster som körs på Hyper-V.
+ .
+ hv_kvp_daemon tillhandahåller tjänsten för nyckel/värde-par (KVP), som låter
+ värden hämta och ställa in gästens IP-nätverkskonfiguration. (Detta kräver
+ hjälpskript som för närvarande inte ingår.)
+ .
+ hv_vss_daemon tillhandahåller tjänsten för volymskuggkopiering (VSS), som
+ låter värden frysa gästens filsystem när en ögonblicksbild tas.
+ .
+ hv_fcopy_uio_daemon tillhandahåller filkopieringstjänsten, som låter värden
+ kopiera filer till gästen.</seg>
       </tuv>
     </tu>
     <tu tuid="d408967d55b469a1a5b89e722788c6f57fb211eb02e692e8609a97986260c264">
@@ -14649,6 +14719,534 @@ Detta paket innehåller utvecklingsfilerna.</seg>
  typning, generiska typer och unionstyper.
  .
  Detta paket installerar biblioteket för Python 3.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b8d7c96b2f9e1a40e0725c94a44bd5563b9d9c7aadd2be0fc454ef8cf16e2d5c">
+      <prop type="x-ddtp-package">texlive-plain-generic</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Add-on packages and macros that work with plain TeX, often LaTeX, and
+ occasionally other formats.
+ .
+ This package includes the following CTAN packages:
+ .
+ abbr -- Simple macros supporting abbreviations for Plain and LaTeX
+ .
+ abstyles -- Adaptable BibTeX styles
+ .
+ advice -- Extend commands and environments
+ .
+ apnum -- Arbitrary precision numbers implemented by TeX macros
+ .
+ autoaligne -- Align terms and members in math expressions
+ .
+ barr -- Diagram macros by Michael Barr
+ .
+ bitelist -- Split list, in TeX's mouth
+ .
+ borceux -- Diagram macros by Francois Borceux
+ .
+ c-pascal -- Typeset Python, C and Pascal programs
+ .
+ calcfrac -- Calculates the value of an expression containing fractions
+ .
+ catcodes -- Generic handling of TeX category codes
+ .
+ chronosys -- Drawing time-line diagrams
+ .
+ collargs -- Collect arguments of any command
+ .
+ colorsep -- Color separation
+ .
+ comment2tex -- Include annotated source files as LaTeX listings
+ .
+ compare -- Compare two strings
+ .
+ crossrefenum -- Smart typesetting of enumerated cross-references for various
+ TeX formats
+ .
+ cweb-old --
+ .
+ dinat -- Bibliography style for German texts
+ .
+ dirtree -- Display trees in the style of windows explorer
+ .
+ docbytex -- Creating documentation from source code
+ .
+ dowith -- Apply a command to a list of items
+ .
+ eijkhout -- Victor Eijkhout's packages
+ .
+ encxvlna -- Insert nonbreakable spaces, using encTeX
+ .
+ eoldef -- Define commands which absorb the whole source line as arguments
+ .
+ epigram -- Display short quotations
+ .
+ epsf -- Simple macros for EPS inclusion
+ .
+ epsf-dvipdfmx -- Plain TeX file for using epsf.tex with (x)dvipdfmx
+ .
+ etoolbox-generic -- A loader for etoolbox.sty in non-LaTeX formats
+ .
+ expex-acro -- Wrapper for the expex package
+ .
+ expkv-bundle -- An expandable key=val implementation and friends
+ .
+ fenixpar -- One-shot changes to token registers such as \everypar
+ .
+ figflow -- Flow text around a figure
+ .
+ fixpdfmag -- Fix magnification in pdfTeX
+ .
+ fltpoint -- Simple floating point arithmetic
+ .
+ fntproof -- A programmable font test pattern generator
+ .
+ font-change -- Macros to change text and mathematics fonts in plain TeX
+ .
+ fontch -- Changing fonts, sizes and encodings in Plain TeX
+ .
+ fontname -- Scheme for naming fonts in TeX
+ .
+ gates -- Support for writing modular and customisable code
+ .
+ getoptk -- Define macros with sophisticated options
+ .
+ gfnotation -- Typeset Gottlob Frege's notation in plain TeX
+ .
+ gobble -- More gobble macros for PlainTeX and LaTeX
+ .
+ graphics-pln -- LaTeX-style graphics for Plain TeX users
+ .
+ gtl -- Manipulating generalized token lists
+ .
+ hlist -- Horizontal and columned lists
+ .
+ hyplain -- Basic support for multiple languages in Plain TeX
+ .
+ ifis-macros -- Check if a given input string is a number or dimension for
+ TeX
+ .
+ inputnormalization -- Wrapper for XeTeX's and LuaTeX's input normalization
+ .
+ insbox -- Insert pictures/boxes into paragraphs
+ .
+ js-misc -- Miscellaneous macros from Joachim Schrod
+ .
+ kastrup -- Convert numbers into binary, octal and hexadecimal
+ .
+ lambda-lists -- Lists in TeX's mouth
+ .
+ langcode -- Simple language-dependent settings based on language codes
+ .
+ lecturer -- On-screen presentations for (almost) all formats
+ .
+ letterspacing -- Letter spacing
+ .
+ librarian -- Tools to create bibliographies in TeX
+ .
+ listofitems -- Grab items in lists using user-specified sep char
+ .
+ localloc -- Macros for localizing TeX register allocations
+ .
+ mathdots -- Commands to produce dots in math that respect font size
+ .
+ measurebox -- Precise measurements of glyphs
+ .
+ metatex -- Incorporate Metafont pictures in TeX source
+ .
+ midnight -- A set of useful macro tools
+ .
+ mkpattern -- A utility for making hyphenation patterns
+ .
+ mlawriter -- Write MLA style documents in Plain TeX
+ .
+ modulus -- A non-destructive modulus and integer quotient operator for TeX
+ .
+ multido -- A loop facility for Generic TeX
+ .
+ namedef -- TeX definitions with named parameters
+ .
+ navigator -- PDF features across formats and engines
+ .
+ newsletr -- Macros for making newsletters with Plain TeX
+ .
+ nth -- Generate English ordinal numbers
+ .
+ ofs -- Macros for managing large font collections
+ .
+ olsak-misc -- Collection of plain TeX macros written by Petr Olsak
+ .
+ outerhbox -- Collect horizontal material for contributing to a paragraph
+ .
+ path -- Typeset paths, making them breakable
+ .
+ pdf-trans -- A set of macros for various transformations of TeX boxes
+ .
+ pdfmsym -- PDF Math Symbols -- various drawn mathematical symbols
+ .
+ pdftoolbox -- A plain-pdfTeX toolbox for creating beautiful documents
+ .
+ pitex -- Documentation macros
+ .
+ placeins-plain -- Insertions that keep their place
+ .
+ plain-grid -- Four sets of macros for typesetting on a baseline grid
+ .
+ plain-widow -- Three output routines that extend \plainoutput
+ .
+ plainpkg -- A minimal method for making generic packages
+ .
+ plipsum -- 'Lorem ipsum' for Plain TeX developers
+ .
+ plnfss -- Font selection for Plain TeX
+ .
+ plstmary -- St. Mary's Road font support for plain TeX
+ .
+ poormanlog -- Logarithms and powers with (almost) 9 digits
+ .
+ present -- Presentations with Plain TeX
+ .
+ pwebmac -- Consolidated WEB macros for DVI and PDF output
+ .
+ random -- Generating "random" numbers in TeX
+ .
+ randomlist -- Deal with database, loop, and random in order to build
+ personalized exercises
+ .
+ resumemac -- Plain TeX macros for resumes
+ .
+ ruler -- A typographic ruler for TeX
+ .
+ schemata -- Print topical diagrams
+ .
+ shade -- Shade pieces of text
+ .
+ simplekv -- A simple key/value system for TeX and LaTeX
+ .
+ soul -- Hyphenation for letterspacing, underlining, and more
+ .
+ stretchy -- Macros for creating stretchy TeX symbols
+ .
+ swrule -- Lines thicker in the middle than at the ends
+ .
+ systeme -- Format systems of equations
+ .
+ tabto-generic -- "Tab" to a measured position in the line
+ .
+ termmenu -- The package provides support for terminal-based menus using
+ expl3
+ .
+ tex-ps -- TeX to PostScript generic macros and add-ons
+ .
+ tex4ht -- Convert (La)TeX to HTML/XML
+ .
+ texapi -- Macros to write format-independent packages
+ .
+ texdate -- Date printing, formatting, and manipulation in TeX
+ .
+ texdimens -- Conversion of TeX dimensions to decimals
+ .
+ timetable -- Generate timetables
+ .
+ tokmap -- Iterate over a token list expandably, without dropping spaces or
+ braced groups
+ .
+ tokstools -- Tools for manipulating tokens
+ .
+ tracklang -- Language and dialect tracker
+ .
+ transparent-io -- Show for approval the filenames used in \input, \openin,
+ or \openout
+ .
+ treetex -- Draw trees
+ .
+ trigonometry -- Demonstration code for cos and sin in TeX macros
+ .
+ tuple -- Expandable operations for tuples of numbers
+ .
+ ulem -- Package for underlining
+ .
+ upca -- Print UPC-A barcodes
+ .
+ varisize -- Change font size in Plain TeX
+ .
+ visualtoks -- Typeset TeXbook-style visualisations of token lists
+ .
+ xii -- Christmas silliness (English)
+ .
+ xii-lat -- Christmas silliness (Latin)
+ .
+ xintsession -- Interactive computing sessions (fractions, floating points,
+ polynomials)
+ .
+ xlop -- Calculates and displays arithmetic operations
+ .
+ yax -- Yet Another Key System
+ .
+ zztex -- A full-featured TeX macro package for producing books, journals,
+ and manuals</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Tilläggspaket och makron som fungerar med Plain TeX, ofta även LaTeX och
+ ibland andra format.
+ .
+ Detta paket innehåller följande CTAN-paket:
+ .
+ abbr -- Enkla makron för förkortningar i Plain TeX och LaTeX
+ .
+ abstyles -- Anpassningsbara BibTeX-format
+ .
+ advice -- Utöka kommandon och miljöer
+ .
+ apnum -- Tal med godtycklig precision, implementerade med TeX-makron
+ .
+ autoaligne -- Justera termer och led i matematiska uttryck
+ .
+ barr -- Diagrammakron av Michael Barr
+ .
+ bitelist -- Dela upp en lista under TeX:s tokenläsning
+ .
+ borceux -- Diagrammakron av Francois Borceux
+ .
+ c-pascal -- Sätt Python-, C- och Pascal-program
+ .
+ calcfrac -- Beräkna värdet av ett uttryck med bråk
+ .
+ catcodes -- Generell hantering av TeX:s kategorikoder
+ .
+ chronosys -- Rita tidslinjediagram
+ .
+ collargs -- Samla argument till valfritt kommando
+ .
+ colorsep -- Färgseparering
+ .
+ comment2tex -- Infoga kommenterade källfiler som LaTeX-listningar
+ .
+ compare -- Jämför två strängar
+ .
+ crossrefenum -- Smart sättning av numrerade korsreferenser för olika
+ TeX-format
+ .
+ cweb-old --
+ .
+ dinat -- Bibliografistil för tyska texter
+ .
+ dirtree -- Visa träd i stil med Windows Explorer
+ .
+ docbytex -- Skapa dokumentation från källkod
+ .
+ dowith -- Tillämpa ett kommando på en lista med objekt
+ .
+ eijkhout -- Victor Eijkhouts paket
+ .
+ encxvlna -- Infoga fasta blanksteg med encTeX
+ .
+ eoldef -- Definiera kommandon som tar resten av källraden som argument
+ .
+ epigram -- Visa korta citat
+ .
+ epsf -- Enkla makron för EPS-inbäddning
+ .
+ epsf-dvipdfmx -- Plain TeX-fil för att använda epsf.tex med (x)dvipdfmx
+ .
+ etoolbox-generic -- Laddare för etoolbox.sty i andra format än LaTeX
+ .
+ expex-acro -- Omslag för paketet expex
+ .
+ expkv-bundle -- En expanderbar nyckel/värde-implementation med tillbehör
+ .
+ fenixpar -- Engångsändringar av tokenregister som \everypar
+ .
+ figflow -- Låt text flöda runt en figur
+ .
+ fixpdfmag -- Korrigera förstoringen i pdfTeX
+ .
+ fltpoint -- Enkel flyttalsaritmetik
+ .
+ fntproof -- Programmerbar generator för typsnittsprover
+ .
+ font-change -- Makron för att byta text- och matematiktypsnitt i Plain TeX
+ .
+ fontch -- Byt typsnitt, storlekar och kodningar i Plain TeX
+ .
+ fontname -- System för att namnge typsnitt
+ .
+ gates -- Stöd för modulär och anpassningsbar kod
+ .
+ getoptk -- Definiera makron med avancerade alternativ
+ .
+ gfnotation -- Sätt Gottlob Freges notation i Plain TeX
+ .
+ gobble -- Fler makron för att sluka argument i Plain TeX och LaTeX
+ .
+ graphics-pln -- Grafik i LaTeX-stil för användare av Plain TeX
+ .
+ gtl -- Hantera generaliserade tokenlistor
+ .
+ hlist -- Horisontella och spaltindelade listor
+ .
+ hyplain -- Grundläggande stöd för flera språk i Plain TeX
+ .
+ ifis-macros -- Kontrollera om en indatasträng är ett tal eller en dimension
+ för TeX
+ .
+ inputnormalization -- Omslag för XeTeX:s och LuaTeX:s indatanormalisering
+ .
+ insbox -- Infoga bilder eller boxar i stycken
+ .
+ js-misc -- Blandade makron av Joachim Schrod
+ .
+ kastrup -- Omvandla tal till binär, oktal och hexadecimal form
+ .
+ lambda-lists -- Listor i TeX:s tokenläsning
+ .
+ langcode -- Enkla språkspecifika inställningar baserade på språkkoder
+ .
+ lecturer -- Presentationer på skärmen för nästan alla format
+ .
+ letterspacing -- Spärra bokstäver
+ .
+ librarian -- Verktyg för att skapa bibliografier i TeX
+ .
+ listofitems -- Hämta listobjekt med valfritt avgränsningstecken
+ .
+ localloc -- Makron för lokal tilldelning av TeX-register
+ .
+ mathdots -- Punktkommandon för matematik som tar hänsyn till typsnittsstorlek
+ .
+ measurebox -- Noggranna mätningar av glyfer
+ .
+ metatex -- Infoga Metafont-bilder i TeX-källkod
+ .
+ midnight -- En uppsättning användbara makroverktyg
+ .
+ mkpattern -- Verktyg för att skapa avstavningsmönster
+ .
+ mlawriter -- Skriv dokument i MLA-stil med Plain TeX
+ .
+ modulus -- Operator för rest och heltalskvot i TeX utan att ändra indata
+ .
+ multido -- En slingfunktion för generell TeX
+ .
+ namedef -- TeX-definitioner med namngivna parametrar
+ .
+ navigator -- PDF-funktioner för olika format och motorer
+ .
+ newsletr -- Makron för nyhetsbrev med Plain TeX
+ .
+ nth -- Skapa engelska ordningstal
+ .
+ ofs -- Makron för att hantera stora typsnittssamlingar
+ .
+ olsak-misc -- Samling av Plain TeX-makron av Petr Olsak
+ .
+ outerhbox -- Samla horisontellt material som ska ingå i ett stycke
+ .
+ path -- Sätt banor som kan brytas
+ .
+ pdf-trans -- En uppsättning makron för olika omvandlingar av TeX-boxar
+ .
+ pdfmsym -- PDF-matematiksymboler, olika ritade matematiska symboler
+ .
+ pdftoolbox -- Verktygslåda för att skapa vackra dokument med plain pdfTeX
+ .
+ pitex -- Dokumentationsmakron
+ .
+ placeins-plain -- Infogningar som stannar på sin plats
+ .
+ plain-grid -- Fyra uppsättningar makron för sättning på ett baslinjerutnät
+ .
+ plain-widow -- Tre utmatningsrutiner som utökar \plainoutput
+ .
+ plainpkg -- En minimal metod för att skapa generella paket
+ .
+ plipsum -- Lorem ipsum för Plain TeX-utvecklare
+ .
+ plnfss -- Typsnittsval för Plain TeX
+ .
+ plstmary -- Typsnittsstöd för St. Mary's Road i Plain TeX
+ .
+ poormanlog -- Logaritmer och potenser med nästan 9 siffrors precision
+ .
+ present -- Presentationer med Plain TeX
+ .
+ pwebmac -- Samordnade WEB-makron för DVI- och PDF-utmatning
+ .
+ random -- Generera slumptal i TeX
+ .
+ randomlist -- Hantera databas, slingor och slumpval för personliga övningar
+ .
+ resumemac -- Plain TeX-makron för meritförteckningar
+ .
+ ruler -- En typografisk linjal för TeX
+ .
+ schemata -- Skriv ut ämnesdiagram
+ .
+ shade -- Skugga textstycken
+ .
+ simplekv -- Ett enkelt nyckel/värde-system för TeX och LaTeX
+ .
+ soul -- Avstavning vid spärrning, understrykning med mera
+ .
+ stretchy -- Makron för tänjbara TeX-symboler
+ .
+ swrule -- Linjer som är tjockare på mitten än vid ändarna
+ .
+ systeme -- Formatera ekvationssystem
+ .
+ tabto-generic -- Tabulera till en uppmätt position på raden
+ .
+ termmenu -- Stöd för terminalbaserade menyer med expl3
+ .
+ tex-ps -- Generella makron och tillägg för TeX till PostScript
+ .
+ tex4ht -- Konvertera (La)TeX till HTML/XML
+ .
+ texapi -- Makron för att skriva formatoberoende paket
+ .
+ texdate -- Utskrift, formatering och hantering av datum i TeX
+ .
+ texdimens -- Omvandla TeX-dimensioner till decimaltal
+ .
+ timetable -- Skapa tidtabeller
+ .
+ tokmap -- Iterera expanderbart över en tokenlista utan att tappa blanksteg
+ eller klamrade grupper
+ .
+ tokstools -- Verktyg för att hantera token
+ .
+ tracklang -- Håll reda på språk och dialekter
+ .
+ transparent-io -- Visa filnamn som används i \input, \openin eller \openout
+ för godkännande
+ .
+ treetex -- Rita träd
+ .
+ trigonometry -- Demonstrationskod för cos och sin i TeX-makron
+ .
+ tuple -- Expanderbara operationer för talföljder
+ .
+ ulem -- Paket för understrykning
+ .
+ upca -- Skriv ut UPC-A-streckkoder
+ .
+ varisize -- Ändra typsnittsstorlek i Plain TeX
+ .
+ visualtoks -- Sätt visualiseringar av tokenlistor i TeXbook-stil
+ .
+ xii -- Jultrams (engelska)
+ .
+ xii-lat -- Jultrams (latin)
+ .
+ xintsession -- Interaktiva beräkningssessioner med bråk, flyttal och polynom
+ .
+ xlop -- Beräkna och visa räkneoperationer
+ .
+ yax -- Ännu ett nyckelsystem
+ .
+ zztex -- En komplett TeX-makrosamling för böcker, tidskrifter och handböcker</seg>
       </tuv>
     </tu>
     <tu tuid="9720bf2cd86b95ba5fcad47784bc9847ff136dd7707ff0318f21f29bfbb68a2e">
@@ -35224,6 +35822,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
         <seg>fånga utdata på C-nivå i kontexthanterare</seg>
       </tuv>
     </tu>
+    <tu tuid="10726b0914f1caaee2b9c2aa5c9afce98716fa4241636ed64bc8273c65709f46">
+      <prop type="x-ddtp-package">node-stack-utils</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Captures and cleans stack traces</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Fångar och rengör stack spår</seg>
+      </tuv>
+    </tu>
     <tu tuid="100f8fe786d059bdc6f92775624f9e0a102e8c09e55f55e4e8c16d356edd3d64">
       <prop type="x-ddtp-package">recordmydesktop</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -38155,6 +38763,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
  varningar om rekommenderade arbetssätt för Qt, från onödiga minnesallokeringar
  till felaktig API-användning. Det är ett projekt med öppen källkod som uppstod
  ur KDAB:s forsknings- och utvecklingsarbete för bättre C++-verktyg.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="7bc63638f943ab9510707e0b416e7805ef4fc6cdf241c9372b8459dfb8d59f1f">
+      <prop type="x-ddtp-package">python3-cutadapt</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Clean biological sequences from high-throughput sequencing reads (Python 3)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rena biologiska sekvenser från höggenomströmningssekvensavläsningar (Python 3)</seg>
       </tuv>
     </tu>
     <tu tuid="72923c286e92dd0d29c0db4c46e089b45bbc7f397dabff22be657bf2e2682eba">
@@ -46346,6 +46964,31 @@ Detta paket innehåller insticksmodulerna för Audacious.
       </tuv>
       <tuv xml:lang="sv">
         <seg>Anpassningsbart lättviktigt SQL-frågeverktyg (Python 3)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4795a7a14d7687455d6d422e9e2250f8552d31a131c07bbef6594d4aa59c4d4c">
+      <prop type="x-ddtp-package">python3-cutadapt</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Cutadapt helps with biological sequence clean tasks by finding the adapter
+ or primer sequences in an error-tolerant way.
+ It can also modify and filter reads in various ways.
+ Adapter sequences can contain IUPAC wildcard characters.
+ Also, paired-end reads and even colorspace data is supported.
+ If you want, you can also just demultiplex your input data, without removing
+ adapter sequences at all.
+ .
+ This package contains the Python 3 module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Cutadapt hjälper till med biologiska sekvenser rena uppgifter genom att hitta
+ adaptern eller primer sekvenser på ett feltolerant sätt. Det kan också ändra
+ och filtrera avläsningar på olika sätt. Adapter sekvenser kan innehålla IUPAC
+ jokertecken. Dessutom, parad-end avläsningar och även färgrymd data stöds. Om
+ du vill, kan du också bara demultiplexera dina indata, utan att ta bort
+ adaptersekvenser alls.
+ .
+ Detta paket innehåller modulen Python 3.</seg>
       </tuv>
     </tu>
     <tu tuid="331de1e0213a3f241ae24eee04b5786342ffe4400efc8cc8785f86475fd7fa0d">
@@ -55726,6 +56369,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
  Déjà Dup är ett program i GNOME Circle.</seg>
       </tuv>
     </tu>
+    <tu tuid="01935a815a91921f53b058d67ee3f8fee7ad620baf6d5e4a485efc9161c59b63">
+      <prop type="x-ddtp-package">eapoltest</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>EAPoL testing utility</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>EAPoL-testverktyg</seg>
+      </tuv>
+    </tu>
     <tu tuid="0c995dcf42b61a258ff75f893ed9768e3445d0acd43fd2a488c1d695bb7ffc32">
       <prop type="x-ddtp-package">fonts-ebgaramond</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -57934,6 +58587,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
       </tuv>
       <tuv xml:lang="sv">
         <seg>redigerare för OpenStreetMap</seg>
+      </tuv>
+    </tu>
+    <tu tuid="6b4caca2a5534689d9e38582264943ef3b2cd26e416719f6b6694b152a6714d2">
+      <prop type="x-ddtp-package">josm-installer</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Editor for OpenStreetMap (installer)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Redigerare för OpenStreetMap (installer)</seg>
       </tuv>
     </tu>
     <tu tuid="af719d18d1959982c44e69392157096683fa37974baf8363bb593da3e4d3a038">
@@ -69738,6 +70401,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
         <seg>Flyttalsmatriser med komprimering med fast bithastighet</seg>
       </tuv>
     </tu>
+    <tu tuid="3ad69d1dd8b0335e2fabaf2226e387960c30e47033ef9b9af68f7df4aadd8292">
+      <prop type="x-ddtp-package">node-source-map-support</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Fixes stack traces for files with source maps</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Fixar stack spår för filer med källkartor</seg>
+      </tuv>
+    </tu>
     <tu tuid="71b7cb5ea0da8ea5b3d2c90bbf1600d6a967a1bccc4775ce72cb28ae4d539eb2">
       <prop type="x-ddtp-package">libghc-data-fix-dev</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -78492,6 +79165,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
       </tuv>
       <tuv xml:lang="sv">
         <seg>GNU Debugger (med stöd för flera arkitekturer)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="bf8a002ced97bb1d7d9802eb8fb1684c27337cb9b0f42ece0d15660c4e7ad22f">
+      <prop type="x-ddtp-package">gdb-avr</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU Debugger for avr</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU Debugger för avr</seg>
       </tuv>
     </tu>
     <tu tuid="966bd73f7876c77eb05bbf1592efaf5749e0bc7d829fe8da57c3affcbf4f2b06">
@@ -88652,6 +89335,16 @@ Det finns dock några nya funktioner som fortfarande saknas i
  git-kommandot mot understreck.</seg>
       </tuv>
     </tu>
+    <tu tuid="e755c59618e8077b963da411811b23792648b0e45dd8b8c02c2582aa5f9c5239">
+      <prop type="x-ddtp-package">gh</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GitHub CLI, GitHub’s official command line tool</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GitHub CLI, GitHubs officiella kommandoradsverktyg</seg>
+      </tuv>
+    </tu>
     <tu tuid="c377d07d7e70622f1834712e62d60c229beb805174616121eb6c589b60d572d7">
       <prop type="x-ddtp-package">ruby-html-pipeline</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -91622,6 +92315,26 @@ Det finns dock några nya funktioner som fortfarande saknas i
       </tuv>
       <tuv xml:lang="sv">
         <seg>grålistningsdemon för Exim 4</seg>
+      </tuv>
+    </tu>
+    <tu tuid="73adfcd1f5239a4c2836e5a3057c1d895a4f4b280051c73f2d740bf4cd4b0238">
+      <prop type="x-ddtp-package">libglobus-gss-assist3t64</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Grid Community Toolkit - GSSAPI Assist library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Grid Community Toolkit - GSSAPI Assist bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e53a83380cb5c136caeb7abff742fc03669a864724cf5e7f9798870359710718">
+      <prop type="x-ddtp-package">libglobus-gsi-sysconfig1t64</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Grid Community Toolkit - Globus GSI System Config Library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Grid Community Toolkit - Globus GSI Systemkonfigurerat bibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="18901ef1b34befd9e66dcd7bdf3b22ec168fbab2745c7ea90f08cce5ba1e0ea9">
@@ -95145,6 +95858,16 @@ Det finns dock några nya funktioner som fortfarande saknas i
       </tuv>
       <tuv xml:lang="sv">
         <seg>Haskell parallellprogrammeringsbibliotek för GHC</seg>
+      </tuv>
+    </tu>
+    <tu tuid="77b368153a1b105f3bf30f0029d1db3e052a2fe3ded41177a764c2a1f9248ffc">
+      <prop type="x-ddtp-package">libghc-unix-compat-dev</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Haskell portable POSIX-compatible layer</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Haskell portabelt POSIX-kompatibelt lager</seg>
       </tuv>
     </tu>
     <tu tuid="9a38bc8852916561b6b3520809e7da19d9c41b460ef07bb769a6b815557574ae">
@@ -106464,6 +107187,37 @@ Det finns dock några nya funktioner som fortfarande saknas i
  själva verket har juridiska eller tekniska begränsningar för användningen som
  hindrar människor från att använda dem på kreativa, produktiva eller oväntade
  sätt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ff3380550fd5553adaaeb76339bdd2fa3a746a877942c7f7fa33e5949b37020e">
+      <prop type="x-ddtp-package">josm-installer</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>JOSM is an editor for OpenStreetMap (OSM) written in Java.
+ The current version supports stand alone GPX tracks, GPX track data
+ from OSM database and existing nodes, line segments and metadata tags
+ from the OSM database.
+ .
+ OpenStreetMap is a project aimed squarely at creating and providing
+ free geographic data such as street maps to anyone who wants them.
+ The project was started because most maps you think of as free actually
+ have legal or technical restrictions on their use, holding back people
+ from using them in creative, productive or unexpected ways.
+ .
+ This package provides a script to install the upstream JARs.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> JOSM är en editor för OpenStreetMap (OSM) skriven i Java. Den nuvarande
+ versionen stöder fristående GPX-spår, GPX-spårdata från OSM-databas och
+ befintliga noder, linjesegment och metadatataggar från OSM-databasen.
+ .
+ OpenStreetMap är ett projekt som syftar till att skapa och tillhandahålla fri
+ geografisk data, såsom gatukartor till alla som vill ha dem. Projektet
+ startades eftersom de flesta kartor du tänker på som fria faktiskt har
+ juridiska eller tekniska begränsningar för deras användning, hindrar människor
+ från att använda dem på kreativa, produktiva eller oväntade sätt.
+ .
+ Detta paket tillhandahåller ett skript för att installera uppströms JARs.</seg>
       </tuv>
     </tu>
     <tu tuid="9b35c4b9a4ed0325f5dab47177f55d6810b39df9d76985691d9a0bbba800dc4b">
@@ -159937,6 +160691,606 @@ Detta paket innehåller utvecklingsfilerna.</seg>
  uppgifter på hög nivå som sköter transaktionsförloppet.</seg>
       </tuv>
     </tu>
+    <tu tuid="6dfbab4d4410a815079ca15d54a5ac8755016e3309d1882b7eeae26ab414984b">
+      <prop type="x-ddtp-package">texlive-luatex</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Packages for LuaTeX, a TeX engine using Lua as an embedded scripting and
+ extension language, with native support for Unicode, OpenType/TrueType
+ fonts, and both PDF and DVI output. The LuaTeX engine itself (and plain
+ formats) are in collection-basic.
+ .
+ This package includes the following CTAN packages:
+ .
+ addliga -- Access basic ligatures in legacy TrueType fonts
+ .
+ addtoluatexpath -- Add paths to Lua packages and input TeX files
+ .
+ animategif -- Embed animated GIF files in PDF documents, decoded in pure Lua
+ .
+ auto-pst-pdf-lua -- Using LuaLaTeX together with PostScript code
+ .
+ barracuda -- Draw barcodes with Lua
+ .
+ bezierplot -- Approximate smooth function graphs with cubic bezier splines
+ for use with TikZ or MetaPost
+ .
+ blopentype -- A basic LuaTeX OpenType handler
+ .
+ char2path -- A LaTeX package that converts characters into TikZ paths
+ .
+ checkcites -- Check citation commands in a document
+ .
+ chickenize -- Use Lua callbacks for "interesting" textual effects
+ .
+ chinese-jfm -- Luatexja-jfm files for Chinese typesetting
+ .
+ cloze -- A LuaLaTeX package for creating cloze texts
+ .
+ combofont -- Add NFSS-declarations of combo fonts to LuaLaTeX documents
+ .
+ countwords -- Exact word counts, stored in LaTeX counters, using Lua
+ .
+ cstypo -- Czech typography rules enforced through LuaTeX hooks
+ .
+ ctablestack -- Catcode table stable support
+ .
+ dichromacy -- Simulation of color vision deficiency, using LuaLaTeX
+ .
+ docref -- Cross-references to labels in external LaTeX documentation
+ .
+ ekdosis -- Typesetting TEI-xml compliant Critical Editions
+ .
+ emoji -- Emoji support in (Lua)LaTeX
+ .
+ emojicite -- Add emojis to citations
+ .
+ emojinames -- Semantic emoji macros for LuaLaTeX
+ .
+ enigma -- Encrypt documents with a three rotor Enigma
+ .
+ fancymag -- A LuaLaTeX package for academic magazines and scientific
+ .
+ farbe -- Color management (conversion, names) for LuaTeX implemented in Lua
+ .
+ gitinfo-lua -- Display git project information in your LaTeX projects
+ .
+ ideavault -- Idea (concept) management package
+ .
+ innerscript -- Small modifications to math formatting
+ .
+ interpreter -- Translate input files on the fly
+ .
+ kanaparser -- Kana parser for LuaTeX
+ .
+ kkluaverb -- Provides a Lua-enhanced versatile \verb command
+ .
+ kkran -- Generate answer fields in tests and exams
+ .
+ kksymbols -- LaTeX commands for enclosing characters in circles, squares,
+ diamonds, or brackets
+ .
+ ligtype -- Comprehensive ligature suppression functionalities
+ .
+ linebreaker -- Prevent overflow boxes with LuaLaTeX
+ .
+ longmath -- Nested delimiter groups extending over multiple array cells or
+ lines
+ .
+ lparse -- Parse macro arguments with Lua using xparse-like specification
+ .
+ lt3luabridge -- Execute Lua code in any TeX engine that exposes the shell
+ .
+ lua-calendrica -- Lua implementation of Calendrical Calculations by
+ Dershowitz &amp; Reingold
+ .
+ lua-font-config -- Lua-based OpenType font configuration for LuaLaTeX
+ .
+ lua-list-hyphen -- Per-language checking and listing of hyphenated words for
+ LuaLaTeX
+ .
+ lua-placeholders -- Specifying placeholders for demonstration purposes
+ .
+ lua-tinyyaml -- A tiny YAML (subset) parser in pure Lua
+ .
+ lua-typo -- Highlighting typographical flaws with LuaLaTeX
+ .
+ lua-uca -- Unicode Collation Algorithm library for Lua
+ .
+ lua-ul -- Underlining for LuaLaTeX
+ .
+ lua-visual-debug -- Visual debugging with LuaLaTeX
+ .
+ lua-widow-control -- Automatically remove widows and orphans from any
+ document
+ .
+ luaaddplot -- An extension to pgfplots' \addplot macro
+ .
+ luabreakurl -- Breakable URLs with configurable continuation marks for
+ LuaLaTeX
+ .
+ luacas -- A computer algebra system for users of LuaLaTeX
+ .
+ luacensor -- Securely redact sensitive information using Lua
+ .
+ luacode -- Helper for executing Lua code from within TeX
+ .
+ luacolor -- Color support based on LuaTeX's node attributes
+ .
+ luacomplex -- Operations on complex numbers inside LaTeX documents using Lua
+ .
+ luagcd -- Computation of gcd of integers inside LaTeX using Lua
+ .
+ luahttp -- Compile-time internet-interactive PDF-documents using Lua and
+ LuaTeX
+ .
+ luahyperbolic -- Hyperbolic geometry in the Poincare disk model
+ .
+ luahyphenrules -- Loading patterns in LuaLaTeX with language.dat
+ .
+ luaimageembed -- Embed images as base64-encoded strings
+ .
+ luaindex -- Create index using LuaLaTeX
+ .
+ luainputenc -- Replacing inputenc for use in LuaTeX
+ .
+ luakeys -- A Lua module for parsing key-value options
+ .
+ luakeyval -- A minimal key/value system for LuaTeX based on
+ token.scan_key_cs
+ .
+ lualatex-math -- Fixes for mathematics-related LuaLaTeX issues
+ .
+ lualatex-truncate -- A wrapper for using the truncate package with LuaLaTeX
+ .
+ lualibs -- Additional Lua functions for LuaTeX macro programmers
+ .
+ lualinalg -- A linear algebra package for LuaLaTeX
+ .
+ lualineno -- Line numbering in LuaTeX-based formats
+ .
+ luamathaccents -- Use Unicode combining accents in math input with LuaLaTeX
+ .
+ luamathalign -- More flexible alignment in amsmath environments
+ .
+ luamaths -- Provide standard mathematical operations inside LaTeX documents
+ using Lua
+ .
+ luamml -- Automatically generate MathML from LuaLaTeX math mode material
+ .
+ luamodulartables -- Generate modular addition and multiplication tables
+ .
+ luamplib -- Use LuaTeX's built-in MetaPost interpreter
+ .
+ luanumbers -- Decimal adjustment from a single preamble setup
+ .
+ luaoptions -- Option handling for LuaLaTeX packages
+ .
+ luaotfload -- OpenType 'loader' for Plain TeX and LaTeX
+ .
+ luapackageloader -- Allow LuaTeX to load external Lua packages
+ .
+ luaplot -- Plotting graphs using Lua
+ .
+ luaprogtable -- Programmable table interface for LuaLaTeX
+ .
+ luaquotes -- Smart setting of quotation marks
+ .
+ luarandom -- Create lists of random numbers
+ .
+ luaset -- Set Operations inside LaTeX documents using Lua
+ .
+ luatagging -- Faster compile times for LuaLaTeX documents using tagging
+ .
+ luatbls -- Lua tables made accessible in LaTeX
+ .
+ luatex-type-definitions -- Type definitions for the Lua API of LuaTeX
+ .
+ luatex85 -- pdfTeX aliases for LuaTeX
+ .
+ luatexbase -- Basic resource management for LuaTeX code
+ .
+ luatexko -- Typeset Korean with Lua(La)TeX
+ .
+ luatextra -- Additional macros for Plain TeX and LaTeX in LuaTeX
+ .
+ luatikz -- A 2D graphics library to draw TikZ graphics using the Lua
+ programming language
+ .
+ luatruthtable -- Generate truth tables of boolean values in LuaLaTeX
+ .
+ luavlna -- Prevent line breaks after single letter words, units, or academic
+ titles
+ .
+ luaxml -- Lua library for reading and serialising XML files
+ .
+ lutabulartools -- Some useful LuaLaTeX-based tabular tools
+ .
+ marginalia -- Marginal content anywhere with automatic adjustment for
+ LuaLaTeX
+ .
+ minim -- A modern plain format for the LuaTeX engine
+ .
+ minim-math -- Extensive maths for LuaTeX
+ .
+ minim-mp -- Low-level mplib integration for LuaTeX
+ .
+ minim-pdf -- Low-level PDF integration for LuaTeX
+ .
+ minim-xmp -- Embed XMP metadata in PDF with LuaTeX
+ .
+ monoref -- Single-pass cross-references, page totals, TOC and citations for
+ LuaLaTeX
+ .
+ newpax -- Experimental package to extract and reinsert PDF annotations
+ .
+ nodetree -- Visualize node lists in a tree view
+ .
+ odsfile -- Read OpenDocument Spreadsheet documents as LaTeX tables
+ .
+ optex -- LuaTeX format based on Plain TeX and OPmac
+ .
+ parstat -- A Paragraph statistic package for OpTeX
+ .
+ pdfarticle -- Class for pdf publications
+ .
+ pdfextra -- Extra PDF features for (Op)TeX
+ .
+ penlight -- Penlight Lua libraries made available to LuaLaTeX users
+ .
+ penlightplus -- Additions to the Penlight Lua libraries
+ .
+ piton -- Typeset computer listings with LPeg of LuaLaTeX
+ .
+ placeat -- Absolute content positioning
+ .
+ plantuml -- Embed PlantUML diagrams in LaTeX documents
+ .
+ pyluatex -- Execute Python code on the fly in your LaTeX documents
+ .
+ scholatex -- A tag-based language for print-ready teaching worksheets, built
+ on LuaLaTeX
+ .
+ scikgtex -- Mark research contributions in scientific documents and embed
+ them in PDF metadata
+ .
+ seatingchart -- Generation of seating charts
+ .
+ selnolig -- Selectively disable typographic ligatures
+ .
+ semesterplannerlua -- Draw timetables and other organizational matters
+ useful for planning a semester
+ .
+ showhyphenation -- Marking of hyphenation points
+ .
+ showkerning -- Showing kerns in a document
+ .
+ spacekern -- Kerning between words and against space
+ .
+ spelling -- Support for spell-checking of LuaTeX documents
+ .
+ stricttex -- Strictly balanced brackets and numbers in command names
+ .
+ sympycalc -- Work with SymPy and PyLuaTeX
+ .
+ tango -- A LaTeX document class for math teachers
+ .
+ texfindpkg -- Query or install TeX packages and their dependencies
+ .
+ truthtable -- Automatically generate truth tables for given variables and
+ statements
+ .
+ tsvtemplate -- Apply a template to a tsv file
+ .
+ typewriter -- Typeset with a randomly variable monospace font
+ .
+ unibidi-lua -- Unicode bidi algorithm implementation for various LuaTeX
+ formats
+ .
+ uninormalize -- Unicode normalization support
+ .
+ yamlvars -- A YAML parser and tool for easy LaTeX definition creation</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Paket för LuaTeX, en TeX-motor som använder Lua som inbäddat skript- och
+ tilläggsspråk, med inbyggt stöd för Unicode, OpenType/TrueType-typsnitt samt
+ både PDF- och DVI-utmatning. Själva LuaTeX-motorn och formaten för Plain TeX
+ finns i collection-basic.
+ .
+ Detta paket innehåller följande CTAN-paket:
+ .
+ addliga -- Använd grundläggande ligaturer i äldre TrueType-typsnitt
+ .
+ addtoluatexpath -- Lägg till sökvägar till Lua-paket och indatafiler för TeX
+ .
+ animategif -- Bädda in animerade GIF-filer i PDF-dokument med avkodning i ren
+ Lua
+ .
+ auto-pst-pdf-lua -- Använd LuaLaTeX tillsammans med PostScript-kod
+ .
+ barracuda -- Rita streckkoder med Lua
+ .
+ bezierplot -- Approximering av grafer för kontinuerliga funktioner med kubiska
+ Bézier-splines för TikZ eller MetaPost
+ .
+ blopentype -- Grundläggande hantering av OpenType i LuaTeX
+ .
+ char2path -- LaTeX-paket som omvandlar tecken till TikZ-banor
+ .
+ checkcites -- Kontrollera citeringskommandon i ett dokument
+ .
+ chickenize -- Använd Lua-återanrop för ”intressanta” texteffekter
+ .
+ chinese-jfm -- Luatexja-jfm-filer för kinesisk sättning
+ .
+ cloze -- LuaLaTeX-paket för att skapa lucktexter
+ .
+ combofont -- Lägg till NFSS-deklarationer för kombinerade typsnitt i
+ LuaLaTeX-dokument
+ .
+ countwords -- Exakta ordantal lagrade i LaTeX-räknare med hjälp av Lua
+ .
+ cstypo -- Tillämpa tjeckiska typografiregler via LuaTeX-krokar
+ .
+ ctablestack -- Stabilt stöd för teckenkategoritabeller
+ .
+ dichromacy -- Simulera nedsatt färgseende med LuaLaTeX
+ .
+ docref -- Korsreferenser till etiketter i extern LaTeX-dokumentation
+ .
+ ekdosis -- Sätt kritiska utgåvor som följer TEI-XML
+ .
+ emoji -- Stöd för emojier i (Lua)LaTeX
+ .
+ emojicite -- Lägg till emojier i citeringar
+ .
+ emojinames -- Semantiska emoji-makron för LuaLaTeX
+ .
+ enigma -- Kryptera dokument med en Enigma med tre rotorer
+ .
+ fancymag -- LuaLaTeX-paket för akademiska tidskrifter och vetenskap
+ .
+ farbe -- Färghantering (konvertering, namn) för LuaTeX, implementerad i Lua
+ .
+ gitinfo-lua -- Visa information om git-projekt i LaTeX-projekt
+ .
+ ideavault -- Paket för hantering av idéer (koncept)
+ .
+ innerscript -- Små ändringar av matematisk formatering
+ .
+ interpreter -- Översätt indatafiler allt eftersom
+ .
+ kanaparser -- Kanaläsare för LuaTeX
+ .
+ kkluaverb -- Tillhandahåller ett Lua-utökat mångsidigt \verb-kommando
+ .
+ kkran -- Generera svarsfält i tester och prov
+ .
+ kksymbols -- LaTeX-kommandon för att omsluta tecken med cirklar, kvadrater,
+ diamanter eller hakparenteser
+ .
+ ligtype -- Omfattande funktioner för att undertrycka ligaturer
+ .
+ linebreaker -- Förhindra överfulla boxar med LuaLaTeX
+ .
+ longmath -- Nästlade avgränsargrupper som sträcker sig över flera matrisceller
+ eller rader
+ .
+ lparse -- Tolka makroargument med Lua och en xparse-liknande specifikation
+ .
+ lt3luabridge -- Kör Lua-kod i alla TeX-motorer som ger åtkomst till skalet
+ .
+ lua-calendrica -- Lua-implementering av Calendrical Calculations av Dershowitz
+ och Reingold
+ .
+ lua-font-config -- Lua-baserad konfiguration av OpenType-typsnitt för LuaLaTeX
+ .
+ lua-list-hyphen -- Kontrollera och lista avstavade ord per språk för LuaLaTeX
+ .
+ lua-placeholders -- Ange platshållare för demonstrationsändamål
+ .
+ lua-tinyyaml -- En liten YAML-tolk med stöd för en delmängd, skriven i ren Lua
+ .
+ lua-typo -- Markera typografiska brister med färg i LuaLaTeX
+ .
+ lua-uca -- Bibliotek för Unicode Collation Algorithm för Lua
+ .
+ lua-ul -- Understrykning för LuaLaTeX
+ .
+ lua-visual-debug -- Visuell felsökning med LuaLaTeX
+ .
+ lua-widow-control -- Ta automatiskt bort änkor och horungar från dokument
+ .
+ luaaddplot -- Tillägg till makrot \addplot i PGFplots
+ .
+ luabreakurl -- Webbadresser som kan radbrytas med konfigurerbara
+ fortsättningsmarkeringar för LuaLaTeX
+ .
+ luacas -- Ett datoralgebrasystem för användare av LuaLaTeX
+ .
+ luacensor -- Maskera känslig information säkert med Lua
+ .
+ luacode -- Hjälp för att köra Lua-kod inifrån TeX
+ .
+ luacolor -- Färgstöd baserat på LuaTeX:s nodattribut
+ .
+ luacomplex -- Operationer på komplexa tal i LaTeX-dokument med Lua
+ .
+ luagcd -- Beräkna största gemensamma delaren för heltal i LaTeX med Lua
+ .
+ luahttp -- Internetinteraktiva PDF-dokument vid kompilering med Lua och LuaTeX
+ .
+ luahyperbolic -- Hyperbolisk geometri i Poincarés diskmodell
+ .
+ luahyphenrules -- Läs in mönster i LuaLaTeX med language.dat
+ .
+ luaimageembed -- Bädda in bilder som base64-kodade strängar
+ .
+ luaindex -- Skapa index med LuaLaTeX
+ .
+ luainputenc -- Ersätt inputenc för användning i LuaTeX
+ .
+ luakeys -- En Lua-modul för att tolka nyckelvärdesalternativ
+ .
+ luakeyval -- Ett minimalt nyckelvärdessystem för LuaTeX baserat på
+ token.scan_key_cs
+ .
+ lualatex-math -- Rättningar av matematikrelaterade problem i LuaLaTeX
+ .
+ lualatex-truncate -- Ett omslag för att använda paketet truncate med LuaLaTeX
+ .
+ lualibs -- Ytterligare Lua-funktioner för programmerare av LuaTeX-makron
+ .
+ lualinalg -- Ett paket för linjär algebra för LuaLaTeX
+ .
+ lualineno -- Radnumrering i LuaTeX-baserade format
+ .
+ luamathaccents -- Använd Unicodes kombinerande accenter i matematikinmatning
+ med LuaLaTeX
+ .
+ luamathalign -- Flexiblare justering i amsmath-miljöer
+ .
+ luamaths -- Tillhandahåll standardoperationer i matematik i LaTeX-dokument med
+ Lua
+ .
+ luamml -- Generera automatiskt MathML från matematikläge i LuaLaTeX
+ .
+ luamodulartables -- Generera modulära additions- och multiplikationstabeller
+ .
+ luamplib -- Använd LuaTeX:s inbyggda MetaPost-tolk
+ .
+ luanumbers -- Decimaljustering från en enda inställning i ingressen
+ .
+ luaoptions -- Alternativhantering för LuaLaTeX-paket
+ .
+ luaotfload -- Inläsare för OpenType i Plain TeX och LaTeX
+ .
+ luapackageloader -- Låt LuaTeX läsa in externa Lua-paket
+ .
+ luaplot -- Rita grafer med Lua
+ .
+ luaprogtable -- Programmerbart tabellgränssnitt för LuaLaTeX
+ .
+ luaquotes -- Smart inställning av citattecken
+ .
+ luarandom -- Skapa listor med slumptal
+ .
+ luaset -- Mängdoperationer i LaTeX-dokument med Lua
+ .
+ luatagging -- Snabbare kompilering med taggning
+ .
+ luatbls -- Gör Lua-tabeller tillgängliga i LaTeX
+ .
+ luatex-type-definitions -- Typdefinitioner för LuaTeX:s Lua-API
+ .
+ luatex85 -- pdfTeX-alias för LuaTeX
+ .
+ luatexbase -- Grundläggande resurshantering för LuaTeX-kod
+ .
+ luatexko -- Sätt koreanska med Lua(La)TeX
+ .
+ luatextra -- Ytterligare makron för Plain TeX och LaTeX i LuaTeX
+ .
+ luatikz -- Ett tvådimensionellt grafikbibliotek för att rita TikZ-grafik med
+ Lua
+ .
+ luatruthtable -- Skapa sanningstabeller för booleska värden i LuaLaTeX
+ .
+ luavlna -- Förhindra radbrytningar efter enbokstavsord, enheter eller
+ akademiska titlar
+ .
+ luaxml -- Lua-bibliotek för att läsa och serialisera XML-filer
+ .
+ lutabulartools -- Användbara tabellverktyg baserade på LuaLaTeX
+ .
+ marginalia -- Marginalinnehåll var som helst med automatisk justering för
+ LuaLaTeX
+ .
+ minim -- Ett modernt enkelt format för LuaTeX-motorn
+ .
+ minim-math -- Omfattande matematik för LuaTeX
+ .
+ minim-mp -- mplib-integration på låg nivå för LuaTeX
+ .
+ minim-pdf -- PDF-integration på låg nivå för LuaTeX
+ .
+ minim-xmp -- Bädda in XMP-metadata i PDF med LuaTeX
+ .
+ monoref -- Korsreferenser i ett genomlopp, sidantal, innehållsförteckningar
+ och citeringar för LuaLaTeX
+ .
+ newpax -- Experimentellt paket för att extrahera och infoga PDF-anteckningar
+ igen
+ .
+ nodetree -- Visualisera nodlistor i en trädvy
+ .
+ odsfile -- Läs OpenDocument-kalkylblad som LaTeX-tabeller
+ .
+ optex -- LuaTeX-format baserat på Plain TeX och OPmac
+ .
+ parstat -- Paket för styckestatistik för OpTeX
+ .
+ pdfarticle -- Klass för PDF-publikationer
+ .
+ pdfextra -- Extra PDF-funktioner för (Op)TeX
+ .
+ penlight -- Penlight Lua-bibliotek tillgängliga för LuaLaTeX-användare
+ .
+ penlightplus -- Tillägg till Penlight Lua-biblioteken
+ .
+ piton -- Sätt datorlistningar med LPeg i LuaLaTeX
+ .
+ placeat -- Absolut positionering av innehåll
+ .
+ plantuml -- Bädda in PlantUML-diagram i LaTeX-dokument
+ .
+ pyluatex -- Kör Python-kod allt eftersom i LaTeX-dokument
+ .
+ scholatex -- Ett taggbaserat språk för utskriftsklara undervisningsblad, byggt
+ på LuaLaTeX
+ .
+ scikgtex -- Markera forskningsbidrag i vetenskapliga dokument och bädda in dem
+ i PDF-metadata
+ .
+ seatingchart -- Generera sittplatsdiagram
+ .
+ selnolig -- Inaktivera typografiska ligaturer selektivt
+ .
+ semesterplannerlua -- Rita tidtabeller och annat organisatoriskt material för
+ planering av en termin
+ .
+ showhyphenation -- Markera avstavningspunkter
+ .
+ showkerning -- Visa kerning i ett dokument
+ .
+ spacekern -- Kerning mellan ord och mellanslag
+ .
+ spelling -- Stöd för stavningskontroll av LuaTeX-dokument
+ .
+ stricttex -- Strikt balanserade parenteser och siffror i kommandonamn
+ .
+ sympycalc -- Arbeta med SymPy och PyLuaTeX
+ .
+ tango -- En LaTeX-dokumentklass för matematiklärare
+ .
+ texfindpkg -- Sök efter eller installera TeX-paket och deras beroenden
+ .
+ truthtable -- Skapa automatiskt sanningstabeller för givna variabler och
+ utsagor
+ .
+ tsvtemplate -- Tillämpa en mall på en TSV-fil
+ .
+ typewriter -- Sätt text med ett slumpmässigt variabelt fastbreddstypsnitt
+ .
+ unibidi-lua -- Implementation av Unicodes dubbelriktade algoritm för olika
+ LuaTeX-format
+ .
+ uninormalize -- Stöd för normalisering av Unicode
+ .
+ yamlvars -- En YAML-tolk och ett verktyg för att enkelt skapa
+ LaTeX-definitioner</seg>
+      </tuv>
+    </tu>
     <tu tuid="63b3f3d9e5cef154a8ebd77bd6789aed73b067752e3da0a5dd4f2ff5528d7745">
       <prop type="x-ddtp-package">texlive-xetex</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -194365,6 +195719,23 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>Återkommande neurala nätverk för bullerreducering (delat bibliotek)</seg>
       </tuv>
     </tu>
+    <tu tuid="838d2c26354e99dc0b92d958e30fe423d0331819c65674cdbb326aaf968b4165">
+      <prop type="x-ddtp-package">phpunit-recursion-context</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Recursion Context is a PHPUnit extension that provides the functionality to
+ recursively process PHP variables.
+ .
+ PHPUnit is a unit testing suite for the PHP language, modelled on the xUnit
+ testing framework.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Recursion Context är en PHPUnit-tillägg som ger funktionaliteten för att
+ rekursivt bearbeta PHP-variabler.
+ .
+ PHPUnit är en enhet testsvit för PHP-språket, modellerad på xUnit testing ram.</seg>
+      </tuv>
+    </tu>
     <tu tuid="9b12b0aac676a110f156d32b6357d69d0f2e718d9e51744a2f5e278be7469eaa">
       <prop type="x-ddtp-package">r-cran-psychotree</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -213928,6 +215299,16 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>Sugar Learning Platform - verktygskit GObject introspection</seg>
       </tuv>
     </tu>
+    <tu tuid="764edecf1582b26add7538514eb0be27c56d807d80858f463a536046d167e362">
+      <prop type="x-ddtp-package">python3-sugar3</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Sugar Learning Platform - toolkit Python3 bindings</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sugar Learning Platform - verktygskit Python3-bindningar</seg>
+      </tuv>
+    </tu>
     <tu tuid="f1ff67eb90d656e964a2935e4be23e92c0b3f156443f95dc5b0c754dd50c0645">
       <prop type="x-ddtp-package">gir1.2-sugarext-1.0</prop>
       <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
@@ -213960,6 +215341,35 @@ Detta paket innehåller det delade biblioteket.</seg>
  generera dynamiska bindningar.</seg>
       </tuv>
     </tu>
+    <tu tuid="0dde2f66ecff4b0ceb2139548b11837bc7a4aaac91b92f4f6fd3fd6f702e278b">
+      <prop type="x-ddtp-package">python3-sugar3</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Sugar Learning Platform promotes collaborative learning
+ through Sugar Activities that encourage critical thinking,
+ the heart of a quality education.
+ Designed from the ground up especially for children,
+ Sugar offers an alternative to traditional "office-desktop" software.
+ .
+ The sugar3 library contains a set of widgets
+ to build HIG compliant applications and interfaces
+ to interact with system services like presence and the datastore.
+ .
+ This package contains Python3 bindings.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Sugar Learning Platform främjar samarbete genom Sugar Activities som
+ uppmuntrar kritiskt tänkande, hjärtat av en kvalitativ utbildning. Utformad
+ från grunden särskilt för barn, Sugar erbjuder ett alternativ till
+ traditionell "office-desktop" programvara.
+ .
+ Socker3-biblioteket innehåller en uppsättning widgets för att bygga
+ HIG-kompatibla applikationer och gränssnitt för att interagera med
+ systemtjänster som närvaro och datalager.
+ .
+ Detta paket innehåller Python3- bindningar.</seg>
+      </tuv>
+    </tu>
     <tu tuid="2f6eff880f2abb85149317a5ce565eed6045cdddaadfca99fd21dde79014b5c1">
       <prop type="x-ddtp-package">isenkram-cli</prop>
       <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
@@ -213988,30 +215398,6 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Samling av Googles vanliga Java-bibliotek</seg>
-      </tuv>
-    </tu>
-    <tu tuid="fe632f6ab53d4c07f9216232597870b2d92cf6d0bd42faaab2848adc9e5bc9a9">
-      <prop type="x-ddtp-package">hyperv-daemons</prop>
-      <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Suite of daemons for Linux guests running on Hyper-V.
- .
- hv_kvp_daemon provides the key-value pair (KVP) service, allowing the host
- to get and set the IP networking configuration of the guest.  (This
- requires helper scripts which are not currently included.)
- .
- hv_vss_daemon provides the volume shadow copy service (VSS), allowing the
- host to freeze the guest filesystems while taking a snapshot.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> En samling daemoner för Linux-gäster som körs på Hyper-V.
- .
- hv_kvp_daemon tillhandahåller tjänsten för nyckel–värdepar (KVP), som låter
- värden läsa och ändra gästens IP-nätverkskonfiguration. Detta kräver
- hjälpskript som för närvarande inte ingår.
- .
- hv_vss_daemon tillhandahåller tjänsten för volymskuggkopiering (VSS), som
- låter värden frysa gästernas filsystem när en ögonblicksbild tas.</seg>
       </tuv>
     </tu>
     <tu tuid="809d62df27956fa53d8cf8cae46a4f1a3cb7109694caa17b0487895d00ccf78f">
@@ -214507,14 +215893,14 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>stödfunktioner och data för "Ecological Models and Data"</seg>
       </tuv>
     </tu>
-    <tu tuid="b4454666c3e33ff00eea8cea84eb9be1bad68fe0009b396db7389474a12961f9">
+    <tu tuid="773fb8ece3dcf79199397dbb5e5b0867b2dd112e3a4d0135407c220d7f190a16">
       <prop type="x-ddtp-package">hyperv-daemons</prop>
-      <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Support daemons for Linux running on Hyper-V</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Stöddaemoner för Linux som körs på Hyper-V</seg>
+        <seg>Stöddemoner för Linux som körs på Hyper-V</seg>
       </tuv>
     </tu>
     <tu tuid="576a883b393a2163a48a93dc5dd64c4014df61948f3cff991da85ba7fd5f1fc1">
@@ -219739,6 +221125,16 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>TeX Live: koreanska</seg>
       </tuv>
     </tu>
+    <tu tuid="36e636cdccff3fb3146c677ab059a8d32d9a83e5ad81f8cf65eb01e01c7d0dea">
+      <prop type="x-ddtp-package">texlive-luatex</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>TeX Live: LuaTeX packages</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>TeX Live: LuaTeX-paket</seg>
+      </tuv>
+    </tu>
     <tu tuid="4587fa2b6c206fba62eb87eee6d60460a005d33c96894b7937705f0de463b6fb">
       <prop type="x-ddtp-package">texlive-metapost</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -219777,6 +221173,16 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>TeX Live – övriga språk</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8699be44fa2b15bbf8e637fc9f8643c8b831636376803dbe1f9ce1fcf5bed00b">
+      <prop type="x-ddtp-package">texlive-plain-generic</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>TeX Live: Plain (La)TeX packages</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>TeX Live: generella Plain TeX-paket</seg>
       </tuv>
     </tu>
     <tu tuid="f0b553fe952c7f7907651e8757b51b3ef7cd12fec8395d2ed347766b22b9679a">
@@ -227411,6 +228817,53 @@ Detta paket innehåller det delade biblioteket.</seg>
  Dessa implementationer stöder algoritmen HMAC-Based One-time Password (HOTP)
  som anges i RFC 4226 och algoritmen Time-based One-time Password (TOTP) för
  närvarande i utkast.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="bb045c34bd5c22b33e0770e9557bfebedea2e15e87e711063a1c8dc6cfb6cfc5">
+      <prop type="x-ddtp-package">libglobus-gsi-sysconfig1t64</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>The Grid Community Toolkit (GCT) is an open source software toolkit used for
+ building grid systems and applications. It is a fork of the Globus Toolkit
+ originally created by the Globus Alliance. It is supported by the Grid
+ Community Forum (GridCF) that provides community-based support for core
+ software packages in grid computing.
+ .
+ The libglobus-gsi-sysconfig1t64 package contains:
+ Globus GSI System Config Library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Grid Community Toolkit (GCT) är ett verktygskit med öppen källkod som används
+ för att bygga gridsystem och applikationer. Det är en gaffel i Globus Toolkit
+ som ursprungligen skapades av Globus Alliance. Det stöds av Grid Community
+ Forum (GridCF) som tillhandahåller samhällsbaserat stöd för kärnprogrampaket i
+ grid computing.
+ .
+ Paketet libglobus-gsi-sysconfig1t64 innehåller: Globus GSI System Config
+ Library</seg>
+      </tuv>
+    </tu>
+    <tu tuid="377f342004c03e14888ab53becf3ecc5c404416c8e4461151dcac1ec84a96c47">
+      <prop type="x-ddtp-package">libglobus-gss-assist3t64</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>The Grid Community Toolkit (GCT) is an open source software toolkit used for
+ building grid systems and applications. It is a fork of the Globus Toolkit
+ originally created by the Globus Alliance. It is supported by the Grid
+ Community Forum (GridCF) that provides community-based support for core
+ software packages in grid computing.
+ .
+ The libglobus-gss-assist3t64 package contains:
+ GSSAPI Assist library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Grid Community Toolkit (GCT) är ett verktygskit med öppen källkod som används
+ för att bygga gridsystem och applikationer. Det är en gaffel i Globus Toolkit
+ som ursprungligen skapades av Globus Alliance. Det stöds av Grid Community
+ Forum (GridCF) som tillhandahåller samhällsbaserat stöd för kärnprogrampaket i
+ grid computing.
+ .
+ Paketet libglobus-gss-assist3t64 innehåller: GSSAPI Assist-biblioteket</seg>
       </tuv>
     </tu>
     <tu tuid="89ee7336b4dbbed34d9e85fd97f58d73b7222f56b9a86e727589fdf08511707e">
@@ -266918,6 +268371,24 @@ Detta paket innehåller det delade biblioteket.</seg>
  Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
+    <tu tuid="86ac289477b2f41de0cbd83f8374fd530a02e3bf1a42259b8a277f6da1393112">
+      <prop type="x-ddtp-package">node-source-map-support</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This module uses source-map to replace the paths and line numbers
+ of source-mapped files with their original counterparts in the real
+ sources.
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Den här modulen använder källkarta för att ersätta sökvägar och radnummer för
+ källmappade filer med deras ursprungliga motsvarigheter i de verkliga
+ källorna.
+ .
+ Node.js är en händelsebaserad server-side JavaScript-motor.</seg>
+      </tuv>
+    </tu>
     <tu tuid="068474d0fcca57c4c03416310c3271d6b79d7d699cd2bdfe65ef76ffa58133fb">
       <prop type="x-ddtp-package">python3-socks</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -267045,6 +268516,44 @@ Detta paket innehåller det delade biblioteket.</seg>
  för enkel navigering i filstrukturen.
  .
  Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="606c003c138489b0b1a4ad55c18a18067ee6e18fbce32cface7593a9a002ef95">
+      <prop type="x-ddtp-package">node-stack-utils</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This modules provides API for working with nodejs stack traces.
+ Ones could create new stack traces instance simulating for instance
+ deep call of function, or clean existing stack trace. This API
+ includes function to call up and down on stack trace.
+ .
+ In computing, a stack trace (also called stack backtrace or
+ stack traceback) is a report of the active stack frames
+ at a certain point in time during the execution of a program.
+ Programmers commonly use stack tracing during interactive
+ and post-mortem debugging. A stack trace allows tracking
+ the sequence of nested functions called - up to the point
+ where the stack trace is generated.
+ In a post-mortem scenario this extends up to the function
+ where the failure occurred
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Den här modulen tillhandahåller API för arbete med nodejs stack spår. Man kan
+ skapa nya stack spår exempel simulera till exempel djup samtal av funktion,
+ eller rensa befintliga stack spår. Den här API innehåller funktion för att
+ ringa upp och ner på stack spår.
+ .
+ Vid datorbehandling är ett stackspår (även kallat stackbacktrace eller stack
+ trackback) en rapport om de aktiva stackramarna vid en viss tidpunkt under
+ genomförandet av ett program. Programmerare använder ofta stackspårning under
+ interaktiv och post-mortem debugging. Ett stackspår gör det möjligt att spåra
+ sekvensen av bosatta funktioner som kallas - upp till den punkt där stacken
+ spår genereras. I ett post-mortem scenario sträcker sig detta upp till
+ funktionen där felet inträffade.
+ .
+ Node.js är en händelsebaserad server-side JavaScript-motor.</seg>
       </tuv>
     </tu>
     <tu tuid="42180da3fdb9b15902dcf720a859807a3bea1b10656e188234e52f0f4d129849">
@@ -278529,6 +280038,31 @@ Detta paket innehåller det delade biblioteket.</seg>
  att starta skalskriptet inom en kiosksession.</seg>
       </tuv>
     </tu>
+    <tu tuid="dd7e980cadc2ee91d44bd39ae7110c7a7c6773ad7b055d1dd6697168a7ffb1de">
+      <prop type="x-ddtp-package">gdb-avr</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This package has been compiled to target the  avr architecture.
+ GDB is a source-level debugger, capable of breaking programs at
+ any specific line, displaying variable values, and determining
+ where errors occurred. Currently, it works for C, C++, Fortran
+ Modula 2 and Java programs. A must-have for any serious
+ programmer.
+ .
+ This package is primarily for avr developers and cross-compilers and
+ is not needed by normal users or developers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Paketet har sammanställts för att rikta in sig på avr-arkitekturen. GDB är en
+ avlusare på källkodsnivå, som kan bryta program på en specifik rad, visa
+ variabelvärden och bestämma var fel uppstod. För närvarande fungerar det för
+ C-, C++-, Fortran Modula 2- och Java-program. Ett måste för alla seriösa
+ programmerare.
+ .
+ Detta paket är främst för avr utvecklare och korskompilatorer och behövs inte
+ av normala användare eller utvecklare.</seg>
+      </tuv>
+    </tu>
     <tu tuid="1044a3f96deb9a107c2662bb517d7bc7c34fedaa1891f5f80b35b6a44ae85356">
       <prop type="x-ddtp-package">ayatana-indicator-common</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -286724,6 +288258,28 @@ Detta paket innehåller det delade biblioteket.</seg>
  granskningssystemet, audispd. Modulerna kan bland annat vidarebefordra
  händelser till fjärrdatorer eller analysera händelser för att upptäcka
  misstänkt beteende.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5e70fdf679a1d525426983b2f2225479e853975081ed1dcca844778bf335bfb8">
+      <prop type="x-ddtp-package">libghc-unix-compat-dev</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This package provides portable Haskell implementations of some POSIX
+ system calls contained in the unix package. This package re-exports the
+ unix package when available. When it isn't available, portable
+ implementations are used.
+ .
+ This package provides a library for the Haskell programming language.
+ See http://www.haskell.org/ for more information on Haskell.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Paketet tillhandahåller portabla Haskellimplementationer av vissa POSIX-
+ systemanrop som finns i Unix- paketet. Paketet återexporterar Unix- paketet
+ när det är tillgängligt. När det inte är tillgängligt används portabla
+ implementationer.
+ .
+ Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
+ Se http://www.haskell.org/ för mer information om Haskell.</seg>
       </tuv>
     </tu>
     <tu tuid="62ae1d19389470c25ed81ace0afa4551e65a36ad0f1e3fa840a21656db52ce0d">
@@ -329983,6 +331539,22 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>Utökningsbara tidsserier (eXtensible Time Series)</seg>
       </tuv>
     </tu>
+    <tu tuid="7d884b5a79d279f88806da7607a9be3588b0a89acaa61f42800cccdf22c4df6b">
+      <prop type="x-ddtp-package">eapoltest</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>eapol_test allows testing EAP authentication methods without using
+ a full 802.1X connection. It is frequently used to test the EAP
+ configuration of RADIUS systems. It is an administrator tool and not
+ required for standard 802.1X authentication.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> eapol_test gör det möjligt att testa EAP-autentiseringsmetoder utan att
+ använda en fullständig 802.1X-anslutning. Det används ofta för att testa
+ EAP-konfigurationen av RADIUS-system. Det är ett administratörsverktyg och
+ krävs inte för standard 802.1X-autentisering.</seg>
+      </tuv>
+    </tu>
     <tu tuid="b4943cdb3395125f2c3c30a96d164a3e67bf18428503f4c3368cf9265590be09">
       <prop type="x-ddtp-package">node-cliui</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -371757,6 +373329,16 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>slår samman element i Ruby-hashar rekursivt</seg>
+      </tuv>
+    </tu>
+    <tu tuid="cc4ca1795b2ab743689b50ee183070f55d1c4fd91a178423d8b534893f231e24">
+      <prop type="x-ddtp-package">phpunit-recursion-context</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>recursively process PHP variables - PHPUnit component</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rekursivt processa PHP-variabler - PHPUnit-komponent</seg>
       </tuv>
     </tu>
     <tu tuid="d2b3748f1a07442b02848e2294be56cd86d9feb6651f9c4e7515ff98ca76f171">
