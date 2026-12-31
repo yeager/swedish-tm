@@ -74,3 +74,7 @@ covers review rows through 3,300.
 For earlier filenames and snapshots, see the
 [tree before consolidation](https://github.com/yeager/swedish-tm/tree/4f686f9eab357fbd4494b9c284218e2638cc4f57).
 Please add future corrections to the existing project file.
+
+## Debian DDTP
+
+See [DDTP Swedish translation memory](DDTP.md) for exports, review status and update commands.
