@@ -34,3 +34,15 @@ hashes, even if the comparison was recorded against an earlier release.
 Local snapshots can contain candidates superseded later. Rebuild and inspect
 the diff before committing. Do not treat the combined files as a current
 Debian publication inventory.
+
+## Recorded local comparisons
+
+`sv-ddtp-recorded.tmx` contains the exact source/target pairs backed by
+hash-matched batch QA and recorded local assistant, local model or legacy
+separate-source comparisons. Each unit records its comparison method.
+These records do not establish independent account approval or publication.
+The export excludes missing or mismatched evidence.
+
+```sh
+python3 scripts/import_ddtp_recorded_sv.py --workspace "$workspace"
+```
