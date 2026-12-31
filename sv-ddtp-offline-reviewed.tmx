@@ -2299,6 +2299,70 @@
  (komprimerat, tar relativt lite plats och kan spelas med sox).</seg>
       </tuv>
     </tu>
+    <tu tuid="2f5bd5e6fb83544e337cb6ea8575711d52fe780bcd9858c00bbe4b4d02cd43e3">
+      <prop type="x-ddtp-package">pacemaker-resource-agents</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> At its core, Pacemaker is a distributed finite state
+ machine capable of co-ordinating the startup and recovery of inter-related
+ services across a set of machines.
+ .
+ Pacemaker understands many different resource types (OCF, SYSV, systemd) and
+ can accurately model the relationships between them (colocation, ordering).
+ .
+ It can even use technology such as Docker to automatically isolate the
+ resources managed by the cluster.
+ .
+ This package contains Pacemaker resource agents not requiring access
+ to the cluster stack, thus also usable by the remote daemon.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> I grunden är Pacemaker en distribuerad ändlig tillståndsmaskin som kan
+ samordna start och återhämtning för inbördes beroende tjänster på en
+ uppsättning maskiner.
+ .
+ Pacemaker känner till många olika resurstyper (OCF, SYSV, systemd) och kan
+ noggrant modellera relationerna mellan dem, såsom samlokalisering och ordning.
+ .
+ Det kan till och med använda teknik som Docker för att automatiskt isolera de
+ resurser som klustret hanterar.
+ .
+ Detta paket innehåller Pacemakers resursagenter som inte kräver åtkomst till
+ klusterstacken och därför även kan användas av fjärrdemonen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="428602db2ada10d11227e6bee38d1395bcf8cda7754fddd5c76c6e7723f1989e">
+      <prop type="x-ddtp-package">pacemaker-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> At its core, Pacemaker is a distributed finite state
+ machine capable of co-ordinating the startup and recovery of inter-related
+ services across a set of machines.
+ .
+ Pacemaker understands many different resource types (OCF, SYSV, systemd) and
+ can accurately model the relationships between them (colocation, ordering).
+ .
+ It can even use technology such as Docker to automatically isolate the
+ resources managed by the cluster.
+ .
+ This package contains common infrastructure and data files for the
+ Pacemaker daemons and utilities.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> I grunden är Pacemaker en distribuerad ändlig tillståndsmaskin som kan
+ samordna start och återhämtning för inbördes beroende tjänster på en
+ uppsättning maskiner.
+ .
+ Pacemaker känner till många olika resurstyper (OCF, SYSV, systemd) och kan
+ noggrant modellera relationerna mellan dem, såsom samlokalisering och ordning.
+ .
+ Det kan till och med använda teknik som Docker för att automatiskt isolera de
+ resurser som klustret hanterar.
+ .
+ Detta paket innehåller gemensamma infrastrukturfiler och datafiler för
+ Pacemakers demoner och verktyg.</seg>
+      </tuv>
+    </tu>
     <tu tuid="24cde9d1b9740a9c9bd901b9798b4aae9e7aab91ec130ce0a5d011ac67cd7a22">
       <prop type="x-ddtp-package">pacemaker</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -2764,6 +2828,38 @@
  .
  Black gör kodgranskning snabbare genom att skapa så små ändringsskillnader som
  möjligt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="30e7291d853964803f40ced97073aab4d3ce98e4f4a71e5935f7e8c7f65f13c1">
+      <prop type="x-ddtp-package">bleachbit</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> BleachBit deletes unnecessary files to free valuable disk space, maintain
+ privacy, and remove junk. It removes cache, Internet history, temporary files,
+ cookies, and broken shortcuts.
+ .
+ It handles cleaning of Adobe Reader, Bash, Beagle, Epiphany, Firefox, Flash,
+ GIMP, Google Earth, Java, KDE, OpenOffice.org, Opera, RealPlayer, rpmbuild,
+ Second Life Viewer, VIM, XChat, and more.
+ .
+ Beyond simply erasing junk files, BleachBit wipes free disk space (to hide
+ previously deleted files for privacy and to improve compression of images),
+ vacuums Firefox databases (to improve performance without deleting data), and
+ securely shreds arbitrary files.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> BleachBit tar bort onödiga filer för att frigöra värdefullt diskutrymme, värna
+ om integriteten och rensa skräp. Det tar bort cache, internethistorik,
+ tillfälliga filer, kakor och trasiga genvägar.
+ .
+ Det kan rensa bland annat Adobe Reader, Bash, Beagle, Epiphany, Firefox,
+ Flash, GIMP, Google Earth, Java, KDE, OpenOffice.org, Opera, RealPlayer,
+ rpmbuild, Second Life Viewer, VIM och XChat.
+ .
+ Utöver att radera skräpfiler skriver BleachBit över ledigt diskutrymme för att
+ dölja tidigare raderade filer av integritetsskäl och förbättra komprimering av
+ avbilder. Det kompakterar Firefox-databaser för bättre prestanda utan att
+ radera data och strimlar valfria filer säkert.</seg>
       </tuv>
     </tu>
     <tu tuid="bbc3ff27f34f4e3ceb3ce5a38401242bca807fecc2da96592b81e1cf7264c07f">
@@ -5000,6 +5096,28 @@
  Detta paket innehåller Dovecots IMAP-server.</seg>
       </tuv>
     </tu>
+    <tu tuid="b1fb81748cd1e19cec327b779419ff58c1cc6b895715dde7d72ed994ebc7cb29">
+      <prop type="x-ddtp-package">dovecot-lmtpd</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Dovecot is a mail server whose major goals are security and extreme
+ reliability. It tries very hard to handle all error conditions and verify
+ that all data is valid, making it nearly impossible to crash. It supports
+ mbox/Maildir and its own dbox/mdbox formats, and should also be pretty
+ fast, extensible, and portable.
+ .
+ This package contains the Dovecot LMTP server.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Dovecot är en e-postserver vars främsta mål är säkerhet och extrem
+ tillförlitlighet. Den anstränger sig för att hantera alla feltillstånd och
+ kontrollera att alla data är giltiga, vilket gör att den nästan aldrig
+ kraschar. Den stöder mbox/Maildir och sina egna dbox/mdbox och bör också vara
+ ganska snabb, utbyggbar och portabel.
+ .
+ Detta paket innehåller Dovecots LMTP-server.</seg>
+      </tuv>
+    </tu>
     <tu tuid="a37018696aaba2dea2f4e13f8aa0456db347bddefff5c90476514beb3a323bd9">
       <prop type="x-ddtp-package">dovecot-managesieved</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -7173,6 +7291,32 @@
  .
  Detta paket innehåller bibliotek och huvudfiler som lämpar sig för
  programutveckling med GLUT.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="686db68f1d32e1709a028d1b7a94fc71c31542f13bab22b3bc0404bd080db1ce">
+      <prop type="x-ddtp-package">glab</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> GLab is an open source GitLab CLI tool bringing GitLab to your terminal next
+ to where you are already working with git and your code without switching
+ between windows and browser tabs. Work with issues, merge requests, watch
+ running pipelines directly from your CLI among other features.
+ .
+ glab is available for repositories hosted on GitLab.com and self-managed
+ GitLab instances. glab supports multiple authenticated GitLab instances and
+ automatically detects the authenticated hostname from the remotes available
+ in the working Git directory.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GLab är ett GitLab-verktyg med öppen källkod som ger dig GitLab i terminalen
+ där du redan arbetar med Git och din kod, så att du slipper växla mellan
+ fönster och webbläsarflikar. Arbeta med ärenden och sammanslagningsbegäranden
+ och följ körande arbetsflöden direkt från kommandoradsgränssnittet.
+ .
+ glab finns för arkiv på GitLab.com och för egenhanterade GitLab-instanser. Det
+ stöder flera autentiserade GitLab-instanser och identifierar automatiskt det
+ autentiserade värdnamnet från tillgängliga fjärrarkiv i den aktuella
+ Git-katalogen.</seg>
       </tuv>
     </tu>
     <tu tuid="23b5d0e50351f805192dac0728ac9fe99f7ce73c57f184d8e578f53c38364c4d">
@@ -11092,6 +11236,22 @@
  spelas in.
  .
  Stöd för kodekarna H264 och VP8 är inbyggt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="985f21a17e4219e0adfd41d340d0b26c58f1620578f3c246c1c0219273c62fc5">
+      <prop type="x-ddtp-package">kea-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Kea is an IPv4 and IPv6 DHCP server developed by Internet Systems Consortium.
+ .
+ This package provides common libraries used by Kea servers and utilities.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Kea är en DHCP-server för IPv4 och IPv6 som utvecklats av Internet Systems
+ Consortium.
+ .
+ Detta paket tillhandahåller gemensamma bibliotek som används av Keas servrar
+ och verktyg.</seg>
       </tuv>
     </tu>
     <tu tuid="633be8cbc7437c70dcf69ac821cd6f471d9f9a6b9d2ac28624a9203bb941dfd5">
@@ -38131,6 +38291,29 @@
  Detta paket innehåller utvecklingsfilerna.</seg>
       </tuv>
     </tu>
+    <tu tuid="eb6e9159121898211af718b29d17128ec3da6502637a24abd5acf55657b88736">
+      <prop type="x-ddtp-package">libngtcp2-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> ngtcp2 project is an implementation of QUIC protocol,
+ standardized in RFC 9000.
+ .
+ QUIC is a transport protocol that multiplexes stream of
+ data over UDP, providing low-latency, secure and reliable
+ connections.
+ .
+ This package contains the development files.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Projektet ngtcp2 är en implementation av QUIC-protokollet som standardiserats
+ i RFC 9000.
+ .
+ QUIC är ett transportprotokoll som multiplexar dataströmmar över UDP och ger
+ anslutningar med låg latens som är säkra och tillförlitliga.
+ .
+ Detta paket innehåller utvecklingsfilerna.</seg>
+      </tuv>
+    </tu>
     <tu tuid="fcb8e3de839dba0061f13aa8cbf28359c75aab91ac858ec953155c5646164bea">
       <prop type="x-ddtp-package">nm-tray-l10n</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -41467,6 +41650,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Gemensamt gränssnitt för cachebibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="26281dad6eba8918404d41b48461ee5836def12560cb4535a05a8f8b2e11003a">
+      <prop type="x-ddtp-package">kea-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Common libraries for the Kea DHCP server</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gemensamma bibliotek för DHCP-servern Kea</seg>
       </tuv>
     </tu>
     <tu tuid="5bcdd0f07a8cbd4e7b1c7165950bb1d6368854a111921a8d3397fb52f5d5a861">
@@ -55397,6 +55590,26 @@
         <seg>resursförvaltare för kluster</seg>
       </tuv>
     </tu>
+    <tu tuid="390b597ae5fe186af7aba0582e900d870ef98df31c4fe000844f662521559a8c">
+      <prop type="x-ddtp-package">pacemaker-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>cluster resource manager common files</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gemensamma filer för klusterresurshanteraren</seg>
+      </tuv>
+    </tu>
+    <tu tuid="20f614d0e4d096aedaf070db12813d36824c10522d745994bef33084b4c6a157">
+      <prop type="x-ddtp-package">pacemaker-resource-agents</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>cluster resource manager general resource agents</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Allmänna resursagenter för klusterresurshanteraren</seg>
+      </tuv>
+    </tu>
     <tu tuid="ac5c90a774c06302967a89109f29e0a7b4fe5d0c439c7c83d4cc101a5f2bd8c7">
       <prop type="x-ddtp-package">glusterfs-client</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -55575,6 +55788,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>kommandoradstolk för skriptspråket PHP</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e7d9b9f562d6dc4acf68d4e55f9e64545ca9a59b2029dc1659faf2c79d106f17">
+      <prop type="x-ddtp-package">glab</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>commandline interface for gitlab instances</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kommandoradsgränssnitt för GitLab-instanser</seg>
       </tuv>
     </tu>
     <tu tuid="0020da5268446a30c676deabf865a804e8eb1be25d6134eeeaed639c2fcd86cd">
@@ -56167,6 +56390,16 @@
         <seg>Dekoratorer, omslag och dynamisk ändring av Python-objekt</seg>
       </tuv>
     </tu>
+    <tu tuid="8f7debabb88900f3fcb71c70305a8f8f6d261052c52391f00d2674d0a2a4b04a">
+      <prop type="x-ddtp-package">bleachbit</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>delete unnecessary files from the system</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ta bort onödiga filer från systemet</seg>
+      </tuv>
+    </tu>
     <tu tuid="fe5eb0bc6e4401b6b02b50101aafa70bd9aeebb3995c550fce774f6a3cbc819e">
       <prop type="x-ddtp-package">ruby-sass</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -56215,6 +56448,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Utvecklingsfiler för MIT Kerberos utan konflikt med Heimdal</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3e37f87a838ef0d50c47847e01418d088a9fc993db2b0a6aeda4c38261d857cb">
+      <prop type="x-ddtp-package">libngtcp2-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>development files for QUIC protocol library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utvecklingsfiler för QUIC-protokollbiblioteket</seg>
       </tuv>
     </tu>
     <tu tuid="0113da357977745b41fc0998377fdf45473f4be84764691889a7016ce012aafc">
@@ -60317,6 +60560,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Säker POP3/IMAP-server – IMAP-demon</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c0311cf96912c7545c780001479161b3787f549279eb2d4e64d5c2d1fa647f69">
+      <prop type="x-ddtp-package">dovecot-lmtpd</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>secure POP3/IMAP server - LMTP server</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Säker POP3/IMAP-server – LMTP-server</seg>
       </tuv>
     </tu>
     <tu tuid="8992050135593429dc4efd23b1d9e28570ffcb99c2641fb84e1d728adcded993">
