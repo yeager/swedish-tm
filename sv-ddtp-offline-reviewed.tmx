@@ -6584,6 +6584,46 @@
  Detta paket tillhandahåller de gemensamma datafilerna för fcitx5-qt.</seg>
       </tuv>
     </tu>
+    <tu tuid="f24f5f31600820cd87f34a203ab5786aab279a0f04ceff82efad76428cadc79d">
+      <prop type="x-ddtp-package">libfeature-compat-class-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Feature::Compat::Class provides the new class keyword and related others
+ (method, field and ADJUST)
+ in a forward-compatible way.
+ .
+ There is a branch of Perl development source code
+ which provides this syntax, under the class named feature.
+ If all goes well, this will become available
+ in a stable release in due course.
+ On such perls that contain the feature,
+ this module simple enables it.
+ .
+ On older versions of perl before such syntax is available in core,
+ it is currently provided instead using the Object::Pad module,
+ imported with a special set of options
+ to configure it to only recognise the same syntax
+ as the core perl feature,
+ thus ensuring any code using it will still continue to function
+ on that newer perl.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Feature::Compat::Class tillhandahåller det nya nyckelordet class och
+ närbesläktade nyckelord (method, field och ADJUST) på ett framåtkompatibelt
+ sätt.
+ .
+ Det finns en gren av Perls utvecklingskod som tillhandahåller denna syntax
+ under funktionen class. Om allt går väl blir den tillgänglig i en stabil
+ utgåva så småningom. På de Perl-versioner som innehåller funktionen aktiverar
+ denna modul den helt enkelt.
+ .
+ På äldre Perl-versioner där syntaxen ännu inte finns i kärnan tillhandahålls
+ den i stället av modulen Object::Pad. Den importeras med särskilda alternativ
+ som ställer in den att enbart känna igen samma syntax som Perls kärnfunktion.
+ Därmed fortsätter kod som använder den att fungera på den nyare
+ Perl-versionen.</seg>
+      </tuv>
+    </tu>
     <tu tuid="fdcc496268129e0f1258e892a9626243fcfa237ff3db13b255ba5c5b7f876dcb">
       <prop type="x-ddtp-package">libfeature-compat-try-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -9164,6 +9204,22 @@
  kompatibel med MIT Kerberos.
  .
  Detta paket innehåller ASN.1-parsern som krävs för Heimdal.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="27ec964bf0fcbdd3a89a941a4e5c35b5891a8aa59a2eeaad7cbbb6540817df48">
+      <prop type="x-ddtp-package">libhcrypto5t64-heimdal</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Heimdal is a free implementation of Kerberos 5 that aims to be
+ compatible with MIT Kerberos.
+ .
+ This package contains the cryptographic library required for Heimdal.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Heimdal är ett fritt genomförande av Kerberos 5 som syftar till att vara
+ kompatibel med MIT Kerberos.
+ .
+ Detta paket innehåller det kryptografiska biblioteket som krävs för Heimdal.</seg>
       </tuv>
     </tu>
     <tu tuid="bbcb333afb6062ce1e0202eb29a325a8d67359cdaa9e645d879fdb96befdbcae">
@@ -18236,6 +18292,30 @@
  inte uppfylldes.</seg>
       </tuv>
     </tu>
+    <tu tuid="70f9bf60c947da8e2a06e236e968cd275bba3af960a130f5d06d893241b2a8e5">
+      <prop type="x-ddtp-package">pdns-server</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> PowerDNS is a versatile nameserver which supports a large number
+ of different backends ranging from simple zonefiles to relational
+ databases and load balancing/failover algorithms.
+ PowerDNS tries to emphasize speed and security.
+ .
+ This is the authoritative nameserver that answers questions about
+ domains that it knows about. You also need at least one backend installed to
+ serve data.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> PowerDNS är en mångsidig namnserver som stöder ett stort antal olika bakändar,
+ från enkla zonfiler till relationsdatabaser och algoritmer för lastbalansering
+ och redundansväxling. PowerDNS strävar efter att betona hastighet och
+ säkerhet.
+ .
+ Detta är den auktoritativa namnservern som besvarar frågor om de domäner den
+ känner till. Du behöver också installera minst en bakände för att
+ tillhandahålla data.</seg>
+      </tuv>
+    </tu>
     <tu tuid="fbfdf4d9e45dd1996e3434055b5a147b9135536fabc71271589a67f67d1f2bad">
       <prop type="x-ddtp-package">powerline</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -18340,6 +18420,30 @@
  Paketet innehåller demonen och alla huvudmoduler som används för vanliga
  konfigurationer. Om du behöver databascentrerad autentisering kan du
  installera det lämpliga proftpd-mod-paket som föreslås.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8aa57bcba930c4a1bfbeca59b5650f7b33a6346378542c4e5660ea6f5b0c3426">
+      <prop type="x-ddtp-package">libproguard-java</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> ProGuard is a free Java class file shrinker, optimizer, and
+ obfuscator.  It can detect and remove unused classes, fields,
+ methods, and attributes. It can then optimize bytecode and remove
+ unused instructions. Finally, it can rename the remaining classes,
+ fields, and methods using short meaningless names. The resulting jars
+ are smaller and harder to reverse-engineer.
+ .
+ This package contains the Proguard Java library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> ProGuard är en gratis Java- klass- fil krympare, optimizer och obfuscator. Den
+ kan upptäcka och ta bort oanvända klasser, fält, metoder och attribut. Den kan
+ sedan optimera bytekod och ta bort oanvända instruktioner. Slutligen kan den
+ byta namn på de återstående klasserna, fälten och metoderna med korta
+ meningslösa namn. De resulterande burkarna är mindre och svårare att vända-
+ engineer.
+ .
+ Detta paket innehåller biblioteket Proguard Java</seg>
       </tuv>
     </tu>
     <tu tuid="da18f5b8f08e0f5b009457e5d86e92260a094be30cbe73e9ee24154bd22f6690">
@@ -22502,6 +22606,57 @@
  implementationer.
  .
  Symfony är ett PHP-ramverk, en uppsättning verktyg och en utvecklingsmetodik.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="923b271b564855b344ce007b77c2d251a67b3eaacc593dfeab432520a6f82c8f">
+      <prop type="x-ddtp-package">syncthingtray</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Syncthing Tray is a user-friendly frontend for Syncthing.  The tray applet
+ contains a dashboard and remote controls for Syncthing.
+ .
+ This package makes Syncthing easier to use because it provides desktop
+ integration; The familiarity of a desktop interface makes it easier to
+ add shared folders and remote nodes, as well as to associate them with
+ each other.  It also provides quick access to the Device ID QR code so
+ that phones can be more easily added to the mesh network.
+ .
+ Syncthing Tray is also typically used to enable, monitor, and control the
+ Syncthing systemd service.  Finally, a program called "syncthingctl" is
+ provided as an additional remote control; it may be useful in scripts.
+ .
+ Syncthing is an application for decentralised file synchronisation and p2p
+ folder sharing.  It is an alternative solution to Dropbox, Google Drive,
+ and WebDav.  Syncthing also fulfills (or exceeds) the requirements for
+ file synchronisation that users of iCloud, ownCloud, or Nextcloud expect.
+ .
+ This package contains the tray applet, and syncthingctl.  Users of KDE
+ Plasma will benefit from superior integration as well as addition features
+ provided in the "syncthingtray-kde-plasma" package.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Syncthing Tray är ett användarvänligt gränssnitt för Syncthing.
+ Panelprogrammet innehåller en instrumentpanel och fjärrkontroller för
+ Syncthing.
+ .
+ Detta paket gör Syncthing enklare att använda genom integration med
+ skrivbordet. Ett välbekant skrivbordsgränssnitt gör det enklare att lägga till
+ delade mappar och fjärrnoder och koppla dem till varandra. Det ger också snabb
+ åtkomst till enhetens ID i form av en QR-kod så att telefoner enklare kan
+ läggas till i nätverket.
+ .
+ Syncthing Tray används också ofta för att aktivera, övervaka och styra
+ Syncthings systemd-tjänst. Dessutom finns programmet ”syncthingctl” som
+ ytterligare en fjärrkontroll, vilket kan vara användbart i skript.
+ .
+ Syncthing är ett program för decentraliserad filsynkronisering och delning av
+ mappar mellan jämbördiga noder. Det är ett alternativ till Dropbox, Google
+ Drive och WebDAV. Syncthing uppfyller också (eller överträffar) de krav på
+ filsynkronisering som användare av iCloud, ownCloud eller Nextcloud ställer.
+ .
+ Detta paket innehåller panelprogrammet och syncthingctl. Användare av KDE
+ Plasma får bättre integration och ytterligare funktioner med paketet
+ ”syncthingtray-kde-plasma”.</seg>
       </tuv>
     </tu>
     <tu tuid="e5b81aef86b6de8fb7d523c2402446dd3b0fa4cb8a92ff0a76e8eeff17e2b86d">
@@ -29050,6 +29205,28 @@
  speciella händelser för en geografisk region.
  .
  Paketet är en del av modulen för PIM- bibliotek i KDE: s utvecklingsplattform.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ee97984156a2248e590fcf484e434e4a2ad9d12639ffc9da58309d082a93e72b">
+      <prop type="x-ddtp-package">libacsccid1</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This library provides a PC/SC IFD handler implementation for the ACS USB smart
+ card readers compliant to the CCID protocol.
+ .
+ This package is needed to communicate with the ACS CCID smartcard readers
+ through the PC/SC Lite resource manager (pcscd).
+ .
+ See README for a list of supported readers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Det här bibliotek tillhandahåller en PC/SC IFD-hanterare för ACS
+ USB-smartkortläsare som är kompatibla med CCID-protokollet.
+ .
+ Det här paket behövs för att kommunicera med ACS CCID-smartkortläsare via
+ PC/SC Lite-resurshanteraren (pcscd).
+ .
+ Se README för en lista över läsare som stöds.</seg>
       </tuv>
     </tu>
     <tu tuid="a44dc5a268490423e26e50d8bd7be58f9bf607d0343b9ddae4d96ab9bedb3578">
@@ -36167,6 +36344,28 @@
  apt-listbugs listar kritiska felrapporter från Debians felrapporteringssystem.
  Kör det inifrån APT-sessionen för att se om en installation eller uppgradering
  är känd för att vara osäker.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ffdc168b9134dd7507a31f0072501b3dbca7783e5dd7985d4122e191c552f386">
+      <prop type="x-ddtp-package">automysqlbackup</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> automysqlbackup creates backup every day, week and month for all of your MySQL
+ database, to a configured folder. There's nothing to do but to install this
+ package, and you'll rest assured that you have a way to go back in the history
+ of your database.
+ .
+ This package may be unsafe if untrusted users may create databases and if no
+ check on the syntax of the name of them is performed.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> automysqlbackup skapar säkerhetskopior varje dag, vecka och månad för alla
+ dina MySQL-databaser till en konfigurerad mapp. Du behöver bara installera det
+ här paketet, så kan du vara säker på att du har möjlighet att gå tillbaka i
+ databasens historik.
+ .
+ Det här paket kan vara osäkert om opålitliga användare kan skapa databaser och
+ om ingen kontroll av syntaxen i namnen på de här utförs.</seg>
       </tuv>
     </tu>
     <tu tuid="1a840e19ab0c315b032481ddaa3f0d0fb9d9592a05bcc5ffd7704c58f9c5044c">
@@ -46343,6 +46542,16 @@
         <seg>Heimdal Kerberos – ASN.1-bibliotek</seg>
       </tuv>
     </tu>
+    <tu tuid="ca87752b4939bce9b0100582b6d40c93e93af93558f6838c1fb3879a9356c267">
+      <prop type="x-ddtp-package">libhcrypto5t64-heimdal</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Heimdal Kerberos - crypto library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Heimdal Kerberos - kryptobibliotek</seg>
+      </tuv>
+    </tu>
     <tu tuid="c2058bcd1398aff6852050d362dfaed991de54e72dd60e2f0efb9efb4454960d">
       <prop type="x-ddtp-package">libroken19t64-heimdal</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -47026,6 +47235,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Java-klassfilkrympare, optimizer och obfuscator (CLI)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f0da71fbed72b555fbb1a8c7b395d92466dc43b7d3a38dac1a474f2015613de5">
+      <prop type="x-ddtp-package">libproguard-java</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Java class file shrinker, optimizer, and obfuscator (Library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Java klass fil krympare, optimizer och obfuscator (Library)</seg>
       </tuv>
     </tu>
     <tu tuid="1cb2f2624acd75b9685cd62b34986c3889e269ed60aa7689268bbf2318f55018">
@@ -49359,6 +49578,16 @@
         <seg> PBKDF2::Tiny tillhandahåller en minimal implementation av PBKDF2 med HMAC-SHA1
  eller HMAC-SHA2 på färre än 100 kodrader. För Perl-versioner senare än 5.10
  krävs inga andra moduler än kärnmodulerna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="565552a8cd8838581b15799ebf8bde975111b123fff0fa039893619a22c97da2">
+      <prop type="x-ddtp-package">libacsccid1</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>PC/SC driver for ACS USB CCID smart card readers</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>PC/SC-drivrutin för ACS USB CCID-smartkortläsare</seg>
       </tuv>
     </tu>
     <tu tuid="bb2b54754a25a368e58cf69eccf9d71769802cc92103e0c7acc834d62d191552">
@@ -57850,6 +58079,16 @@
         <seg>demon för registrering av globala kortkommandon (gränssnittsfiler)</seg>
       </tuv>
     </tu>
+    <tu tuid="b97fb376ae8a98deea96818b5f9bf40ccb50ce095c1070694e7b092945ba7f94">
+      <prop type="x-ddtp-package">automysqlbackup</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>daily, weekly and monthly backup for your MySQL database</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>daglig, veckovis och månatlig säkerhetskopiering av din MySQL-databas</seg>
+      </tuv>
+    </tu>
     <tu tuid="18d3b51c87c6a739ca0ce5cb830e9373b44a432364eb0654cd8714ffeccd77a9">
       <prop type="x-ddtp-package">libknighttime0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -57958,6 +58197,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>föråldrad CSS-kompilator – använd dart-sass i stället</seg>
+      </tuv>
+    </tu>
+    <tu tuid="441a5028d82806f80f33087186704256c2e443b4c31a880b1d268ed7b40e567c">
+      <prop type="x-ddtp-package">syncthingtray</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>desktop integration for Syncthing</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skrivbordsintegration för Syncthing</seg>
       </tuv>
     </tu>
     <tu tuid="aa2b5bd42a29e0d39025eef0a8dbe3eabddeddcd51908fdbfbc3bf28e6ebe34c">
@@ -58332,6 +58581,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>extrahera bara den hemliga informationen från OpenPGP hemliga nycklar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="754c41b2e1a5b3354b693a370031c768ddef50c5aaf7278b447073f937421fbc">
+      <prop type="x-ddtp-package">pdns-server</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>extremely powerful and versatile nameserver</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kraftfull och mångsidig namnserver</seg>
       </tuv>
     </tu>
     <tu tuid="db39f5761defd0173135f64322367ebe01c233cbf0f74682de9183989806f649">
@@ -60412,6 +60671,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>hantera åtkomst till blockenheter via flera sökvägar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d7adc8ca93a303db0df39f13f585d321e2ae80cce26822e0f9188899e7213619">
+      <prop type="x-ddtp-package">libfeature-compat-class-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>make class syntax available</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gör klassyntax tillgänglig</seg>
       </tuv>
     </tu>
     <tu tuid="af2d8b34c90b4f2e689dd9be3819660c5b717adb68009f9549e7cafd488bc67c">
