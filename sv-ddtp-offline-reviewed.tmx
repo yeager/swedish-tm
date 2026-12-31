@@ -928,7 +928,7 @@
  Wanderlust.</seg>
       </tuv>
     </tu>
-    <tu tuid="829a88a03426fc6b1266aac902b464b09925d4d8a716a138ee3a3e4a3b81c85a">
+    <tu tuid="1538a9bdc38fb4c8656747dd3e3397acb73ff25633daca54c8dda7e3920b1771">
       <prop type="x-ddtp-package">python3-apsw</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -941,13 +941,12 @@
  This package contains the extension built for Python 3.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> APSW (Another Python SQLite Wrapper) är ett SQLite 3-wrapper som
- tillhandahåller det tunnaste lagret över SQLite 3 som är möjligt. Allt du kan
- göra från C API till SQLite 3 kan du göra från Python. Även om APSW:s API vagt
- liknar Pythons DB-API, är det inte kompatibelt med det API:et utan fungerar
- istället på samma sätt som SQLite 3.
+        <seg> APSW (Another Python SQLite Wrapper) är ett SQLite 3-gränssnitt som ger ett så
+ tunt lager som möjligt ovanpå SQLite 3. Allt du kan göra från SQLite 3:s C-API
+ kan du göra från Python. Även om APSW:s API påminner något om Pythons DB-API
+ följer det inte den specifikationen utan fungerar i stället som SQLite 3.
  .
- Detta paket innehåller tillägget som är byggt för Python 3.</seg>
+ Detta paket innehåller tillägget byggt för Python 3.</seg>
       </tuv>
     </tu>
     <tu tuid="6e56e25f79dc138b3e22834f61427a6f78281eba7cd15698796115e86da51405">
@@ -4112,7 +4111,7 @@
  Se beskrivningen av dbus för mer information om D-Bus i allmänhet.</seg>
       </tuv>
     </tu>
-    <tu tuid="381ee0391c32d6691ed76257c08e65ef6ba186956ab93765ebcf588c98861920">
+    <tu tuid="366214cbc5eccfb39635f7819f4a371ac2566ffec6a1a7bfb7a43fcd33a83e40">
       <prop type="x-ddtp-package">libdbd-pg-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -4121,9 +4120,9 @@
  database in a Perl script.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> DBD::Pg är ett Perl DBI-databasdrivrutinsmodul som fungerar tillsammans med
- DBI-modulen för att ge åtkomst till PostgreSQL-databaser. Det gör det möjligt
- att styra en PostgreSQL-databas i ett Perl-skript.</seg>
+        <seg> DBD::Pg är en databasdrivrutinsmodul för Perl DBI som arbetar med DBI-modulen
+ för att ge åtkomst till PostgreSQL-databaser. Den gör det möjligt att styra en
+ PostgreSQL-databas i ett Perl-skript.</seg>
       </tuv>
     </tu>
     <tu tuid="5fdf1f4143c170c9542a18a0488956e656f990d2d8e7fdf1786ef4775766195b">
@@ -7704,7 +7703,7 @@
  Se Gmsh:s referensmanual för en utförligare beskrivning av funktionerna.</seg>
       </tuv>
     </tu>
-    <tu tuid="58122351a61f49bd696dc7b89d627143d4cc702f77891030821a184d42a7c248">
+    <tu tuid="01a08809fc9fbdf8bf8f1c8601af3e425dbedc65933bf7c1d139cc21911c0722">
       <prop type="x-ddtp-package">gnote</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -7715,11 +7714,11 @@
  It is a port of Tomboy to C++ and consumes less resources.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Gnote är ett anteckningsprogram för skrivbordet som är enkelt och lätt att
- använda. Det låter dig organisera dina anteckningar på ett intelligent sätt i
- Wiki-stil så att du enkelt kan sammanlänka idéer.
+        <seg> Gnote är ett enkelt och lättanvänt anteckningsprogram för skrivbordet. Det
+ låter dig organisera anteckningarna på ett smart sätt genom att enkelt länka
+ samman idéer med länkar av Wiki-typ.
  .
- Det är en portning av Tomboy till C++ och förbrukar mindre resurser.</seg>
+ Det är en portning av Tomboy till C++ och använder mindre resurser.</seg>
       </tuv>
     </tu>
     <tu tuid="d9787b04738bed7f5fce2297b17f894e71a2aebc89d35349cf3690c2380d81f1">
@@ -11586,7 +11585,7 @@
  program med LLVM.</seg>
       </tuv>
     </tu>
-    <tu tuid="d94384613ffa8aecce4bb1c7c7549c7a841acbaaeaeab701b0822e764e6dba05">
+    <tu tuid="3ae36cfba8ec9f20761f0cc93d5ac78297825ad4a218b30de914d8b9d2c864d2">
       <prop type="x-ddtp-package">llvm-21-runtime</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -11607,18 +11606,19 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> LLVM är en samling bibliotek och verktyg som gör det enkelt att bygga
- kompilatorer, optimerare, JIT-kodgeneratorer och många andra
- kompilatorrelaterade program.
+ kompilatorer, optimerare, kodgeneratorer för just-in-time-körning och många
+ andra kompilatorrelaterade program.
  .
- LLVM använder en enda, språkoberoende virtuell instruktionsuppsättning både
- som en offline-kod representation (för att kommunicera kod mellan
- kompilatorfaser och för att köra-tid system) och som kompilatorn intern
- representation (för att analysera och omvandla program). Denna ihållande kod
- representation tillåter en gemensam uppsättning av sofistikerade kompilator
- tekniker som ska tillämpas vid kompileringstid, länktid, installationstid,
- körtid, eller "idle-time" (mellan program körs).
+ LLVM använder en enda språkoberoende virtuell instruktionsuppsättning både som
+ kodrepresentation utanför körningen (för att kommunicera kod mellan
+ kompilatorfaser och till körningssystem) och som kompilatorns interna
+ representation (för att analysera och omvandla program). Denna beständiga
+ kodrepresentation gör att en gemensam uppsättning avancerade
+ kompilatortekniker kan tillämpas vid kompilering, länkning, körning eller
+ under inaktiva perioder mellan körningar.
  .
- Detta paket tillhandahåller minimalt för att köra program i LLVM-format.</seg>
+ Detta paket tillhandahåller det minimum som krävs för att köra program i
+ LLVM-format.</seg>
       </tuv>
     </tu>
     <tu tuid="9e61633f4ca2276b25da78d5c2fd5141ca2245fe1f38e039360ae3addb9a28cc">
@@ -12757,7 +12757,7 @@
  Detta paket ger åtkomst till libvirt-API:t via D-Bus.</seg>
       </tuv>
     </tu>
-    <tu tuid="6fe20f6c23f834918698af5238220e765dad51cf89ea5b3d5c2486dc40739d32">
+    <tu tuid="4398af8315ca73e3efa14552450c40578b2364ffb881f60f5c5030fc1be5a7a4">
       <prop type="x-ddtp-package">libwebsockets19t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -12768,9 +12768,9 @@
  This package contains the main shared library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Libwebsockets är ett lättviktigt rent C-bibliotek för både websockets-klienter
- och -servrar som är byggt för att använda minimala CPU- och minnesresurser och
- ge snabb genomströmning i båda riktningarna.
+        <seg> Libwebsockets är ett lättviktigt bibliotek helt i C för både
+ WebSocket-klienter och servrar. Det har utformats för att använda minimalt med
+ processor- och minnesresurser och ge hög genomströmning i båda riktningarna.
  .
  Detta paket innehåller det huvudsakliga delade biblioteket.</seg>
       </tuv>
@@ -17364,7 +17364,7 @@
  program som använder den statiskt länkade tolken.</seg>
       </tuv>
     </tu>
-    <tu tuid="bfc53b301a997709a696123b67b37a0fa4e6c023cf69bb7492485dbe8e6e9cba">
+    <tu tuid="754bf4a28bd26e59c7e069df8ef71695e5bc302a6580cf20ad3c57c7089bd7f9">
       <prop type="x-ddtp-package">python3-pure-eval</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -17373,7 +17373,7 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> Python-bibliotek för att utvärdera vissa AST-noder utan att utlösa godtycklig
- kod som kan ha oönskade bieffekter.</seg>
+ kod som kan ha oönskade sidoeffekter.</seg>
       </tuv>
     </tu>
     <tu tuid="a2f7eb16235f5c712138dded9e48713f874fcf8387daa906e96efb23ae2da3c0">
@@ -21643,7 +21643,7 @@
  eller deras mindre exakta GeoLite-varianter, som tillhandahålls utan kostnad.</seg>
       </tuv>
     </tu>
-    <tu tuid="f6e1700310d4abfeeaaa5be0a616ee66d52f38a6e61746b869ecbbd95367ed27">
+    <tu tuid="6a6b3019298f22f0db6352899609df4f5c69c2bbbbe7d349cb6a69ab1f967459">
       <prop type="x-ddtp-package">golang-src</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -21660,17 +21660,17 @@
  source code, which is needed for the go build process.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Programmeringsspråket Go är ett öppen källkodsprojekt som syftar till att göra
- programmerare mer produktiva. Go är uttrycksfullt, koncist, rent och
- effektivt. Dess mekanismer för samtidighet gör det enkelt att skriva program
- som utnyttjar multicore- och nätverksmaskiner maximalt, medan dess nya
- typsystem möjliggör flexibel och modulär programkonstruktion. Go kompileras
- snabbt till maskinkod men har ändå fördelarna med sopuppsamling och kraften i
- runtime-reflektion. Det är ett snabbt, statiskt typat, kompilerat språk som
- känns som ett dynamiskt typat, tolkat språk.
+        <seg> Programspråket Go är ett projekt med öppen källkod som ska göra programmerare
+ mer produktiva. Go är uttrycksfullt, koncist, rent och effektivt. Dess
+ samtidighetsmekanismer gör det enkelt att skriva program som utnyttjar
+ flerkärniga och nätverksanslutna maskiner, medan dess nya typsystem möjliggör
+ flexibel och modulär programkonstruktion. Go kompilerar snabbt till maskinkod
+ men har samtidigt bekvämligheter som skräpsamling och kraftfull dynamisk
+ reflektion. Det är ett snabbt, statiskt typat, kompilerat språk som känns som
+ ett dynamiskt typat, tolkat språk.
  .
- Detta är ett beroendepaket som är beroende av standardkällkoden för
- Go-biblioteket, vilket behövs för byggprocessen i Go.</seg>
+ Detta är ett beroendepaket som beror på standardkällkoden för Go:s
+ standardbibliotek, vilken behövs för att bygga med go.</seg>
       </tuv>
     </tu>
     <tu tuid="c7bd8fccd46425c6ffa6e95969369b85060e457426ba3f225ac5a09bd67591a6">
@@ -23132,7 +23132,7 @@
  att kompilera C-tillägget.</seg>
       </tuv>
     </tu>
-    <tu tuid="8925a4dbed4bcfb2f42c0878b2ea47f66bdef6d603f068e336e987b43784aeb9">
+    <tu tuid="fd296968ecdd8d6c247b11689a3a9334bb43ced51046271d8870a72dbb2148ac">
       <prop type="x-ddtp-package">python3-aiodns</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -23145,13 +23145,13 @@
  lookups.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Modulen aiodns implementerar en icke-blockerande DNS-upplösare anpassad för
- Pythons asyncio-ekosystem. Den omsluter högprestandabiblioteket c-ares DNS,
- exponerat via pycares, och erbjuder ett rent API som passar korutiner och
- låter Python-program göra DNS-uppslagningar utan att blockera händelseslingan.
- Biblioteket stöder en komplett uppsättning DNS-frågetyper, A, AAAA, CNAME, MX,
- TXT med flera, och tillhandahåller även hjälpfunktioner för upplösning av
- värdnamn/adress och omvända uppslagningar.</seg>
+        <seg> Modulen aiodns implementerar en icke-blockerande DNS-uppslagare anpassad för
+ Pythons asyncio-miljö. Den omsluter det snabba DNS-biblioteket c-ares (via
+ pycares) och tillhandahåller ett tydligt, korutinvänligt API så att
+ Python-program kan göra DNS-uppslagningar utan att blockera händelseslingan.
+ Biblioteket stöder alla typer av DNS-frågor (A, AAAA, CNAME, MX, TXT osv.) och
+ tillhandahåller även hjälpfunktioner för namn- och adressuppslagning samt
+ omvända uppslagningar.</seg>
       </tuv>
     </tu>
     <tu tuid="43eb6b2189792d100f15547dd801ddaec9c06b9a14284cb4d8a79a7555e6cbcd">
@@ -27500,7 +27500,7 @@
  bitar (Q16).</seg>
       </tuv>
     </tu>
-    <tu tuid="2e666d74ef23d126340908b06ec74297a79e43cfd847c794733f6f1c6da53f38">
+    <tu tuid="d66c7e3a37d72e5743b1d6267657f38e256f942c09e8800126d4ec59141ad006">
       <prop type="x-ddtp-package">libldap-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -27509,9 +27509,9 @@
  dynamic linking.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta paket möjliggör utveckling av LDAP-applikationer med hjälp av
- OpenLDAP-biblioteken. Det innehåller rubriker, bibliotek och länkar för
- statisk och dynamisk länkning.</seg>
+        <seg> Detta paket gör det möjligt att utveckla LDAP-program med
+ OpenLDAP-biblioteken. Det innehåller headerfiler, bibliotek och länkar för att
+ möjliggöra statisk och dynamisk länkning.</seg>
       </tuv>
     </tu>
     <tu tuid="ecef68be80824c444af7c58d312d5a8b34cea6a6f29a927c49f2ab1176bbbaad">
@@ -29789,7 +29789,7 @@
  dpkg-checkdeps (ett verktyg för att kontrollera beroendeproblem i deb-paket).</seg>
       </tuv>
     </tu>
-    <tu tuid="472aedede6e88ba27d8f9e3f299aeb091be3e6745433097fbc6190d14de38b0a">
+    <tu tuid="b9e138d20259f82aa2888e3f6102348cb86b7dc24f7380c1b71853d86c4aef8e">
       <prop type="x-ddtp-package">fonts-tlwg-loma-otf</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -29800,13 +29800,13 @@
  regular typographic designs to allow more lines displayed on screen.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Det här paket innehåller Thai Loma UI-teckensnitt från NECTEC i
+        <seg> Detta paket tillhandahåller det thailändska typsnittet Loma UI från NECTEC i
  OpenType-format.
  .
- Teckensnittet tillhandahåller Arial-kompatibla thailändska tecken med mått som
- är optimerade för användargränssnitt på skärmen. Till exempel har radavståndet
- minskats jämfört med vanliga typografiska designer för att fler rader ska
- kunna visas på skärmen.</seg>
+ Typsnittet tillhandahåller thailändska glyfer kompatibla med Arial med mått
+ optimerade för användargränssnitt på skärmen. Exempelvis är radavståndet
+ mindre än i vanliga typografiska utformningar, så att fler rader kan visas på
+ skärmen.</seg>
       </tuv>
     </tu>
     <tu tuid="626e7cf6a86310c921976bc00234df95e3bc631f0c98cdd1addaf092b4b29eb7">
@@ -31613,7 +31613,7 @@
  tangentbordet. En bild öppnas genom att välja den bland miniatyrbilder.</seg>
       </tuv>
     </tu>
-    <tu tuid="652b92d6ee0a9c5d037a1c2508781d3defd3709fd7eb32e91c876ee90c7bb8b2">
+    <tu tuid="c8425df96dfd228fe35bd707b7b93d29084e2493f3d6f7b328533b3f46e95806">
       <prop type="x-ddtp-package">php-twig</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -31621,8 +31621,8 @@
  own domain specific language which originated from Jinja and Django templates.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Twig är en snabb, säker och flexibel mallmotor för php, som implementerar ett
- eget domänspecifikt språk som har sitt ursprung i Jinja- och Django-mallar.</seg>
+        <seg> Twig är en snabb, säker och flexibel mallmotor för PHP som implementerar ett
+ eget domänspecifikt språk med ursprung i mallarna Jinja och Django.</seg>
       </tuv>
     </tu>
     <tu tuid="a54604fef07632ff83b13387d03bbc7e708ceb2e72c7174a78b5f744b3e88062">
@@ -32543,7 +32543,7 @@
  webbservrarna Apache och Lighttpd.</seg>
       </tuv>
     </tu>
-    <tu tuid="ca20fc6d8b968d62d8ce2eee01cb259268b471c9b49d323e520130075e125513">
+    <tu tuid="faa3d096d1042823e9cfbc2569c30ca42639c741693cd842297446b471d602d0">
       <prop type="x-ddtp-package">libjs-jquery-timepicker</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -32552,9 +32552,9 @@
  allows the user to specify timestamps with a resolution of 1 minute.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Webbsidor som använder jQuery UI datepicker på egen hand kan endast välja
- tidsstämplar med en upplösning på 1 dag. Med hjälp av den här tidsväljare kan
- användaren ange tidsstämplar med en upplösning på 1 minut.</seg>
+        <seg> Webbsidor som bara använder jQuery UI datepicker kan välja tidsstämplar med en
+ upplösning på en dag. Med detta tillägg för tidsval kan användaren ange
+ tidsstämplar med en upplösning på en minut.</seg>
       </tuv>
     </tu>
     <tu tuid="13f5ca28770e9135ff9a2cfac80b1723df5dcebc91d8483a9643224a584a878a">
@@ -32625,7 +32625,7 @@
  kerning av latinska glyfer är de utmärkta som skrivbordstypsnitt.</seg>
       </tuv>
     </tu>
-    <tu tuid="d37d7675916245399cb13c7931d15d836804ff7ca6c2c7c4280a3e3693886938">
+    <tu tuid="2a75ca24b28f4a38581eea37e8f98eea0dee71fbb77eac72f8b20d1d716423f6">
       <prop type="x-ddtp-package">fonts-wqy-zenhei</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -32650,23 +32650,23 @@
  named "WenQuanYi Zen Hei Mono".</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> WenQuanYi Zen Hei är ett kinesiskt teckensnitt i Hei-Ti-stil (sans-serif). Det
- har utformats för allmän textformatering och visning på skärm av kinesiska
- tecken bland många andra språk. De fetmarkerade strecken i teckensnittets
- glyfer ger förbättrad kontrast på skärmen, vilket gör det lättare att läsa och
- känna igen. De inbäddade bitmapglyferna förbättrar prestandan på skärmen
- ytterligare och kan aktiveras med de medföljande konfigurationsfilerna.
+        <seg> WenQuanYi Zen Hei är ett kinesiskt typsnitt i Hei-Ti-stil (utan seriffer). Det
+ utformades för allmän textformatering och visning av kinesiska tecken och
+ tecken från många andra språk på skärmen. De förtjockade strecken i glyferna
+ ger bättre skärmkontrast och gör dem lättare att läsa och känna igen. De
+ inbäddade bitmappsglyferna förbättrar skärmvisningen ytterligare och kan
+ aktiveras med de medföljande konfigurationsfilerna.
  .
- WenQuanYi Zen Hei täcker en relativt komplett uppsättning kinesiska
- Hanzi-tecken, inklusive både förenklade och traditionella former. Det totala
- antalet tecken i det här teckensnitt är över 35 000, inklusive över 21 000
- kinesiska Hanzi. Det här teckensnitt täcker hela GBK (CP936)-teckensnittet,
- CJK Unified Ideographs, samt de kodpunkter som behövs för zh_CN, zh_SG, zh_TW,
- zh_HK, zh_MO, ja (japanska) och ko (koreanska) lokaliseringar för fontconfig.
+ WenQuanYi Zen Hei täcker en stor del av de kinesiska Hanzi-glyferna, inklusive
+ både förenklade och traditionella former. Typsnittet har över 35 000 glyfer,
+ däribland över 21 000 kinesiska Hanzi. Det täcker hela teckenuppsättningen GBK
+ (CP936), CJK Unified Ideographs samt de kodpunkter som behövs för
+ språkmiljöerna zh_CN, zh_SG, zh_TW, zh_HK, zh_MO, ja (japanska) och ko
+ (koreanska) i fontconfig.
  .
- Från och med version 0.8 innehåller det här teckensnittspaket två
- teckensnittsfamiljer, nämligen det proportionella "WenQuanYi Zen Hei" och det
- monospacade teckensnittet "WenQuanYi Zen Hei Mono".</seg>
+ Från och med version 0.8 tillhandahåller detta typsnittspaket två familjer,
+ det proportionella ”WenQuanYi Zen Hei” och det fastbreddade typsnittet
+ ”WenQuanYi Zen Hei Mono”.</seg>
       </tuv>
     </tu>
     <tu tuid="ad698adf596035d345e56d1106a845aad76c929c294833ff2084752290584384">
@@ -33534,7 +33534,7 @@
  funktioner och bättre tillgänglighet.</seg>
       </tuv>
     </tu>
-    <tu tuid="4cd26df8de87c3eff018e67cb4534f9c72a8a4d495c615c914fb3f4513cee97c">
+    <tu tuid="d5738206824255f3449c3678078b973cb6dee686bd4f7727d140033deb4ce1b4">
       <prop type="x-ddtp-package">libyubikey-udev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -33545,11 +33545,11 @@
  Yubikey devices.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> YubiKeys är USB tokens som agerar som tangentbord och genererar en gång eller
- statiska lösenord.
+        <seg> YubiKeys är USB-token som fungerar som tangentbord och genererar
+ engångslösenord eller statiska lösenord.
  .
- Detta paket innehåller reglerna för udev som gör det möjligt för icke
- privilegierade användare att använda Yubikey-enheter.</seg>
+ Detta paket innehåller udev-reglerna som gör det möjligt för användare utan
+ särskilda rättigheter att använda YubiKey-enheter.</seg>
       </tuv>
     </tu>
     <tu tuid="9067996dd5cef5276c7e81aa048621d6d883714aae6b602089c83bfa4ec2f5c9">
@@ -36964,7 +36964,7 @@
  Detta paket innehåller översättningsfilerna.</seg>
       </tuv>
     </tu>
-    <tu tuid="e627405e8a5a846159a20dbb5f356235601667aacff87b1565998e0cb65faa4e">
+    <tu tuid="4b98dc5f430bd106b0a6aed304f8093d6f99c89cbc1ad7f8a744d51ae97a4517">
       <prop type="x-ddtp-package">picom</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -36975,11 +36975,11 @@
  picom is a fork of compton as it seems to have become unmaintained.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> picom är en kompositör för X11, baserad på xcompmgr. Förutom skuggor, toning
- och genomskinlighet implementerar picom även kontroll av fönsterramens
- opacitet, transparens för inaktiva fönster och skuggor på argb-fönster.
+        <seg> picom är en kompositionshanterare för X11 baserad på xcompmgr. Utöver skuggor,
+ toning och genomskinlighet implementerar picom styrning av fönsterramars
+ opacitet, genomskinlighet för inaktiva fönster och skuggor på argb-fönster.
  .
- picom är en fork av compton, eftersom det verkar ha blivit underhållsfritt.</seg>
+ picom är en förgrening av compton, som verkar ha slutat underhållas.</seg>
       </tuv>
     </tu>
     <tu tuid="160844ba707b2566c9ea9b1965ba93b25f0cd6d028aa51d16f0d49980f9313b4">
@@ -38088,14 +38088,14 @@
         <seg>Mallbearbetningssystemet Template Toolkit i Perl</seg>
       </tuv>
     </tu>
-    <tu tuid="a46fdfa580edfc789011a86f536c0dbcd45f9a0c33e506ebda5b15bc94a031e0">
+    <tu tuid="be6fc57ee0dd874292c73c235ae884e963e8f03498b00801525bb37a9bbcec88">
       <prop type="x-ddtp-package">fonts-wqy-zenhei</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>"WenQuanYi Zen Hei" A Hei-Ti Style (sans-serif) Chinese font</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>"WenQuanYi Zen Hei" Ett kinesiskt typsnitt i Hei-Ti-stil (sans-serif)</seg>
+        <seg>”WenQuanYi Zen Hei” – kinesiskt typsnitt i Hei-Ti-stil (utan seriffer)</seg>
       </tuv>
     </tu>
     <tu tuid="852e04f569a001cbca4086b00a06a72cba361f36ec754bde7c0f690017723fe6">
@@ -42987,18 +42987,8 @@
         <seg>Global Positioning System – verktyg</seg>
       </tuv>
     </tu>
-    <tu tuid="63dfc4d393bff481239c6a4d6a28a5a2b33c3306c0fd443368ffa24e0b78db89">
-      <prop type="x-ddtp-package">golang-src</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Go programming language - source files</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Go-programmeringsspråk – källfiler</seg>
-      </tuv>
-    </tu>
     <tu tuid="7050e8942359c235792bdd889426d17b567c1287d130d9e1ad9ce238002c9796">
-      <prop type="x-ddtp-package">golang-1.27-src</prop>
+      <prop type="x-ddtp-package">golang-1.27-src, golang-src</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Go programming language - source files</seg>
@@ -45373,14 +45363,14 @@
         <seg>Modulär kompilator- och verktygskedjeteknik – insticksmoduler</seg>
       </tuv>
     </tu>
-    <tu tuid="3f7824771a713c3cbe319f94fb1ae4e5660f085c5cbccfe9c91e35b8363fd31b">
+    <tu tuid="39c62da75d3bd430177736681efcb3d6eb210e107cc01cbfe0e21ff27b2228f7">
       <prop type="x-ddtp-package">llvm-21-runtime</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Modular compiler and toolchain technologies, IR interpreter</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Modulära kompilatorer och verktygskedja teknik, IR tolk</seg>
+        <seg>Modulär kompilator- och verktygskedjeteknik, IR-tolk</seg>
       </tuv>
     </tu>
     <tu tuid="fbd761a667c1f4d4f56f3a8548aead1bf9bee633eda18a639addfd5210eda5f7">
@@ -46017,14 +46007,14 @@
         <seg>OpenJDK Java-körmiljö med Hotspot Zero</seg>
       </tuv>
     </tu>
-    <tu tuid="8222882c182f4ed9097a089f42290d52893780073fce611cff17e5fba25d4aed">
+    <tu tuid="43d04749749b843afb57c98706266356b74ae28ed18efe52b3732d7d48f3cf84">
       <prop type="x-ddtp-package">libldap-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>OpenLDAP development libraries</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>OpenLDAP-utvecklingsbibliotek</seg>
+        <seg>Utvecklingsbibliotek för OpenLDAP</seg>
       </tuv>
     </tu>
     <tu tuid="7a47206fbc3efef55cb192a9864f129e67444184922e8a0446d49cc079266dd1">
@@ -47532,14 +47522,14 @@
         <seg>verktyg för prestandaanalys i Linux</seg>
       </tuv>
     </tu>
-    <tu tuid="f0f507257ffff83e6abc1ae30f1efed9ace73b016098d4429c69e0d88a0428f7">
+    <tu tuid="584318a13e3e7089d8b2dafc1a3d3901b7fb5ed866685525733f8b60785ba4b4">
       <prop type="x-ddtp-package">libdbd-pg-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Perl DBI driver for the PostgreSQL database server</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Perl DBI-drivrutin för PostgreSQL-databasservern</seg>
+        <seg>Perl DBI-drivrutin för databasservern PostgreSQL</seg>
       </tuv>
     </tu>
     <tu tuid="de3cda6343ee0b5a36e198f51385dbb543b4d0d437e8bc5122b865a62d7feaca">
@@ -49125,14 +49115,14 @@
         <seg>Bibliotek för SSL-socklar för Lua</seg>
       </tuv>
     </tu>
-    <tu tuid="fc5feda5af4b21e89da05c5b812988d0f8312caf19a1f2e8a723630dacf3255b">
+    <tu tuid="dc1bb353be188d3e2e066f9570097409997c90554142b2c875214e6db9b25469">
       <prop type="x-ddtp-package">python3-pure-eval</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Safely evaluate Python AST nodes without side effects</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Utvärdera Python AST-noder säkert utan bieffekter</seg>
+        <seg>Utvärdera Python-AST-noder säkert utan sidoeffekter</seg>
       </tuv>
     </tu>
     <tu tuid="df7567531ac8295755d9f78e59e444e921034769dc0f471a47b90daa720f77ac">
@@ -50829,14 +50819,14 @@
         <seg>Textredigeringsbibliotek för GTK – GObject-introspektion</seg>
       </tuv>
     </tu>
-    <tu tuid="14e0689e8f9ecb8f913e2be1a3b45f8ce4f02dbb8a477054fb401f62f2ca7125">
+    <tu tuid="ed6cdd1712e8380b96334e33611045b436b216dac473133bcb06be757a3fa4a1">
       <prop type="x-ddtp-package">fonts-tlwg-loma-otf</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Thai Loma OpenType font</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Thai Loma OpenType-teckensnitt</seg>
+        <seg>Thailändskt OpenType-typsnitt Loma</seg>
       </tuv>
     </tu>
     <tu tuid="eda739260c46d8d998b095754b41ba70d5f5e482cf68535c31ee2f4ff77b3fa2">
@@ -53131,14 +53121,14 @@
         <seg>Alternativ URI-implementering för Ruby</seg>
       </tuv>
     </tu>
-    <tu tuid="5dbf6f6c5533ba8cee0d07d5b8f79f63ddc44d9181241d5c1a7f4cd28c226836">
+    <tu tuid="e69ab7799a71db593fddc1406c1d2fea351480478449226cbe736f5009767219">
       <prop type="x-ddtp-package">python3-apsw</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>another Python SQLite 3 wrapper (Python 3 version)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>ytterligare ett Python SQLite 3-omslag (Python 3-version)</seg>
+        <seg>Ytterligare ett Python-gränssnitt till SQLite 3 (Python 3)</seg>
       </tuv>
     </tu>
     <tu tuid="e482f89a9de2a22b4adf49e23265a8c58bed7979a58f9de93b344c8dfe63bf54">
@@ -53191,14 +53181,14 @@
         <seg>Extra ljudfiler för Asterisk – engelska/WAV</seg>
       </tuv>
     </tu>
-    <tu tuid="f25b2c6dc85648b4efee54146e14938c57c3c01b38b23d523d8810b6549b5a77">
+    <tu tuid="acc29a3e384c182404104fd3f63729a7f37b13173c73a5dc4f2d6adbb12d1e08">
       <prop type="x-ddtp-package">python3-aiodns</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>asynchronous DNS resolver library</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>asynkront bibliotek för DNS-uppslagning</seg>
+        <seg>Asynkront bibliotek för DNS-uppslagning</seg>
       </tuv>
     </tu>
     <tu tuid="9303235c94ed094344b96490afa5a4a925fa8c494a90841714d0341fefcde5e3">
@@ -54396,14 +54386,14 @@
         <seg>föråldrad CSS-kompilator – använd dart-sass i stället</seg>
       </tuv>
     </tu>
-    <tu tuid="56994f94ab816570cb1bb0ed88e04f97256ddae1a425dd374223d90a90493ef3">
+    <tu tuid="aa2b5bd42a29e0d39025eef0a8dbe3eabddeddcd51908fdbfbc3bf28e6ebe34c">
       <prop type="x-ddtp-package">gnote</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>desktop note taking program using Wiki style links</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>program för anteckningar på skrivbordet med länkar i Wiki-stil</seg>
+        <seg>Anteckningsprogram för skrivbordet med Wikilänkar</seg>
       </tuv>
     </tu>
     <tu tuid="1f9a6662208d232eecf636134ef4fa1fedadb7d633ad4ec20eee73f810a3e4fa">
@@ -56362,14 +56352,14 @@
         <seg>lättviktig BitTorrent-klient (demon)</seg>
       </tuv>
     </tu>
-    <tu tuid="6cd36ba3ca78fdeb9febdf377d7555281a16627f084f6485bdde8e1a3eb4ba3a">
+    <tu tuid="a6788c706e574db7f3de980841fce2a6c7c246a03921bf9f99c03990c1dc9f4b">
       <prop type="x-ddtp-package">libwebsockets19t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>lightweight C websockets library</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>lättviktigt C-webbsocketsbibliotek</seg>
+        <seg>Lättviktigt C-bibliotek för WebSocket</seg>
       </tuv>
     </tu>
     <tu tuid="c30fe749dfba7e7434f6cf4b824ff2748287dd7f900f07cbce610c35ad2220c7">
@@ -56412,14 +56402,14 @@
         <seg>Lättviktig OCI-körmiljö för containrar</seg>
       </tuv>
     </tu>
-    <tu tuid="592f66efb0c6de260c6f9681cb14a048149928db171ff713613da7e197811fbe">
+    <tu tuid="267bb4b703e07112de59cd0d207688b2f9cb8131ba06ca4861f7dc15d3664c40">
       <prop type="x-ddtp-package">picom</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>lightweight compositor for X11</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>lättviktskompositör för X11</seg>
+        <seg>Lättviktig kompositionshanterare för X11</seg>
       </tuv>
     </tu>
     <tu tuid="cda36674a4ede3e7bbaa8dd78b429c003b89d1ca9203eb4d6c73631ced6bb645">
@@ -59217,14 +59207,14 @@
         <seg>tidsgränshanterare för asyncio-program i Python</seg>
       </tuv>
     </tu>
-    <tu tuid="2d191c74a753b5d5bcbd99e43e51844df8a35ee4cfadf79638b6340a2949ff45">
+    <tu tuid="5effd36cb2a47989dae067a658e088f556893a8662445fd2e572d5118f85938e">
       <prop type="x-ddtp-package">libjs-jquery-timepicker</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>timepicker addon for jQuery UI datepicker</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>tidsväljar-tillägg för jQuery UI-datumväljare</seg>
+        <seg>Tillägg för tidsval i jQuery UI datepicker</seg>
       </tuv>
     </tu>
     <tu tuid="c056ceeecfa629333a35ff2b75bd1985f9de346265d7dab283844148137542da">
@@ -59497,14 +59487,14 @@
         <seg>Typelib-gränssnitt för libtimezonemap</seg>
       </tuv>
     </tu>
-    <tu tuid="2f674f17318299dacae56d93f4704851b9977468c7677d2cd293cc95b84511d5">
+    <tu tuid="c7d4e7c11d3b427409323f2ad0ba96ba82f9cf279470b0145618272d058577a0">
       <prop type="x-ddtp-package">libyubikey-udev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>udev rules for unprivileged access to YubiKeys</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>udev regler för obehindrad tillgång till YubiKeys</seg>
+        <seg>udev-regler för åtkomst till YubiKeys utan särskilda rättigheter</seg>
       </tuv>
     </tu>
     <tu tuid="ff9cd7b5bd866467890afa3df4f66526bc70e90551672006d03437149ce27bda">
