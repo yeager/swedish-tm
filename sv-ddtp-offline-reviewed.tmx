@@ -9206,6 +9206,22 @@
  Detta paket innehåller ASN.1-parsern som krävs för Heimdal.</seg>
       </tuv>
     </tu>
+    <tu tuid="e02b3ee9901cb271f3bb3f02f686c3141a5d8fd22b76d5dd7ee433b097ddc954">
+      <prop type="x-ddtp-package">libheimbase1t64-heimdal</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Heimdal is a free implementation of Kerberos 5 that aims to be
+ compatible with MIT Kerberos.
+ .
+ This package contains the base library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Heimdal är en fri implementation av Kerberos 5 med målet att vara kompatibel
+ med MIT Kerberos.
+ .
+ Paketet innehåller basbiblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="27ec964bf0fcbdd3a89a941a4e5c35b5891a8aa59a2eeaad7cbbb6540817df48">
       <prop type="x-ddtp-package">libhcrypto5t64-heimdal</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -14538,6 +14554,22 @@
  attacker svårare eller omöjliga</seg>
       </tuv>
     </tu>
+    <tu tuid="188a766efb19ecc25e8ee732dc3d1b75a9890b79089057b8469095e7712da165">
+      <prop type="x-ddtp-package">marco-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Marco is a small window manager, using GTK+ to do everything. It is
+ developed mainly for the MATE Desktop.
+ .
+ This package contains the architecture independent files.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Marco är en liten fönsterhanterare som använder GTK+ för alla funktioner. Den
+ utvecklas främst för MATE-skrivbordet.
+ .
+ Detta paket innehåller de arkitekturoberoende filerna.</seg>
+      </tuv>
+    </tu>
     <tu tuid="3a1fcfe362d437030de1e3162bae4b9922d4d47c651ecbec7db0bd715faf7d98">
       <prop type="x-ddtp-package">marco</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -14823,6 +14855,26 @@
  64-bitarsprogram med MinGW-w64 för Visual C Runtime (MSVCRT).
  .
  Paketet wine64 kan användas för att testa program byggda med MinGW-w64 utan
+ Windows.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="fbb337881ff74c3281a9abac4101650c89cb0956975c5be81b0de801e7d441f6">
+      <prop type="x-ddtp-package">binutils-mingw-w64-x86-64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> MinGW-w64 provides a development and runtime environment for 32- and
+ 64-bit (x86 and x64) Windows applications using the Windows API and
+ the GNU Compiler Collection (gcc).
+ .
+ This package contains the toolchain binutils targeting
+ 64-bit Windows.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> MinGW-w64 tillhandahåller en utvecklings- och körmiljö för 32- och 64-bitars
+ Windows-program (x86 och x64) som använder Windows API och GNU Compiler
+ Collection (gcc).
+ .
+ Detta paket innehåller verktygen binutils för målplattformen 64-bitars
  Windows.</seg>
       </tuv>
     </tu>
@@ -19499,6 +19551,34 @@
  Detta paket innehåller gemensamma datafiler.</seg>
       </tuv>
     </tu>
+    <tu tuid="76667c7b8ed7bdcb6a7f291884fd61ce1f9a71b14e8bae49eaf4f3be6a8dceca">
+      <prop type="x-ddtp-package">python3-qtawesome</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> QtAwesome enables iconic fonts such as Font Awesome and Elusive Icons in
+ PyQt and PySide applications.
+ .
+ This package provides QtAwesome for Python 3.  Note that this package
+ does not depend on any Python Qt toolkit but instead uses qtpy; the
+ depending application needs to depend on an appropriate toolkit (and
+ set QT_API if needed; see the python3-qtpy documentation); these are
+ python3-pyqt5 for PyQt5, python3-pyqt6 for PyQt6 and
+ python3-pyside6.qtcore, python3-pyside6.qtgui,
+ python3-pyside6.qtopengl, python3-pyside6.qtwidgets for PySide 6.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> QtAwesome gör ikonteckensnitt som Font Awesome och Elusive Icons tillgängliga
+ i PyQt- och PySide-program.
+ .
+ Detta paket tillhandahåller QtAwesome för Python 3. Observera att paketet inte
+ är beroende av någon Qt-verktygslåda för Python, utan använder qtpy.
+ Programmet som använder paketet måste bero på en lämplig verktygslåda och vid
+ behov ställa in QT_API. Se dokumentationen för python3-qtpy. För PyQt5 används
+ python3-pyqt5, för PyQt6 python3-pyqt6 och för PySide 6
+ python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtopengl och
+ python3-pyside6.qtwidgets.</seg>
+      </tuv>
+    </tu>
     <tu tuid="23b7218d2ffed1c07f0beab0dea7adcae905170bf6ff08da636d591e4fe31458">
       <prop type="x-ddtp-package">python-qtawesome-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -23121,6 +23201,78 @@
  SDK. BoringSSL länkas alltid statiskt in i program och låses till en viss
  commit-version. Uppströmsprojektet har inga officiella fristående utgåvor av
  BoringSSL, så det måste inkluderas separat för varje projekt som använder det.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d40a1b50ebfd5b3287a178e2b7d398bdf7e35cfd43450c43157cf7c56d3cb186">
+      <prop type="x-ddtp-package">android-sdk-build-tools-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The Android SDK includes a variety of tools that help you develop mobile
+ applications for the Android platform. The tools are classified into 3 groups:
+ SDK Tools, Platform-tools and Build-tools.
+ .
+ Build-tools is a component of the Android SDK required for building Android
+ application code.
+ .
+ This package provides common files of Android SDK Build-tools.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Android SDK innehåller en mängd verktyg som hjälper dig att utveckla mobila
+ program för Android-plattformen. Verktygen delas in i tre grupper.
+ SDK-verktyg, plattformsverktyg och byggverktyg.
+ .
+ Byggverktygen är en del av Android SDK som krävs för att bygga programkod för
+ Android.
+ .
+ Detta paket tillhandahåller gemensamma filer för Android SDK:s byggverktyg.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e46f5f5b572482181770ecd7b1f8d0449e1ba9301ba5132bc99a7c78ed10e59d">
+      <prop type="x-ddtp-package">android-sdk-build-tools</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The Android SDK includes a variety of tools that help you develop mobile
+ applications for the Android platform. The tools are classified into 3 groups:
+ SDK Tools, Platform-tools and Build-tools.
+ .
+ Build-tools is a component of the Android SDK required for building Android
+ application code.
+ .
+ This package pulls Android SDK Build-tool.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Android SDK innehåller en mängd verktyg som hjälper dig att utveckla mobila
+ program för Android-plattformen. Verktygen delas in i tre grupper.
+ SDK-verktyg, plattformsverktyg och byggverktyg.
+ .
+ Byggverktygen är en del av Android SDK som krävs för att bygga programkod för
+ Android.
+ .
+ Detta paket hämtar Android SDK:s byggverktyg.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e642a57c7b054ed63f30ffdd09bb716c1a93a45c9009c443ecd174a2a0daec9a">
+      <prop type="x-ddtp-package">android-sdk-platform-tools</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The Android SDK includes a variety of tools that help you develop mobile
+ applications for the Android platform. The tools are classified into 3 groups:
+ SDK Tools, Platform-tools and Build-tools.
+ .
+ Platform-tools are customized to support the features of the latest Android
+ platform.
+ .
+ This package pulls Android SDK Platform-tools.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Android SDK innehåller en mängd verktyg som hjälper dig att utveckla mobila
+ program för Android-plattformen. Verktygen delas in i tre grupper.
+ SDK-verktyg, plattformsverktyg och byggverktyg.
+ .
+ Plattformsverktygen är anpassade för att stödja funktionerna i den senaste
+ Android-plattformen.
+ .
+ Detta paket hämtar Android SDK:s plattformsverktyg.</seg>
       </tuv>
     </tu>
     <tu tuid="bf77155e4095568c553549769ea5879c12392e43f34fde37ca57dfbf2aef9dce">
@@ -27427,6 +27579,20 @@
         <seg> Detta beroendepaket pekar på den körmiljö för Java eller Java-kompatibla
  program som rekommenderas för denna arkitektur, vilket är openjdk-25-jre för
  riscv64.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="fb0774da02e39213cfcb9815223d8217118d3b1426364f20deafb52ca9b11b85">
+      <prop type="x-ddtp-package">default-jre</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This dependency package points to the Java runtime, or Java compatible
+ runtime recommended for this architecture, which is
+ openjdk-25-jre for s390x.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta beroendepaket pekar på den körningsmiljö för Java eller den
+ Java-kompatibla körningsmiljö som rekommenderas för denna arkitektur. För
+ s390x är det openjdk-25-jre.</seg>
       </tuv>
     </tu>
     <tu tuid="ebeafac1e04b83fcb8dec7903f02194721633156976d491bceba1c4ca129ec01">
@@ -43276,6 +43442,16 @@
         <seg>Plattformsoberoende filsystemåtgärder baserade på libuv</seg>
       </tuv>
     </tu>
+    <tu tuid="f0c9094dabf44e6a772ae8df96c0bde2083c0364b0d587b2ec8add3d3e8c1727">
+      <prop type="x-ddtp-package">binutils-mingw-w64-x86-64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Cross-binutils for Win64 (x64) using MinGW-w64</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Binutils för korsutveckling för Win64 (x64) med MinGW-w64</seg>
+      </tuv>
+    </tu>
     <tu tuid="f55748dd2f27f69be0f9319c900f57300d9914871a737208a424efb145d830b8">
       <prop type="x-ddtp-package">node-which</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -46540,6 +46716,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Heimdal Kerberos – ASN.1-bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ea05f3cc905086b16cff1ecef8384349a84714ca8f1a149b9fc4eab354e5439e">
+      <prop type="x-ddtp-package">libheimbase1t64-heimdal</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Heimdal Kerberos - Base library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Heimdal Kerberos – basbibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="ca87752b4939bce9b0100582b6d40c93e93af93558f6838c1fb3879a9356c267">
@@ -53667,6 +53853,16 @@
         <seg>Standardkörningsmiljö för Java eller Java-kompatibel körningsmiljö</seg>
       </tuv>
     </tu>
+    <tu tuid="bba52fb19382ba956d4683cbe1dbb61678033d7732827bbc3bd8aa59db54671d">
+      <prop type="x-ddtp-package">default-jre</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Standard Java or Java compatible Runtime</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Standardkörningsmiljö för Java eller en kompatibel miljö</seg>
+      </tuv>
+    </tu>
     <tu tuid="ce148155dea7f6b6ff8404fb46069f2177b5fae84614937161fa9c73972da4e1">
       <prop type="x-ddtp-package">default-jre</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -55290,6 +55486,36 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Verktyg för Flash-Friendly File System</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ea7d6b0c25f80621576295f34b28bd41732fd0df3afe51e495dd62908b69fafe">
+      <prop type="x-ddtp-package">android-sdk-build-tools</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Tools for building Android applications</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för att bygga Android-program</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a545d83cebf25ae2d8c92ed25ea148c5f5f3b57887539e3cedd842120db60247">
+      <prop type="x-ddtp-package">android-sdk-build-tools-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Tools for building Android applications - Common files</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för att bygga Android-program – gemensamma filer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ad27968125188c9c1659e587f145fefce442bf376bd35b1bc84301306f9c962b">
+      <prop type="x-ddtp-package">android-sdk-platform-tools</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Tools for interacting with an Android platform</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för att arbeta med en Android-plattform</seg>
       </tuv>
     </tu>
     <tu tuid="a90f9986468da38e2d5c4a8ad8f21ed01c4483da132513b44e8e353f11624dca">
@@ -59339,6 +59565,16 @@
         <seg>Delat iSCSI-klientbibliotek</seg>
       </tuv>
     </tu>
+    <tu tuid="05f9f5e3d9a8d2db9f662a9af290042d82636dcf1df06f4ac4743c7bcff343d1">
+      <prop type="x-ddtp-package">python3-qtawesome</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>iconic fonts in PyQt and PySide applications (Python 3)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ikonteckensnitt i PyQt- och PySide-program (Python 3)</seg>
+      </tuv>
+    </tu>
     <tu tuid="81c644b45836e255daf4846d33c5df631189489c54b7d7acfe907f0825d4ae95">
       <prop type="x-ddtp-package">jdupes</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -60333,6 +60569,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Lättviktig fönsterhanterare med GTK+ för MATE</seg>
+      </tuv>
+    </tu>
+    <tu tuid="39879e35ef37c67db3fb4ce9047ec5520804c63172c352240492fb18c731a768">
+      <prop type="x-ddtp-package">marco-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>lightweight GTK+ window manager for MATE (common files)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lättviktig fönsterhanterare för GTK+ och MATE (gemensamma filer)</seg>
       </tuv>
     </tu>
     <tu tuid="5aa7f1f5b6ae94143fee3423a4419b664c889a90b6034274407a8912c31ed287">
