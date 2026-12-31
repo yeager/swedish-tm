@@ -6456,6 +6456,47 @@
  Detta paket tillhandahåller de gemensamma datafilerna för fcitx5-qt.</seg>
       </tuv>
     </tu>
+    <tu tuid="fdcc496268129e0f1258e892a9626243fcfa237ff3db13b255ba5c5b7f876dcb">
+      <prop type="x-ddtp-package">libfeature-compat-try-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Feature::Compat::Try is written in preparation for when Perl will gain true
+ native syntax support for try/catch control flow.
+ .
+ Perl added such syntax in the development version 5.33.7, which is enabled by
+ .
+ use feature 'try';
+ .
+ On that version of Perl or later, this module simply enables the core feature
+ equivalent to using it directly. On such Perls, this module will install with
+ no non-core dependencies, and requires no C compiler.
+ .
+ On older versions of Perl before such syntax is available, it is currently
+ provided instead using the Syntax::Keyword::Try module, imported with a
+ special set of options to configure it to recognise exactly and only the same
+ syntax as the core Perl feature, thus ensuring that any code using it will
+ still continue to function on that newer Perl.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Feature::Compat::Try skrevs som förberedelse för att Perl skulle få inbyggt
+ stöd för syntax för kontrollflöde med try/catch.
+ .
+ Perl lade till sådan syntax i utvecklingsversion 5.33.7, där den aktiveras med
+ .
+ use feature 'try';
+ .
+ I den versionen av Perl och senare aktiverar modulen helt enkelt
+ kärnfunktionen, vilket motsvarar att använda den direkt. På sådana
+ Perl-versioner installeras modulen utan beroenden utanför kärnan och kräver
+ ingen C-kompilator.
+ .
+ På äldre Perl-versioner som saknar sådan syntax tillhandahålls den i stället
+ av modulen Syntax::Keyword::Try. Den importeras med särskilda alternativ som
+ ställer in den att känna igen exakt samma syntax som Perls kärnfunktion och
+ ingen annan. Därmed fortsätter kod som använder den att fungera även på den
+ nyare Perl-versionen.</seg>
+      </tuv>
+    </tu>
     <tu tuid="30d17077448ce2cb63e13ef6b638d8a1ca9cfaabba93fe33a75d73bb6f0e9c0a">
       <prop type="x-ddtp-package">libspdlog1.17</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -12612,6 +12653,18 @@
  komprimering.
  .
  Paketet tillhandahåller klientbiblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d1682f64eddb6a09a1e7bf39290ec98227543472c2b9e8c09cbc1271a2e7f1c9">
+      <prop type="x-ddtp-package">libabw-0.1-1</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Libabw is library providing ability to interpret and import AbiWord
+ documents into various applications.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Libabw är ett bibliotek som kan tolka och importera AbiWord-dokument i olika
+ program.</seg>
       </tuv>
     </tu>
     <tu tuid="74847ccc5a9ccd0c124094ccadc5115b658c57f57167ba3a7c853de5e1b394ef">
@@ -26685,6 +26738,20 @@
         <seg> Detta beroendepaket pekar på den körningsmiljö för Java eller den
  Java-kompatibla körningsmiljö som rekommenderas för denna arkitektur, vilket
  är openjdk-25-jre för arm64.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8026a7c301c0508b159fee277dec7b2ec31740e9af0faac01be99782860adc7f">
+      <prop type="x-ddtp-package">default-jre</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This dependency package points to the Java runtime, or Java compatible
+ runtime recommended for this architecture, which is
+ openjdk-25-jre for armhf.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta beroendepaket pekar på den körningsmiljö för Java eller den
+ Java-kompatibla körningsmiljö som rekommenderas för denna arkitektur, vilket
+ är openjdk-25-jre för armhf.</seg>
       </tuv>
     </tu>
     <tu tuid="68fa9158c04d69b24a7bf1141e4ade57c9bd25a8e87d759921b1b6b038136e30">
@@ -52348,6 +52415,16 @@
         <seg>Standardkörningsmiljö för Java eller Java-kompatibel körningsmiljö</seg>
       </tuv>
     </tu>
+    <tu tuid="ce148155dea7f6b6ff8404fb46069f2177b5fae84614937161fa9c73972da4e1">
+      <prop type="x-ddtp-package">default-jre</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Standard Java or Java compatible Runtime</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Standardkörningsmiljö för Java eller kompatibel miljö</seg>
+      </tuv>
+    </tu>
     <tu tuid="ed50f1f5a8dbf29d36e65e4147b0c163c609da9fd92e9e4dec7edb7a4e248e11">
       <prop type="x-ddtp-package">default-jre</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -58510,6 +58587,16 @@
         <seg>Bibliotek för att läsa och konvertera Apple Keynote-presentationer</seg>
       </tuv>
     </tu>
+    <tu tuid="6161b06593e38e1271181935e7441d437da9efac2b404f7f745b95678098626e">
+      <prop type="x-ddtp-package">libabw-0.1-1</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>library for reading and writing AbiWord(tm) documents</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för att läsa och skriva AbiWord-dokument</seg>
+      </tuv>
+    </tu>
     <tu tuid="45a9db8c36afc6ea252a59e1eec6943e0414e2df9749406df9c29948f356b042">
       <prop type="x-ddtp-package">libquicktime2</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -59202,6 +59289,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Skapa färgade linjer med minst fem objekt</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ed7f1b4e0a2dde60a04156d73888ba8e3ef960c9fcb9ec0d2c83828a824d05a8">
+      <prop type="x-ddtp-package">libfeature-compat-try-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>make try/catch syntax available</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gör syntaxen try/catch tillgänglig</seg>
       </tuv>
     </tu>
     <tu tuid="23b6be5b237eb36a8e45496143de61fd65fbfbe3b3c10d5ac3b60b5a88a3520a">
