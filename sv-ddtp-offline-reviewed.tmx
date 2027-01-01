@@ -4839,6 +4839,48 @@
  PostgreSQL-databas i ett Perl-skript.</seg>
       </tuv>
     </tu>
+    <tu tuid="c46d15d9e3bad86deb0dddebab100fd1fecb3b044d1e1690b3d58d85dd945f80">
+      <prop type="x-ddtp-package">libdbix-class-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> DBIx::Class is an SQL to OO mapper with an object API inspired by Class::DBI
+ (and a compatibility layer as a springboard for porting) and a resultset API
+ that allows abstract encapsulation of database operations. It aims to make
+ representing queries in your code as perl-ish as possible while still
+ providing access to as many of the capabilities of the database as possible,
+ including retrieving related records from multiple tables in a single query,
+ JOIN, LEFT JOIN, COUNT, DISTINCT, GROUP BY and HAVING support.
+ .
+ DBIx::Class can handle multi-column primary and foreign keys, complex queries
+ and database-level paging, and does its best to only query the database in
+ order to return something you've directly asked for. If a resultset is used
+ as an iterator it only fetches rows off the statement handle as requested
+ in order to minimise memory usage. It has auto-increment support for SQLite,
+ MySQL, PostgreSQL, Oracle, SQL Server and DB2 and is known to be used in
+ production on at least the first four, and is fork- and thread-safe out of
+ the box (although your DBD may not be).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> DBIx::Class är en SQL-till-OO-mappare med ett objekt-API inspirerat av
+ Class::DBI (och ett kompatibilitetslager som språngbräda för portning) och ett
+ resultatuppsättnings-API som möjliggör abstrakt inkapsling av
+ databasoperationer. Syftet är att göra representation av frågor i din kod så
+ perl-liknande som möjligt, samtidigt som du fortfarande har tillgång till så
+ många av databasens funktioner som möjligt, inklusive hämtning av relaterade
+ poster från flera tabeller i en enda fråga, stöd för JOIN, LEFT JOIN, COUNT,
+ DISTINCT, GROUP BY och HAVING.
+ .
+ DBIx::Class kan hantera primära och främmande nycklar med flera kolumner,
+ komplexa frågor och databasnivå-sidindelning, och gör sitt bästa för att
+ endast fråga databasen för att returnera något du direkt har begärt. Om ett
+ resultatuppsättning används som en iterator hämtar den endast rader från
+ satshanteraren enligt begäran för att minimera minnesanvändningen. Den har
+ stöd för automatisk inkrementering för SQLite, MySQL, PostgreSQL, Oracle, SQL
+ Server och DB2 och är känd för att användas i produktion på åtminstone de fyra
+ första, och är fork- och trådsäker direkt (även om din DBD kanske inte är
+ det).</seg>
+      </tuv>
+    </tu>
     <tu tuid="9503ebf1f8d9f54e46e1bf023fafb9cf8e6b1e84c532aaaefe0bec646fdf518c">
       <prop type="x-ddtp-package">dcmtk</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -6850,23 +6892,6 @@
  .
  Detta paket innehåller verktyget cgi-fcgi som fungerar som brygga mellan CGI
  och FastCGI.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="51a317dbad43caf73e7b80389253b7661bf353cf20eb2f48d179ba7faa581977">
-      <prop type="x-ddtp-package">libfcgi0t64</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> FastCGI is a language independent, scalable, open extension
- to CGI that provides high performance without the limitations
- of server specific APIs.
- .
- This package contains the shared libraries.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> FastCGI är en språkoberoende, skalbar och öppen utökning av CGI som ger hög
- prestanda utan begränsningarna hos serverspecifika API:er.
- .
- Detta paket innehåller de delade biblioteken.</seg>
       </tuv>
     </tu>
     <tu tuid="7a8a4d99e86fa18bbf069fa814e9453f5fb92b3b2cbbf9cf4ed7e07d0442a82b">
@@ -10082,6 +10107,55 @@
  externa beroenden. Det är utformat för att fungera som en byggsten för andra
  verktyg och bibliotek, till exempel kodgranskare, validerare, mallspråk samt
  verktyg för refaktorisering och analys.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c3c9629e6afdd464bf55dbe861af46135cb8afb78824b110b20844b9beee70ef">
+      <prop type="x-ddtp-package">python3-h5py</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> HDF5 for Python (h5py) is a general-purpose Python interface to the
+ Hierarchical Data Format library, version 5. HDF5 is a versatile, mature
+ scientific software library designed for the fast, flexible storage of
+ enormous amounts of data.
+ .
+ From a Python programmer's perspective, HDF5 provides a robust way to
+ store data, organized by name in a tree-like fashion. You can create
+ datasets (arrays on disk) hundreds of gigabytes in size, and perform
+ random-access I/O on desired sections. Datasets are organized in a
+ filesystem-like hierarchy using containers called "groups", and accessed
+ using the tradional POSIX /path/to/resource syntax.
+ .
+ H5py provides a simple, robust read/write interface to HDF5 data from
+ Python. Existing Python and Numpy concepts are used for the interface;
+ for example, datasets on disk are represented by a proxy class that
+ supports slicing, and has dtype and shape attributes. HDF5 groups are
+ presented using a dictionary metaphor, indexed by name.
+ .
+ This is a simple dependency package which depends on the serial or
+ MPI build of h5py and provides test data files.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> HDF5 för Python (h5py) är ett generellt Python-gränssnitt till biblioteket
+ Hierarkical Data Format, version 5. HDF5 är ett mångsidigt, moget
+ vetenskapligt programvarubibliotek utformat för snabb och flexibel lagring av
+ enorma mängder data.
+ .
+ Ur ett Pythonprogrammerares perspektiv ger HDF5 ett robust sätt att lagra
+ data, organiserat efter namn på ett trädliknande sätt. Du kan skapa
+ datauppsättningar (arrayer på disk) hundratals gigabyte i storlek, och utföra
+ slumpmässig åtkomst I/O på önskade sektioner. Datauppsättningar är
+ organiserade i en filsystemliknande hierarki med behållare som kallas
+ "grupper", och nås med hjälp av den tradionala POSIX
+ /path/to/resource-syntaxen.
+ .
+ H5py tillhandahåller ett enkelt, robust läs- och skrivgränssnitt till
+ HDF5-data från Python. Befintliga Python- och Numpy-koncept används för
+ gränssnittet. Datauppsättningar på disk representeras till exempel av en
+ proxyklass som stöder skivning, och har dtyp- och formattribut. HDF5-grupper
+ presenteras med hjälp av en ordlistametafor, indexerad efter namn.
+ .
+ Detta är ett enkelt beroendepaket som beror på serie- eller MPI-bygget av h5py
+ och ger testdatafiler.</seg>
       </tuv>
     </tu>
     <tu tuid="17963ebb9158cf0db81c34e78905b93a0917456739a5b2b22608e964bb233630">
@@ -13469,37 +13543,6 @@
  Detta paket innehåller det privata biblioteket för Kirigamis layouter.</seg>
       </tuv>
     </tu>
-    <tu tuid="d6cf3f6c4668a7d734a64b260eeac77db6658e3bf095c93f42ecd63804b60e52">
-      <prop type="x-ddtp-package">libkirigamitemplates6</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> Kirigami is a set of QtQuick components at the moment targeted for
- mobile use (in the future desktop as well) targeting both Plasma
- Mobile and Android. A set of high level components to make the
- creation of applications that look and feel great on mobile as well
- as desktop devices and follow the Kirigami Human Interface
- Guidelines. The target of these components is anybody that wants to
- do an application using QtQuick as its main UI, especially if
- targeting a mobile platform, without adding many dependencies. They
- work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
- Android and Windows.
- .
- This package contains the kirigami templates library.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Kirigami är en uppsättning QtQuick-komponenter som för närvarande riktar sig
- till mobila enheter (i framtiden även skrivbord) och stöder både Plasma Mobile
- och Android. Det är en uppsättning högnivåkomponenter för att skapa program
- som ser bra ut och känns naturliga på både mobila enheter och
- skrivbordsenheter och följer Kirigamis riktlinjer för användargränssnitt.
- Komponenterna riktar sig till alla som vill skapa ett program med QtQuick som
- huvudsakligt gränssnitt, särskilt för mobila plattformar, utan att lägga till
- många beroenden. De fungerar på flera plattformar, bland annat Plasma Mobile,
- Linux på skrivbordet, Android och Windows.
- .
- Detta paket innehåller biblioteket för Kirigamis mallar.</seg>
-      </tuv>
-    </tu>
     <tu tuid="8f56be8a208e0d61eb2a3ec0f1a986fdf3afb9f695f30b4519a81e545d3238e1">
       <prop type="x-ddtp-package">python3-kiwisolver</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -14514,7 +14557,7 @@
       </tuv>
     </tu>
     <tu tuid="2be359f3046fb14544bf770ddbb1b0df407d2c8c93b9a56a9b08e178704f114d">
-      <prop type="x-ddtp-package">libfm-qt6-17</prop>
+      <prop type="x-ddtp-package">libfm-qt6-18</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg> Libfm-Qt is a companion library providing components to build desktop file
@@ -17489,6 +17532,30 @@
         <seg> Net::CIDR::Lite är ett snabbare alternativ till Net::CIDR när ett stort antal
  CIDR-adressintervall ska slås samman. Det fungerar för både IPv4- och
  IPv6-adresser.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="6378af95de8dc8dccae9e51100c9601a8acd9c8929f13e232f7d945f95c19a4b">
+      <prop type="x-ddtp-package">libnetcdf-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> NetCDF (network Common Data Form) is a set of interfaces for array-oriented
+ data access and a freely distributed collection of data access libraries for
+ C, Fortran, C++, Java, and other languages. The netCDF libraries support a
+ machine-independent format for representing scientific data. Together, the
+ interfaces, libraries, and format support the creation, access, and sharing of
+ scientific data.
+ .
+ This package provides headers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> NetCDF (network Common Data Form) är en uppsättning gränssnitt för
+ array-orienterad dataåtkomst och en fritt distribuerad insamling av data
+ access bibliotek för C, Fortran, C++, Java och andra språk. NetCDF bibliotek
+ stöder ett maskinoberoende format för att representera vetenskapliga data.
+ Tillsammans gränssnitt, bibliotek och format stöder skapande, åtkomst och
+ delning av vetenskapliga data.
+ .
+ Paketet tillhandahåller rubriker.</seg>
       </tuv>
     </tu>
     <tu tuid="a868e617c76e097e7d71533ef0a6de0fa0f94047391cf2aada5faa308b0b6617">
@@ -20597,26 +20664,6 @@
  Detta paket innehåller Python 3-versionen av biblioteket.</seg>
       </tuv>
     </tu>
-    <tu tuid="74ad0058e41ce70d165cddaa7eff5bd8fdde821100b35ead461db06bf6f66b4f">
-      <prop type="x-ddtp-package">libpython3.14</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> Python is a high-level, interactive, object-oriented language. Its 3.14 version
- includes an extensive class library with lots of goodies for
- network programming, system administration, sounds and graphics.
- .
- This package contains the shared runtime library, normally not needed
- for programs using the statically linked interpreter.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Python är ett högnivåspråk som är interaktivt och objektorienterat. Version
- 3.14 innehåller ett omfattande klassbibliotek med många funktioner för
- nätverksprogrammering, systemadministration, ljud och grafik.
- .
- Detta paket innehåller det delade körbiblioteket, som normalt inte behövs för
- program som använder den statiskt länkade tolken.</seg>
-      </tuv>
-    </tu>
     <tu tuid="d35cc330f2b30c30a07c61c56ecafca6af2e9561ad3a940dbb368a48d754e1af">
       <prop type="x-ddtp-package">libpython3.15-stdlib</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -21468,21 +21515,6 @@
  gränssnittselement och på andra ritenheter.
  .
  Detta paket innehåller modulerna QtSvg och QtSvgWidgets från PyQt6.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="b8ff3d1471030a55a30c50d6480513f97ba48b0749fed5b49fa90cfe3a860e58">
-      <prop type="x-ddtp-package">layer-shell-qt</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> Qt component to allow applications to make use of the Wayland
- wl-layer-shell protocol.
- .
- This package contains the plugin.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> En Qt-komponent som låter program använda Waylands wl-layer-shell-protokoll.
- .
- Detta paket innehåller insticksmodulen.</seg>
       </tuv>
     </tu>
     <tu tuid="eac221868079eb87cfb4191632aa23f2360819b6e9aba182f95d9d08ae494e45">
@@ -22538,32 +22570,6 @@
  utvecklingen av multimedieprogram som spel och emulatorer.
  .
  Detta paket innehåller det delade biblioteket.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="2943672e0341c131a5dfe380676c773a15b419b762af9b20be6bf044f2ce3249">
-      <prop type="x-ddtp-package">libsdl2-2.0-0</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> SDL is a library that allows programs portable low level access to a video
- framebuffer, audio output, mouse, and keyboard.
- .
- sdl2-compat provides a binary compatible API for programs built
- against SDL 2, but using SDL 3.
- This package replaces "classic" SDL 2 with the sdl2-compat shared library.
- .
- If you are writing new code, please target SDL 3 directly instead of
- using this layer.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> SDL är ett bibliotek som ger program portabel åtkomst på låg nivå till en
- bildrutebuffert, ljudutdata, mus och tangentbord.
- .
- sdl2-compat tillhandahåller ett binärt kompatibelt API för program som byggts
- mot SDL 2 men använder SDL 3. Detta paket ersätter "klassisk" SDL 2 med det
- delade biblioteket sdl2-compat.
- .
- Om du skriver ny kod bör du rikta den direkt mot SDL 3 i stället för att
- använda detta kompatibilitetslager.</seg>
       </tuv>
     </tu>
     <tu tuid="0d1874b50911acdfb09a7e7dee6f113ae3035ce2c8a11d7330de86fc0586c150">
@@ -24003,6 +24009,30 @@
  .
  UMFPACK-biblioteket erbjuder en uppsättning rutiner som löser glesa linjära
  system via LU factorization.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="678d110dfdbc5152de7670c49afc7e0de2aef845abf0dfd08e38aeb01beddf7d">
+      <prop type="x-ddtp-package">r-cran-broom</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Summarizes key information about statistical objects in tidy tibbles.
+ This makes it easy to report results, create plots and consistently work with
+ large numbers of models at once. Broom provides three verbs that each provide
+ different types of information about a model. tidy() summarizes information
+ about model components such as coefficients of a regression. glance() reports
+ information about an entire model, such as goodness of fit measures like
+ AIC and BIC. augment() adds information about individual observations to
+ a dataset, such as fitted values or influence measures.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Sammanfattar nyckelinformation om statistiska objekt i prydliga tibbles. Det
+ gör det enkelt att rapportera resultat, skapa diagram och arbeta konsekvent
+ med många modeller samtidigt. Broom tillhandahåller tre verb som var och en
+ ger olika typer av information om en modell. tidy() sammanfattar information
+ om modellkomponenter, som regressionskoefficienter. glance() rapporterar
+ information om en hel modell, som mått på anpassningsgodhet såsom AIC och BIC.
+ augment() lägger till information om enskilda observationer i en
+ datauppsättning, som anpassade värden eller inflytandemått.</seg>
       </tuv>
     </tu>
     <tu tuid="ac36218ef2a378a0a32432c8d8ac720284e02c4f3512469ec046bbbb2c42489d">
@@ -27378,6 +27408,28 @@
  tecken lades till av Han The Thanh.</seg>
       </tuv>
     </tu>
+    <tu tuid="f29c083dcba0d25646c0ed3dfa358279ad9f804f75b2ad56bd7233cc420d29cf">
+      <prop type="x-ddtp-package">texlive</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The TeX Live software distribution offers a complete TeX system. It
+ encompasses programs for typesetting, previewing and printing of TeX
+ documents in many different languages, and a large collection of TeX macros
+ and font libraries. . This metapackage provides a decent selection of the
+ TeX Live packages which should suffice for the most common tasks. . The
+ distribution also includes extensive general documentation about TeX, as
+ well as the documentation accompanying the included software packages.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> TeX Live-programdistributionen erbjuder ett komplett TeX-system. Den omfattar
+ program för typesättning, förhandsgranskning och utskrift av TeX-dokument på
+ många olika språk, samt en stor samling TeX-makron och teckensnittsbibliotek.
+ Detta metapaket innehåller ett bra urval av TeX Live-paketen som bör räcka för
+ de vanligaste uppgifterna. Distributionen innehåller också omfattande allmän
+ dokumentation om TeX, samt dokumentation som medföljer de inkluderade
+ programpaketen.</seg>
+      </tuv>
+    </tu>
     <tu tuid="a86620ea2f210d76beca0b586d991a89448236ef629706adffb07209c4766d53">
       <prop type="x-ddtp-package">libtemplate-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -29003,27 +29055,6 @@
         <seg> Paketet libpcp-trace2 innehåller den körmiljö som krävs av ett program med
  direkt instrumentering för spårning av händelser och värden via pmdatrace(3),
  Trace Performance Metric Domain Agent.
- .
- Performance Co-Pilot tillhandahåller en gemensam abstraktion för alla
- relevanta prestandadata i ett system och låter klientprogram enkelt hämta och
- bearbeta valfri delmängd av dessa data.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="9e6c4dc81e7eb4abd6b7ce9dad46476e78d79b705128d6e66d0f16590fda3e5a">
-      <prop type="x-ddtp-package">libpcp-web1</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> The libpcp-web1 package contains the runtime environment required
- by a PMDA to parse and extract metric data from a JSON file.
- .
- The Performance Co-Pilot provides a unifying abstraction for
- all of the interesting performance data in a system, and allows
- client applications to easily retrieve and process any subset of
- that data.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Paketet libpcp-web1 innehåller den körmiljö som en PMDA behöver för att tolka
- och extrahera mätvärden från en JSON-fil.
  .
  Performance Co-Pilot tillhandahåller en gemensam abstraktion för alla
  relevanta prestandadata i ett system och låter klientprogram enkelt hämta och
@@ -31052,7 +31083,7 @@
       </tuv>
     </tu>
     <tu tuid="ea3a9527bc589d4fd3f1c40bb74a7979e3df622e6529d5a6c2b2bfc8ee765609">
-      <prop type="x-ddtp-package">gnome-shell-extension-prefs, libgtk3-nocsd0</prop>
+      <prop type="x-ddtp-package">gnome-shell-extension-prefs, gtk3-nocsd</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg> This is a transitional package. It can safely be removed.</seg>
@@ -35106,6 +35137,18 @@
  instruktionsräknare och register.</seg>
       </tuv>
     </tu>
+    <tu tuid="93dd2675689cc1a728f91ed495ec9bd8181ff38731670d3b58a71bcbd8b0548b">
+      <prop type="x-ddtp-package">r-cran-cellranger</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package helps to work with spreadsheets and their "A1:D10" style
+ of cell range specification.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket hjälper dig att arbeta med kalkylblad och deras specifikation av
+ cellintervall i stil med "A1:D10".</seg>
+      </tuv>
+    </tu>
     <tu tuid="51698ba276eee86474df197143df57a09c4e15b43710242d80fef28c1bd34ca8">
       <prop type="x-ddtp-package">openprinting-ppds</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -35733,30 +35776,6 @@
  åt tjänsten via D-Bus.
  .
  Detta paket ingår i KDE:s programvaruutvecklingsmodul.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="270ae5fcc1aa6299bb3d8b10e790834301424bf6343fbb05483e773f721805ea">
-      <prop type="x-ddtp-package">php-gd</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> This package provides a GD module for PHP.
- .
- PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
- open source general-purpose scripting language that is especially suited
- for web development and can be embedded into HTML.
- .
- This package is a dependency package, which depends on the default PHP
- version (currently 8.6).</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Detta paket tillhandahåller en GD-modul för PHP.
- .
- PHP (rekursiv akronym för PHP: Hypertext Preprocessor) är ett allmänt använt
- skriptspråk med öppen källkod för allmänna ändamål som lämpar sig särskilt väl
- för webbutveckling och kan bäddas in i HTML.
- .
- Detta är ett beroendepaket som beror på standardversionen av PHP (för
- närvarande 8.6).</seg>
       </tuv>
     </tu>
     <tu tuid="6282beb43b73a9fe109879f68f1dae2a2c27549f7e4466dc501224bc087435d7">
@@ -39547,6 +39566,20 @@
  Det finns också stöd för ett förenklat dataläge utan blandat innehåll.
  Radbrytningar infogas automatiskt runt element och elementen kan valfritt dras
  in efter sitt nästlingsdjup.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="93f3cf1c73585a9893890452b2b3dce239d9453e1f66f3b9ba51d097284a9565">
+      <prop type="x-ddtp-package">libxmlrpc-lite-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> XMLRPC::Lite provides a simple interface to the XML-RPC protocol on both
+ client and server side. Based on SOAP::Lite, it gives you access to all
+ features and transports available in that module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> XMLRPC::Lite tillhandahåller ett enkelt gränssnitt till XML-RPC-protokollet på
+ både klient- och serversidan. Baserat på SOAP::Lite ger det dig tillgång till
+ alla funktioner och transporter som finns tillgängliga i det modulen.</seg>
       </tuv>
     </tu>
     <tu tuid="aebcb73417a044fb23327e47307623892be418f0fa5a707bf935349fc13a1e3c">
@@ -43363,28 +43396,6 @@
  lokalt filsystem.</seg>
       </tuv>
     </tu>
-    <tu tuid="4a6f1cd21f6259b04813eae4a3ef2eff4dbd48dfa55f3b25be0fdeb389f5a128">
-      <prop type="x-ddtp-package">libvirt-daemon-lock</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> libvirt exposes a long-term stable API that can be used to interact with
- various hypervisors. Its architecture is highly modular, with most features
- implemented as optional drivers. It can be used from C as well as several
- other programming languages, and it forms the basis of virtualization
- solutions tailored for a range of use cases.
- .
- This package contains the virtlockd daemon, which handles storage locking.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> libvirt erbjuder ett långsiktigt stabilt API som kan användas för att
- kommunicera med olika hypervisorer. Arkitekturen är mycket modulär och de
- flesta funktioner är implementerade som valfria drivrutiner. Det kan användas
- från C och flera andra programmeringsspråk och utgör grunden för
- virtualiseringslösningar för en rad användningsfall.
- .
- Detta paket innehåller demonen virtlockd, som hanterar lagringslåsning.</seg>
-      </tuv>
-    </tu>
     <tu tuid="8d446382f57364628a428c1e8320622cc8d45628bb545dd686b3509f8803d3ea">
       <prop type="x-ddtp-package">libvirt-daemon-system</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -44658,28 +44669,6 @@
  LaTeX, ODT eller Unix-manualsidor.
  .
  Detta paket innehåller data- och konfigurationsfiler.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="eb2aca50bb016b5aa46ffb97d9529cd118bd76814e661dc51e29acd5ca1e54d5">
-      <prop type="x-ddtp-package">python3-reportbug</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> reportbug is a tool designed to make the reporting of bugs in Debian
- and derived distributions relatively painless.
- .
- This package includes Python modules which may be reusable by other
- tools that want to interact with the Debian bug tracking system.
- .
- To actually report a bug, install the reportbug package.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> reportbug är ett verktyg som gör det relativt enkelt att rapportera fel i
- Debian och distributioner som bygger på Debian.
- .
- Detta paket innehåller Python-moduler som kan återanvändas av andra verktyg
- som vill kommunicera med Debians felrapporteringssystem.
- .
- För att faktiskt rapportera ett fel installerar du paketet reportbug.</seg>
       </tuv>
     </tu>
     <tu tuid="a42a1266d8fcec0b5e11bcc829083ac7fc801748f879b4566d7c01fca113e1d5">
@@ -48357,6 +48346,16 @@
         <seg>Konvertera LaTeX-kommandon till Unicode</seg>
       </tuv>
     </tu>
+    <tu tuid="b843edf3879f8440055bbd7ab118f432aec333767c5143eee45d7392b72ca0be">
+      <prop type="x-ddtp-package">r-cran-broom</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Convert Statistical Objects into Tidy Tibbles</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Konvertera statistiska objekt till prydliga tibbles</seg>
+      </tuv>
+    </tu>
     <tu tuid="d54d1032db7eadf728942ef27493c140d5c60842cb5a8e2cccab161a127b746f">
       <prop type="x-ddtp-package">node-camelcase</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -50334,16 +50333,6 @@
         <seg>GD-modul för PHP</seg>
       </tuv>
     </tu>
-    <tu tuid="f83256ace7d073d36f8baf5aec4e0c60e856cbaced2797e5febefef36e86b959">
-      <prop type="x-ddtp-package">php-gd</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>GD module for PHP [default]</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>GD-modul för PHP [standard]</seg>
-      </tuv>
-    </tu>
     <tu tuid="6f8c4b032feb9288255bb65c0440cc6545026fef99047a111198089f490c882c">
       <prop type="x-ddtp-package">gir1.2-glib-2.0-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -50852,6 +50841,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>GNU R-paket för import/export av SPSS-, Stata- och SAS-filer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4f192e67e91f754c6a036ebe2f094e9cfd6d0a5efb587b24cb7e62d626080ce8">
+      <prop type="x-ddtp-package">r-cran-cellranger</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU R package to map spreadsheet cell ranges to rows and columns</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU R-paket för att mappa cellintervall i kalkylblad till rader och kolumner</seg>
       </tuv>
     </tu>
     <tu tuid="8d70933c24340911e151beadf2ab942187b653ec4cba80a873eae3b5dc66d5d3">
@@ -54038,7 +54037,7 @@
       </tuv>
     </tu>
     <tu tuid="f2b2e6f0599ae92294d5bdec0a69f98b37ffcbc45b619981c03244761b1d577a">
-      <prop type="x-ddtp-package">libgtk3-nocsd0</prop>
+      <prop type="x-ddtp-package">gtk3-nocsd</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Library to disable GTK client side decorations (transitional package)</seg>
@@ -57298,16 +57297,6 @@
         <seg>bibliotek för skrivning av arkiv i Performance Co-Pilot</seg>
       </tuv>
     </tu>
-    <tu tuid="d696f4ac3491d382827f722aab17f86ffb5bdd7a022e1f07893a01a0eafe3565">
-      <prop type="x-ddtp-package">libpcp-web1</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Performance Co-Pilot data import library</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>bibliotek för dataimport i Performance Co-Pilot</seg>
-      </tuv>
-    </tu>
     <tu tuid="c895b8c28fb09c9f3fdb74b68e48487b06a6caf3a3cb8a8ae8a08f11f412800e">
       <prop type="x-ddtp-package">libpcp-gui2</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -58679,16 +58668,6 @@
         <seg>Python-modul för övervakning av TCP-portstatus</seg>
       </tuv>
     </tu>
-    <tu tuid="d6c293bdcef458357c22fc6445851fca7fbe4a6dc1762f5c1ed95c2a4fb8ffb2">
-      <prop type="x-ddtp-package">python3-reportbug</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Python modules for interacting with bug tracking systems</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Python-moduler för att arbeta med felrapporteringssystem</seg>
-      </tuv>
-    </tu>
     <tu tuid="9bae40d85abded7012fc7b9b5eb623286b17d040ad0fe77e5de852ebb07e2b71">
       <prop type="x-ddtp-package">python3-qstylizer</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -59574,16 +59553,6 @@
         <seg>systemprogrammeringsspråket Rust</seg>
       </tuv>
     </tu>
-    <tu tuid="fb202c9128d08ca3e53d807e602c1033c653ee5ab71317448e6480241fd4e6ea">
-      <prop type="x-ddtp-package">libsdl2-2.0-0</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>SDL 2 binary compatibility library wrapping SDL 3</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Binärt kompatibilitetsbibliotek för SDL 2 under SDL 3</seg>
-      </tuv>
-    </tu>
     <tu tuid="52d0c3952aad2f4fe536766d409cfee8473bedd4f8af9359bc6a93f62c4abe58">
       <prop type="x-ddtp-package">libsepol2</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -60258,16 +60227,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Dela din terminal via webben</seg>
-      </tuv>
-    </tu>
-    <tu tuid="a83bf8b4686c49343fe95f2bb9bcde1337e3bf5b60cdc07d71e594ac70755861">
-      <prop type="x-ddtp-package">libpython3.14</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Shared Python runtime library (version 3.14)</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>delat Python-körbibliotek (version 3.14)</seg>
       </tuv>
     </tu>
     <tu tuid="684a88c93d83241b858e8dac299ff810fecb14be044066addb19c45c72451cf2">
@@ -61316,6 +61275,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Tcl (the Tool Command Language) v8.6 – skal</seg>
+      </tuv>
+    </tu>
+    <tu tuid="fc8a88f10af87eeeda6e74b85f07ebc2af42f31348ce7c7d2bbc9cdff5d9ff96">
+      <prop type="x-ddtp-package">texlive</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>TeX Live: A decent selection of the TeX Live packages</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>TeX Live: Ett bra urval av TeX Live-paket</seg>
       </tuv>
     </tu>
     <tu tuid="f889eb65d3afad984299d43342efdc099e45af47f24ec60ec9420da26dc3ee90">
@@ -64840,6 +64809,16 @@
         <seg>klassisk UNIX-radredigerare</seg>
       </tuv>
     </tu>
+    <tu tuid="d063db8233e7077994b2af1bd4b0b2f9e2118caf26fb2d700e68a3e789475e93">
+      <prop type="x-ddtp-package">libxmlrpc-lite-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>client and server implementation of the XML-RPC protocol</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>klient- och serverimplementering av XML-RPC-protokollet</seg>
+      </tuv>
+    </tu>
     <tu tuid="5d3f3904b8b0d92ec98382f2555b224e2a54367142104e179c7e701830165369">
       <prop type="x-ddtp-package">python3-lazr.restfulclient</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -65640,6 +65619,16 @@
         <seg>Skapa projekt från projektmallar (Python 3-modul)</seg>
       </tuv>
     </tu>
+    <tu tuid="37f5bab4f8fb0bac61f4b4386a66e179fb0300ba4c97b4094d5e6f770c0bc395">
+      <prop type="x-ddtp-package">libnetcdf-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>creation, access, and sharing of scientific data</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skapande, tillgång och utbyte av vetenskapliga data</seg>
+      </tuv>
+    </tu>
     <tu tuid="cf3f802dbfc4f0038ebab4f3578ef1493d9e3a30140737b4126b79474ce0717f">
       <prop type="x-ddtp-package">toil</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -66234,6 +66223,16 @@
         <seg>Parser för utökade bildskärmsidentifieringsdata (EDID)</seg>
       </tuv>
     </tu>
+    <tu tuid="ce99cef4d6370fa75312b449564d8284572c2cfc90877c76bbe3750114d14e8e">
+      <prop type="x-ddtp-package">libdbix-class-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>extensible and flexible object &lt;-&gt; relational mapper</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>utbyggbar och flexibel objekt &lt;-&gt; -relationsmappare</seg>
+      </tuv>
+    </tu>
     <tu tuid="fac8014999a779b54388fefd52e01f8c17daa3c11ddcd9dacff8f3ad7fdd7dd4">
       <prop type="x-ddtp-package">libmatroska7</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -66475,7 +66474,7 @@
       </tuv>
     </tu>
     <tu tuid="a4d16cd5e62bbb78d6f2893804176520a7413eda7459c9aaa96a6325013da5ed">
-      <prop type="x-ddtp-package">libfm-qt6-17</prop>
+      <prop type="x-ddtp-package">libfm-qt6-18</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>file management support for pcmanfm-qt</seg>
@@ -66677,6 +66676,16 @@
  missbrukskontakter på de berörda platserna eller till
  CERT-samordningscentraler. Slutligen kan det också köras som en tjänst och
  rapportera avvikelser eller starta motåtgärder.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="69fa9b39114deb24b5335d6013fbb15380c6f937f5bfc7613f604a0d1acd3446">
+      <prop type="x-ddtp-package">python3-h5py</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>general-purpose Python interface to hdf5</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Allmänt Python-gränssnitt till hdf5</seg>
       </tuv>
     </tu>
     <tu tuid="bfcfaeb56c8cb84cc28565a1f51445cec7eb3ca93cb71aa9b6865ad6d3d4eefe">
@@ -70907,16 +70916,6 @@
         <seg>QtQuick-komponenter för mobilt bruk – privata layouter</seg>
       </tuv>
     </tu>
-    <tu tuid="88b3eaa212feb88eb67a4a6b7a2cadfd943688c4d9fa9a4f0900562101786297">
-      <prop type="x-ddtp-package">libkirigamitemplates6</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>set of QtQuick components targeted for mobile use - templates</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>QtQuick-komponenter för mobilt bruk – mallar</seg>
-      </tuv>
-    </tu>
     <tu tuid="0041d687a23a0658b33266a4cc1b821c8db9b0e930206383c5a19739364cccb1">
       <prop type="x-ddtp-package">joystick</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -70995,16 +70994,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Delat bibliotek för in- och utmatning av FITS-filer</seg>
-      </tuv>
-    </tu>
-    <tu tuid="1f129a7f18392df69ad91814db8051e68828becd93a7986029c4bee99dbdc0d8">
-      <prop type="x-ddtp-package">libfcgi0t64</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>shared library of FastCGI</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Delat bibliotek för FastCGI</seg>
       </tuv>
     </tu>
     <tu tuid="28bc68098def5a765d54a9d95ba29f0af845b8a634b3e0e024468af4e6996e56">
@@ -72236,16 +72225,6 @@
         <seg>använd SOCKS-kompatibla program med Tor (bibliotek)</seg>
       </tuv>
     </tu>
-    <tu tuid="b3574273807b108f2c8562d8e1567a6def4607b974aaacec4ec42fed474105f1">
-      <prop type="x-ddtp-package">layer-shell-qt</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>use the Wayland wl-layer-shell protocol - plugin</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>använd Waylands wl-layer-shell-protokoll – insticksmodul</seg>
-      </tuv>
-    </tu>
     <tu tuid="8f0fe33f40d2f724c098d021448d71dc8f97a94b870fcd02fad2c88c449b308b">
       <prop type="x-ddtp-package">liblayershellqtinterface6</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -72614,16 +72593,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Virtualiseringsdemon – konfigurationsfiler (standardnätverk)</seg>
-      </tuv>
-    </tu>
-    <tu tuid="ecdb7a17d9e2ec3412413753753dd1fb1274db1cf3f046b2fd455944934b4939">
-      <prop type="x-ddtp-package">libvirt-daemon-lock</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>virtualization daemon - locking daemon</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Virtualiseringsdemon – låsdemon</seg>
       </tuv>
     </tu>
     <tu tuid="4ae77a8248f0786b110f251835f2df155efa6f4c52a344a546e7f140a24e75a2">
