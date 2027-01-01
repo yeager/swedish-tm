@@ -371,6 +371,37 @@
   Det här paketet installerar delade bibliotek.</seg>
       </tuv>
     </tu>
+    <tu tuid="aaeccd46628790887ab440a86173c1430d2c134b03ba12c370ea03abc6fe9c4b">
+      <prop type="x-ddtp-package">busybox</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> BusyBox combines tiny versions of many common UNIX utilities into a single
+ small executable. It provides minimalist replacements for the most common
+ utilities you would usually find on your desktop system (i.e., ls, cp, mv,
+ mount, tar, etc.). The utilities in BusyBox generally have fewer options than
+ their full-featured GNU cousins; however, the options that are included
+ provide the expected functionality and behave very much like their GNU
+ counterparts.
+ .
+ This package installs the BusyBox binary but does not install
+ symlinks for any of the supported utilities. Some of the utilities
+ can be used in the system by installing the busybox-syslogd,
+ udhcpc or udhcpd packages.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  BusyBox samlar små versioner av många vanliga UNIX-verktyg i en enda liten
+  körbar fil. Det ger enkla ersättningar för de vanligaste verktygen på ett
+  skrivbordssystem, till exempel ls, cp, mv, mount och tar. Verktygen i BusyBox
+  har i allmänhet färre alternativ än GNU:s fullständiga motsvarigheter. De
+  alternativ som ingår ger dock den förväntade funktionaliteten och fungerar i
+  stort sett som GNU-varianterna.
+  .
+  Det här paketet installerar BusyBox-binärfilen utan att skapa symlänkar för de
+  verktyg som stöds. Vissa av verktygen kan användas i systemet genom att
+  installera paketen busybox-syslogd, udhcpc eller udhcpd.</seg>
+      </tuv>
+    </tu>
     <tu tuid="8a452c92990a3f2a95c746df43137ab64c658267eec46d56cfdff11305ac7ff7">
       <prop type="x-ddtp-package">libedit2</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -2766,6 +2797,39 @@
   grundläggande bearbetning av alla Vorbis-I-ljudströmmar.</seg>
       </tuv>
     </tu>
+    <tu tuid="5aa1e05d0d642c0158f9da24243a0a88174f2e41df6ad9b3fb7ed4caaef2a503">
+      <prop type="x-ddtp-package">packagekit</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> PackageKit allows performing simple software management tasks over a DBus
+ interface e.g. refreshing the cache, updating, installing and removing
+ software packages or searching for multimedia codecs and file handlers.
+ .
+ The work is done by backends which make use of the package manager shipped by
+ the corresponding distribution. PackageKit is not meant to replace
+ advanced tools like Synaptic.
+ .
+ Its main benefits are:
+  - Unified developer and user interface on many distributions
+  - Fine-grained permission control via PolicyKit
+  - On-demand installation of missing system components</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  PackageKit gör det möjligt att utföra enkla programvaruhanteringsuppgifter via
+  ett D-Bus-gränssnitt, till exempel uppdatera cachen, uppdatera, installera och
+  ta bort programvarupaket eller söka efter multimediekodekar och filhanterare.
+  .
+  Arbetet utförs av bakändar som använder pakethanteraren i respektive
+  distribution. PackageKit är inte avsett att ersätta avancerade verktyg som
+  Synaptic.
+  .
+  De främsta fördelarna är:
+  * Enhetligt utvecklar- och användargränssnitt i många distributioner
+  * Detaljerad behörighetskontroll via PolicyKit
+  * Installation av saknade systemkomponenter vid behov</seg>
+      </tuv>
+    </tu>
     <tu tuid="8e78a29b8032005f4cbc8b2dd563d3dbd052bcd8738973cd5c2b1c88a875cfc6">
       <prop type="x-ddtp-package">libpackagekit-glib2-18</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -3105,6 +3169,36 @@
   * desktop-file-install installerar en skrivbordsfil och bearbetar den på vägen</seg>
       </tuv>
     </tu>
+    <tu tuid="424d34b01462a7be6b7d778a28459dd8f9fbdbd672527717a4c4e3d3e6641868">
+      <prop type="x-ddtp-package">speech-dispatcher</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> Speech Dispatcher provides a device independent layer for speech synthesis.
+ It supports various software and hardware speech synthesizers as
+ backends and provides a generic layer for synthesizing speech and
+ playing back PCM data via those different backends to applications.
+ .
+ Various high level concepts like enqueueing vs. interrupting speech and
+ application specific user configurations are implemented in a device
+ independent way, therefore freeing the application programmer from
+ having to yet again reinvent the wheel.
+ .
+ This package contains Speech Dispatcher itself.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Speech Dispatcher tillhandahåller ett enhetsoberoende lager för talsyntes. Det
+  stöder olika program- och maskinvarubaserade talsynteser som bakändar och ger
+  program ett gemensamt lager för att syntetisera tal och spela upp PCM-data via
+  dessa.
+  .
+  Olika övergripande funktioner, som att köa eller avbryta tal och
+  användarkonfigurationer för enskilda program, implementeras enhetsoberoende.
+  Därmed slipper programutvecklaren uppfinna hjulet på nytt.
+  .
+  Det här paketet innehåller själva Speech Dispatcher.</seg>
+      </tuv>
+    </tu>
     <tu tuid="b83f96072d5613512c67bdcd00bc5dc8bc606733b40b0b4b77457154582a1c95">
       <prop type="x-ddtp-package">libspeechd2</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -3134,6 +3228,37 @@
   .
   Det här paketet innehåller ett delat bibliotek som behövs av C-program som
   länkas till det.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a02cbf8579ba65b3b742d98d87dde918f82d2a909507d1954d566a145de9e9ef">
+      <prop type="x-ddtp-package">speech-dispatcher-audio-plugins</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> Speech Dispatcher provides a device independent layer for speech synthesis.
+ It supports various software and hardware speech synthesizers as
+ backends and provides a generic layer for synthesizing speech and
+ playing back PCM data via those different backends to applications.
+ .
+ Various high level concepts like enqueueing vs. interrupting speech and
+ application specific user configurations are implemented in a device
+ independent way, therefore freeing the application programmer from
+ having to yet again reinvent the wheel.
+ .
+ This package contains all the speech-dispatcher audio output plugins.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Speech Dispatcher tillhandahåller ett enhetsoberoende lager för talsyntes. Det
+  stöder olika program- och maskinvarubaserade talsynteser som bakändar och ger
+  program ett gemensamt lager för att syntetisera tal och spela upp PCM-data via
+  dessa.
+  .
+  Olika övergripande funktioner, som att köa eller avbryta tal och
+  användarkonfigurationer för enskilda program, implementeras enhetsoberoende.
+  Därmed slipper programutvecklaren uppfinna hjulet på nytt.
+  .
+  Det här paketet innehåller alla insticksmoduler för ljudutmatning till
+  speech-dispatcher.</seg>
       </tuv>
     </tu>
     <tu tuid="5690ed9c42bdd9a11680a42c5bbb21198393f783a7099903fd7c6452d99ba97c">
@@ -4976,6 +5101,24 @@
   En utförlig lista över funktionerna finns i paketbeskrivningen för libbsd-dev.</seg>
       </tuv>
     </tu>
+    <tu tuid="2a37cfd19270decf3d23bc36754de1af2a06d476468b84f1c22afac35427b06d">
+      <prop type="x-ddtp-package">libsharpyuv0</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This library provides the function to convert RGB to YUV420 using
+ a downsampling algorithm that minimizes artefacts caused by chroma
+ subsampling.
+ .
+ This package provides the shared library files.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Det här biblioteket kan konvertera RGB till YUV420 med en nedsamplingsalgoritm
+  som minimerar artefakter orsakade av kromsubsampling.
+  .
+  Det här paketet tillhandahåller de delade biblioteksfilerna.</seg>
+      </tuv>
+    </tu>
     <tu tuid="642040f017f1c7b23902470bd48f9bbe110eaf656b70d837b30d993170bfc39f">
       <prop type="x-ddtp-package">kbd</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -6809,6 +6952,32 @@
         <seg>  Biblioteket för smart kolumnjustering används av verktygen i fdisk.</seg>
       </tuv>
     </tu>
+    <tu tuid="4b6d5eaa3b7bb77663bc4b470a293df2a416045fb531aef2790d9cb1b321978b">
+      <prop type="x-ddtp-package">libgl1-mesa-dri</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This version of Mesa provides GLX and DRI capabilities: it is capable of
+ both direct and indirect rendering.  For direct rendering, it can use DRI
+ modules from the libgl1-mesa-dri package to accelerate drawing.
+ .
+ This package does not include the OpenGL library itself, only the DRI
+ modules for accelerating direct rendering.
+ .
+ For a complete description of Mesa, please look at the
+ libglx-mesa0 package.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Den här versionen av Mesa har stöd för GLX och DRI och kan rendera både direkt
+  och indirekt. För direkt rendering kan den använda DRI-moduler från paketet
+  libgl1-mesa-dri för att accelerera uppritningen.
+  .
+  Det här paketet innehåller inte själva OpenGL-biblioteket, utan endast
+  DRI-modulerna för att accelerera direkt rendering.
+  .
+  För en fullständig beskrivning av Mesa, se paketet libglx-mesa0.</seg>
+      </tuv>
+    </tu>
     <tu tuid="27623dd8c72ae7aa80f367ec83b18dca85e2af9e6628bcc422cc3b335bbd5186">
       <prop type="x-ddtp-package">libva-drm2</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -7223,6 +7392,32 @@
   dirmngr används för nätverksåtkomst av bland annat gpg, gpgsm och
   dirmngr-client. Utan detta paket fungerar inte de delar av GnuPG som försöker
   kommunicera över nätverket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="10878f4bb9af3495b8fe752e11ee2f043091ab9a4f1e88c09bee101ccb61f1fa">
+      <prop type="x-ddtp-package">libdotconf0</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> dot.conf is a simple-to-use and powerful configuration-file parser
+ library written in C. The configuration files created for dot.conf
+ look very similar to those used by the Apache Webserver. Even
+ Container-Directives known from httpd.conf can easily be used in the
+ exact same manner as for Apache-Modules. It supports various types of
+ arguments, dynamically loadable modules that create their own
+ configuration options on-the-fly, a here-documents feature to pass
+ very long ARG_STR data to your app, and on-the-fly inclusion of
+ additional config files.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  dot.conf är ett lättanvänt och kraftfullt bibliotek för tolkning av
+  konfigurationsfiler, skrivet i C. Konfigurationsfiler för dot.conf liknar dem
+  som Apache-webbservern använder. Även behållardirektiv från httpd.conf kan
+  användas på samma sätt som för Apache-moduler. Biblioteket stöder olika typer
+  av argument, dynamiskt laddningsbara moduler som skapar egna
+  konfigurationsalternativ vid körning, here-dokument för att skicka mycket
+  långa ARG_STR-data till programmet och inkludering av ytterligare
+  konfigurationsfiler vid körning.</seg>
       </tuv>
     </tu>
     <tu tuid="3d3aeb44aa017c50d73cb5cb4e4ec36fc480669bcb300a4b306f87481c7322b6">
@@ -8076,6 +8271,23 @@
   använder libpng.</seg>
       </tuv>
     </tu>
+    <tu tuid="9be59836fa6a75251b5cd62136d9f522daa5726577e4abf0e279e2ca58b6de7b">
+      <prop type="x-ddtp-package">libproxy1v5</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libproxy is a lightweight library which makes it easy to develop
+ applications proxy-aware with a simple and stable API.
+ .
+ This package contains the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libproxy är ett litet bibliotek som gör det enkelt att ge program stöd för
+  proxy via ett enkelt och stabilt API.
+  .
+  Det här paketet innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="4d485dce162f66fac11661f05dce1155d34355ea404611b77920bcf803c7cd04">
       <prop type="x-ddtp-package">libsamplerate0</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -8886,6 +9098,28 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Gemensamma filer för GLib-biblioteket</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2a48d7066c0743baadfb48da720dfae036e0d20a177481a4fa4c4d45d1bf8dd5">
+      <prop type="x-ddtp-package">speech-dispatcher</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Common interface to speech synthesizers</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gemensamt gränssnitt till talsynteser</seg>
+      </tuv>
+    </tu>
+    <tu tuid="dff07980e86194bc259cbe5b97813d93d38a7c0f435ad0308f676687ce920d51">
+      <prop type="x-ddtp-package">libdotconf0</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Configuration file parser library - runtime files</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>bibliotek för tolkning av konfigurationsfiler – körningsfiler</seg>
       </tuv>
     </tu>
     <tu tuid="96f9c2b06688d3097193ec59ff06a019fbb7b7b429b8c426f6713b53b5c0dfa9">
@@ -9801,6 +10035,17 @@
         <seg>Bibliotek för läsning och skrivning av ljudfiler</seg>
       </tuv>
     </tu>
+    <tu tuid="f82c16a3ebb1f35f12d88a55e56446e5f6eb6588eef1ff8e9132e53e865f06a4">
+      <prop type="x-ddtp-package">libsharpyuv0</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Library for sharp RGB to YUV conversion</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>bibliotek för RGB-till-YUV-konvertering med skarpa färgövergångar</seg>
+      </tuv>
+    </tu>
     <tu tuid="8940122529e46e6d54cc1fbb43a8e335cf05f6c239c8faa9260f265905f44d7c">
       <prop type="x-ddtp-package">libbluetooth3</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -10307,6 +10552,17 @@
         <seg>ger utvalda användare begränsade administratörsrättigheter</seg>
       </tuv>
     </tu>
+    <tu tuid="4393344ecf473c6d4d2744fd3e038a1ad845923d3b8c56f7f54cf51f4af604fc">
+      <prop type="x-ddtp-package">packagekit</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Provides a package management service</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tillhandahåller en pakethanteringstjänst</seg>
+      </tuv>
+    </tu>
     <tu tuid="1c546c59b066fca618d32f542c96a961a95b5276a0a0aab9a7e84e5f5df039b3">
       <prop type="x-ddtp-package">libmbim-proxy</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -10494,6 +10750,17 @@
         <seg>verktyg för SSL och TLS – kryptografiska funktioner</seg>
       </tuv>
     </tu>
+    <tu tuid="b7a310ae5e6421142c8e68a3875cc8d426f20e7f4824662bc363f078b1b6e8eb">
+      <prop type="x-ddtp-package">speech-dispatcher-audio-plugins</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Speech Dispatcher: Audio output plugins</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Speech Dispatcher: insticksmoduler för ljudutmatning</seg>
+      </tuv>
+    </tu>
     <tu tuid="9af95e539154b9bc03dbcc316aadb2f84719c79d922734c9024e46768072c9d4">
       <prop type="x-ddtp-package">libspeechd2</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -10580,6 +10847,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>bibliotek för stöd för thailändska</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a8cac0f1e6fbb94005a447e0a4261de4769de28c66a5001fc3fcc50af6401251">
+      <prop type="x-ddtp-package">busybox</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Tiny utilities for small and embedded systems</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>små verktyg för små och inbyggda system</seg>
       </tuv>
     </tu>
     <tu tuid="a36d9168561624e8535f1f05461fcf55b0a8f3356b7b08d8b74f36895cfae8e7">
@@ -11264,6 +11542,17 @@
         <seg>bibliotek för ljudextrahering från cd-skivor</seg>
       </tuv>
     </tu>
+    <tu tuid="6c0151b90b088b3d6401de83a5739fe6aa5cefd22597ba2a92682fc9c938cd9d">
+      <prop type="x-ddtp-package">libproxy1v5</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>automatic proxy configuration management library (shared)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för automatisk hantering av proxykonfiguration (delat)</seg>
+      </tuv>
+    </tu>
     <tu tuid="91dc38bf3ed998c8a0631b50facaec60f86a84e2d822dbe39b8af803788aa76c">
       <prop type="x-ddtp-package">bsdutils</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -11592,6 +11881,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>fri EGL-implementation – bibliotek från Mesa</seg>
+      </tuv>
+    </tu>
+    <tu tuid="097d54f5a2d1dda99a55c8c07231c851006a519ff55cb95452d40cef1198b5b2">
+      <prop type="x-ddtp-package">libgl1-mesa-dri</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>free implementation of the OpenGL API -- DRI modules</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Fri implementation av OpenGL-API:t – DRI-moduler</seg>
       </tuv>
     </tu>
     <tu tuid="ff4b48cca7d78acac61bdb1380a42d918417aa7d75afb9c7be316c9d66a8cf83">
