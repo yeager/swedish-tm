@@ -736,6 +736,33 @@
  installera binärpaketet libgdbm-compat-dev.</seg>
       </tuv>
     </tu>
+    <tu tuid="6eebc562c32e2566b205cad8a39f5812ccc1d1b409b61bd607756da7db14ee50">
+      <prop type="x-ddtp-package">libgdbm-compat4t64</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> GNU dbm ('gdbm') is a library of database functions that use extendible
+ hashing and works similarly to the standard UNIX 'dbm' functions.
+ .
+ The basic use of 'gdbm' is to store key/data pairs in a data file, thus
+ providing a persistent version of the 'dictionary' Abstract Data Type
+ ('hash' to perl programmers).
+ This package includes library files, required to run old programs,
+ that use legacy 'dbm' interface. For new programs, please use modern
+ interface, provided by libgdbm6t64 and libgdbm-dev.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GNU dbm (gdbm) är ett bibliotek med databasfunktioner som använder
+ utökningsbar hashning och fungerar på liknande sätt som standardfunktionerna
+ dbm i UNIX.
+ .
+ Den grundläggande användningen av gdbm är att lagra nyckel/värde-par i en
+ datafil och därmed tillhandahålla en beständig version av den abstrakta
+ datatypen ordbok (hash för Perl-programmerare). Detta paket innehåller
+ biblioteksfiler som krävs för att köra äldre program som använder det gamla
+ dbm-gränssnittet. För nya program bör det moderna gränssnittet i libgdbm6t64
+ och libgdbm-dev användas.</seg>
+      </tuv>
+    </tu>
     <tu tuid="81d97942fe8af14b7fd9b4888567ae3d6edd043377577fbc2b0b62dbe79b0af5">
       <prop type="x-ddtp-package">libx32gomp1</prop>
       <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
@@ -2637,6 +2664,32 @@
  skilts ut för att minska paketets storlek något.</seg>
       </tuv>
     </tu>
+    <tu tuid="5802f13ec77d25ab6138b87649071f2513e7a52b1a6ffd02fe3237829f8c36f2">
+      <prop type="x-ddtp-package">roundcube-core</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> RoundCube Webmail is a browser-based multilingual IMAP client with an
+ application-like user interface. It provides full functionality
+ expected from an e-mail client, including MIME support, address book,
+ folder manipulation and message filters.
+ .
+ The user interface is fully skinnable using XHTML and CSS 2.
+ .
+ This package provides the core code for roundcube. You should install
+ it along with one of the roundcube database metapackages.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> RoundCube Webmail är en webbläsare-baserad flerspråkig IMAP-klient med ett
+ program-liknande användargränssnitt. Det ger full funktionalitet som förväntas
+ från en e-postklient, inklusive MIME-stöd, adressbok, mappmanipulering och
+ meddelandefilter.
+ .
+ Användargränssnittet är helt skinnable med XHTML och CSS 2.
+ .
+ Det här paketet tillhandahåller kärnkoden för roundcube. Du bör installera den
+ tillsammans med en av roundcube databasmetapaket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="e89ab3db6a0e19d8daddb0333a541dac3172baacfea39a7cf903d2c25719ea6d">
       <prop type="x-ddtp-package">rwhod</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -2750,6 +2803,49 @@
  standard i QQC2-baserade appar på Plasma-skrivbordet.</seg>
       </tuv>
     </tu>
+    <tu tuid="27c9ede6f22631d005191344ccd1466b56ab037bbd0c49b5e815bb1d62d561dd">
+      <prop type="x-ddtp-package">libjs-d3-format</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Sometimes JavaScript doesn’t display numbers the way you expect. For example,
+ printing tenths with a naive simple loop might give you 0, 0.1, 0.2,
+ 0.30000000000000004, 0.4, 0.5, 0.6000000000000001, 0.7000000000000001, 0.8,
+ 0.9 - welcome to binary floating point!
+ .
+ Yet rounding error is not the only reason to customize number formatting. A
+ table of numbers should be formatted consistently for comparison; above, 0.0
+ would be better than 0. Large numbers should have grouped digits (e.g.,
+ 42,000) or be in scientific or metric notation (4.2e+4, 42k). Currencies
+ should have fixed precision ($3.50). Reported numerical results should be
+ rounded to significant digits (4021 becomes 4000). Number formats should
+ appropriate to the reader’s locale (42.000,00 or 42,000.00). The list goes on.
+ .
+ Formatting numbers for human consumption is the purpose of d3-format, which is
+ modeled after Python 3’s format specification mini-language (PEP 3101).
+ .
+ This package contains the plain JS library as well as a minified version.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ibland visar JavaScript inte tal som man förväntar sig. Om man skriver ut
+ tiondelar i en naiv enkel loop kan man exempelvis få 0, 0.1, 0.2,
+ 0.30000000000000004, 0.4, 0.5, 0.6000000000000001, 0.7000000000000001, 0.8,
+ 0.9. Välkommen till binär flyttalsaritmetik!
+ .
+ Avrundningsfel är dock inte det enda skälet att anpassa talformatering. En
+ tabell med tal bör formateras enhetligt för jämförelse. I exemplet ovan vore
+ 0.0 bättre än 0. Stora tal bör ha grupperade siffror (till exempel 42,000)
+ eller anges i vetenskaplig notation eller metriskt (4.2e+4, 42k). Valutor bör
+ ha fast precision ($3.50). Rapporterade numeriska resultat bör avrundas till
+ signifikanta siffror (4021 blir 4000). Talformat bör passa läsarens
+ lokalinställningar (42.000,00 eller 42,000.00). Exemplen kan göras fler.
+ .
+ Att formatera tal för mänskliga läsare är syftet med d3-format, som är
+ modellerat efter det lilla språket för formatspecifikationer i Python 3 (PEP
+ 3101).
+ .
+ Detta paket innehåller det vanliga JS-biblioteket samt en minifierad version.</seg>
+      </tuv>
+    </tu>
     <tu tuid="359c78570a1743cfe2bbc684a49d3671ba4aa0d54adf27d8ae8c5c563683776f">
       <prop type="x-ddtp-package">librust-text2rrule-dev</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -2847,6 +2943,20 @@
  lågnivåinformation från teckensnittsfiler.
  .
  Detta paket innehåller version 2 av biblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5c692411d479abc9788a77bf62ca1a3869996ea790d3defd8484815bd70664f8">
+      <prop type="x-ddtp-package">libcollada-dom2.5-dp0</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The COLLADA Document Object Model (DOM) is an application programming
+ interface (API) that provides a C++ object representation of a COLLADA XML
+ instance document.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> COLLADA Document Object Model (DOM) är ett
+ applikationsprogrammeringsgränssnitt (API) som tillhandahåller en
+ C++-objektrepresentation av ett COLLADA XML-instansdokument.</seg>
       </tuv>
     </tu>
     <tu tuid="90ad3cf87c1eb033caa407e252caa5c1257921171d1ff12aadbfeef406ac3e54">
@@ -3559,6 +3669,21 @@
  C++-korskompilator för amd64-arkitekturen.</seg>
       </tuv>
     </tu>
+    <tu tuid="2e6dfc897d68505a980c6e33f7e6a6aac80b6725f636f2408861f8fde168a522">
+      <prop type="x-ddtp-package">g++-13-aarch64-linux-gnu</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This is the GNU C++ compiler, a fairly portable optimizing compiler for C++.
+ .
+ This package contains C++ cross-compiler for aarch64-linux-gnu architecture.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är GNU:s C++-kompilator, en tämligen portabel optimerande kompilator för
+ C++.
+ .
+ Detta paket innehåller en C++-korskompilator för aarch64-linux-gnu.</seg>
+      </tuv>
+    </tu>
     <tu tuid="463690ce5cfaa35e496db210004abf3dc58db2069aa6f1fb500c5424bf3d2d61">
       <prop type="x-ddtp-package">g++-15-x86-64-linux-gnu</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -4165,6 +4290,20 @@
  olika kodningar, kartor som definierar standardteckenuppsättningar för
  textprogram och reservtabeller som gör det möjligt att approximera en
  otillgänglig teckenform med en annan teckenform i det aktuella typsnittet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="fd4ae013590469dd1de6f8927efe49f897c765e7369010575079bf0ebca9851d">
+      <prop type="x-ddtp-package">linux-libc-dev-alpha-cross</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package provides userspaces headers from the Linux kernel.  These
+ files are used by the installed headers for GNU libc and other system
+ libraries.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket tillhandahåller rubrikfiler för användarrymden från Linux-kärnan.
+ Filerna används av de installerade rubrikfilerna för GNU libc och andra
+ systembibliotek.</seg>
       </tuv>
     </tu>
     <tu tuid="1e343b97b2a22723e7d1bc1dd8a8fe3f8a6de27c4a54cc2b1eeb6e9770f1c2bb">
@@ -43170,6 +43309,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
         <seg>Kommandoradsoperatorer för analys av netCDF-filer</seg>
       </tuv>
     </tu>
+    <tu tuid="ba9e5068742a12bbcad2ce400ca881bb644a5cbeff13bcb3f5a37568a6313d5a">
+      <prop type="x-ddtp-package">php-console-getopt</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Command-line option parser</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kommandoradsoptionparser</seg>
+      </tuv>
+    </tu>
     <tu tuid="486febda656946b17b20452456896841a8caf7683487b75fe1a55806776e1497">
       <prop type="x-ddtp-package">node-nopt</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -72348,6 +72497,22 @@ Detta paket innehåller insticksmodulerna för Audacious.
  Detta paket innehåller lokalisering av Firefox ESR i Galiciska.</seg>
       </tuv>
     </tu>
+    <tu tuid="77c533175d9336bbb6fa29950c73e4f89193e01363f553a763c7358b17ac660b">
+      <prop type="x-ddtp-package">firefox-esr-l10n-gn</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Firefox ESR is a powerful, extensible web browser with support for modern
+ web application technologies.
+ .
+ This package contains the localization of Firefox ESR in Guarani.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Firefox ESR är en kraftfull, extensibel webbläsare med stöd för moderna
+ webbapplikationsteknologier.
+ .
+ Detta paket innehåller lokalisering av Firefox ESR i Guarani.</seg>
+      </tuv>
+    </tu>
     <tu tuid="c42c9f056ddcca7b735bf2cc46509cac3b46234de104ab28e86188b06fbf478c">
       <prop type="x-ddtp-package">firefox-esr-l10n-gu-in</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -72844,6 +73009,22 @@ Detta paket innehåller insticksmodulerna för Audacious.
  för webbprogram.
  .
  Detta paket innehåller den ryska lokaliseringen av Firefox ESR.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0530255833a2f933463eb63d591323d48c3ba1e8eafd9b7a85d8f05882db81e4">
+      <prop type="x-ddtp-package">firefox-esr-l10n-sat</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Firefox ESR is a powerful, extensible web browser with support for modern
+ web application technologies.
+ .
+ This package contains the localization of Firefox ESR in Santali.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Firefox ESR är en kraftfull, extensibel webbläsare med stöd för moderna
+ webbapplikationer.
+ .
+ Detta paket innehåller lokalisering av Firefox ESR i Santali.</seg>
       </tuv>
     </tu>
     <tu tuid="3b204f1617b383e40dbd9839f59e20aff4f988f2c81b154a5d1c382afa107b63">
@@ -74038,6 +74219,28 @@ Detta paket innehåller insticksmodulerna för Audacious.
  .
  Detta metapaket innehåller alla insticksprogram som kan användas med
  mupen64plus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="37c23edeaa46777669c86ff91b71338e9a8ae27acc825085a17b5afce4cd3178">
+      <prop type="x-ddtp-package">mupen64plus-rsp-all</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Flexible N64 Emulator for Linux that works with many ROMs that are publically
+ available. It consists of separate components to provide an user interface,
+ audio and graphics output, controller input, co-processor emulation and an
+ emulator core.
+ .
+ This metapackage includes all reality signal processor plugins usable with
+ mupen64plus.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Flexibel N64-emulator för Linux som fungerar med många ROM-skivor som är
+ allmänt tillgängliga. Den består av separata komponenter för att
+ tillhandahålla ett användargränssnitt, ljud- och grafikutgång,
+ styrenhetsinmatning, co-processoremulering och en emulatorkärna.
+ .
+ Denna metapaket innehåller alla reality signal processor-plugins som kan
+ användas med mupen64plus.</seg>
       </tuv>
     </tu>
     <tu tuid="1fc4e410d66e9db8d9ea42000c28931d7dba18a91a4cd2ff351ba04d5224134f">
@@ -76127,6 +76330,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
       </tuv>
       <tuv xml:lang="sv">
         <seg>Node.js-modul för läsbar talformatering</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c11522d9d9235db84cd0c0363088e510e06928d25e9fa89b755f8114cced9946">
+      <prop type="x-ddtp-package">libjs-d3-format</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Formatting numbers for human consumption - browser library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>formatering av tal för mänskliga läsare – webbläsarbibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="3b1ca905d2e1b6434d7450581e1f8199791015b292743af50245c6a4154e5905">
@@ -81550,6 +81763,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
         <seg>GNOME UPnP/DLNA-tjänster – GStreamer-insticksmodul för medieåtergivare</seg>
       </tuv>
     </tu>
+    <tu tuid="296740012b2b60a85cc1aec05d33d45c62ba855cae73295e87a74a65776f763a">
+      <prop type="x-ddtp-package">rygel-localsearch</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNOME UPnP/DLNA services - TinySPAQRL plugin</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNOME UPnP/DLNA-tjänster - Insticksprogram för TinySPAQRL</seg>
+      </tuv>
+    </tu>
     <tu tuid="7604eac5d32b1566406d506814a4749bc1c1e3a916ddce38342a7243d1a2c1d6">
       <prop type="x-ddtp-package">librygel-renderer-gst-2.8-0</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -82146,6 +82369,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
       </tuv>
       <tuv xml:lang="sv">
         <seg>GNU C++-kompilator för MinGW-w64, Win64/Win32</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a22c4a76c75510a0ca89280bf62de22bddb87c671f8737e7edf50de75f4c0583">
+      <prop type="x-ddtp-package">g++-13-aarch64-linux-gnu</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU C++ compiler for aarch64-linux-gnu architecture</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU C++-kompilator för arkitekturen aarch64-linux-gnu</seg>
       </tuv>
     </tu>
     <tu tuid="b823fafcfaa6377408a02334fe07dac1bee283116ab1d0e597bec1113d167f3b">
@@ -86565,6 +86798,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
         <seg>GNU dbm-databasrutiner (utvecklingsfiler)</seg>
       </tuv>
     </tu>
+    <tu tuid="db614079f78f54edd49a3d7f45b80511749a61b12cb939edaa8354d37bfafd42">
+      <prop type="x-ddtp-package">libgdbm-compat4t64</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU dbm database routines (legacy support runtime version) </seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU dbm-databasrutiner – körversion med stöd för äldre gränssnitt</seg>
+      </tuv>
+    </tu>
     <tu tuid="5cd1ef24077d00155010e46b158acf8d504f63603e1b8e8732b460b41a65446e">
       <prop type="x-ddtp-package">python3.14-gdbm</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -89262,6 +89505,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
         <seg>Gambas databas 2 tillgång gemensamma bibliotek</seg>
       </tuv>
     </tu>
+    <tu tuid="4a2ef7f4732c328c4109d996881b35d9f6608a6a89430e5b868dc4bc213f38bf">
+      <prop type="x-ddtp-package">gambas3-gb-db2-form</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Gambas database 2 bound controls</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gambas databas 2 bundna kontroller</seg>
+      </tuv>
+    </tu>
     <tu tuid="a16aaa8ec27313be33b2056882d0cb55c3465d547fad3b74bb1db1ce3d43412a">
       <prop type="x-ddtp-package">gambas3-gb-form-stock</prop>
       <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
@@ -89420,6 +89673,26 @@ Detta paket innehåller insticksmodulerna för Audacious.
  .
  Det här är en gambaskomponent som ger en allmän förhandsgranskning av utskrift
  och en utskriftsdialogruta.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ebd54cac7abf97af8f2fda59428b7af748d6e8a51b43f5ffb16653db82aeca7c">
+      <prop type="x-ddtp-package">gambas3-gb-db2-form</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Gambas is a free development environment based on a Basic interpreter
+ with object extensions, like Visual Basic(tm) (but it is NOT a clone!).
+ .
+ This is a native Gambas component that implements data bound controls.
+ It provides the following new controls: DataSource, DataBrowser,
+ DataView, DataControl and DataCombo.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Gambas är en fri utvecklingsmiljö baserad på en grundläggande tolk med
+ objektförlängningar, som Visual Basic (tm) (men det är INTE en klon!).
+ .
+ Detta är en inbyggd Gambas komponent som implementerar databundna kontroller.
+ Det ger följande nya kontroller: DataSource, DataBrowser, DataView,
+ DataControl och DataCombo.</seg>
       </tuv>
     </tu>
     <tu tuid="2e717c98a9bad361264c0a36da5eaddac90a5e076ff3072776cb1b97f1722a41">
@@ -96339,6 +96612,16 @@ Det finns dock några nya funktioner som fortfarande saknas i
  Detta paket innehåller delade bibliotek.</seg>
       </tuv>
     </tu>
+    <tu tuid="591b606fc73e1b3bd57232bd799a3ce083e706c2d5c0ae69219e96089529da3c">
+      <prop type="x-ddtp-package">firefox-esr-l10n-gn</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Guarani language package for Firefox ESR</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Guarani språkpaket för Firefox ESR</seg>
+      </tuv>
+    </tu>
     <tu tuid="271de1c7aa7928be80a37b3430fde345edc36183c6180fa50baa1963212749e2">
       <prop type="x-ddtp-package">libguard-perl</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -100234,6 +100517,16 @@ Det finns dock några nya funktioner som fortfarande saknas i
         <seg>Heimdal Kerberos - Kadmin serverbibliotek</seg>
       </tuv>
     </tu>
+    <tu tuid="fb286ee234d4d316102602f862a5e89cc2e64d164967af5ce56a2fda20f3388a">
+      <prop type="x-ddtp-package">heimdal-kdc</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Heimdal Kerberos - key distribution center (KDC)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Heimdal Kerberos - nyckeldistributionscenter (KDC)</seg>
+      </tuv>
+    </tu>
     <tu tuid="7b5905259cfcce475f6070b8bc0827e548e7c79d89ab4f85231f584fd87f891a">
       <prop type="x-ddtp-package">libkrb5-26t64-heimdal</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -100462,6 +100755,29 @@ Det finns dock några nya funktioner som fortfarande saknas i
  alla användare i systemet. Åtkomstkontroll görs med Unix-liknande rättigheter.
  Demonen kontrollerar åtkomsten vid alla operationer utifrån användarens UID
  och GID. Biljetterna förnyas så länge KDC:s policy tillåter det.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="643f6565b8da9a1430894d5ab137b61be8222e4e238e2de7f86117adb5b25112">
+      <prop type="x-ddtp-package">heimdal-kdc</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Heimdal is a free implementation of Kerberos 5 that aims to be
+ compatible with MIT Kerberos.
+ .
+ This package includes the KDC (key distribution center) server,
+ which is designed to run on a secure computer and keeps track
+ of users' passwords. This is done using the Kerberos protocol in
+ such a way that the server computers do not need to know the
+ passwords.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Heimdal är en fri implementation av Kerberos 5 som syftar till att vara
+ kompatibel med MIT Kerberos.
+ .
+ Paketet innehåller KDC- servern (key distribution center), som är utformad för
+ att köra på en säker dator och håller reda på användarnas lösenord. Det görs
+ med Kerberos- protokollet på ett sådant sätt att serverdatorerna inte behöver
+ känna till lösenorden.</seg>
       </tuv>
     </tu>
     <tu tuid="45f0bc46d7ccec9f8891f0b8968ad3c540437f04227d197e6f6d05537dd24dfd">
@@ -122028,6 +122344,20 @@ Detta paket innehåller utvecklingsfilerna.</seg>
  Wayland.</seg>
       </tuv>
     </tu>
+    <tu tuid="d3a114b53b8d90968c1d8c42bbdea84df1ebcd9b7d7efce416d09356c558fc30">
+      <prop type="x-ddtp-package">kst</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Kst is a fast real-time large-dataset viewing and plotting tool.
+ It has basic data analysis functionality, contains many powerful
+ built-in features and is expandable with plugins and extensions.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Kst är ett snabbt verktyg för visning och plottning av stora data i realtid.
+ Det har grundläggande funktioner för dataanalys, innehåller många kraftfulla
+ inbyggda funktioner och är expanderbart med insticksprogram och tillägg.</seg>
+      </tuv>
+    </tu>
     <tu tuid="ab6475545584eb101deb3ec6729c51739a3dc985f12e5a66f9a46a498a8d3e19">
       <prop type="x-ddtp-package">libkpim6tnef6</prop>
       <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
@@ -127733,6 +128063,16 @@ Detta paket innehåller utvecklingsfilerna.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek för att skriva XMPP-klienter - delat bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e59cf9028a906cf8e428b2a22ccb9f65eb0ba8e42ba4ac00a7157196dbfe656b">
+      <prop type="x-ddtp-package">librandombytes1</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Library generating fresh randomness - shared library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek som genererar ny slumpmässighet - delat bibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="8e4325a448ea88a6d42d420eb1feefd9cfa192fae122132a9dd261141cb75ad2">
@@ -134408,6 +134748,16 @@ Detta paket innehåller utvecklingsfilerna.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek för Linux-kärnans spårningshändelser (delat bibliotek)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2edc1d293a083fad6c932ad678d9fa38a1c9df5cabcc50151a1bdb6318cc7092">
+      <prop type="x-ddtp-package">linux-libc-dev-alpha-cross</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Linux support headers for userspace development (for cross-compiling)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Linux-stödrubriker för utveckling i användarrymden (för korskompilering)</seg>
       </tuv>
     </tu>
     <tu tuid="c3fdc95f8e279f75216d1351360440becebe7713e72caf800290462062bff9ff">
@@ -207072,6 +207422,32 @@ Detta paket innehåller det delade biblioteket.</seg>
  lokalt från andra nätverksresurser (MediaServers) via GStreamer playbin2.</seg>
       </tuv>
     </tu>
+    <tu tuid="d2b04ac84f761a271f433c05990fe5433ce4e79230a650f89016f8e7c010d5bd">
+      <prop type="x-ddtp-package">rygel-localsearch</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Rygel is a home media solution that allows you to easily share audio, video
+ and pictures, and control of media player on your home network. In technical
+ terms it is both a UPnP AV MediaServer and MediaRenderer implemented through
+ a plug-in mechanism. Interoperability with other devices in the market is
+ achieved by conformance to very strict requirements of DLNA and on the fly
+ conversion of media to format that client devices are capable of handling.
+ .
+ This package provides a MediaServer plugin that exports user's media
+ contents to TinySPARQL for use in localsearch.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Rygel är en hemmedielösning som gör att du enkelt kan dela ljud, video och
+ bilder och styra mediaspelare på ditt hemnätverk. I tekniska termer är det
+ både en UPnP AV MediaServer och MediaRenderer implementeras genom en plug-in
+ mekanism. Interoperabilitet med andra enheter på marknaden uppnås genom att
+ uppfylla mycket strikta krav DLNA och på flugan omvandling av media för att
+ format som klientenheter kan hantera.
+ .
+ Detta paket ger en MediaServer plugin som exporterar användarens medieinnehåll
+ till TinySPARQL för användning i lokalsök.</seg>
+      </tuv>
+    </tu>
     <tu tuid="361e7be9453eca9cdf4c0ddd0b7670befe891b934f464309aa655cfa2ff6dd2f">
       <prop type="x-ddtp-package">libslang2-dev</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -210191,6 +210567,16 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>sans-serif-typsnitt för CJK baserat på Droid</seg>
+      </tuv>
+    </tu>
+    <tu tuid="247d56be661c6b8fc776e95d4bae4eb787f42afc607496b8a4d28904a5b7191d">
+      <prop type="x-ddtp-package">firefox-esr-l10n-sat</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Santali language package for Firefox ESR</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Santali språkpaket för Firefox ESR</seg>
       </tuv>
     </tu>
     <tu tuid="95f6835a6783af1cde6da7a8da265fecdcf2558446869af5856fed19073f9584">
@@ -213469,6 +213855,16 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>delat körningsbibliotek för Python (version 3.15)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="10bafaba8d48eab98672523f80c4275bc166b3cf9fab62bd6ecd15bca5f2c322">
+      <prop type="x-ddtp-package">budgie-extras-common</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Shared component of budgie-extras applets</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Delad komponent i appletar för budgie-extra</seg>
       </tuv>
     </tu>
     <tu tuid="1bd53b51558cf1549539009dd9ca40f5d9c403952535a870076e1156f5a76fb8">
@@ -243137,6 +243533,28 @@ Detta paket innehåller det delade biblioteket.</seg>
  tillgängligt.</seg>
       </tuv>
     </tu>
+    <tu tuid="7dca417fa9fc622078fd9524ab1bf6bd9f5feb968c198a00c41e202950966d72">
+      <prop type="x-ddtp-package">soapyosmo-common0.8</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>The SoapyOsmo project provides SoapySDR hardware support modules using
+ drivers in gr-osmosdr. Using this, any program using SoapySDR to
+ interface to software defined radio hardware can make use of OsmoSDR,
+ Mirics SDR, and RFSpace SDR devices.
+ .
+ This package contains common files used by the individual driver
+ modules.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Den SoapyOsmo projektet tillhandahåller SoapySDR hårdvara stödmoduler med
+ hjälp av drivrutiner i gr-osmosdr. Med hjälp av detta, alla program med
+ SoapySDR gränssnitt till programvara definierade radio hårdvara kan använda
+ sig av OsmoSDR, Mirics SDR, och RFSpace SDR-enheter.
+ .
+ Paketet innehåller vanliga filer som används av de enskilda
+ drivrutinsmodulerna.</seg>
+      </tuv>
+    </tu>
     <tu tuid="9cb5a44d1371b1436a6939b13a2855d3ed9a22d8505569731939e93106fd459a">
       <prop type="x-ddtp-package">soapysdr0.8-module-osmosdr</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -262097,6 +262515,18 @@ Detta paket innehåller det delade biblioteket.</seg>
  Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
+    <tu tuid="4dcf79396c675b2bb30a3698894968eb5602316598e641c162491ce5f0d92215">
+      <prop type="x-ddtp-package">php-console-getopt</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This is a PHP implementation of "getopt" supporting both
+ short and long options.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är en PHP-implementation av "getopt" som stöder både korta och långa
+ alternativ.</seg>
+      </tuv>
+    </tu>
     <tu tuid="488ba688b5ea0afacea19455b0e7901fd3e173cd76a27e30cd6330fe2d24c1b5">
       <prop type="x-ddtp-package">libois-perl</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -266688,6 +267118,26 @@ Detta paket innehåller det delade biblioteket.</seg>
  .
  Budgie-extras-daemon ger D-Bus funktionalitet för olika extra applets och
  applikationer.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9ca6686ae03f854202c1d9ea7938f3cf88dd55bb8b1b8882b2ba077eb1164a0d">
+      <prop type="x-ddtp-package">budgie-extras-common</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This is part of a suite of python3 and Vala based applets for the Budgie
+ Desktop that provide additional user orientated capabilities.
+ The applets can be used individually or as a set.
+ .
+ The shared component provides for capabilities that are utilised between
+ budgie-extra applets.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är en del av en svit av python3 och Vala baserade applets för Budgie
+ Desktop som ger ytterligare användarorienterade funktioner. Applets kan
+ användas individuellt eller som en uppsättning.
+ .
+ Den delade komponenten ger möjligheter som används mellan budgie-extra
+ appletar.</seg>
       </tuv>
     </tu>
     <tu tuid="b8fbd158f2246f7328fa3f1c5c9b47b90b9fa5ec878aec74999aeb77c8bcff04">
@@ -311068,6 +311518,16 @@ Detta paket innehåller det delade biblioteket.</seg>
  program (X11/Wayland) och ljud.</seg>
       </tuv>
     </tu>
+    <tu tuid="e5736e6b567791308cbccd36306172c4bf43fca30bf06c8531051de991ce758a">
+      <prop type="x-ddtp-package">soapyosmo-common0.8</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Use gr-osmosdr drivers with SoapySDR (common files)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Använd gr-osmosdr drivrutiner med SoapySDR (vanliga filer)</seg>
+      </tuv>
+    </tu>
     <tu tuid="e676df0c32c5c81061820f66fdf6dcade793c8359c996826dcd5caa039d197f8">
       <prop type="x-ddtp-package">node-fs.realpath</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -333787,6 +334247,16 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>Indrag för kodstilar i alla redigerare – Emacs-tillägg</seg>
       </tuv>
     </tu>
+    <tu tuid="cb84a5436d585d8799c6d252b1b57cc94db745785692318d0b8190db6b49a017">
+      <prop type="x-ddtp-package">libcollada-dom2.5-dp0</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>collada-dom 2.5.0  - COLLADA using double precision</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>collada-dom 2.5.0 – COLLADA med dubbel precision</seg>
+      </tuv>
+    </tu>
     <tu tuid="303c99948f6f0141e575ce360ed7b5afd756ee64c133f587ad5a25f9102cc9c1">
       <prop type="x-ddtp-package">openfact</prop>
       <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
@@ -351689,6 +352159,16 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>implementation av CSS3-selektorer (Python 3-version)</seg>
       </tuv>
     </tu>
+    <tu tuid="430c963a420a41fe1e0bf76c2701a5e9e11772fe1b175e51811fa30be01b42f4">
+      <prop type="x-ddtp-package">python3-pycadf</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>implementation of DMTF Cloud Audit (CADF) data model - 3.x</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Genomförande av datamodellen DMTF Cloud Audit (CADF) - 3.x</seg>
+      </tuv>
+    </tu>
     <tu tuid="9ab27a98378fc4670d9170f980c83e3e0a1f694b03296ff233eab7efa82befd1">
       <prop type="x-ddtp-package">libopen62541-1.4-tools</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -361028,6 +361508,54 @@ Detta paket innehåller det delade biblioteket.</seg>
  .
  Detta paket innehåller utvecklingsfiler som behövs för att bygga program som
  länkar mot libradosstriper.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c0432a4416f7e992be78e3e338eadef772dfba0dc78e262588573c790a11f04c">
+      <prop type="x-ddtp-package">librandombytes1</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>librandombytes is a public-domain library providing a simple API for
+ applications generating fresh randomness: include &lt;randombytes.h&gt;,
+ call randombytes(x, xbytes) whenever desired to generate fresh random bytes
+ x[0], x[1], ..., x[xbytes-1], and link with -lrandombytes.
+ .
+ Random bytes are often used directly in applications. Random bytes are also
+ the foundation of more complicated random objects, such as random integers
+ in a limited interval, random floating-point numbers from a (nearly) normal
+ distribution, and random keys used in public-key cryptosystems. librandombytes
+ is dedicated to obtaining fresh random bytes in the first place, and leaves
+ it to higher-level libraries to convert those bytes into other types of random
+ objects.
+ .
+ librandombytes aims for the following stringent randomness goal: no feasible
+ computation will ever be able to tell the difference between the output bytes
+ and true randomness (independent uniformly distributed random bytes). This
+ makes the randombytes() output suitable for use in applications ranging from
+ simulations to cryptography.
+ .
+ Shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> librandombytes är ett allmänt bibliotek som tillhandahåller ett enkelt API för
+ program som genererar ny slumpmässighet: inkluderar &lt;randombytes.h&gt;, anrops
+ randombytes(x, xbytes) närhelst det önskas att generera färska slumpmässiga
+ bytes x[0], x[1], ..., x[xbytes-1] och länk med -lrandombytes.
+ .
+ Slumpmässiga byte används ofta direkt i applikationer. Slumpmässiga byte är
+ också grunden för mer komplicerade slumpmässiga objekt, såsom slumpmässiga
+ heltal i ett begränsat intervall, slumpmässiga flyttal nummer från en (nästan)
+ normal distribution, och slumpmässiga nycklar som används i publika
+ kryptosystem. librandombytes är dedikerade till att få färska slumpmässiga
+ bytes i första hand, och lämnar det till bibliotek på högre nivå för att
+ konvertera dessa byte till andra typer av slumpmässiga objekt.
+ .
+ librandombytes syftar till följande stringent randomness goal: ingen
+ genomförbar  beräkning kommer någonsin att kunna avgöra skillnaden mellan
+ utdata bytes och  sann slumpmässighet (oberoende jämnt fördelade slump bytes).
+ Detta gör  slumpbytes() utgång lämplig för användning i tillämpningar som
+ sträcker sig  från simuleringar till kryptografi.
+ .
+ Delat bibliotek.</seg>
       </tuv>
     </tu>
     <tu tuid="9f263ff1d991c712b6aaafc8bb63037fa3a8de7198e090876cf5afdb01453fe5">
@@ -379392,6 +379920,16 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>plugin-baserade Nintendo 64 emulator, inmatningsinsticksprogram</seg>
       </tuv>
     </tu>
+    <tu tuid="d82e2a5c0c570bfbfc34f257e7cf984b741b98c86686925d024b6c352abc8500">
+      <prop type="x-ddtp-package">mupen64plus-rsp-all</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>plugin-based Nintendo 64 emulator, rsp plugins</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Plugin-baserad Nintendo 64-emulator, RSP-plugins</seg>
+      </tuv>
+    </tu>
     <tu tuid="5b5d7ce533a248ce172d7664966f0f9977b9b6b03ec9533055b0d4df455c7df7">
       <prop type="x-ddtp-package">mupen64plus-video-all</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -381872,6 +382410,28 @@ Detta paket innehåller det delade biblioteket.</seg>
       <tuv xml:lang="sv">
         <seg> py7zr är ett bibliotek och ett kommandoradsverktyg för att komprimera, packa
  upp, kryptera och dekryptera 7zip-arkiv.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9f53c9816d9e6cec3f6ab47b5854fee8e141d6783bc1f0769f2f3f775703fa4b">
+      <prop type="x-ddtp-package">python3-pycadf</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>pyCADF is an implementation of DMTF Cloud Audit (CADF) data model.
+ DMTF Cloud Management Initiative is promoting the work of the Cloud Management
+ Work Group, the Cloud Auditing Data Federation Working Group, the System
+ Virtualization, Partitioning, Clustering Working Group and the Software
+ Entitlement Working Group. See http://dmtf.org for details.
+ .
+ This package contains the Python 3.x module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> pyCADF är ett genomförande av DMTF Cloud Audit (CADF) datamodell. DMTF Cloud
+ Management Initiative främjar arbetet i Cloud Management Work Group,
+ arbetsgruppen Cloud Auditing Data Federation, arbetsgruppen System
+ Virtualization, Partitioning, Clustering Working Group och arbetsgruppen för
+ Software Entitlement. Se http://dmtf.org för mer information.
+ .
+ Detta paket innehåller modulen för Python 3.x.</seg>
       </tuv>
     </tu>
     <tu tuid="352bc1521c20f7402359ccf021894d1b95cb09ecd9a3d8ea741f50872a7c111c">
@@ -386870,6 +387430,16 @@ Detta paket innehåller det delade biblioteket.</seg>
  schroot-programmen.</seg>
       </tuv>
     </tu>
+    <tu tuid="cdfcf22ff6c1d50241e8e79aea921189f73ddcc23d0a652f4b503ad397779674">
+      <prop type="x-ddtp-package">kst</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>scientific data plotting tool</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för att rita vetenskapliga data</seg>
+      </tuv>
+    </tu>
     <tu tuid="df5de7ec8636714c84c0db6571b261c0f927c28b7163584b0d8da365fc1aef89">
       <prop type="x-ddtp-package">libghc-scientific-dev</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -389980,6 +390550,16 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Genererar en mall för main.c</seg>
+      </tuv>
+    </tu>
+    <tu tuid="893a192ec434c5c440c43d25cd4262bcaf3f0d13b6d0494bb6f8928e286d7d57">
+      <prop type="x-ddtp-package">roundcube-core</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>skinnable AJAX based webmail solution for IMAP servers</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>skalbar AJAX-baserad webbmaillösning för IMAP-servrar</seg>
       </tuv>
     </tu>
     <tu tuid="b50fdb8dbf5f488f480873ee8bb785a1c61ac83af14731f09cabb241a552e64a">
