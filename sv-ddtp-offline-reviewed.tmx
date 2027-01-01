@@ -232,6 +232,32 @@
  Detta paket innehåller QML-körningsmodulen.</seg>
       </tuv>
     </tu>
+    <tu tuid="0874bc36af4b5c198f414c0f81758d890261d92230e917b0a277eeb6e160712e">
+      <prop type="x-ddtp-package">ruby-ed25519</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> A Ruby binding to the Ed25519 elliptic curve public-key signature system
+ described in RFC 8032.
+ .
+ Ed25519 is a modern implementation of a Schnorr signature system using
+ elliptic curve groups.
+ .
+ Ed25519 provides a 128-bit security level, that is to say, all known attacks
+ take at least 2^128 operations, providing the same security level as AES-128,
+ NIST P-256, and RSA-3072.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En Ruby-bindning till systemet för digitala signaturer med publik nyckel
+ baserat på elliptiska kurvor, Ed25519, som beskrivs i RFC 8032.
+ .
+ Ed25519 är en modern implementation av ett Schnorr-signatursystem som använder
+ elliptiska kurvgrupper.
+ .
+ Ed25519 ger en säkerhetsnivå på 128 bitar, vilket innebär att alla kända
+ angrepp kräver minst 2^128 operationer och ger samma säkerhetsnivå som
+ AES-128, NIST P-256 och RSA-3072.</seg>
+      </tuv>
+    </tu>
     <tu tuid="99268e97394e1ddd8899dc9011b70162e0dd2d874f961daecbb2d570b90aa76e">
       <prop type="x-ddtp-package">libsqlite3-mod-ceph</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -2123,20 +2149,6 @@
         <seg> AddressSanitizer (ASan) är en snabb detektor för minnesfel. Den hittar fel där
  minne används efter att det har frigjorts samt buffertöverskridningar i
  heapen, på stacken och i globala data i C/C++-program.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="e6ca471bedc2cdf16b49d1ed8eb8f7cbebaf4c68e92772d5db0a58080fc08696">
-      <prop type="x-ddtp-package">ruby-addressable</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> Addressable is a replacement for the URI implementation that is part of
- Ruby's standard library. It more closely conforms to the relevant RFCs and
- adds support for IRIs and URI templates.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Addressable ersätter den URI-implementering som ingår i Rubys
- standardbibliotek. Den följer relevanta RFC:er närmare och lägger till stöd
- för IRI:er och URI-mallar.</seg>
       </tuv>
     </tu>
     <tu tuid="53e5de399ad6e162458596fff97ea11f950ed1c5350f6489496b11fda46972ef">
@@ -5234,6 +5246,84 @@
  Detta paket innehåller biblioteket kpipewiredmabuf.</seg>
       </tuv>
     </tu>
+    <tu tuid="d1dce894307a7d92bc9b2237578f413a2842e19c5277e79a9c65911d497b48fd">
+      <prop type="x-ddtp-package">r-cran-spatstat</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Comprehensive open-source toolbox for analysing Spatial Point Patterns.
+ Focused mainly on two-dimensional point patterns, including multitype/marked
+ points, in any spatial region. Also supports three-dimensional point patterns,
+ space-time point patterns in any number of dimensions, point patterns
+ on a linear network, and patterns of other geometrical objects.
+ Supports spatial covariate data such as pixel images. Contains over 3000
+ functions for plotting spatial data, exploratory data analysis, model-fitting,
+ simulation, spatial sampling, model diagnostics, and formal inference.
+ Data types include point patterns, line segment patterns, spatial windows,
+ pixel images, tessellations, and linear networks. Exploratory methods include
+ quadrat counts, K-functions and their simulation envelopes, nearest neighbour
+ distance and empty space statistics, Fry plots, pair correlation function,
+ kernel smoothed intensity, relative risk estimation with cross-validated
+ bandwidth selection, mark correlation functions, segregation indices,
+ mark dependence diagnostics, and kernel estimates of covariate effects.
+ Formal hypothesis tests of random pattern (chi-squared, Kolmogorov-Smirnov,
+ Monte Carlo, Diggle-Cressie-Loosmore-Ford, Dao-Genton, two-stage Monte Carlo)
+ and tests for covariate effects (Cox-Berman-Waller-Lawson, Kolmogorov-Smirnov,
+ ANOVA) are also supported. Parametric models can be fitted to point pattern
+ data using the functions ppm(), kppm(), slrm(), dppm() similar to glm(). Types
+ of models include Poisson, Gibbs and Cox point processes, Neyman-Scott cluster
+ processes, and determinantal point processes. Models may involve dependence
+ on covariates, inter-point interaction, cluster formation and dependence
+ on marks. Models are fitted by maximum likelihood, logistic regression,
+ minimum contrast, and composite likelihood methods. A model can be fitted
+ to a list of point patterns (replicated point pattern data) using the function
+ mppm(). The model can include random effects and fixed effects depending
+ on the experimental design, in addition to all the features listed above.
+ Fitted point process models can be simulated, automatically. Formal hypothesis
+ tests of a fitted model are supported (likelihood ratio test, analysis
+ of deviance, Monte Carlo tests) along with basic tools for model selection
+ (stepwise(), AIC()) and variable selection (sdr). Tools for validating
+ the fitted model include simulation envelopes, residuals, residual plots
+ and Q-Q plots, leverage and influence diagnostics, partial residuals,
+ and added variable plots.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En omfattande verktygslåda med öppen källkod för analys av rumsliga
+ punktmönster. Den är främst inriktad på tvådimensionella punktmönster,
+ inklusive flertypsmönster och märkta punkter i godtyckliga rumsliga områden.
+ Den stöder även tredimensionella punktmönster, rumstidsmönster i valfritt
+ antal dimensioner, punktmönster på linjära nätverk och mönster av andra
+ geometriska objekt. Den stöder rumsliga kovariatdata som pixelbilder. Den
+ innehåller över 3 000 funktioner för att rita rumsliga data, utforska data,
+ anpassa modeller, simulera, göra rumsliga urval, diagnostisera modeller och
+ utföra formell inferens. Datatyperna omfattar punktmönster,
+ linjesegmentmönster, rumsliga fönster, pixelbilder, tessellationer och linjära
+ nätverk. Utforskande metoder omfattar räkning i kvadrater, K-funktioner och
+ deras simuleringshöljen, närmaste grannens avstånd och tomrumsstatistik,
+ Fry-diagram, parkorrelationsfunktionen, kärnutjämnad intensitet, skattning av
+ relativ risk med korsvaliderat bandbreddsval, märkeskorrelationsfunktioner,
+ segregationsindex, diagnostik av märkesberoende och kärnskattningar av
+ kovariateffekter. Formella hypotestest för slumpmässiga mönster (chi-två,
+ Kolmogorov–Smirnov, Monte Carlo, Diggle–Cressie–Loosmore–Ford, Dao–Genton,
+ tvåstegs Monte Carlo) och test för kovariateffekter (Cox–Berman–Waller–Lawson,
+ Kolmogorov–Smirnov, ANOVA) stöds också. Parametriska modeller kan anpassas
+ till punktmönsterdata med funktionerna ppm(), kppm(), slrm() och dppm(), på
+ liknande sätt som med glm(). Modellerna omfattar Poisson-, Gibbs- och
+ Cox-punktprocesser, Neyman–Scott-klusterprocesser och
+ determinantalpunktprocesser. Modellerna kan bero på kovariater, interaktion
+ mellan punkter, klusterbildning och märken. Modellerna anpassas med metoder
+ för maximum likelihood, logistisk regression, minimikontrast och sammansatt
+ likelihood. En modell kan anpassas till en lista med punktmönster (replikerade
+ punktmönsterdata) med funktionen mppm(). Modellen kan innehålla slumpmässiga
+ och fasta effekter beroende på försöksdesignen, utöver alla ovanstående
+ funktioner. Anpassade punktprocessmodeller kan simuleras automatiskt. Formella
+ hypotestest av en anpassad modell stöds (likelihoodkvottest, analys av
+ devians, Monte Carlo-test) tillsammans med grundläggande verktyg för modellval
+ (stepwise(), AIC()) och variabelval (sdr). Verktyg för att validera den
+ anpassade modellen omfattar simuleringshöljen, residualer, residualdiagram och
+ Q-Q-diagram, hävstångs- och influensdiagnostik, partiella residualer och
+ diagram över tillagda variabler.</seg>
+      </tuv>
+    </tu>
     <tu tuid="b0ca89138c7e6f3c2ad58b407e6eeab36d53d49ada77ade938b24b4e1bbf074f">
       <prop type="x-ddtp-package">libcompress-raw-zlib-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -6030,6 +6120,66 @@
  tillhandahålla verktyg för konsekvent och välgrundad typomvandling och
  storleksåtervinning, och som i sin tur är kopplade till idéer om typ- och
  storleksstabilitet som är användbara för analys av funktionsgränssnitt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5e38758cc589d6d8f689abc8c4e8cbe68dcdcf7fda70d180211e083341daf0cd">
+      <prop type="x-ddtp-package">r-cran-spatstat.linnet</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Defines types of spatial data on a linear network and provides functionality
+ for geometrical operations, data analysis and modelling of data on a
+ linear network, in the 'spatstat' family of packages. Contains definitions
+ and support for linear networks, including creation of networks,
+ geometrical measurements, topological connectivity, geometrical operations
+ such as inserting and deleting vertices, intersecting a network with
+ another object, and interactive editing of networks. Data types defined on
+ a network include point patterns, pixel images, functions, and tessellations.
+ Exploratory methods include kernel estimation of intensity on a network,
+ K-functions and pair correlation functions on a network, simulation envelopes,
+ nearest neighbour distance and empty space distance, relative risk
+ estimation with cross-validated bandwidth selection. Formal hypothesis
+ tests of random pattern (chi-squared, Kolmogorov-Smirnov, Monte Carlo,
+ Diggle-Cressie-Loosmore-Ford, Dao-Genton, two-stage Monte Carlo) and tests for
+ covariate effects (Cox-Berman-Waller-Lawson, Kolmogorov-Smirnov, ANOVA) are
+ also supported. Parametric models can be fitted to point pattern data using
+ the function lppm() similar to glm(). Only Poisson models are implemented
+ so far. Models may involve dependence on covariates and dependence on marks.
+ Models are fitted by maximum likelihood. Fitted point process models can
+ be simulated, automatically. Formal hypothesis tests of a fitted model
+ are supported (likelihood ratio test, analysis of deviance, Monte Carlo tests)
+ along with basic tools for model selection (stepwise(), AIC())
+ and variable selection (sdr). Tools for validating the fitted model include
+ simulation envelopes, residuals, residual plots and Q-Q plots, leverage and
+ influence diagnostics, partial residuals, and added variable plots.
+ Random point patterns on a network can be generated using a variety of models.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Definierar typer av rumsliga data på ett linjärt nätverk och tillhandahåller
+ funktioner för geometriska operationer, dataanalys och modellering av data på
+ ett linjärt nätverk i paketfamiljen spatstat. Det innehåller definitioner och
+ stöd för linjära nätverk, däribland skapande av nätverk, geometriska
+ mätningar, topologisk sammanhängning, geometriska operationer som att infoga
+ och ta bort hörn, skära ett nätverk med ett annat objekt och interaktiv
+ redigering av nätverk. Datatyper som definieras på ett nätverk omfattar
+ punktmönster, pixelbilder, funktioner och tessellationer. Utforskande metoder
+ omfattar kärnskattning av intensitet på ett nätverk, K-funktioner och
+ parkorrelationsfunktioner på nätverk, simuleringshöljen, närmaste grannens
+ avstånd och tomrumsavstånd samt skattning av relativ risk med korsvaliderat
+ bandbreddsval. Formella hypotestest för slumpmässiga mönster (chi-två,
+ Kolmogorov–Smirnov, Monte Carlo, Diggle–Cressie–Loosmore–Ford, Dao–Genton,
+ tvåstegs Monte Carlo) och test för kovariateffekter (Cox–Berman–Waller–Lawson,
+ Kolmogorov–Smirnov, ANOVA) stöds också. Parametriska modeller kan anpassas
+ till punktmönsterdata med funktionen lppm(), på liknande sätt som med glm().
+ Hittills har endast Poissonmodeller implementerats. Modellerna kan bero på
+ kovariater och märken. Modellerna anpassas med maximum likelihood. Anpassade
+ punktprocessmodeller kan simuleras automatiskt. Formella hypotestest av en
+ anpassad modell stöds (likelihoodkvottest, analys av devians, Monte
+ Carlo-test) tillsammans med grundläggande verktyg för modellval (stepwise(),
+ AIC()) och variabelval (sdr). Verktyg för att validera den anpassade modellen
+ omfattar simuleringshöljen, residualer, residualdiagram och Q-Q-diagram,
+ hävstångs- och influensdiagnostik, partiella residualer och diagram över
+ tillagda variabler. Slumpmässiga punktmönster på ett nätverk kan genereras med
+ en mängd olika modeller.</seg>
       </tuv>
     </tu>
     <tu tuid="ee0a73674a985a58a404f9848fc267386d1b430cd9b7fa3916bf4c1dd6f6a3a1">
@@ -10505,6 +10655,43 @@
  Node.js är en händelsebaserad JavaScript-motor för användning på serversidan.</seg>
       </tuv>
     </tu>
+    <tu tuid="47686fbd131bcf4ae0a702c0e407d5d279ad773bd6a9447ccb5d14c180f518ff">
+      <prop type="x-ddtp-package">r-cran-logcondens</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Given independent and identically distributed observations X(1), ..., X(n),
+ compute the maximum likelihood estimator (MLE) of a density as well as a
+ smoothed version of it under the assumption that the density is log-concave,
+ see Rufibach (2007) and Duembgen and Rufibach (2009). The main function of the
+ package is 'logConDens' that allows computation of the log-concave MLE and its
+ smoothed version. In addition, we provide functions to compute (1) the value
+ of the density and distribution function estimates (MLE and smoothed)
+ at a given point (2) the characterizing functions of the estimator,
+ (3) to sample from the estimated distribution, (5) to compute a two-sample
+ permutation test based on log-concave densities, (6) the ROC curve based
+ on log-concave estimates within cases and controls, including confidence
+ intervals for given values of false positive fractions (7) computation of
+ a confidence interval for the value of the true density at a fixed point.
+ Finally, three datasets that have been used to illustrate log-concave density
+ estimation are made available.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Givet oberoende och likafördelade observationer X(1), ..., X(n) beräknas
+ maximum likelihood-skattningen (MLE) av en täthet samt en utjämnad version av
+ den under antagandet att tätheten är logkonkav, se Rufibach (2007) och
+ Duembgen och Rufibach (2009). Paketets huvudfunktion är ”logConDens”, som
+ beräknar den logkonkava MLE:n och dess utjämnade version. Dessutom
+ tillhandahåller vi funktioner för att beräkna (1) värdet av täthets- och
+ fördelningsfunktionsskattningarna (MLE och utjämnade) i en given punkt, (2)
+ skattarens karakteriserande funktioner, (3) urval från den skattade
+ fördelningen, (5) ett permutationstest för två stickprov baserat på logkonkava
+ tätheter, (6) ROC-kurvan baserad på logkonkava skattningar inom fall och
+ kontroller, inklusive konfidensintervall för givna värden på andelen falskt
+ positiva, och (7) ett konfidensintervall för värdet av den sanna tätheten i en
+ fast punkt. Slutligen finns tre datamängder som använts för att illustrera
+ skattning av logkonkav täthet tillgängliga.</seg>
+      </tuv>
+    </tu>
     <tu tuid="66a6c8ccd5d8a03147027a6a8bc7f18587fe86784b7b14b63221e5c9fcc9531f">
       <prop type="x-ddtp-package">glow</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -12111,24 +12298,6 @@
  Detta projekt med öppen källkod har sitt ursprung i Google Japanese Input.</seg>
       </tuv>
     </tu>
-    <tu tuid="8a9e4fa829eac11f02d3f704b030d60a2a8c32e5845c68b5ff8921e8520e4915">
-      <prop type="x-ddtp-package">ibus-gtk3</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> IBus is an Intelligent Input Bus. It is a new input framework for the Linux
- OS. It provides full featured and user friendly input method user interface.
- It also may help developers to develop input method easily.
- .
- This package contains the GTK3 IM module.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> IBus är ett nytt ramverk för inmatning i Linux. Det tillhandahåller ett
- funktionsrikt och användarvänligt gränssnitt för inmatningsmetoder. Det kan
- också hjälpa utvecklare att enkelt utveckla inmatningsmetoder.
- .
- Detta paket innehåller GTK 3-modulen för inmatningsmetoder.</seg>
-      </tuv>
-    </tu>
     <tu tuid="ceb69c65cd050c7e5dc58ccc938b7370e7764544976e123dc126a05fbf31d498">
       <prop type="x-ddtp-package">libibus-1.0-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -13635,41 +13804,6 @@
  Detta bibliotek implementerar autentiseringsprotokollet NTLM.</seg>
       </tuv>
     </tu>
-    <tu tuid="5b899e5b954888e6478fdb5e3e0ea8a9519a48c4fa8c6869e6958d7ba3372b46">
-      <prop type="x-ddtp-package">libkscreenlocker6</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> KDE systemsettings module to configure kscreenlocker.
- .
- kscreenlocker can be configured to support the PAM ("Pluggable Authentication
- Modules") system for password checking (for unlocking the display).
- .
- PAM is a flexible application-transparent configurable user-authentication
- system found on FreeBSD, Solaris, and Linux (and maybe other unixes).
- .
- Information about PAM may be found on its homepage
-       http://www.kernel.org/pub/linux/libs/pam/
- (Despite the location, this information is NOT Linux-specific.)
- .
- This package contains the library files for kscreenlocker.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> En modul för KDE:s systeminställningar som konfigurerar kscreenlocker.
- .
- kscreenlocker kan konfigureras för att stödja PAM (Pluggable Authentication
- Modules) för lösenordskontroll när skärmen låses upp.
- .
- PAM är ett flexibelt och konfigurerbart system för användarautentisering som
- är transparent för programmen. Det finns på FreeBSD, Solaris och Linux (och
- kanske andra Unix-system).
- .
- Information om PAM finns på dess webbplats
- http://www.kernel.org/pub/linux/libs/pam/ . Trots webbadressen är
- informationen inte specifik för Linux.
- .
- Detta paket innehåller biblioteksfilerna för kscreenlocker.</seg>
-      </tuv>
-    </tu>
     <tu tuid="e66191bb48c547e5482419010989222342aeccebe9aa05fe5c56d255a3146a7d">
       <prop type="x-ddtp-package">kmag</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -14052,6 +14186,31 @@
  .
  Detta paket tillhandahåller MCP-protokollkärnan för biblioteket för automatisk
  textgenerering.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="333386705269b98b33c51cef1fd31e71189449bd12e95953ed0bffc2cdfef8cd">
+      <prop type="x-ddtp-package">libkf6textautogeneratetextmcpprotocolwidgets1</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> KTextAddons is a collection of text addons libraries developed by the KDE
+ community.
+ .
+ This collection of libraries provide functionalities such as autocorrection,
+ text to speak, grammar checking, text translator or emoticon support.
+ .
+ This package provides the MCP protocol widgets for the text auto-generate text
+ library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> KTextAddons är en samling bibliotek med texttillägg som utvecklas av
+ KDE-gemenskapen.
+ .
+ Dessa bibliotek tillhandahåller funktioner som automatisk korrigering,
+ uppläsning av text, grammatikkontroll, textöversättning och stöd för
+ uttryckssymboler.
+ .
+ Detta paket tillhandahåller MCP-protokollkomponenterna för biblioteket för
+ automatisk textgenerering.</seg>
       </tuv>
     </tu>
     <tu tuid="22d9f1cd6e657ae135daf4fac8c1b339984a4e32ba76d18f3cc5b0eac9a4538d">
@@ -21279,24 +21438,6 @@
         <seg> Powerline är en insticksmodul för statusraden i vim och tillhandahåller
  statusrader och prompter för flera andra program, däribland zsh, bash, tmux,
  IPython, Awesome och Qtile.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="0466b78d8e36ffaf74abb8a603ebddb4d60f85ca9918da0470635543c6ea7316">
-      <prop type="x-ddtp-package">python3-powerline</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> Powerline is a statusline plugin for vim, and provides statuslines and prompts
- for several other applications, including zsh, bash, tmux, IPython, Awesome and
- Qtile.
- .
- This package contains the Powerline module for Python 3.x.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Powerline är en insticksmodul för statusraden i vim och tillhandahåller
- statusrader och prompter för flera andra program, däribland zsh, bash, tmux,
- IPython, Awesome och Qtile.
- .
- Detta paket innehåller Powerline-modulen för Python 3.x.</seg>
       </tuv>
     </tu>
     <tu tuid="89bae3bd3e877613b6db99e01f54346ac4b8fb8d116d2e20e9a25bc2bb0da21e">
@@ -29471,20 +29612,6 @@
  Paketet innehåller LXQt om skärmen.</seg>
       </tuv>
     </tu>
-    <tu tuid="7704cdedc17cd4821f45814ead97496811d37a201b571d3c35498c1cc8c1403d">
-      <prop type="x-ddtp-package">recordmydesktop</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> The application produces an ogg-encapsulated theora-vorbis file.
- recordMyDesktop tries to be as unobstrusive as possible by proccessing only
- regions of the screen that have changed</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Programmet skapar en Theora/Vorbis-fil i Ogg-format. recordMyDesktop försöker
- påverka systemet så lite som möjligt genom att bara bearbeta de delar av
- skärmen som har ändrats.</seg>
-      </tuv>
-    </tu>
     <tu tuid="fcc8d95236a95b6835615380994f6ab66d8362da09152962db249c26ea9c511a">
       <prop type="x-ddtp-package">python3-astropy</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -32694,26 +32821,6 @@
  Dessa är datafiler som behövs för det binära paketet.</seg>
       </tuv>
     </tu>
-    <tu tuid="ef60113c0306e9b67143a2edf80ca89cc1bb9833075099d5dff8c2d1a135a839">
-      <prop type="x-ddtp-package">wngerman</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> This is a wordlist with the new German orthography (de-DE-1996),
- which is used since 1998-08-01 and which is obligatory as of
- 2005-08-01.
- .
- It is based on the famous hkgerman dictionary (using the old German
- orthography (de-DE-1901), which is available as package wogerman),
- with many corrections and additions.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Detta är en ordlista med den nya tyska stavningen (de-DE-1996), som används
- sedan 1998-08-01 och är obligatorisk sedan 2005-08-01.
- .
- Den bygger på den välkända ordlistan hkgerman (med den gamla tyska stavningen,
- de-DE-1901, som finns i paketet wogerman), med många rättelser och tillägg.</seg>
-      </tuv>
-    </tu>
     <tu tuid="68cf4a834f57e3fe89f0be86c52693691a58e086f48f3af5b46556c06e81f964">
       <prop type="x-ddtp-package">libnvidia-egl-xcb1</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -33222,26 +33329,6 @@
         <seg> Det här är det förvalda ikontemat för skrivbordet i KDE Plasma 6.
  .
  Detta paket är en del av Breeze temamodulen.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="80612131edc6efa6b19f2d749f0be74fc1cf506f405a6e2973404f855aec8129">
-      <prop type="x-ddtp-package">kde-style-breeze-data</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> This is the default widget style for KDE's Plasma desktop.
- .
- This package contains the architecture-independent data files used by
- the Breeze theme module.
- .
- This package is part of the Breeze theme module.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Detta är standardstilen för grafiska element på KDE:s Plasma-skrivbord.
- .
- Detta paket innehåller de arkitekturoberoende datafilerna som används av
- temamodulen Breeze.
- .
- Detta paket ingår i temamodulen Breeze.</seg>
       </tuv>
     </tu>
     <tu tuid="a7f86f4311a3b79e5aadeacd9f608fb7adcb6909e8759dd1fd271861e9c800e0">
@@ -36702,18 +36789,6 @@
  kataloger i /usr/share.</seg>
       </tuv>
     </tu>
-    <tu tuid="0ab5e38ee889e6086f42a8d3a367efbe57941252e5f006fe98cf27d3107030bb">
-      <prop type="x-ddtp-package">qml6-module-org-kde-kirigamiaddons-formcard</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> This package contains the treeview QML module.
- A runtime QML module providing formcard utilities.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Detta paket innehåller QML-modulen treeview. En QML-modul för körning som
- tillhandahåller nyttofunktioner för formcard.</seg>
-      </tuv>
-    </tu>
     <tu tuid="8d4fba3030996fed864111ffdf9b759fbf78fdc2d692d955e9cfa4da9067a140">
       <prop type="x-ddtp-package">qml6-module-org-kde-kirigamiaddons-settings</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -38024,29 +38099,6 @@
  .
  Det stöder både anonym och icke-anonym FTP-åtkomst, PAM-autentisering,
  bandbreddsbegränsning och Linux-funktionen sendfile().</seg>
-      </tuv>
-    </tu>
-    <tu tuid="42a9d38b8d7905be02c07b28dfac0db1d1e1c53c6c4cd80cb8a954b7401fb9bd">
-      <prop type="x-ddtp-package">xserver-xorg-video-amdgpu</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> This package provides the 'amdgpu' driver for the AMD Radeon cards. The
- following chip families should be supported: Bonaire, Hawaii, Kaveri, Kabini
- Mullins, Iceland, Tonga, Carrizo, Fiji, Stoney.
- .
- More information about X.Org can be found at:
- &lt;URL:http://www.X.org&gt;
- .
- This package is built from the X.org xf86-video-amdgpu driver module.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Detta paket tillhandahåller drivrutinen amdgpu för AMD Radeon-kort. Följande
- chipfamiljer bör stödjas: Bonaire, Hawaii, Kaveri, Kabini, Mullins, Iceland,
- Tonga, Carrizo, Fiji, Stoney.
- .
- Mer information om X.Org finns på: &lt;URL:http://www.X.org&gt;
- .
- Detta paket byggs från drivrutinsmodulen xf86-video-amdgpu för X.Org.</seg>
       </tuv>
     </tu>
     <tu tuid="2208312510ffe34fb45c3fb12b693505db0c2086d2b222fbdbc53b5692844923">
@@ -39537,6 +39589,26 @@
  TrouSerS strävar efter att uppfylla specifikationerna 1.1b och 1.2 TSS som
  finns tillgängliga på Trusted Computing Groups webbplats
  &lt;http://www.trustedcomputinggroup.org/&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5a2fe8571fece220786669d21ef3e38aa5206d8803ee5af4ef9c47f08f23240c">
+      <prop type="x-ddtp-package">python3-truststore</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Truststore is a library which exposes native system certificate stores (ie
+ "trust stores") through an `ssl.SSLContext`-like API. This means that Python
+ applications no longer need to rely on certifi as a root certificate store.
+ .
+ Long-term the hope is to make truststore the default way to verify HTTPS
+ certificates in pip and to add this functionality into Python itself.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Truststore exponerar systemets egna certifikatlager (”trust stores”) genom ett
+ API som liknar ssl.SSLContext. Python-program behöver därmed inte längre
+ förlita sig på certifi som rotcertifikatlager.
+ .
+ På sikt hoppas man kunna göra truststore till standardmetod för att verifiera
+ HTTPS-certifikat i pip och lägga till funktionaliteten i Python självt.</seg>
       </tuv>
     </tu>
     <tu tuid="fe9eccd13e5ad39ae94580b15e88b7baea72d50b4440690828ee48e9d878f122">
@@ -49098,16 +49170,6 @@
         <seg>Fånga C-nivåutdata i kontextförvaltare</seg>
       </tuv>
     </tu>
-    <tu tuid="e2eb38b6ec71aa8d6a326f5d75bcedef16766eb11f6deaf6f7f170824a52c796">
-      <prop type="x-ddtp-package">recordmydesktop</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Captures audio-video data of a Linux desktop session</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Spelar in ljud och bild från en Linux-skrivbordssession</seg>
-      </tuv>
-    </tu>
     <tu tuid="37afdf2cc5efa68e73db69565c00195f4cc694c8ffcb7671417a52fb1b1ea50a">
       <prop type="x-ddtp-package">firefox-esr-l10n-ca</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -50786,6 +50848,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Esperantoordlista för /usr/share/dict</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f34f7f9e2df5ac5a2781cef62b010b5a5c500220e9dadfd0ed99ac4410cd37f2">
+      <prop type="x-ddtp-package">r-cran-logcondens</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Estimate a Log-Concave Probability Density from Iid Observations</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skatta en logkonkav sannolikhetstäthet från iid-observationer</seg>
       </tuv>
     </tu>
     <tu tuid="df1a885c3de0a6f3125079786c02ddd15b6f9d53b4b5057db41a523784e63941">
@@ -54408,16 +54480,6 @@
         <seg>Intel Thunderbolt-användarutrymmeskomponenter</seg>
       </tuv>
     </tu>
-    <tu tuid="e463d15a18ac1f9e41dc896f7406dad8794648704a55d6c1e539589fcf388e46">
-      <prop type="x-ddtp-package">ibus-gtk3</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Intelligent Input Bus - GTK3 support</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Intelligent Input Bus – GTK 3-stöd</seg>
-      </tuv>
-    </tu>
     <tu tuid="6a9f93bb2fdb88c8db651e4cdfc84734556cf483dc2bc986275145ce33c2a63e">
       <prop type="x-ddtp-package">libibus-1.0-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -55019,6 +55081,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>KDE:s texttillägg – bibliotek för textgenerering (MCP-protokollkärna)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4bb2c4a9894dd11a695dd8f0b722e927b244b7810ef2347ec9a52a02c10ecc3c">
+      <prop type="x-ddtp-package">libkf6textautogeneratetextmcpprotocolwidgets1</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>KDE text handling addons - auto-generate text library (MCP protocol widgets)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>KDE-tillägg för texthantering – MCP-protokollkomponenter</seg>
       </tuv>
     </tu>
     <tu tuid="1cad32304fffb1d55931a77a849b3b7c53580f79f919a876ebf3a404fd8becab">
@@ -55723,6 +55795,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>bibliotek för rasterkomprimering med begränsat fel (utvecklingsfiler)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="06df89b2e80dd589d5b5f04dd58f246855c898af9292fbcc700c7ac5d6fc0f16">
+      <prop type="x-ddtp-package">r-cran-spatstat.linnet</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Linear Networks Functionality of the 'spatstat' Family</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Funktioner för linjära nätverk i familjen ”spatstat”</seg>
       </tuv>
     </tu>
     <tu tuid="5574d49717221311cf81e4105199fae5bbf52c5ac5fc332713577578b49f352f">
@@ -56806,16 +56888,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Ny tysk stavningsordbok för ispell</seg>
-      </tuv>
-    </tu>
-    <tu tuid="3582fae412eea0944f67edea43d613b4397a3234ee11125349deb91dd0ebebdf">
-      <prop type="x-ddtp-package">wngerman</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>New German orthography wordlist</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Ordlista med ny tysk stavning</seg>
       </tuv>
     </tu>
     <tu tuid="fb34bf3cca610d4dabb0c69a77afde8be518cece3140380b4ecf4865c17ad02f">
@@ -59937,6 +60009,16 @@
         <seg>Python Humanize bibliotek (Python 3)</seg>
       </tuv>
     </tu>
+    <tu tuid="8e839ab28c466b77d2d6444a4edb093d02cfd4fe40c983466d84d63ad0a12aaf">
+      <prop type="x-ddtp-package">python3-truststore</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Python Library to verify certificates using native system trust stores</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Python-bibliotek för verifiering med systemets certifikatlager</seg>
+      </tuv>
+    </tu>
     <tu tuid="8e0e6ec10e75167c2e8b8a7ab0829d221135d70d553ba9e9b8c1d4c3f4404e6e">
       <prop type="x-ddtp-package">python3-pytoolconfig</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -61239,16 +61321,6 @@
         <seg>Verktygslåda för Secure Sockets Layer – delade bibliotek</seg>
       </tuv>
     </tu>
-    <tu tuid="3d26a7366f5214578169e1c821f1a74e7428e628b124c599509fdf358f113f0a">
-      <prop type="x-ddtp-package">libkscreenlocker6</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Secure lock screen architecture</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Säker låsskärmsarkitektur</seg>
-      </tuv>
-    </tu>
     <tu tuid="9e832fae76a27472c2a0b3cae05d3c84a1606f815e209cf7808b7038dac535af">
       <prop type="x-ddtp-package">r-cran-tidyselect</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -62003,6 +62075,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Spanska ordboksord för /usr/share/dict</seg>
+      </tuv>
+    </tu>
+    <tu tuid="233d32731ff03ce433d460cb13ae261dd4d4ca84074000e37cc0bead34929425">
+      <prop type="x-ddtp-package">r-cran-spatstat</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Spatial Point Pattern Analysis, Model-Fitting, Simulation, Tests</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Analys av rumsliga punktmönster, modellanpassning, simulering och test</seg>
       </tuv>
     </tu>
     <tu tuid="64bf74a4971de8f2fce85b85a8dbd0046a08b798533e4c0bd16ce39a2d9b05b6">
@@ -64776,16 +64858,6 @@
         <seg>WebSockets-stöd för alla applikationer/servrar – Python 3</seg>
       </tuv>
     </tu>
-    <tu tuid="bdfd3b6efa8d855b6804b698da98f320bfb167260e8d6806931d6543d2ed8897">
-      <prop type="x-ddtp-package">kde-style-breeze-data</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Widget style for Qt and KDE Software - data files</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Grafisk stil för Qt och KDE Software – datafiler</seg>
-      </tuv>
-    </tu>
     <tu tuid="9945c3a589e205c573638981827503218f2fdca5dc1c736acaa17700f0c959d6">
       <prop type="x-ddtp-package">libkf6baloowidgets6</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -65067,16 +65139,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>X transportbibliotek (utvecklingsfiler)</seg>
-      </tuv>
-    </tu>
-    <tu tuid="66d081b26bb9c2edc27038bc1cc7d08f3d96ee26c47ca2459978fd2310c82973">
-      <prop type="x-ddtp-package">xserver-xorg-video-amdgpu</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>X.Org X server -- AMDGPU display driver</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>X.Org X-server – AMDGPU-skärmdrivrutin</seg>
       </tuv>
     </tu>
     <tu tuid="55d77e8292dd81cec36355a105bdf74da5306f26b09ffaa86cbdb12ffc845a56">
@@ -65571,16 +65633,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Alternativa bakändar för python3-keyring</seg>
-      </tuv>
-    </tu>
-    <tu tuid="42e418a2f318059c35451f7d81bdd8906a8a531c29e916cc249ba4c0c8519ca2">
-      <prop type="x-ddtp-package">ruby-addressable</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>alternative URI implementation for Ruby</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Alternativ URI-implementering för Ruby</seg>
       </tuv>
     </tu>
     <tu tuid="24593b6b386bd4151c0451009516a76ceeb6c336c52fe0a95514a49021def713">
@@ -67512,6 +67564,16 @@
         <seg>redigerare för programmerare (textläge)</seg>
       </tuv>
     </tu>
+    <tu tuid="df5d6d6c564bebc644f2e039aad850cc54efcc651f1c553dde77835fc3f2e992">
+      <prop type="x-ddtp-package">ruby-ed25519</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>efficient digital signature library providing the Ed25519 algorithm</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Effektivt bibliotek för digitala signaturer med Ed25519</seg>
+      </tuv>
+    </tu>
     <tu tuid="b424860119ffb86fafd2ec5b7e605ef1bd2e55782b390a97ae7e0d38dd8638e1">
       <prop type="x-ddtp-package">libtcmalloc-minimal4t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -68050,16 +68112,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Formatoberoende bildbehandling – delat C++-bibliotek</seg>
-      </tuv>
-    </tu>
-    <tu tuid="f2feb0825519473e0800e651b65b53344f37b7a94407b83496056e8d37c523f5">
-      <prop type="x-ddtp-package">qml6-module-org-kde-kirigamiaddons-formcard</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>formcard module for QML</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Formcard-modul för QML</seg>
       </tuv>
     </tu>
     <tu tuid="8b4757e609838b9c0e36a183de91075621993def173cbcf6fa650a70a019a407">
@@ -71662,16 +71714,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>verktyg för kommandoprompt och statusrad</seg>
-      </tuv>
-    </tu>
-    <tu tuid="9eab7d708e87a48256bf31182479bde4b3640e9d7e2dbad37a1867e4464ae62d">
-      <prop type="x-ddtp-package">python3-powerline</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>prompt and statusline utility (Python 3.x module)</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>verktyg för kommandoprompt och statusrad (Python 3.x-modul)</seg>
       </tuv>
     </tu>
     <tu tuid="bc541df10d6d8f9c43e9a2c3e7bd73762a92e930b1c1c551d1189aa2c6e6c503">
