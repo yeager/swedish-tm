@@ -544,6 +544,41 @@
   med GTK+ 2.x.</seg>
       </tuv>
     </tu>
+    <tu tuid="f216ac57b993ce6e5f70dcd106f1c629593a612ad5d69777c83437df8fee43d5">
+      <prop type="x-ddtp-package">libxtables12</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The iptables/xtables framework has been replaced by nftables. You should
+ consider migrating now.
+ .
+ However, even if a given system may be fully running on native nftables,
+ there are other reasons why libxtables might be installed. For one, nftables
+ itself uses it to be able to display old rulesets that were created using
+ xtables extensions (to help folks migrate). Other third-party software might
+ also be linked to this library.
+ .
+ This library being installed in the system should be harmless in any case.
+ .
+ This package contains the user-space interface to the Netfilter xtables
+ kernel framework.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Ramverket iptables/xtables har ersatts av nftables. Du bör överväga att gå
+  över till nftables nu.
+  .
+  Även på ett system som enbart använder nftables kan libxtables behöva vara
+  installerat av andra skäl. nftables använder det till exempel för att visa
+  äldre regeluppsättningar som skapats med xtables-tillägg, vilket underlättar
+  övergången. Andra program från tredje part kan också vara länkade mot
+  biblioteket.
+  .
+  Det bör inte orsaka problem att biblioteket är installerat på systemet.
+  .
+  Paketet innehåller gränssnittet i användarutrymmet till Netfilters
+  xtables-ramverk i kärnan.</seg>
+      </tuv>
+    </tu>
     <tu tuid="cc371a9e12c8a4b8b97507fc252b19d44ab52aa1f590aa12b55014e960ce5b24">
       <prop type="x-ddtp-package">gir1.2-gucharmap-2.90</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -845,6 +880,72 @@
   tekniker. Se &lt;https://github.com/fwupd/fwupd&gt; för mer information.
   .
   Detta paket innehåller biblioteket som används av demonen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="85c05b0ec02507229abe62846c531aa86737e7bceeb82345a00273add1ce3ec6">
+      <prop type="x-ddtp-package">libxext6</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> libXext provides an X Window System client interface to several extensions to
+ the X protocol.
+ .
+ The supported protocol extensions are:
+  - DOUBLE-BUFFER (DBE), the Double Buffer extension;
+  - DPMS, the VESA Display Power Management System extension;
+  - Extended-Visual-Information (EVI), an extension for gathering extra
+    information about the X server's visuals;
+  - LBX, the Low Bandwidth X extension;
+  - MIT-SHM, the MIT X client/server shared memory extension;
+  - MIT-SUNDRY-NONSTANDARD, a miscellaneous extension by MIT;
+  - Multi-Buffering, the multi-buffering and stereo display extension;
+  - SECURITY, the X security extension;
+  - SHAPE, the non-rectangular shaped window extension;
+  - SYNC, the X synchronization extension;
+  - TOG-CUP, the Open Group's Colormap Utilization extension;
+  - XC-APPGROUP, the X Consortium's Application Group extension;
+  - XC-MISC, the X Consortium's resource ID querying extension;
+  - XTEST, the X test extension (this is one of two client-side
+    implementations; the other is in the libXtst library, provided by the
+    libxtst6 package);
+ .
+ libXext also provides a small set of utility functions to aid authors of
+ client APIs for X protocol extensions.
+ .
+ More information about X.Org can be found at:
+ &lt;URL:http://www.X.org&gt;
+ .
+ This module can be found at
+ git://anongit.freedesktop.org/git/xorg/lib/libXext</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libXext tillhandahåller ett klientgränssnitt i X Window System till flera
+  tillägg till X-protokollet.
+  .
+  De protokolltillägg som stöds är:
+  * DOUBLE-BUFFER (DBE), tillägget för dubbelbuffring;
+  * DPMS, VESA:s system för skärmens energihantering;
+  * Extended-Visual-Information (EVI), ett tillägg för att hämta ytterligare
+    information om X-serverns bildskärmsvisualer;
+  * LBX, X-tillägget för låg bandbredd;
+  * MIT-SHM, MIT:s tillägg för delat minne mellan X-klient och server;
+  * MIT-SUNDRY-NONSTANDARD, ett övrigt tillägg från MIT;
+  * Multi-Buffering, tillägget för flerbuffring och stereovisning;
+  * SECURITY, X:s säkerhetstillägg;
+  * SHAPE, tillägget för icke-rektangulära fönster;
+  * SYNC, X:s synkroniseringstillägg;
+  * TOG-CUP, Open Groups tillägg för användning av färgtabeller;
+  * XC-APPGROUP, X Consortiums tillägg för programgrupper;
+  * XC-MISC, X Consortiums tillägg för frågor om resurs-ID:n;
+  * XTEST, X:s testtillägg. Detta är den ena av två klientimplementationer. Den
+    andra finns i biblioteket libXtst, som tillhandahålls av paketet libxtst6.
+  .
+  libXext tillhandahåller också en mindre uppsättning hjälpfunktioner för dem
+  som skriver klient-API:er för X-protokollets tillägg.
+  .
+  Mer information om X.Org finns på &lt;URL:http://www.X.org&gt;.
+  .
+  Den här modulen finns på git://anongit.freedesktop.org/git/xorg/lib/libXext</seg>
       </tuv>
     </tu>
     <tu tuid="532ff724e6d307d1c3dcb64287407740ae4fa47574221e8387ec20e0aace2b33">
@@ -1183,6 +1284,17 @@
         <seg>X11-bibliotek för Record-tillägget (headerfiler för utveckling)</seg>
       </tuv>
     </tu>
+    <tu tuid="c44b1475a89531e7c026029a55b7189722549b1104cdf3f85be8cde9faacf834">
+      <prop type="x-ddtp-package">libxext6</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>X11 miscellaneous extension library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för olika X11-tillägg</seg>
+      </tuv>
+    </tu>
     <tu tuid="1c0bed4548d31e14b01b5ca38926d8da10a513f1389dac9befe2a9e0b569f95e">
       <prop type="x-ddtp-package">liblzma5</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -1247,6 +1359,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>mycket snabbare locate</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e69bf8641c728cb0dcf44660802dfb9e95b69fcaf7397261e42dc56f34e35d8e">
+      <prop type="x-ddtp-package">libxtables12</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>netfilter xtables library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Netfilter-bibliotek för xtables</seg>
       </tuv>
     </tu>
     <tu tuid="32937e42cd78afa9235c0e20a65543554cba8b6c0fc9ebd359e86b70f3e5c2ea">
