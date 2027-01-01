@@ -3340,6 +3340,26 @@
  distribuerat filsystem ovanpå Ceph-lagringsklustret.</seg>
       </tuv>
     </tu>
+    <tu tuid="5e77ead83e42a45cb9f1c4df76800606bce3f9e488ac6969155905d8525cc4d9">
+      <prop type="x-ddtp-package">ceph-volume</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Ceph is a distributed storage and network file system designed to provide
+ excellent performance, reliability, and scalability.
+ .
+ This package contains a tool to deploy OSD with different devices like
+ lvm or physical disks, and trying to follow a predictable, and robust
+ way of preparing, activating, and starting the deployed OSD.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ceph är ett distribuerat lagrings- och nätverksfilsystem som utformats för att
+ ge god prestanda, tillförlitlighet och skalbarhet.
+ .
+ Detta paket innehåller ett verktyg för att driftsätta OSD med olika enheter,
+ som LVM eller fysiska diskar, och försöker följa ett förutsägbart och robust
+ sätt att förbereda, aktivera och starta den driftsatta OSD:n.</seg>
+      </tuv>
+    </tu>
     <tu tuid="df7f0a2297a627614f066bb1d0f7173793adcc920a805d1bdd7cbd2f2c9ec45e">
       <prop type="x-ddtp-package">ceph-mgr-modules-core</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -3700,6 +3720,42 @@
  Detta paket innehåller några Clang-baserade verktyg som scan-build med flera.</seg>
       </tuv>
     </tu>
+    <tu tuid="0d9f756abf889e2a26cb733489fa4e7ace3d69557e9ffa76adf307f11682b0f8">
+      <prop type="x-ddtp-package">libclang-cpp21</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Clang project is a C, C++, Objective C and Objective C++ front-end
+ based on the LLVM compiler. Its goal is to offer a replacement to the
+ GNU Compiler Collection (GCC).
+ .
+ Clang implements all of the ISO C++ 1998, 11, 14 and 17 standards and also
+ provides most of the support of C++20.
+ .
+ This package contains the Clang C++ library.
+ .
+ The C++ Interface to Clang provides an API that exposes
+ facilities for parsing source code into an abstract syntax tree (AST),
+ loading already-parsed ASTs, traversing the AST, associating physical source
+ locations with elements within the AST, and other facilities that support
+ Clang-based development tools.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Clang-projektet tillhandahåller en frontände för C, C++, Objective C och
+ Objective C++ som bygger på LLVM-kompilatorn. Målet är att erbjuda en
+ ersättare för GNU Compiler Collection (GCC).
+ .
+ Clang implementerar hela ISO C++-standarderna från 1998, 2011, 2014 och 2017
+ och ger även stöd för större delen av C++20.
+ .
+ Detta paket innehåller Clangs C++-bibliotek.
+ .
+ C++-gränssnittet till Clang tillhandahåller ett API med funktioner för att
+ analysera källkod till ett abstrakt syntaxträd (AST), läsa in redan
+ analyserade syntaxträd, gå igenom syntaxträdet och koppla fysiska
+ källkodspositioner till element i trädet, samt andra funktioner som stöder
+ Clang-baserade utvecklingsverktyg.</seg>
+      </tuv>
+    </tu>
     <tu tuid="75de7e60e9eaa1cd2033490a7a3b3f6b9b1ffda28b87e71b981db9e724338519">
       <prop type="x-ddtp-package">libclang-common-21-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -3722,6 +3778,42 @@
  av C++20.
  .
  Detta paket innehåller Clangs generella huvudfiler.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e12a640b2c756dfd6345999fd420d9582388418e961f57e3fe11e5dd49e8e655">
+      <prop type="x-ddtp-package">libclang1-21</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Clang project is a C, C++, Objective C and Objective C++ front-end
+ based on the LLVM compiler. Its goal is to offer a replacement to the
+ GNU Compiler Collection (GCC).
+ .
+ Clang implements all of the ISO C++ 1998, 11, 14 and 17 standards and also
+ provides most of the support of C++20.
+ .
+ This package contains the Clang library.
+ .
+ The C Interface to Clang provides a relatively small API that exposes
+ facilities for parsing source code into an abstract syntax tree (AST),
+ loading already-parsed ASTs, traversing the AST, associating physical source
+ locations with elements within the AST, and other facilities that support
+ Clang-based development tools.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Clang-projektet tillhandahåller en frontände för C, C++, Objective C och
+ Objective C++ som bygger på LLVM-kompilatorn. Målet är att erbjuda en
+ ersättare för GNU Compiler Collection (GCC).
+ .
+ Clang implementerar hela ISO C++-standarderna från 1998, 2011, 2014 och 2017
+ och ger även stöd för större delen av C++20.
+ .
+ Detta paket innehåller Clang-biblioteket.
+ .
+ C-gränssnittet till Clang tillhandahåller ett relativt litet API med
+ funktioner för att analysera källkod till ett abstrakt syntaxträd (AST), läsa
+ in redan analyserade syntaxträd, gå igenom syntaxträdet och koppla fysiska
+ källkodspositioner till element i trädet, samt andra funktioner som stöder
+ Clang-baserade utvecklingsverktyg.</seg>
       </tuv>
     </tu>
     <tu tuid="1e32522304672566540575abe2e73d471f6745e9e2c2f885c9430644911a1934">
@@ -4253,6 +4345,23 @@
  PAM kopplar bort applikationer från autentiseringsmekanismen, vilket gör det
  möjligt att uppgradera autentiseringssystemet utan att behöva kompilera om
  eller skriva om applikationerna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2744aaecc974ee2e4ee6553e899d00e70be1a12ddbd152b83bdf81dc67be6046">
+      <prop type="x-ddtp-package">digikam-data</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Contains the significant amount of architecture-independent data that is
+ shipped with digiKam.
+ .
+ It has been placed in an architecture all file to reduce space on the
+ archives, rather than one copy for each architecture.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Innehåller den stora mängd arkitekturoberoende data som medföljer digiKam.
+ .
+ Dessa har placerats i ett arkitekturoberoende paket för att spara utrymme i
+ arkiven i stället för en kopia för varje arkitektur.</seg>
       </tuv>
     </tu>
     <tu tuid="8ae79abb21057bc74360998bde36f2f71bb9500fcf3ad02b64b97ee0e728e587">
@@ -5935,6 +6044,28 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> Körbara program med verktyg för konvertering mellan DjVu och andra format.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="1d2309d255dbcc1b28ff22afbd725b10735177e4a7f88d983bbf99ef15c5308f">
+      <prop type="x-ddtp-package">node-cliui</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Exposes a simple layout Domain Specific Language (DSL), reminiscent
+ of HTML (with div and span elements) that makes it possible to easily
+ create command-line-interfaces (CLIs).
+ .
+ This package include also jackspeak a very strict argument parser.
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Tillhandahåller ett enkelt domänspecifikt språk (DSL) för layout, som påminner
+ om HTML med div- och span-element och gör det enkelt att skapa
+ kommandoradsgränssnitt (CLI).
+ .
+ Paketet innehåller också jackspeak, en strikt argumenttolk.
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
     <tu tuid="b1972bd41a59f80a940778f2f7eb4a9b2fac80b004937248bef2709ddfd7e911">
@@ -8614,6 +8745,28 @@
  .
  Detta paket innehåller kommandoradsverktygen för att slå upp IP-nummer med
  GeoIP-biblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="cc48c7b210d25755a13d9bda6abb244c84d8727a5ab8ff1aa4cf26c14ec889e3">
+      <prop type="x-ddtp-package">libgeoip1t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> GeoIP is a C library that enables the user to find the country that any
+ IP address or hostname originates from. It uses a file based database.
+ .
+ This database simply contains IP blocks as keys, and countries as values and
+ it should be more complete and accurate than using reverse DNS lookups.
+ .
+ This package contains the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GeoIP är ett C-bibliotek som gör det möjligt att hitta vilket land en
+ IP-adress eller ett värdnamn kommer från. Det använder en filbaserad databas.
+ .
+ Databasen innehåller IP-block som nycklar och länder som värden och bör ge
+ fullständigare och mer korrekta resultat än omvända DNS-uppslagningar.
+ .
+ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="4f1699aa614e03c7168b485b7b0cb751f3a16f63f55c8f58327516f76076972e">
@@ -11682,6 +11835,30 @@
  Detta bibliotek implementerar autentiseringsprotokollet NTLM.</seg>
       </tuv>
     </tu>
+    <tu tuid="e66191bb48c547e5482419010989222342aeccebe9aa05fe5c56d255a3146a7d">
+      <prop type="x-ddtp-package">kmag</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> KDE's screen magnifier tool.
+ .
+ You can use KMagnifier to magnify a part of the screen just as you would use
+ a lens to magnify a newspaper fine-print or a photograph.  This application is
+ useful for a variety of people: from researchers to artists to web-designers to
+ people with low vision.
+ .
+ This package is part of the KDE accessibility module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> KDE:s verktyg för att förstora skärmen.
+ .
+ Med KMagnifier kan du förstora en del av skärmen, ungefär som ett
+ förstoringsglas förstorar finstilt text i en tidning eller ett fotografi.
+ Programmet är användbart för många, från forskare, konstnärer och
+ webbformgivare till personer med nedsatt syn.
+ .
+ Detta paket ingår i KDE:s tillgänglighetsmodul.</seg>
+      </tuv>
+    </tu>
     <tu tuid="969661946d2762246137388a1df47249042b89b4cf38ed348e151337b6f8bb04">
       <prop type="x-ddtp-package">kmouth</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -13055,6 +13232,42 @@
  Detta paket innehåller LLVM:s körningsbibliotek.</seg>
       </tuv>
     </tu>
+    <tu tuid="ae43a3acbcb9e8e6fef1cdc7e85d399da716d472865215f2dbaf4010c2a8e7fd">
+      <prop type="x-ddtp-package">llvm-21-linker-tools</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> LLVM is a collection of libraries and tools that make it easy to build
+ compilers, optimizers, just-in-time code generators, and many other
+ compiler-related programs.
+ .
+ This package contains the LLVMgold and LLVMPolly linker plugins.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> LLVM är en samling bibliotek och verktyg som gör det enkelt att bygga
+ kompilatorer, optimerare, just-in-time-kodgeneratorer och många andra
+ kompilatorrelaterade program.
+ .
+ Detta paket innehåller länkarinsticksmodulerna LLVMgold och LLVMPolly.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f5b25f77709bafe1fa5626ad084bbab363712381a78c77a77af0dd905f4963f5">
+      <prop type="x-ddtp-package">libreofficekit-data</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> LOKDocView is the GTK+ 3 widget that wraps the libreoffice functionality and
+ exposes a simple API for applications to use this widget.
+ .
+ This package contains architecture-independent data (e.g. the selection
+ handlers).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> LOKDocView är GTK+ 3-widgeten som kapslar in LibreOffice-funktionaliteten och
+ tillhandahåller ett enkelt API för program som använder widgeten.
+ .
+ Detta paket innehåller arkitekturoberoende data, till exempel hanterare för
+ markeringar.</seg>
+      </tuv>
+    </tu>
     <tu tuid="d6942779ba922678f4b32c5ee7cd0ae19e2c7749c98f45749e5e317232695436">
       <prop type="x-ddtp-package">liblwp-mediatypes-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -13929,6 +14142,24 @@
  händelser och inbäddade objekt.
  .
  Detta paket innehåller skriptleverantören för Python.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="6feab4e08585aa535dc91ad9430d646f5df2614358b81bcb0a0097618a909998">
+      <prop type="x-ddtp-package">libreoffice-evolution</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> LibreOffice is a full-featured office productivity suite that provides
+ a near drop-in replacement for Microsoft(R) Office.
+ .
+ This package allows LibreOffice to access Evolution address books.
+ You need to install evolution separately.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> LibreOffice är en fullfjädrad kontorssvit som nästan helt kan ersätta
+ Microsoft(R) Office direkt.
+ .
+ Detta paket gör att LibreOffice kan komma åt Evolutions adressböcker. Du måste
+ installera evolution separat.</seg>
       </tuv>
     </tu>
     <tu tuid="3be84e9fe072326751403e22625e4efbd4d89cdcbd3af91cc43ae3cd1b5ee622">
@@ -16267,6 +16498,32 @@
  Paketet tillhandahåller rubriker.</seg>
       </tuv>
     </tu>
+    <tu tuid="d9bb543d0985bafbf16b06817d68da8a184c5364ec32cb3cf1257a8cbf95b025">
+      <prop type="x-ddtp-package">libnetcdf22</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> NetCDF (network Common Data Form) is an interface for scientific
+ data access and a freely-distributed software library that provides an
+ implementation of the interface.  The netCDF library also defines a
+ machine-independent format for representing scientific data.
+ Together, the interface, library, and format support the creation,
+ access, and sharing of scientific data.
+ .
+ This package contains the C run-time shared libraries required
+ by programs.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> NetCDF (network Common Data Form) är ett gränssnitt för åtkomst till
+ vetenskapliga data och ett fritt distribuerat programbibliotek som
+ tillhandahåller en implementation av gränssnittet. NetCDF-biblioteket
+ definierar också ett format som gör att vetenskapliga data kan representeras
+ oberoende av vilken maskin som används. Tillsammans stöder gränssnittet,
+ biblioteket och formatet skapande av, åtkomst till och delning av
+ vetenskapliga data.
+ .
+ Detta paket innehåller de delade C-bibliotek som program behöver vid körning.</seg>
+      </tuv>
+    </tu>
     <tu tuid="a868e617c76e097e7d71533ef0a6de0fa0f94047391cf2aada5faa308b0b6617">
       <prop type="x-ddtp-package">nethogs</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -16930,6 +17187,28 @@
  .
  Detta paket innehåller följande delade bibliotek: TKService TKV3d TKOpenGl
  TKMeshVS TKD3DHost</seg>
+      </tuv>
+    </tu>
+    <tu tuid="cc4f5716afc89bc080f5a5cb24a97877c9ddecb89381b041d084e637f1eaf6dd">
+      <prop type="x-ddtp-package">libopenmpi40</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Open MPI is a project combining technologies and resources from several other
+ projects (FT-MPI, LA-MPI, LAM/MPI, and PACX-MPI) in order to build the best
+ MPI library available. A completely new MPI-3.1 compliant implementation, Open
+ MPI offers advantages for system and software vendors, application developers
+ and computer science researchers.
+ .
+ This package contains the Open MPI shared libraries.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Open MPI är ett projekt som förenar teknik och resurser från flera andra
+ projekt (FT-MPI, LA-MPI, LAM/MPI och PACX-MPI) för att bygga ett så bra
+ MPI-bibliotek som möjligt. Open MPI är en helt ny implementation som följer
+ MPI-3.1 och erbjuder fördelar för system- och programvaruleverantörer,
+ programutvecklare och datavetenskapliga forskare.
+ .
+ Detta paket innehåller de delade Open MPI-biblioteken.</seg>
       </tuv>
     </tu>
     <tu tuid="f6348cb84b4c2accdabfd21c8780f0d407015bb75178a0fb131707d812d3ad31">
@@ -19475,6 +19754,23 @@
  visar databaser med geografisk information.
  .
  Detta paket innehåller arkitekturoberoende filer för QGIS dataleverantörer.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="1253d9cb470bb068c5dcbdc6b7fd24eef5ae32aa6830bbc5624926486ea10bf8">
+      <prop type="x-ddtp-package">qgis-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> QGIS is a Geographic Information System (GIS) which manages, analyzes and
+ display databases of geographic information.
+ .
+ This package contains architecture-independent supporting data files for use
+ with QGIS.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> QGIS är ett geografiskt informationssystem (GIS) som hanterar, analyserar och
+ visar databaser med geografisk information.
+ .
+ Detta paket innehåller arkitekturoberoende stödfiler för QGIS.</seg>
       </tuv>
     </tu>
     <tu tuid="377352858a08ebca6eb20b69d137c61f7583cb1ef64acfb8550cfefe2f97fd92">
@@ -28502,6 +28798,22 @@
  Canvas-utökningarna.</seg>
       </tuv>
     </tu>
+    <tu tuid="0a491d85b94912797f3a33b85750e1e7e56e8152567ec27e1171e2554b32ca4b">
+      <prop type="x-ddtp-package">five-or-more</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This is a GNOME port of the once popular “Color Lines” game.
+ .
+ The game's objective is to align as often as possible five or more
+ objects of the same color and shape causing them to disappear.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är en GNOME-portering av det en gång populära spelet ”Color Lines”.
+ .
+ Målet med spelet är att så ofta som möjligt placera fem eller fler objekt med
+ samma färg och form på rad så att de försvinner.</seg>
+      </tuv>
+    </tu>
     <tu tuid="6a1d6c3cd53cdc19976701414dbdd28f696b3e51bbc90d0ecae642f2a2df9583">
       <prop type="x-ddtp-package">gnome-klotski</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -28757,6 +29069,18 @@
  Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="01c75ff100054bdd84771ad403c71c1e02582560683a4961354c507a32dfed55">
+      <prop type="x-ddtp-package">puppet-agent</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This is a transitional dummy package for the openvox-agent. It can safely be
+ removed.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är ett tillfälligt övergångspaket för openvox-agent som kan tas bort
+ utan risk.</seg>
+      </tuv>
+    </tu>
     <tu tuid="894617d785c40bc760f352bd305a483cf1bbfa885f1d9b44df595632ab11a71b">
       <prop type="x-ddtp-package">virtinst</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -28970,6 +29294,24 @@
  .
  Detta paket tillhandahåller utvecklingsmiljön för att kompilera program mot
  GLES-biblioteken.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c42e9a02168a7476f0eb856bcadd27ef8c62b8f33bdac8783e9d2dba57971d95">
+      <prop type="x-ddtp-package">libnozzle1t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This is an over-engineered commodity library to manage a
+ pool of tap devices and provides the basic
+ pre-up.d/up.d/down.d/post-down.d infrastructure.
+ .
+ This package contains libraries that are used by libnozzle clients.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta överkonstruerade hjälpbibliotek hanterar en pool av tap-enheter och
+ tillhandahåller den grundläggande infrastrukturen
+ pre-up.d/up.d/down.d/post-down.d.
+ .
+ Detta paket innehåller bibliotek som används av libnozzle-klienter.</seg>
       </tuv>
     </tu>
     <tu tuid="bba7b0fe05288084907aaeeb63798be9371c5bae96c2d627b93c7c19766013cc">
@@ -30966,6 +31308,22 @@
  .
  Det kan användas av paket som använder GIRepository-formatet för att generera
  dynamiska bindningar.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="6cffbd9606950b95761e826bbc60ccaa267de70561c7cd60989f7f4b7f09e80f">
+      <prop type="x-ddtp-package">libevdocument3-4t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains libevdocument, which performs the rendering of the
+ documents.
+ .
+ It ships with a ps, pdf, dvi, tiff, djvu, comics and xps backend.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller libevdocument, som renderar dokumenten.
+ .
+ Det levereras med bakändar för PS, PDF, DVI, TIFF, DjVu, serietidningar och
+ XPS.</seg>
       </tuv>
     </tu>
     <tu tuid="d96f98618b0c57885be93f131ef094851cc964249fc105454bad694e80cea118">
@@ -34845,6 +35203,35 @@
  Detta paket innehåller gemensamma datafiler och översättningar.</seg>
       </tuv>
     </tu>
+    <tu tuid="603c855be89f8325f7749870fccb50dd1fcdf50b64d786fe4b8deadb9e66d09e">
+      <prop type="x-ddtp-package">transmission-daemon</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Transmission is a set of lightweight BitTorrent clients (in GUI, CLI
+ and daemon form). All its incarnations feature a very simple, intuitive
+ interface on top on an efficient, cross-platform back-end.
+ .
+ This package contains the transmission-daemon.
+ .
+ For the associated transmission-remote, see the package
+ transmission-cli, or any of the GUI interfaces,
+ transmission-remote-gtk, transgui, or tremotesf, all of which can be
+ used to control and monitor the daemon either locally or remotely.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Transmission är en samling lättviktiga BitTorrent-klienter med grafiskt
+ gränssnitt, kommandoradsgränssnitt eller i form av en demon. Alla varianter
+ har ett mycket enkelt och intuitivt gränssnitt ovanpå en effektiv,
+ plattformsoberoende bakände.
+ .
+ Detta paket innehåller transmission-daemon.
+ .
+ För tillhörande transmission-remote, se paketet transmission-cli eller något
+ av de grafiska gränssnitten transmission-remote-gtk, transgui och tremotesf.
+ Alla dessa kan användas för att styra och övervaka demonen lokalt eller på
+ distans.</seg>
+      </tuv>
+    </tu>
     <tu tuid="0da2ee16ac558b22d5e238fcea04fb7902befed1ae64f6d4542ae6c223cffe56">
       <prop type="x-ddtp-package">libdatrie-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -36920,6 +37307,24 @@
  argument och skapa ett smidigt användargränssnitt.
  .
  Node.js är en händelsebaserad JavaScript-motor för användning på serversidan.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a7570f86947b6fd6deefb1a7fcd2480673f6f3dd4c42eb68bc9e8737fbcb5de9">
+      <prop type="x-ddtp-package">libyelp-1-0</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Yelp is the help browser for the GNOME desktop.  Yelp provides a simple
+ graphical interface for viewing DocBook, Mallard, HTML, man, and info
+ formatted documentation.
+ .
+ This library contains widgets and utilities for use by Yelp.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Yelp är hjälpläsaren för GNOME-skrivbordet. Yelp tillhandahåller ett enkelt
+ grafiskt gränssnitt för att visa dokumentation i formaten DocBook, Mallard,
+ HTML, man och info.
+ .
+ Detta bibliotek innehåller widgetar och verktyg för Yelp.</seg>
       </tuv>
     </tu>
     <tu tuid="c1180d065f7a79b06783ef4aeb65d51b83e045d3cd642fa941a9490704f9a926">
@@ -40959,6 +41364,27 @@
  faktureringsinformation etc.</seg>
       </tuv>
     </tu>
+    <tu tuid="281b99e73ea1208d0404787f0a03662e5d98d9457bec25485993a4285b94de5a">
+      <prop type="x-ddtp-package">python3-pytz</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> python3-pytz brings the Olson tz database into Python. This library allows
+ accurate and cross platform timezone calculations using Python.
+ It also solves the issue of ambiguous times at the end of daylight savings,
+ which you can read more about in the Python Library Reference
+ (datetime.tzinfo).
+ .
+ This package contains the Python 3 version of the library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> python3-pytz tillhandahåller Olsons tidszonsdatabas i Python. Biblioteket
+ möjliggör noggranna och plattformsoberoende tidszonsberäkningar med Python.
+ Det löser också problemet med tvetydiga tider när sommartiden upphör. Mer om
+ detta finns i Pythons biblioteksreferens (datetime.tzinfo).
+ .
+ Detta paket innehåller versionen för Python 3 av biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="a945d3716d3acf397b0a48c3e332c3182059fb9e144ddd21e760d1c9a0a08a98">
       <prop type="x-ddtp-package">python3-pyu2f</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -43611,6 +44037,16 @@
         <seg>Webbläsarbibliotek som tillhandahåller inherits-funktionen från Node.js</seg>
       </tuv>
     </tu>
+    <tu tuid="a59c781a20a5c9c1177b4eef5e58654d021ea3f98b7bcdb28d6b67abedf27a1e">
+      <prop type="x-ddtp-package">libclang1-21</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>C interface to the Clang library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>C-gränssnitt till Clang-biblioteket</seg>
+      </tuv>
+    </tu>
     <tu tuid="87276a58124645139f353405dbdd731e04c9879eb09ec2f68df01a484ae45ade">
       <prop type="x-ddtp-package">libjwt2</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -43689,6 +44125,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>C++-gränssnitt till ImageMagick – kvantdjup Q16</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f3aa6814f080bfd768cdfb37cde8e3edd038fd61e30173d447a2f28a92171c32">
+      <prop type="x-ddtp-package">libclang-cpp21</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>C++ interface to the Clang library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>C++-gränssnitt till Clang-biblioteket</seg>
       </tuv>
     </tu>
     <tu tuid="409e83fc30b28cbfe43a86c9c987ab4b0c41096e6fa272009320ae59dba1e979">
@@ -45132,6 +45578,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Django-bibliotek för samverkan med Mailman3 (Python 3)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b77420d1e505bcf7ef9363a702c2de3f4858a8e463a926aa9ac6b3b462249cdd">
+      <prop type="x-ddtp-package">libevdocument3-4t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Document (PostScript, PDF) rendering library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för rendering av dokument (PostScript, PDF)</seg>
       </tuv>
     </tu>
     <tu tuid="86cfadfa3bbe8bfdebde141010607514c75a4c8b508c18f9a30b9e10460dd12b">
@@ -48847,6 +49303,16 @@
         <seg>Interaktivt objektorienterat högnivåspråk (standardbibliotek, version 3.15)</seg>
       </tuv>
     </tu>
+    <tu tuid="86df101095a324bd883a84b0d7b11c0fa9f6f8b46f0cdc81c812f13ab811967c">
+      <prop type="x-ddtp-package">libnetcdf22</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Interface for scientific data access to large binary data</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gränssnitt för vetenskaplig åtkomst till stora binära datamängder</seg>
+      </tuv>
+    </tu>
     <tu tuid="14c0cce39b12afa43e688ea3d8a275956c1281282e79fa9ab11ad1943a75afba">
       <prop type="x-ddtp-package">sweethome3d</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -49864,6 +50330,16 @@
         <seg>Bibliotek för kvaternionaritmetik och rotationsberäkningar</seg>
       </tuv>
     </tu>
+    <tu tuid="b6ff0d473c2e29d95efd9f8a9b223253c903900f01c2fd0b2976f0b117d45d14">
+      <prop type="x-ddtp-package">libyelp-1-0</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Library for the GNOME help browser</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för GNOME:s hjälpläsare</seg>
+      </tuv>
+    </tu>
     <tu tuid="58d2f71a47f4f228bf3836ca41d4a06ac1ff7e0f74e6df6bc629d452b515150a">
       <prop type="x-ddtp-package">gir1.2-appstream-1.0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -50694,6 +51170,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>modulära kompilator- och verktygskedjetekniker</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c7a0d0849353d59deee02f2a0619d19efeccd8d57fba01f29feabb589db3a341">
+      <prop type="x-ddtp-package">llvm-21-linker-tools</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Modular compiler and toolchain technologies - Plugins</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Modulär kompilator- och verktygslådsteknik – insticksmoduler</seg>
       </tuv>
     </tu>
     <tu tuid="39c62da75d3bd430177736681efcb3d6eb210e107cc01cbfe0e21ff27b2228f7">
@@ -54396,6 +54882,16 @@
         <seg>Python 3-skal för SymPy</seg>
       </tuv>
     </tu>
+    <tu tuid="fa2a9ce7b0998d1ba3665881843b3c18687cdd28d86e5a95ea1765b99706b13f">
+      <prop type="x-ddtp-package">python3-pytz</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Python3 version of the Olson timezone database</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Olsons tidszonsdatabas för Python 3</seg>
+      </tuv>
+    </tu>
     <tu tuid="8ccaec68b49bc992711ebd12bad03ec822c19b3e4c3147275277f27486ff251b">
       <prop type="x-ddtp-package">python3-pyscard</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -54514,6 +55010,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>QEMU-emulering i användarläge (statiska binärfiler)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="077fc396a94cf175ccbcc86c8b16b5a63cd896f8c09ec497ffde6dd62e7ef737">
+      <prop type="x-ddtp-package">qgis-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>QGIS - architecture-independent data</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>QGIS – arkitekturoberoende data</seg>
       </tuv>
     </tu>
     <tu tuid="e2af9df1d5dbf2924b979e2ed2f3e93553cd11a84d86fcf15f392750c095fb8c">
@@ -60287,6 +60793,16 @@
         <seg>Gemensamma Qt-funktioner för Martchus program</seg>
       </tuv>
     </tu>
+    <tu tuid="35f31ed13e3dbf282cd98f23f371fb40c3408a5babce1ae89a2c8f5364b1f08a">
+      <prop type="x-ddtp-package">libreofficekit-data</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>common data for LOKDocView</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gemensamma data för LOKDocView</seg>
+      </tuv>
+    </tu>
     <tu tuid="74367147ac857275d4fa1d343a3c59a8c6bfdda47051fbe5c8684a439980bc6e">
       <prop type="x-ddtp-package">vlc-data</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -61067,6 +61583,16 @@
         <seg>dh-sysuser implementeringsdetaljer</seg>
       </tuv>
     </tu>
+    <tu tuid="d0fefae566859dcf98111c4f0cc13e47e07d134cd29416bbb2955d8f8ddf5991">
+      <prop type="x-ddtp-package">digikam-data</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>digiKam architecture-independant data</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Arkitekturoberoende data för digiKam</seg>
+      </tuv>
+    </tu>
     <tu tuid="d145d37d59a1932ed346d81f3496fc8db9012b50853a1c7baf5c62d81ce0fc0e">
       <prop type="x-ddtp-package">ardour-video-timeline</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -61169,6 +61695,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>eCAP-bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="572af235e22c38c0fced7ac262b3f69fb2c968607610ebdb8cd9c2800dfb8396">
+      <prop type="x-ddtp-package">node-cliui</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>easily create complex multi-column CLIs</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skapa komplexa kommandoradsgränssnitt med flera kolumner enkelt</seg>
       </tuv>
     </tu>
     <tu tuid="e56bc016696d5061462087fe2505fd3d70b5ed734bb5bccbd92d84e910c489b8">
@@ -62105,6 +62641,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Generellt RPC-ramverk med hög prestanda</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d5cef137c5b23e228db83c5551625252856d2507495ae196a19ee6bd3f2751e5">
+      <prop type="x-ddtp-package">libopenmpi40</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>high performance message passing library -- shared library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för meddelandeöverföring med hög prestanda – delat bibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="7611548b397818fbe1afce42772e0cd79a48da2fff54287c995803135402b421">
@@ -63283,6 +63829,16 @@
         <seg>lättviktigt 3D-grafikbibliotek</seg>
       </tuv>
     </tu>
+    <tu tuid="57a649ae81e4570d59184ed9009e538423b4877316b995a38d9ac6a7e5b71f1f">
+      <prop type="x-ddtp-package">transmission-daemon</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>lightweight BitTorrent client (daemon)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lättviktig BitTorrent-klient (demon)</seg>
+      </tuv>
+    </tu>
     <tu tuid="a6788c706e574db7f3de980841fce2a6c7c246a03921bf9f99c03990c1dc9f4b">
       <prop type="x-ddtp-package">libwebsockets19t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -63619,6 +64175,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Gör klassyntax tillgänglig</seg>
+      </tuv>
+    </tu>
+    <tu tuid="728527888ec2d3d1a5a6aedbc14289df918767ea17924c6540b2e5ed358a6c23">
+      <prop type="x-ddtp-package">five-or-more</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>make color lines of five or more length</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skapa färgade rader med fem eller fler objekt</seg>
       </tuv>
     </tu>
     <tu tuid="ed7f1b4e0a2dde60a04156d73888ba8e3ef960c9fcb9ec0d2c83828a824d05a8">
@@ -64452,6 +65018,16 @@
         <seg>Nätverksomfattande ramverk för diagram (insticksmoduler för noden)</seg>
       </tuv>
     </tu>
+    <tu tuid="791faca1aee0e0db69a58b37f2da15f37287b8dc27b4f3ea35b86701df9ad6ef">
+      <prop type="x-ddtp-package">libgeoip1t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>non-DNS IP-to-country resolver library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för uppslagning av land från IP-adress utan DNS</seg>
+      </tuv>
+    </tu>
     <tu tuid="07b81a071fe03aacc771a3c60be94d9a4fb05dfb747e0a06320eb1bcb45c6c73">
       <prop type="x-ddtp-package">libkf5package5</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -64490,6 +65066,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>kontorssvit – språkpaket för brittisk engelska</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d17cbbd5500bced17f7b2783adfad618067f12c1f0a8e1c4db5a4f21a58919d2">
+      <prop type="x-ddtp-package">libreoffice-evolution</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>office productivity suite -- Evolution addressbook support</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kontorssvit – stöd för Evolutions adressböcker</seg>
       </tuv>
     </tu>
     <tu tuid="b79f6c75b1fbddf5d342cb919ec2c59872c1321e33cc64cbff0b5cfd971f0dcd">
@@ -65482,6 +66068,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Skalbara PostScript- och OpenType-teckensnitt baserade på URW Fonts</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8cebe0d6abd5b50c115c1a48a38ce81e1865869d45b568d88fb56e3cb3ad5107">
+      <prop type="x-ddtp-package">kmag</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>screen magnifier tool</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skärmförstorare</seg>
       </tuv>
     </tu>
     <tu tuid="23976d0b7fc1a7ebe8466f3b3bf1053006f09c692f208d43fea1f67a500c84e3">
@@ -66583,6 +67179,16 @@
         <seg>Verktyg för att koppla från och återansluta körande X-program</seg>
       </tuv>
     </tu>
+    <tu tuid="6c3cdce9a4ce7614fe98d136ef190e75cfae0541f83fe29be65ba32443e2b5e5">
+      <prop type="x-ddtp-package">ceph-volume</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>tool to facilidate OSD deployment</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för att underlätta driftsättning av OSD</seg>
+      </tuv>
+    </tu>
     <tu tuid="d83e0667f2d2d70d4af668f81e3d6c654d9c47907151458fbaa6e36696805185">
       <prop type="x-ddtp-package">stress</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -66691,6 +67297,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>övergångspaket för virt-install</seg>
+      </tuv>
+    </tu>
+    <tu tuid="affccbecf2b61ede655c601978441964b71f5b7a91448fdfa75e05de0d3634f1">
+      <prop type="x-ddtp-package">puppet-agent</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>transitional dummy package, openvox agent</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Övergångspaket för OpenVox-agenten</seg>
       </tuv>
     </tu>
     <tu tuid="16fcab68efdbe024ff9e6cf9998a6d26a85b63378c8f6927ddea1d673b5f5270">
@@ -66921,6 +67537,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Ersättning i användarrymden för automatisk IP-växling med VRRP</seg>
+      </tuv>
+    </tu>
+    <tu tuid="def8554743ab397d7f0cf9003681f23fa565c619498cfeac34bd6b54459d7470">
+      <prop type="x-ddtp-package">libnozzle1t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>userland wrapper around kernel tap devices</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Användarrymdsgränssnitt till kärnans tap-enheter</seg>
       </tuv>
     </tu>
     <tu tuid="e6b135e99398c3c1f555ee0f609b1ae271cc0228c3f81d1a09821d89c34419f9">
