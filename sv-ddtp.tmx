@@ -2486,6 +2486,29 @@
   kodning med libvorbis.</seg>
       </tuv>
     </tu>
+    <tu tuid="8e78a29b8032005f4cbc8b2dd563d3dbd052bcd8738973cd5c2b1c88a875cfc6">
+      <prop type="x-ddtp-package">libpackagekit-glib2-18</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> PackageKit allows performing simple software management tasks over a DBus
+ interface e.g. refreshing the cache, updating, installing and removing
+ software packages or searching for multimedia codecs and file handlers.
+ .
+ This package provides an advanced library to access PackageKit using GLib.
+ It makes use of only async D-Bus calls and provides high level tasks which
+ peform the "transaction dance".</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  PackageKit gör det möjligt att utföra enkla programvaruhanteringsuppgifter via
+  ett D-Bus-gränssnitt, till exempel uppdatera cachen, uppdatera, installera och
+  ta bort programvarupaket eller söka efter multimediekodekar och filhanterare.
+  .
+  Det här paketet innehåller ett avancerat bibliotek för åtkomst till PackageKit
+  via GLib. Det använder enbart asynkrona D-Bus-anrop och tillhandahåller
+  uppgifter på hög nivå som sköter transaktionsförloppet.</seg>
+      </tuv>
+    </tu>
     <tu tuid="9b9a1981343b7f9631a897cd1913cc2b5a236f86bdec22444e96cb748311f774">
       <prop type="x-ddtp-package">perl</prop>
       <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
@@ -4218,7 +4241,7 @@
       </tuv>
     </tu>
     <tu tuid="e65895635addba90bdc30ce05c48cabc53da5cae322ac1c2b79dcca6b484b84b">
-      <prop type="x-ddtp-package">libdrm-amdgpu1</prop>
+      <prop type="x-ddtp-package">libdrm-amdgpu1, libdrm-intel1</prop>
       <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
       <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
       <tuv xml:lang="en">
@@ -4961,6 +4984,43 @@
     maskinläsbara protokollbeskrivningar</seg>
       </tuv>
     </tu>
+    <tu tuid="07fd3eea3d5b44d31a37cc85b809dab5128bb2686fa566c44793114de8d0da09">
+      <prop type="x-ddtp-package">libxcb-present0</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the library files needed to run software using
+ libxcb-present, the present extension for the X C Binding.
+ .
+ The XCB library provides an interface to the X Window System protocol,
+ designed to replace the Xlib interface.  XCB provides several advantages over
+ Xlib:
+ .
+  * Size: small library and lower memory footprint
+  * Latency hiding: batch several requests and wait for the replies later
+  * Direct protocol access: one-to-one mapping between interface and protocol
+  * Thread support: access XCB from multiple threads, with no explicit locking
+  * Easy creation of new extensions: automatically generates interface from
+    machine-parsable protocol descriptions</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Det här paketet innehåller biblioteksfilerna som behövs för att köra program
+  som använder libxcb-present, tillägget present till X C Binding.
+  .
+  XCB-biblioteket tillhandahåller ett gränssnitt till protokollet för X Window
+  System och är avsett att ersätta Xlib-gränssnittet. XCB har flera fördelar
+  jämfört med Xlib:
+  .
+  * Storlek: litet bibliotek med mindre minnesavtryck
+  * Döljer latens: flera begäranden kan skickas i omgångar och svaren inväntas
+    senare
+  * Direkt protokollåtkomst: en entydig koppling mellan gränssnittet och
+    protokollet
+  * Trådstöd: åtkomst till XCB från flera trådar utan uttrycklig låsning
+  * Enkel hantering av nya tillägg: gränssnitt genereras automatiskt från
+    maskinläsbara protokollbeskrivningar</seg>
+      </tuv>
+    </tu>
     <tu tuid="684276d36ad807e326ff8c18fb8f1af939db899a0c056f237b61b9174c9bab29">
       <prop type="x-ddtp-package">libxcb-randr0</prop>
       <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
@@ -5057,6 +5117,43 @@
       <tuv xml:lang="sv">
         <seg>  Det här paketet innehåller biblioteksfilerna som behövs för att köra program
   som använder libxcb-shm, tillägget för delat minne till X C Binding.
+  .
+  XCB-biblioteket tillhandahåller ett gränssnitt till protokollet för X Window
+  System och är avsett att ersätta Xlib-gränssnittet. XCB har flera fördelar
+  jämfört med Xlib:
+  .
+  * Storlek: litet bibliotek med mindre minnesavtryck
+  * Döljer latens: flera begäranden kan skickas i omgångar och svaren inväntas
+    senare
+  * Direkt protokollåtkomst: en entydig koppling mellan gränssnittet och
+    protokollet
+  * Trådstöd: åtkomst till XCB från flera trådar utan uttrycklig låsning
+  * Enkel hantering av nya tillägg: gränssnitt genereras automatiskt från
+    maskinläsbara protokollbeskrivningar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="04c4f96162941798de46e40d5621b734965b6fc87a18aad549d081449457a112">
+      <prop type="x-ddtp-package">libxcb-sync1</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the library files needed to run software using
+ libxcb-sync, the sync extension for the X C Binding.
+ .
+ The XCB library provides an interface to the X Window System protocol,
+ designed to replace the Xlib interface.  XCB provides several advantages over
+ Xlib:
+ .
+  * Size: small library and lower memory footprint
+  * Latency hiding: batch several requests and wait for the replies later
+  * Direct protocol access: one-to-one mapping between interface and protocol
+  * Thread support: access XCB from multiple threads, with no explicit locking
+  * Easy creation of new extensions: automatically generates interface from
+    machine-parsable protocol descriptions</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Det här paketet innehåller biblioteksfilerna som behövs för att köra program
+  som använder libxcb-sync, tillägget sync till X C Binding.
   .
   XCB-biblioteket tillhandahåller ett gränssnitt till protokollet för X Window
   System och är avsett att ersätta Xlib-gränssnittet. XCB har flera fördelar
@@ -6124,6 +6221,37 @@
    besläktade format används paketet p7zip i stället.</seg>
       </tuv>
     </tu>
+    <tu tuid="2ba2e401cb4d788da0b8b844c18188be48248ab8961d9fe58f140bdc35bf6c82">
+      <prop type="x-ddtp-package">libxcursor1</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> Xcursor is a simple library designed to help locate and load cursors for the
+ X Window System.  Cursors can be loaded from files or memory and can exist in
+ several sizes; the library automatically picks the best size.  When using
+ images loaded from files, Xcursor prefers to use the Render extension's
+ CreateCursor request for rendering cursors.  Where the Render extension is
+ not supported, Xcursor maps the cursor image to a standard X cursor and uses
+ the core X protocol CreateCursor request.
+ .
+ Preferred themes for cursors can be installed if desired, via
+ xcursor-themes or other cursor-theme or icon-theme packages,
+ configured with update-alternatives --config x-cursor-theme.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Xcursor är ett enkelt bibliotek för att hitta och läsa in markörer för X
+  Window System. Markörer kan läsas från filer eller minnet och finnas i flera
+  storlekar; biblioteket väljer automatiskt den bästa storleken. När bilder
+  läses från filer använder Xcursor helst Render-tilläggets
+  CreateCursor-begäran. Om Render-tillägget saknas omvandlar Xcursor
+  markörbilden till en vanlig X-markör och använder CreateCursor-begäran i
+  X-kärnprotokollet.
+  .
+  Önskade markörteman kan installeras via xcursor-themes eller andra paket med
+  markör- eller ikonteman och väljas med update-alternatives --config
+  x-cursor-theme.</seg>
+      </tuv>
+    </tu>
     <tu tuid="ff2fa60696254c3230a5391342f100f60988bbac4655fce0265ff392b2861911">
       <prop type="x-ddtp-package">libpam-wtmpdb</prop>
       <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
@@ -6171,6 +6299,31 @@
   AppArmors system för obligatorisk åtkomstkontroll. Det innehåller också
   AppArmor-tolken, som omvandlar textprofiler till maskinläsbara policyer. Dessa
   läses in i kärnan för användning av säkerhetsmodulen AppArmor.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d94418b6eb4335408e0bafb06e223c6baa28c682d3c9d49ce9a8a6d3d3531afd">
+      <prop type="x-ddtp-package">bubblewrap</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> bubblewrap uses Linux namespaces to launch unprivileged containers.
+ These containers can be used to sandbox semi-trusted applications such
+ as Flatpak apps, image/video thumbnailers and web browser components,
+ or to run programs in a different library stack such as a Flatpak runtime
+ or a different Debian release.
+ .
+ This package relies on a kernel with user namespaces enabled.
+ Official Debian and Ubuntu kernels are suitable.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  bubblewrap använder Linux-namnrymder för att starta behörighetslösa
+  containrar. De kan användas för att isolera delvis betrodda program som
+  Flatpak-appar, program för miniatyrbilder av bild och video samt
+  webbläsarkomponenter. De kan också köra program med en annan uppsättning
+  bibliotek, till exempel en Flatpak-körningsmiljö eller en annan Debianutgåva.
+  .
+  Paketet kräver en kärna där användarnamnrymder är aktiverade. Debians och
+  Ubuntus officiella kärnor fungerar.</seg>
       </tuv>
     </tu>
     <tu tuid="083c72a1d4c1aa50472bcb97036fb35367162be4cd27b1ef378fc40bc8e25cf5">
@@ -6358,6 +6511,66 @@
   Den här modulen finns på git://anongit.freedesktop.org/git/xorg/lib/libXfixes</seg>
       </tuv>
     </tu>
+    <tu tuid="eda6866629e538b96ba3f5f01102db78e1d42d702594ccb91ba3a2d4a4f71967">
+      <prop type="x-ddtp-package">libxinerama1</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libXinerama provides an X Window System client interface to the XINERAMA
+ extension to the X protocol.
+ .
+ The Xinerama (also known as panoramiX) extension allows for multiple screens
+ attached to a single display to be treated as belonging together, and to give
+ desktop applications a better idea of the monitor layout.
+ .
+ More information about X.Org can be found at:
+ &lt;URL:http://www.X.org&gt;
+ .
+ This module can be found at
+ git://anongit.freedesktop.org/git/xorg/lib/libXinerama</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libXinerama tillhandahåller ett klientgränssnitt för X Window System till
+  XINERAMA-tillägget till X-protokollet.
+  .
+  Xinerama (även kallat panoramiX) gör det möjligt att behandla flera skärmar
+  som är anslutna till en enda bildskärm som en enhet och ger skrivbordsprogram
+  en bättre bild av bildskärmarnas placering.
+  .
+  Mer information om X.Org finns på: &lt;URL:http://www.X.org&gt;
+  .
+  Denna modul finns på git://anongit.freedesktop.org/git/xorg/lib/libXinerama</seg>
+      </tuv>
+    </tu>
+    <tu tuid="cca898405f806c076c0f35c53421d086f1436ab990597817f5d7f31c44b6a5b1">
+      <prop type="x-ddtp-package">libxrandr2</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libXrandr provides an X Window System client interface to the RandR
+ extension to the X protocol.
+ .
+ The RandR extension allows for run-time configuration of display attributes
+ such as resolution, rotation, and reflection.
+ .
+ More information about X.Org can be found at:
+ &lt;URL:https://www.X.org&gt;
+ .
+ This module can be found at
+ https://gitlab.freedesktop.org/xorg/lib/libXrandr</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libXrandr tillhandahåller ett klientgränssnitt i X Window System till
+  tillägget RandR till X-protokollet.
+  .
+  RandR-tillägget gör det möjligt att konfigurera skärmegenskaper under drift,
+  till exempel upplösning, rotation och spegling.
+  .
+  Mer information om X.Org finns på &lt;URL:https://www.X.org&gt;.
+  .
+  Den här modulen finns på https://gitlab.freedesktop.org/xorg/lib/libXrandr</seg>
+      </tuv>
+    </tu>
     <tu tuid="2f43cfad4fa5909433cdd21571f3a06e170dd7f5b703dab3a825bed72620081f">
       <prop type="x-ddtp-package">libxtst6</prop>
       <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
@@ -6529,6 +6742,29 @@
   libevdev.</seg>
       </tuv>
     </tu>
+    <tu tuid="261dae794b247078f4e13affff6229a4494fcbb61da47dca322aa6c2fe9634e3">
+      <prop type="x-ddtp-package">libfontenc1</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libfontenc is a library which helps font libraries portably determine
+ and deal with different encodings of fonts.
+ .
+ More information about X.Org can be found at:
+ &lt;URL:http://www.X.org&gt;
+ .
+ This module can be found at
+ git://anongit.freedesktop.org/git/xorg/lib/libfontenc</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libfontenc hjälper teckensnittsbibliotek att på ett portabelt sätt avgöra och
+  hantera olika kodningar av teckensnitt.
+  .
+  Mer information om X.Org finns på &lt;URL:http://www.X.org&gt;.
+  .
+  Den här modulen finns på git://anongit.freedesktop.org/git/xorg/lib/libfontenc</seg>
+      </tuv>
+    </tu>
     <tu tuid="d7e5d57703b9f5654554e47129a31fa4058bb53a769d5160f750dc9a52ca8f75">
       <prop type="x-ddtp-package">libgcrypt20</prop>
       <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
@@ -6590,6 +6826,32 @@
   .
   libheif stöder olika kodekar som tillhandahålls av insticksprogram för
   bildavkodning och bildkodning.
+  .
+  Det här paketet innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="11975c8e8f8d50708e772705da6d490dab7e16f3c8b6789352b8a1d2f4506180">
+      <prop type="x-ddtp-package">libinput10</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libinput is a library that handles input devices for display servers and
+ other applications that need to directly deal with input devices.
+ .
+ It provides device detection, device handling, input device event
+ processing and abstraction to minimize the amount of custom input
+ code the user of libinput needs to provide the common set of
+ functionality that users expect.
+ .
+ This package includes the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libinput är ett bibliotek som hanterar inmatningsenheter åt bildskärmsservrar
+  och andra program som behöver hantera enheterna direkt.
+  .
+  Det tillhandahåller enhetsidentifiering, enhetshantering, bearbetning av
+  inmatningshändelser och abstraktioner som minskar mängden egen inmatningskod
+  som användare av libinput behöver för de vanliga funktioner som förväntas.
   .
   Det här paketet innehåller det delade biblioteket.</seg>
       </tuv>
@@ -6838,6 +7100,23 @@
   har.
   .
   Det här paketet innehåller gemensamma datafiler för libwacom.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="673a814fe28ef6b29a98ba2915cef9029f134a83a151adac54be78f9921410cc">
+      <prop type="x-ddtp-package">libyuv0</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libyuv is an open source project that includes YUV scaling and
+ conversion functionality.
+ .
+ This package provides the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libyuv är ett projekt med öppen källkod som har funktioner för YUV-skalning
+  och konvertering.
+  .
+  Det här paketet tillhandahåller det delade biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="94561bb65e34836d858f4d3230b182abd577dd32b1ac500d14be5126a1ba3b46">
@@ -8141,6 +8420,28 @@
         <seg>Bibliotek för Public Suffix List (delade bibliotek)</seg>
       </tuv>
     </tu>
+    <tu tuid="5399047a640d603c6653e1fd423221cee2a9f1569e47354484e333afa9f90619">
+      <prop type="x-ddtp-package">libyuv0</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Library for YUV scaling (shared library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>bibliotek för YUV-skalning (delat bibliotek)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b20e4f55643aafccfbb4eed4e6746cf041b8642fbe13fad259b966fc9c2e48fa">
+      <prop type="x-ddtp-package">libpackagekit-glib2-18</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Library for accessing PackageKit using GLib</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för åtkomst till PackageKit via GLib</seg>
+      </tuv>
+    </tu>
     <tu tuid="3e005cbb8c0054759d67265b22ab4b803bb13dc805ee1dc4fbc6634b726cedd4">
       <prop type="x-ddtp-package">libfftw3-single3</prop>
       <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
@@ -8977,6 +9278,17 @@
         <seg>Gränssnitt till kärnans AMDGPU-specifika DRM-tjänster (körningsbibliotek)</seg>
       </tuv>
     </tu>
+    <tu tuid="ae4f0143d9c7112c7a2a1c2adb60746004d622411df7ae30d78743e6ba515566">
+      <prop type="x-ddtp-package">libdrm-intel1</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Userspace interface to intel-specific kernel DRM services -- runtime</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gränssnitt till kärnans Intelspecifika DRM-tjänster – körningsbibliotek</seg>
+      </tuv>
+    </tu>
     <tu tuid="ee6f0aee5ea10cdf9137c5bfc6eddc079dd55370c6b47d08417970cff729fbc6">
       <prop type="x-ddtp-package">libdrm-common</prop>
       <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
@@ -9131,6 +9443,17 @@
         <seg>X C Binding, dri3-tillägg</seg>
       </tuv>
     </tu>
+    <tu tuid="d2430ab372148632a0262d1bd07e9e8c2c8b57966528a422de88326daa70fd4d">
+      <prop type="x-ddtp-package">libxcb-present0</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>X C Binding, present extension</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X C Binding, tillägget present</seg>
+      </tuv>
+    </tu>
     <tu tuid="b57ae0bbd99b1ca373e82dad16609abdd2a7fa4b22305c09fd623c0122b00321">
       <prop type="x-ddtp-package">libxcb-randr0</prop>
       <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
@@ -9162,6 +9485,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>X C Binding, tillägget för delat minne</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4ee04fe1210fdf3f8c1ccf6afeb148701cf3278c1d120b64ce9204739584d41d">
+      <prop type="x-ddtp-package">libxcb-sync1</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>X C Binding, sync extension</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X C Binding, tillägget sync</seg>
       </tuv>
     </tu>
     <tu tuid="2d72bdcc2d226a7637504dfb826aac244077b04d49817590120559c577442665">
@@ -9208,6 +9542,17 @@
         <seg>infrastruktur för X Window System (X.Org)</seg>
       </tuv>
     </tu>
+    <tu tuid="a8d109328bd39e57bb405d7a6e49da83c4c5234708ba6a07479c314778756110">
+      <prop type="x-ddtp-package">libxcursor1</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>X cursor management library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>bibliotek för hantering av X-markörer</seg>
+      </tuv>
+    </tu>
     <tu tuid="348cbeed19b618dd973865dc237e98aa6b4838481dabefd5be2518fdf231d17e">
       <prop type="x-ddtp-package">libksba8</prop>
       <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
@@ -9241,6 +9586,17 @@
         <seg>Bibliotek för X11:s Inter-Client Exchange</seg>
       </tuv>
     </tu>
+    <tu tuid="f88789d606600c8c649177feed0a706e7ef65d78dbe5f835e33f8fdd7afb660d">
+      <prop type="x-ddtp-package">libxrandr2</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>X11 RandR extension library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för X11:s RandR-tillägg</seg>
+      </tuv>
+    </tu>
     <tu tuid="ca28e8c774830c6e1757b0a84744ddcd8d550adb80e57c7bc70239f186b97e61">
       <prop type="x-ddtp-package">libxtst6</prop>
       <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
@@ -9250,6 +9606,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>X11-testning – bibliotek för tillägget Record</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b2fb41edc9f228df02aa67cd061d89fdbe20350cf825bbf49a3797fd69f64c08">
+      <prop type="x-ddtp-package">libxinerama1</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>X11 Xinerama extension library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X11-bibliotek för Xinerama-tillägget</seg>
       </tuv>
     </tu>
     <tu tuid="06c04516c2c695515b98ce97a025c5cf2ffcc286fdc662bccc70c58d830a7e58">
@@ -9272,6 +9639,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>X11-bibliotek på klientsidan</seg>
+      </tuv>
+    </tu>
+    <tu tuid="7fa9c4a53cdc32173a6789330d2d3a2b22f5407463d7dd6dcbf3e3eee2a1b0e9">
+      <prop type="x-ddtp-package">libfontenc1</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>X11 font encoding library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för X11:s teckensnittskodning</seg>
       </tuv>
     </tu>
     <tu tuid="851d667791ccd6e05a42d77e9a4f4e8f3f89175349e933b531d924981fc0435d">
@@ -9767,6 +10145,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>verktyg för att mellanlagra ikonteman</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8f7c6222202959af4f9556bad1b145cf19b0aa9235eb4054ac86f88b6f6f9b5c">
+      <prop type="x-ddtp-package">libinput10</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>input device management and event handling library - shared library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för hantering av inmatningsenheter och händelser</seg>
       </tuv>
     </tu>
     <tu tuid="f9f1c78b5a588d33fe0fba507fd1c4847b1919bf1185e7495d9bc975be733c02">
@@ -10581,6 +10970,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>verktyg som använder proc-filsystemet</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0854b8c10d22f165e32994214335af065cb11529a274380e147339854b28523d">
+      <prop type="x-ddtp-package">bubblewrap</prop>
+      <prop type="x-ddtp-release-sha256">d22f7d50d1ce1092030656ffdbdd187f42a4a9eb8cfd94eb8049e4dfce8a04c4</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>utility for unprivileged chroot and namespace manipulation</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>verktyg för chroot och namnrymdshantering utan särskilda behörigheter</seg>
       </tuv>
     </tu>
     <tu tuid="2b6f28d64bf24503660817777d35755b7977d6a8077d429bb4cf4bb1064f8bb8">
