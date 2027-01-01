@@ -714,6 +714,39 @@
   för att ange hårdkodade enhetsnamn för filsystem.</seg>
       </tuv>
     </tu>
+    <tu tuid="9d717c559331c66489019d0686ca8a98083bd191887e90a8c2100d1d47d0a288">
+      <prop type="x-ddtp-package">cron</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The cron daemon is a background process that runs particular programs at
+ particular times (for example, every minute, day, week, or month), as
+ specified in a crontab. By default, users may also create crontabs of
+ their own so that processes are run on their behalf.
+ .
+ Output from the commands is usually mailed to the system administrator
+ (or to the user in question); you should probably install a mail system
+ as well so that you can receive these messages.
+ .
+ This cron package does not provide any system maintenance tasks. Basic
+ periodic maintenance tasks are provided by other packages, such
+ as checksecurity.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Bakgrundsprocessen cron kör angivna program vid bestämda tider, till
+  exempel varje minut, dag, vecka eller månad, enligt en crontab. Som
+  standard kan användare också skapa egna crontab-filer för att köra
+  processer i sitt namn.
+  .
+  Kommandonas utdata skickas vanligen med e-post till systemadministratören
+  eller den berörda användaren. Du bör därför installera ett e-postsystem
+  för att kunna ta emot meddelandena.
+  .
+  Paketet cron innehåller inga uppgifter för systemunderhåll. Grundläggande
+  återkommande underhållsuppgifter finns i andra paket, till exempel
+  checksecurity.</seg>
+      </tuv>
+    </tu>
     <tu tuid="f216ac57b993ce6e5f70dcd106f1c629593a612ad5d69777c83437df8fee43d5">
       <prop type="x-ddtp-package">libxtables12</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -894,6 +927,24 @@
  modulen pam_unix.so så väl som några moduler för speciellt bruk.</seg>
       </tuv>
     </tu>
+    <tu tuid="bf33bfc441440716d96061c2e9ec9eecb9194ff270807d6cead3ffee830fae55">
+      <prop type="x-ddtp-package">util-linux</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains a number of important utilities, most of which
+ are oriented towards maintenance of your system. Some of the more
+ important utilities included in this package allow you to view kernel
+ messages, create new filesystems, view block device information,
+ interface with real time clock, etc.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller ett antal viktiga verktyg, de flesta för underhåll
+ av ditt system. Några av de viktigare verktygen i detta paket låter dig se
+ kärnmeddelanden, skapa nya filsystem, se information om blockenheter,
+ komma åt realtidsklockan, etc.</seg>
+      </tuv>
+    </tu>
     <tu tuid="6a7698610664b7388326a4d6d75e90280dd8166bd79e70ac146f8f90271fe281">
       <prop type="x-ddtp-package">libxfce4util-bin</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -907,6 +958,20 @@
         <seg> Det här paketet innehåller binärprogram som används av Xfces grundläggande
  verktygsbibliotek. För närvarande ingår följande program:
   * xfce4-kiosk-query – hämtar information om vilka kioskfunktioner Xfce stöder.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0bcac9de0dcdea68916dc3c1e22d9cb343d9e5d249d07f7c553ef3844d6b93bf">
+      <prop type="x-ddtp-package">libaudit1</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the dynamic libraries needed for applications to use the
+ audit framework. It is used to monitor systems for security related events.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Det här paketet innehåller de dynamiska bibliotek som program behöver för att
+  använda ramverket för säkerhetsgranskning. Ramverket används för att övervaka
+  system med avseende på säkerhetsrelaterade händelser.</seg>
       </tuv>
     </tu>
     <tu tuid="9dcb3313c274d3d71d635eb148c8c036f09929302bc2e5d011dc92163d4d9d56">
@@ -1534,6 +1599,32 @@
   alla avseenden och är snabbt på både SSD-enheter och andra enheter.</seg>
       </tuv>
     </tu>
+    <tu tuid="22765c7a6539cfcb0512dff378fd42f56d9a1658245955a2bd84a70df5ff8233">
+      <prop type="x-ddtp-package">systemd</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> systemd is a system and service manager for Linux. It provides aggressive
+ parallelization capabilities, uses socket and D-Bus activation for starting
+ services, offers on-demand starting of daemons, keeps track of processes using
+ Linux control groups, maintains mount and automount points and implements an
+ elaborate transactional dependency-based service control logic.
+ .
+ Installing the systemd package will not switch your init system unless you
+ boot with init=/lib/systemd/systemd or install systemd-sysv in addition.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  systemd är en system- och tjänstehanterare för Linux. Den erbjuder omfattande
+  möjligheter till parallellisering, använder uttags- och D-Bus-aktivering för
+  att starta tjänster, erbjuder start av bakgrundsprocesser vid behov, håller
+  reda på processer med hjälp av Linux-kontrollgrupper, hanterar monterings- och
+  automonteringspunkter och implementerar en avancerad transaktions- och
+  beroendebaserad styrlogik för tjänster.
+  .
+  Installation av paketet systemd byter inte ut ditt init-system om du inte
+  startar med init=/lib/systemd/systemd eller även installerar systemd-sysv.</seg>
+      </tuv>
+    </tu>
     <tu tuid="93ac13649b6c329849c8c13808a6e3872160c68d5e0008933fb6f464c359f6db">
       <prop type="x-ddtp-package">wpasupplicant</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -1652,6 +1743,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>D-Bus-tjänst för hantering av modem (delade bibliotek)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="49b2eb74be6fd843ef5fbfd80aeec446f76234797bf01e88c62a28e2b7302282">
+      <prop type="x-ddtp-package">libaudit1</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Dynamic library for security auditing</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Delat bibliotek för säkerhetsgranskning</seg>
       </tuv>
     </tu>
     <tu tuid="12b4c04fd50c715e71a5f5fb690a4d7cdf48b36a82d03b4ca5536300ccecc76b">
@@ -2204,6 +2306,17 @@
         <seg>minimalt Perl-system</seg>
       </tuv>
     </tu>
+    <tu tuid="5a8633f78bbf91c93b1d4dd4ea3122f99349b7958d8bcda5be7e085d4d755d45">
+      <prop type="x-ddtp-package">util-linux</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>miscellaneous system utilities</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>diverse systemverktyg</seg>
+      </tuv>
+    </tu>
     <tu tuid="97278e04a2747532844a491ed2906d915250aba1e3bdd33bd3f1bce31b18ae46">
       <prop type="x-ddtp-package">plocate</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -2226,6 +2339,17 @@
         <seg>Netfilter-bibliotek för xtables</seg>
       </tuv>
     </tu>
+    <tu tuid="9b3d189467a1f4642b733455ccf4c939802d0e86155828ac83e3f9557f5e7b51">
+      <prop type="x-ddtp-package">cron</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>process scheduling daemon</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Demon för schemaläggning av processer</seg>
+      </tuv>
+    </tu>
     <tu tuid="32937e42cd78afa9235c0e20a65543554cba8b6c0fc9ebd359e86b70f3e5c2ea">
       <prop type="x-ddtp-package">libgsound0t64</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -2235,6 +2359,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>litet bibliotek för att spela upp systemljud</seg>
+      </tuv>
+    </tu>
+    <tu tuid="546fe641ab2d8458d4cef2559b6149f11fcb0879960f0f8e775418e4fb1aea45">
+      <prop type="x-ddtp-package">systemd</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">assistant-source-comparison; signed-source; five-tool-checked; account-approval-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>system and service manager</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>system- och tjänstehanterare</seg>
       </tuv>
     </tu>
     <tu tuid="aa08f72d7cb8cbaf192ce0b1d661e081622f670a6aafbd3e8bb5a742c8d78801">
