@@ -46,3 +46,7 @@ The export excludes missing or mismatched evidence.
 ```sh
 python3 scripts/import_ddtp_recorded_sv.py --workspace "$workspace"
 ```
+
+## Assistant-checked signed descriptions
+
+`sv-ddtp-assistant-checked.tmx` contains signed source and target pairs with recorded assistant source comparisons and five-tool QA. These entries do not assert independent account approval. The automated sync validates the batch and comparison hashes before export.
