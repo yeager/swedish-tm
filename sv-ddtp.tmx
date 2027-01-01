@@ -2079,6 +2079,25 @@
   1020.</seg>
       </tuv>
     </tu>
+    <tu tuid="4145a45840c2d037234ea99e93ddfcf07a6e7d0c8a3a04fe745185fcb71ce6e0">
+      <prop type="x-ddtp-package">modemmanager</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> ModemManager is a DBus-activated daemon which controls mobile broadband
+ (2G/3G/4G/5G) devices and connections. Whether built-in devices, USB dongles,
+ Bluetooth-paired telephones or professional RS232/USB devices with external
+ power supplies, ModemManager is able to prepare and configure the modems and
+ setup connections with them.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  ModemManager är en bakgrundsprocess som aktiveras via D-Bus och styr enheter
+  och anslutningar för mobilt bredband (2G/3G/4G/5G). Oavsett om det gäller
+  inbyggda enheter, USB-modem, Bluetooth-anslutna telefoner eller
+  professionella RS232/USB-enheter med extern strömförsörjning kan ModemManager
+  förbereda och konfigurera modemen och upprätta anslutningar med dem.</seg>
+      </tuv>
+    </tu>
     <tu tuid="ab9ef8172c25fdf28b146f477d97862ef0c5714baf2da193d2722f64fbed9531">
       <prop type="x-ddtp-package">libhogweed6t64</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -2177,6 +2196,40 @@
   .
   Det här paketet innehåller ett hjälpbibliotek som förenklar åtkomsten till
   NetworkManager.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ddf0639cb621178be0fa02b13897425a684442a09075d462f24c235db7d4fdd4">
+      <prop type="x-ddtp-package">network-manager</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> NetworkManager is a system network service that manages your network devices
+ and connections, attempting to keep active network connectivity when
+ available. It manages ethernet, Wi-Fi, mobile broadband (WWAN), and PPPoE
+ devices, and provides VPN integration with a variety of different VPN
+ services.
+ .
+ This package provides the userspace daemons and a command line interface to
+ interact with NetworkManager.
+ .
+ Optional dependencies:
+  * ppp: Required for establishing dial-up connections (e.g. via GSM).
+  * dnsmasq-base/nftables or iptables: Required for creating Ad-hoc connections
+    and connection sharing.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  NetworkManager är en nätverkstjänst i systemet som hanterar nätverksenheter
+  och anslutningar och försöker hålla nätverket anslutet när det är
+  tillgängligt. Den hanterar Ethernet, Wi-Fi, mobilt bredband (WWAN) och PPPoE
+  och erbjuder VPN-integrering med olika VPN-tjänster.
+  .
+  Det här paketet tillhandahåller demonprogrammen i användarutrymmet och ett
+  kommandoradsgränssnitt för att kommunicera med NetworkManager.
+  .
+  Valfria beroenden.
+  * ppp: krävs för uppringda anslutningar, till exempel via GSM.
+  * dnsmasq-base och nftables eller iptables: krävs för ad hoc-anslutningar och
+    anslutningsdelning.</seg>
       </tuv>
     </tu>
     <tu tuid="58ac1a02b2778f1d87f68d737e5b780e5bafd9a0e8a710512cb2def990c65aae">
@@ -3968,6 +4021,19 @@
   bort kärnmoduler för Linux. Det ersätter module-init-tools.</seg>
       </tuv>
     </tu>
+    <tu tuid="e8ed309d6ed0e9c9f1829938322edc1230cd60159a508d6510173a8b7726c99c">
+      <prop type="x-ddtp-package">linux-sysctl-defaults</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains a sysctl configuration file setting some
+ sensible defaults for Linux.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Det här paketet innehåller en sysctl-konfigurationsfil som anger några
+  lämpliga standardvärden för Linux.</seg>
+      </tuv>
+    </tu>
     <tu tuid="1b3b86bb5445ae006e79433599b7419903eaf4bda4bec0b13e139d7de0f2e198">
       <prop type="x-ddtp-package">libstdc++6</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -4319,6 +4385,21 @@
         <seg>  Det här paketet innehåller de dynamiska bibliotek som program behöver för att
   använda ramverket för säkerhetsgranskning. Ramverket används för att övervaka
   system med avseende på säkerhetsrelaterade händelser.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8aa5453687365f537b3ec1ac0c998f210d8609908fbb1d9ed3122ac20396037c">
+      <prop type="x-ddtp-package">acl</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the getfacl and setfacl utilities needed for
+ manipulating access control lists. It also contains the chacl IRIX
+ compatible utility.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Paketet innehåller verktygen getfacl och setfacl för hantering av
+  åtkomstkontrollistor. Det innehåller också verktyget chacl, som är kompatibelt
+  med IRIX.</seg>
       </tuv>
     </tu>
     <tu tuid="cd71ab461f1369d775bcc5559d0346aa1584b744858793780c09d93450819f6e">
@@ -5194,6 +5275,33 @@
         <seg>  Biblioteket för smart kolumnjustering används av verktygen i fdisk.</seg>
       </tuv>
     </tu>
+    <tu tuid="6e71d918b74badf5d52a485d9c8cdbc2cf8c7985410842ac13b631a49dbf1580">
+      <prop type="x-ddtp-package">libwayland-client0</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package ships the library that implements the client side of
+ the Wayland protocol.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Wayland är ett protokoll för kommunikation mellan en kompositör och dess
+  klienter och även en C-biblioteksimplementation av protokollet. Kompositören
+  kan vara en fristående bildskärmsserver som använder Linuxkärnans modesetting
+  och evdev-enheter för inmatning, ett X-program eller själv en Wayland-klient.
+  Klienterna kan vara vanliga program, X-servrar i rotlöst läge eller
+  helskärmsläge, eller andra bildskärmsservrar.
+  .
+  Det här paketet tillhandahåller biblioteket som implementerar klientsidan av
+  Wayland-protokollet.</seg>
+      </tuv>
+    </tu>
     <tu tuid="bfb2a461d87ec5416a07cc867503cf51bd49a805203bbcff8482a7457069633d">
       <prop type="x-ddtp-package">libwrap0</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -5360,6 +5468,33 @@
   Den här modulen finns på https://gitlab.freedesktop.org/xorg/lib/libX11</seg>
       </tuv>
     </tu>
+    <tu tuid="049be9e63dc194be0092b5a9f7291d4ab98b45e1c7219f2aa91038f90aafc8a7">
+      <prop type="x-ddtp-package">libxfixes3</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libXfixes provides an X Window System client interface to the 'XFIXES'
+ extension to the X protocol.
+ .
+ It provides support for Region types, and some cursor functions.
+ .
+ More information about X.Org can be found at:
+ &lt;URL:https://www.X.org&gt;
+ .
+ This module can be found at
+ git://anongit.freedesktop.org/git/xorg/lib/libXfixes</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libXfixes tillhandahåller ett klientgränssnitt i X Window System till
+  tillägget XFIXES till X-protokollet.
+  .
+  Det stöder regiontyper och vissa markörfunktioner.
+  .
+  Mer information om X.Org finns på &lt;URL:https://www.X.org&gt;.
+  .
+  Den här modulen finns på git://anongit.freedesktop.org/git/xorg/lib/libXfixes</seg>
+      </tuv>
+    </tu>
     <tu tuid="900e39a500174a721e7da1627d8397952ad77d6de8145df802401b45e752049b">
       <prop type="x-ddtp-package">libapparmor1</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -5421,6 +5556,64 @@
         <seg> libcomerr är ett försök att erbjuda en gemensam felhanteringsteknik
  för den vanligaste typen av felkod på ett sätt som inte har vanligen 
  använda teknikers kända problem.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9c14d55d38a2b15d83967b462175510927dc372e759f5015c5ef7fa17fc7640e">
+      <prop type="x-ddtp-package">libcurl4t64</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libcurl is an easy-to-use client-side URL transfer library, supporting DICT,
+ FILE, FTP, FTPS, GOPHER, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3, POP3S,
+ RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET and TFTP.
+ .
+ libcurl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP
+ form based upload, proxies, cookies, user+password authentication (Basic,
+ Digest, NTLM, Negotiate, Kerberos), file transfer resume, http proxy tunneling
+ and more!
+ .
+ libcurl is free, thread-safe, IPv6 compatible, feature rich, well supported,
+ fast, thoroughly documented and is already used by many known, big and
+ successful companies and numerous applications.
+ .
+ SSL support is provided by OpenSSL.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libcurl är ett lättanvänt klientbibliotek för URL-överföring med stöd för
+  DICT, FILE, FTP, FTPS, GOPHER, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3,
+  POP3S, RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET och TFTP.
+  .
+  libcurl stöder SSL-certifikat, HTTP POST och PUT, FTP-uppladdning, uppladdning
+  via HTTP-formulär, proxyservrar, kakor, autentisering med användarnamn och
+  lösenord (Basic, Digest, NTLM, Negotiate och Kerberos), återupptagning av
+  filöverföring, tunnling via HTTP-proxy och mer.
+  .
+  libcurl är fritt, trådsäkert, IPv6-kompatibelt, funktionsrikt, väl
+  underhållet, snabbt och utförligt dokumenterat. Det används redan av många
+  välkända, stora företag och i många program.
+  .
+  OpenSSL tillhandahåller SSL-stödet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9b7f543ba058540249632a5ef8f9a67d9ac06dc5a501e0dbc4aa8e87a553ed9b">
+      <prop type="x-ddtp-package">libevdev2</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libevdev is a wrapper library for evdev devices. It provides
+ functions covering the common tasks when dealing with evdev devices,
+ thus avoiding erroneous ioctls and other errors.
+ .
+ This package contains the files required to run software using
+ libevdev.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libevdev är ett omslagsbibliotek för evdev-enheter. Det har funktioner för
+  vanliga uppgifter vid hantering av sådana enheter och hjälper därmed program
+  att undvika felaktiga ioctl-anrop och andra fel.
+  .
+  Paketet innehåller filerna som behövs för att köra program som använder
+  libevdev.</seg>
       </tuv>
     </tu>
     <tu tuid="d7e5d57703b9f5654554e47129a31fa4058bb53a769d5160f750dc9a52ca8f75">
@@ -5547,6 +5740,25 @@
   .
   Det här paketet innehåller de delade bibliotek som behövs för att köra program
   som använder det minimalistiska Netlink-kommunikationsbiblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ec64218eadfc92f34a8aad0a2b8b47a7622feb258ce5d95683191cf7a02779eb">
+      <prop type="x-ddtp-package">libnfnetlink0</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libnfnetlink is the low-level library for netfilter related
+ kernel/userspace communication. It provides a generic messaging
+ infrastructure for in-kernel netfilter subsystems (such as
+ nfnetlink_log, nfnetlink_queue, nfnetlink_conntrack) and their
+ respective users and/or management tools in userspace.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libnfnetlink är ett lågnivåbibliotek för kommunikation mellan Netfilter i
+  kärnan och program i användarutrymmet. Det ger en generell
+  meddelandeinfrastruktur för Netfilters delsystem i kärnan, till exempel
+  nfnetlink_log, nfnetlink_queue och nfnetlink_conntrack, och deras användare
+  eller hanteringsverktyg i användarutrymmet.</seg>
       </tuv>
     </tu>
     <tu tuid="69474aa1876bfa295ed786943c97a3b4f4e48a2ed8e762f60dae694ca667e5c2">
@@ -6123,6 +6335,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Cyrus SASL – utbytbara autentiseringsmoduler (DB)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="288e462ad33d20f417a8e84b03f00aeff18b90437561d6287a1d38506e997633">
+      <prop type="x-ddtp-package">modemmanager</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>D-Bus service for managing modems</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>D-Bus-tjänst för hantering av modem</seg>
       </tuv>
     </tu>
     <tu tuid="93ddb15bf7832bc22d567e4bffd56d6cba1079e3f4182c139fb7df7e98c40f89">
@@ -6994,6 +7217,17 @@
         <seg>NetScape Portable Runtime-bibliotek</seg>
       </tuv>
     </tu>
+    <tu tuid="b5aec6b17c10fc8008b2de1e289b24cd6e0f4c908c3cbbb03406a276eac6853a">
+      <prop type="x-ddtp-package">libnfnetlink0</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Netfilter netlink library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Netfilter-bibliotek för netlink</seg>
+      </tuv>
+    </tu>
     <tu tuid="40aba85d170d2cc58e6e8c94e30ca6d38ff372d0fbe7105293bea2a8054a5baa">
       <prop type="x-ddtp-package">libnss3</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -7621,6 +7855,17 @@
         <seg>X11-bibliotek på klientsidan</seg>
       </tuv>
     </tu>
+    <tu tuid="851d667791ccd6e05a42d77e9a4f4e8f3f89175349e933b531d924981fc0435d">
+      <prop type="x-ddtp-package">libxfixes3</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>X11 miscellaneous 'fixes' extension library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för X11-tillägget XFIXES</seg>
+      </tuv>
+    </tu>
     <tu tuid="4f31ae7f76c54ad7acfb77942c996f802b21fda758fb4f6d9b703f0e232eeacf">
       <prop type="x-ddtp-package">libexpat1</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -7663,6 +7908,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Gränssnittsbibliotek för Xlib/XCB</seg>
+      </tuv>
+    </tu>
+    <tu tuid="78129981dcaf7f9195f62759dd5ce4336b4cac229259fb5da32d550117022cb0">
+      <prop type="x-ddtp-package">acl</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>access control list - utilities</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>verktyg för åtkomstkontrollistor</seg>
       </tuv>
     </tu>
     <tu tuid="75adc6fc760daa8b585e6604d22998d5c6e7a801f2abf305ed7363ad33bcc5bf">
@@ -7775,6 +8031,17 @@
         <seg>Avkodningsbibliotek för Vorbis General Audio Compression Codec</seg>
       </tuv>
     </tu>
+    <tu tuid="16f61569d6411cb42e58365a971c1f72a927967d4e64e3259b4c4592e75a42a9">
+      <prop type="x-ddtp-package">linux-sysctl-defaults</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>default sysctl configuration for Linux</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>standardkonfiguration för sysctl för Linux</seg>
+      </tuv>
+    </tu>
     <tu tuid="1f4dfb6e8d2511c0b41a86d0b3f2998b27b4fee1caf8000be51f8a79f7614ef5">
       <prop type="x-ddtp-package">libcryptsetup12</prop>
       <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
@@ -7806,6 +8073,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Hjälpbibliotek för eBPF (delat bibliotek)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="7ca152957022c7451ce20e38d766780d024740dc1b8b186e8141b04e965441a3">
+      <prop type="x-ddtp-package">libcurl4t64</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>easy-to-use client-side URL transfer library (OpenSSL flavour)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>lättanvänt klientbibliotek för URL-överföring (OpenSSL-variant)</seg>
       </tuv>
     </tu>
     <tu tuid="ff6ff5e2a5b53d79f377f626fa6baf05c0206480408b014bca2f40ea0ab72983">
@@ -8279,6 +8557,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Netfilter-biblioteket libip4tc</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0ab8323c67c679239cb3b3aa5eefe5847cbc2caf725118deb12d57e81845b964">
+      <prop type="x-ddtp-package">network-manager</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>network management framework (daemon and userspace tools)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ramverk för nätverkshantering (demon och användarverktyg)</seg>
       </tuv>
     </tu>
     <tu tuid="d5cbb50e138656e5a0e64b4bca15a2c1c6cca76c2e680042a1272ca6b36c24ba">
@@ -8763,6 +9052,28 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>verktyg för att lista öppna filer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="419b2ebc51a0340db73e1b176d1954855cc143311fe66ee0c8a5792c85843571">
+      <prop type="x-ddtp-package">libwayland-client0</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>wayland compositor infrastructure - client library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Infrastruktur för Wayland-kompositörer – klientbibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="63bd3445f5944792c7825d607e748d8f3b7ca65c0b4de07e850a2a188ec3eef8">
+      <prop type="x-ddtp-package">libevdev2</prop>
+      <prop type="x-ddtp-release-sha256">c6da785d775a556c23dcb79e126550302bf29cd36012396414321b4cb0251e77</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>wrapper library for evdev devices</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>omslagsbibliotek för evdev-enheter</seg>
       </tuv>
     </tu>
   </body>
