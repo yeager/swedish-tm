@@ -435,6 +435,35 @@
  inklusive Windows, Linux och Mac.</seg>
       </tuv>
     </tu>
+    <tu tuid="d31d3d82bb4198ee87e99e016173c0d3c49351acb99f580d9421b35c566ca032">
+      <prop type="x-ddtp-package">r-cran-dbscan</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> A fast reimplementation of several density-based algorithms of the DBSCAN
+ family. Includes the clustering algorithms DBSCAN (density-based spatial
+ clustering of applications with noise) and HDBSCAN (hierarchical DBSCAN),
+ the ordering algorithm OPTICS (ordering points to identify the clustering
+ structure), shared nearest neighbor clustering, and the outlier detection
+ algorithms LOF (local outlier factor) and GLOSH (global-local outlier score
+ from hierarchies). The implementations use the kd-tree data structure
+ (from library ANN) for faster k-nearest neighbor search. An R interface
+ to fast kNN and fixed-radius NN search is also provided. Hahsler, Piekenbrock
+ and Doran (2019) &lt;doi:10.18637/jss.v091.i01&gt;.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En snabb återimplementering av flera täthetsbaserade algoritmer i
+ DBSCAN-familjen. Den omfattar klustringsalgoritmerna DBSCAN (täthetsbaserad
+ rumslig klustring av tillämpningar med brus) och HDBSCAN (hierarkisk DBSCAN),
+ ordningsalgoritmen OPTICS (som ordnar punkter för att identifiera
+ klustringsstrukturen), klustring med delade närmaste grannar och
+ avvikelsedetektorerna LOF (lokal avvikelsefaktor) och GLOSH (global-lokal
+ avvikelsepoäng från hierarkier). Implementationerna använder datastrukturen
+ kd-träd från biblioteket ANN för snabbare sökning efter de k närmaste
+ grannarna. Ett R-gränssnitt för snabb kNN-sökning och NN-sökning med fast
+ radie tillhandahålls också. Hahsler, Piekenbrock och Doran (2019)
+ &lt;doi:10.18637/jss.v091.i01&gt;.</seg>
+      </tuv>
+    </tu>
     <tu tuid="54755614087c938f4c24e395d3f041736e4818cca60e6d55fed6e530ac9c9516">
       <prop type="x-ddtp-package">r-cran-dplyr</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -459,6 +488,26 @@
         <seg> Ett gränssnitt till externa funktioner gör det möjligt för kod skriven i ett
  språk att anropa kod skriven i ett annat språk. Det kallas vanligen ett FFI
  (Foreign Function Interface).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="62f9d4b1917f1bfdba962bd8cdc0b9fed4b8c9199b269661806b34e218f3fc11">
+      <prop type="x-ddtp-package">r-cran-shinystan</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> A graphical user interface for interactive Markov chain Monte Carlo (MCMC)
+ diagnostics and plots and tables helpful for analyzing a posterior sample. The
+ interface is powered by the 'Shiny' web application framework from 'RStudio'
+ and works with the output of MCMC programs written in any programming language
+ (and has extended functionality for 'Stan' models fit using the 'rstan'
+ and 'rstanarm' packages).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ett grafiskt gränssnitt för interaktiv diagnostik av Markovkedje-Monte Carlo
+ (MCMC), samt diagram och tabeller som underlättar analys av ett
+ posteriorurval. Gränssnittet använder webbapplikationsramverket Shiny från
+ RStudio och fungerar med utdata från MCMC-program skrivna i valfritt
+ programspråk. Det har utökade funktioner för Stan-modeller som anpassats med
+ paketen rstan och rstanarm.</seg>
       </tuv>
     </tu>
     <tu tuid="02b77028ae0ec547fa25820c030fdde3ad07cab5506223d2ddfaff5d960c7514">
@@ -524,6 +573,21 @@
         <seg> Ett bibliotek för att utveckla arbetsyteväxlare och aktivitetslistor.
  .
  Detta paket innehåller filer som behövs vid körning.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e8cd531abcdcc45e576d3a2ed21d174a13b5333484c6080efbdfdcfcd9736e6c">
+      <prop type="x-ddtp-package">lib32quadmath0</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> A library, which provides quad-precision mathematical functions on targets
+ supporting the __float128 datatype. The library is used to provide on such
+ targets the REAL(16) type in the GNU Fortran compiler.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ett bibliotek som tillhandahåller matematiska funktioner med fyrdubbel
+ precision på målplattformar som stöder datatypen __float128. Biblioteket
+ används för att tillhandahålla typen REAL(16) i GNU Fortran-kompilatorn på
+ dessa plattformar.</seg>
       </tuv>
     </tu>
     <tu tuid="b14a5a418a1c6a2afee64bd3c9f74dce361fd4e2d4c2fa58b0f19856ffd3633e">
@@ -2630,6 +2694,25 @@
  Detta paket innehåller introspektionsdata för biblioteket AppStream.</seg>
       </tuv>
     </tu>
+    <tu tuid="19497f67dd159a80d2200df6dbb95d560c96a0f727a851fdec5210a5f396d22b">
+      <prop type="x-ddtp-package">apticron-systemd</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Apticron is a simple script which sends daily emails about pending package
+ updates such as security updates, properly handling packages on hold both by
+ dselect and aptitude.
+ .
+ This package uses a systemd timer instead of a cron job to run apticron.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Apticron är ett enkelt skript som skickar dagliga e-postmeddelanden om
+ väntande paketuppdateringar, exempelvis säkerhetsuppdateringar. Det hanterar
+ korrekt paket som hålls kvar med både dselect och aptitude.
+ .
+ Detta paket använder en systemd-timer i stället för ett cron-jobb för att köra
+ apticron.</seg>
+      </tuv>
+    </tu>
     <tu tuid="d9b7c7b7c35feffd95c69e5651cb5360206448bbbf9131e6ad0025047bc52c54">
       <prop type="x-ddtp-package">arc-theme</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -3181,6 +3264,39 @@
  .
  Detta paket innehåller pacemaker-demonerna som direkt interagerar med
  klusterstacken.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2da91ada038689965bec7b34546635e8e0043f08d07be46b70cb95f6383bb632">
+      <prop type="x-ddtp-package">pacemaker-cli-utils</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> At its core, Pacemaker is a distributed finite state
+ machine capable of co-ordinating the startup and recovery of inter-related
+ services across a set of machines.
+ .
+ Pacemaker understands many different resource types (OCF, SYSV, systemd) and
+ can accurately model the relationships between them (colocation, ordering).
+ .
+ It can even use technology such as Docker to automatically isolate the
+ resources managed by the cluster.
+ .
+ This package contains those command line utilities of the Pacemaker
+ cluster manager which work on remote nodes as well.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Pacemaker är i grunden en distribuerad ändlig tillståndsmaskin som kan
+ samordna start och återställning av inbördes relaterade tjänster på flera
+ maskiner.
+ .
+ Pacemaker hanterar många olika resurstyper (OCF, SYSV, systemd) och kan
+ modellera relationerna mellan dem, såsom samplacering och ordningsföljd, med
+ precision.
+ .
+ Det kan även använda teknik som Docker för att automatiskt isolera de resurser
+ som klustret hanterar.
+ .
+ Detta paket innehåller de kommandoradsverktyg i Pacemakers klusterhanterare
+ som även fungerar på fjärrnoder.</seg>
       </tuv>
     </tu>
     <tu tuid="79d6fcaa19b6f996f1e9bedcb6d999d71b2348b45367c0ec44461e2987d709e0">
@@ -3861,6 +3977,24 @@
  Detta paket innehåller de gemensamma filerna och översättningarna.</seg>
       </tuv>
     </tu>
+    <tu tuid="7b204ca4ddadd382e52adf0b6a06859cae634421e04d45eb2a2d030aa4fe7506">
+      <prop type="x-ddtp-package">libbtrfsutil1t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Btrfs is a copy on write filesystem for Linux aimed at implementing
+ advanced features while focusing on fault tolerance, repair and easy
+ administration.
+ .
+ This package contains userspace shared code library libbtrfsutil.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Btrfs är ett skriv-vid-kopiering-filsystem för Linux som syftar till
+ avancerade funktioner med fokus på feltolerans, reparation och enkel
+ administration.
+ .
+ Detta paket innehåller det delade användarrymdsbiblioteket libbtrfsutil.</seg>
+      </tuv>
+    </tu>
     <tu tuid="35d1d4d1f32d48610a05e9f9e417fdd13de043326b99983475fa0613349e78b5">
       <prop type="x-ddtp-package">libbusiness-isbn-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -4288,6 +4422,22 @@
  kursiv och fet kursiv stil. Familjen täcker latinska, grekiska och kyrilliska
  tecken (dock inte fullständigt) med omkring 2 000 glyfer. Den har samma
  teckentäckning som Calibri. Detta seriffri typsnittsfamilj bygger på Lato.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5f78e87e696bd7b1c6a82775376d11ec15dfa0c225a6ebcf4b284035ea31b2b0">
+      <prop type="x-ddtp-package">libcarp-assert-more-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Carp::Assert::More is a convenient set of assertions intending to make
+ the habit of writing assertions even easier. Compared to the
+ Carp::Assert functions, this module is pure syntactic sugar, so that
+ programmers have no more excuse to not use them.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Carp::Assert::More är en praktisk uppsättning påståenden som gör det ännu
+ enklare att skriva påståenden som vana. Jämfört med funktionerna i
+ Carp::Assert är denna modul en ren syntaktisk förenkling, så programmerare har
+ ingen ursäkt att låta bli att använda dem.</seg>
       </tuv>
     </tu>
     <tu tuid="792d2ccf3b132a0d6e1d635ce9a6f2604cd48d3435cfa89870a24ed0c7903e5c">
@@ -7218,6 +7368,65 @@
  Node.js är en händelsebaserad JavaScript-motor för användning på serversidan.</seg>
       </tuv>
     </tu>
+    <tu tuid="7fc7cdddf3dd11da1cdfd4324a8111cf658ad4a9dad04cc7438dbbcfff941891">
+      <prop type="x-ddtp-package">r-cran-brglm2</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Estimation and inference from generalized linear models based on various
+ methods for bias reduction and maximum penalized likelihood with powers
+ of the Jeffreys prior as penalty. The 'brglmFit()' fitting method can achieve
+ reduction of estimation bias by solving either the mean bias-reducing adjusted
+ score equations in Firth (1993) &lt;doi:10.1093/biomet/80.1.27&gt; and Kosmidis
+ and Firth (2009) &lt;doi:10.1093/biomet/asp055&gt;, or the median bias-reducing
+ adjusted score equations in Kenne et al. (2017) &lt;doi:10.1093/biomet/asx046&gt;,
+ or through the direct subtraction of an estimate of the bias of the maximum
+ likelihood estimator from the maximum likelihood estimates as in Cordeiro
+ and McCullagh (1991) &lt;https://www.jstor.org/stable/2345592&gt;. See Kosmidis
+ et al (2020) &lt;doi:10.1007/s11222-019-09860-6&gt; for more details.
+ Estimation in all cases takes place via a quasi Fisher scoring algorithm,
+ and S3 methods for the construction of of confidence intervals for the
+ reduced-bias estimates are provided. In the special case of generalized linear
+ models for binomial and multinomial responses (both ordinal and nominal),
+ the adjusted score approaches to mean and media bias reduction have been found
+ to return estimates with improved frequentist properties, that are also always
+ finite, even in cases where the maximum likelihood estimates are infinite
+ (e.g. complete and quasi-complete separation; see Kosmidis and Firth,
+ 2020 &lt;doi:10.1093/biomet/asaa052&gt;, for a proof for mean bias reduction
+ in logistic regression). The 'mdyplFit()' fitting method fits logistic
+ regression models using maximum Diaconis-Ylvisaker prior penalized likelihood,
+ which also guarantees finite estimates. High-dimensionality corrections
+ under proportional asymptotics can be applied to the resulting objects;
+ see Sterzinger and Kosmidis (2024) &lt;doi:10.48550/arXiv.2311.07419&gt; for details.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Skattning och inferens från generaliserade linjära modeller baserade på olika
+ metoder för biasreduktion och maximerad penaliserad likelihood med potenser av
+ Jeffreys prior som straffterm. Anpassningsmetoden brglmFit() kan minska
+ skattningens bias genom att lösa antingen de justerade score-ekvationerna för
+ medelvärdesbaserad biasreduktion i Firth (1993) &lt;doi:10.1093/biomet/80.1.27&gt;
+ och Kosmidis och Firth (2009) &lt;doi:10.1093/biomet/asp055&gt;, eller de justerade
+ score-ekvationerna för medianbaserad biasreduktion i Kenne m.fl. (2017)
+ &lt;doi:10.1093/biomet/asx046&gt;, eller genom att direkt subtrahera en skattning av
+ bias hos maximum likelihood-skattaren från maximum likelihood-skattningarna
+ enligt Cordeiro och McCullagh (1991) &lt;https://www.jstor.org/stable/2345592&gt;.
+ Se Kosmidis m.fl. (2020) &lt;doi:10.1007/s11232-019-09860-6&gt; för mer information.
+ I samtliga fall sker skattningen med en kvasi-Fisher-skattningsalgoritm, och
+ S3-metoder för att konstruera konfidensintervall för skattningar med reducerad
+ bias tillhandahålls. För generaliserade linjära modeller med binomiala och
+ multinomiala svar (både ordinala och nominala) har de justerade
+ score-metoderna för medelvärdes- och medianbaserad biasreduktion visat sig ge
+ skattningar med bättre frekventistiska egenskaper som också alltid är ändliga,
+ även när maximum likelihood-skattningarna är oändliga (exempelvis vid
+ fullständig och kvasi-fullständig separation, se Kosmidis och Firth, 2020
+ &lt;doi:10.1093/biomet/asaa052&gt;, för ett bevis för medelvärdesbaserad
+ biasreduktion i logistisk regression). Anpassningsmetoden mdyplFit() anpassar
+ logistiska regressionsmodeller med maximerad likelihood penaliserad med
+ Diaconis–Ylvisaker-priorn, vilket också garanterar ändliga skattningar.
+ Korrigeringar för hög dimensionalitet under proportionell asymptotik kan
+ tillämpas på de resulterande objekten, se Sterzinger och Kosmidis (2024)
+ &lt;doi:10.48550/arXiv.2311.07419&gt; för detaljer.</seg>
+      </tuv>
+    </tu>
     <tu tuid="3752d134fb54fffc9cf6990530c842c07335d28d55ce52d3fb8786e664382bbd">
       <prop type="x-ddtp-package">elpa-browse-kill-ring</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -7557,6 +7766,34 @@
  robusta och snabba kodekar samt för experiment.
  .
  Detta paket innehåller körningsfilerna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a0d48d8b161a74323d343f513e54962dd35a01bf29efed3d6e5c3374b78eba15">
+      <prop type="x-ddtp-package">libavdevice-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic framework for grabbing from and rendering to
+ many common multimedia input/output devices, and supports several input and
+ output devices, including Video4Linux2, VfW, DShow, and ALSA.
+ .
+ This package contains the development files.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> FFmpeg är ett ledande ramverk för multimedia som kan avkoda, koda, omkoda,
+ muxa, demuxa, strömma, filtrera och spela upp nästan allt som människor och
+ maskiner har skapat. Det stöder även de mest obskyra gamla formaten och de
+ allra senaste.
+ .
+ Biblioteket tillhandahåller ett generellt ramverk för att hämta från och
+ återge till många vanliga in- och utenheter för multimedia. Det stöder flera
+ in- och utdataenheter, däribland Video4Linux2, VfW, DShow och ALSA.
+ .
+ Detta paket innehåller utvecklingsfilerna.</seg>
       </tuv>
     </tu>
     <tu tuid="74837604622120c75b5fd38768c0f1394b9fe6f1feca41cbbeef09d482b822f9">
@@ -8612,6 +8849,40 @@
  exempelvis nätverksstacken, processtabellen och monteringstabellen.</seg>
       </tuv>
     </tu>
+    <tu tuid="6a9d0ae9442d87ee65d2a1447f282f68ca816a7ddd80196c0d5eb2464e0513c4">
+      <prop type="x-ddtp-package">r-cran-segmented</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Fitting regression models where, in addition to possible linear terms,
+ one or more covariates have segmented (i.e., broken-line or piece-wise linear)
+ or stepmented (i.e. piece-wise constant) effects. Multiple breakpoints
+ for the same variable are allowed. The estimation method is discussed
+ in Muggeo (2003, &lt;doi:10.1002/sim.1545&gt;) and illustrated in Muggeo
+ (2008, &lt;https://www.r-project.org/doc/Rnews/Rnews_2008-1.pdf&gt;). An
+ approach for hypothesis testing is presented in Muggeo (2016,
+ &lt;doi:10.1080/00949655.2016.1149855&gt;), and interval estimation for the
+ breakpoint is discussed in Muggeo (2017, &lt;doi:10.1111/anzs.12200&gt;). Segmented
+ mixed models, i.e. random effects in the change point, are discussed in Muggeo
+ (2014, &lt;doi:10.1177/1471082X13504721&gt;). Estimation of piecewise-constant
+ relationships and changepoints (mean-shift models) is discussed in Fasola
+ et al. (2018, &lt;doi:10.1007/s00180-017-0740-4&gt;).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Anpassa regressionsmodeller där en eller flera kovariater, utöver eventuella
+ linjära termer, har segmenterade (brutna eller styckvis linjära) eller
+ styckvis konstanta effekter. Flera brytpunkter för samma variabel är tillåtna.
+ Skattningsmetoden diskuteras i Muggeo (2003, &lt;doi:10.1002/sim.1545&gt;) och
+ illustreras i Muggeo (2008,
+ &lt;https://www.r-project.org/doc/Rnews/Rnews_2008-1.pdf&gt;). En metod för
+ hypotesprövning presenteras i Muggeo (2016,
+ &lt;doi:10.1080/00949655.2016.1149855&gt;), och intervallskattning för brytpunkten
+ diskuteras i Muggeo (2017, &lt;doi:10.1111/anzs.12200&gt;). Segmenterade blandade
+ modeller, det vill säga slumpmässiga effekter i förändringspunkten, diskuteras
+ i Muggeo (2014, &lt;doi:10.1177/1471082X13504721&gt;). Skattning av styckvis
+ konstanta samband och förändringspunkter (medelförskjutningsmodeller)
+ diskuteras i Fasola m.fl. (2018, &lt;doi:10.1007/s00180-017-0740-4&gt;).</seg>
+      </tuv>
+    </tu>
     <tu tuid="52824c76a0d78add25eee1bd705228899973c13f8199b992a8ba813bc5ee1e4a">
       <prop type="x-ddtp-package">node-flatted</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -9281,6 +9552,25 @@
  'roxygen2'-kommentarer; 'Rd'-makron för utvärdering och infogning av
  'R'-kodsnuttar och resultaten av utvärderingen eller skapande av grafik i
  farten; samt många funktioner för hantering av referenser och Rd-filer.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="deb786f41be24576f66bd0cab789e9c25656f937ecbb06d005b662c6b590c4ea">
+      <prop type="x-ddtp-package">r-cran-paramhelpers</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Functions for parameter descriptions and operations in black-box optimization,
+ tuning and machine learning. Parameters can be described (type, constraints,
+ defaults, etc.), combined to parameter sets and can in general be
+ programmed on. A useful OptPath object (archive) to log function evaluations
+ is also provided.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Funktioner för parameterbeskrivningar och operationer inom
+ svartlådeoptimering, inställning och maskininlärning. Parametrar kan beskrivas
+ med typ, begränsningar, standardvärden med mera, kombineras till
+ parameteruppsättningar och i allmänhet bearbetas programmatiskt. Ett
+ användbart OptPath-objekt (arkiv) för att logga funktionsutvärderingar ingår
+ också.</seg>
       </tuv>
     </tu>
     <tu tuid="adccb53a270fba1c61d893db843486761bdcefef2583087448d453e0513cda8a">
@@ -10110,7 +10400,7 @@
  Detta är filerna som behövs för att köra program som använder GOffice.</seg>
       </tuv>
     </tu>
-    <tu tuid="208e69c2d96f55b0316b597dc453d4b326ee34180508d7fe7eb2c5d9ee12be21">
+    <tu tuid="7bfa3193e5ba275f2991646a6bc8584179db89c7d97b0101a497b711307f8ce2">
       <prop type="x-ddtp-package">libgs10-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -10128,16 +10418,17 @@
  these glyphs will be rendered as bullets.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> GPL Ghostscript används för förhandsgranskning och utskrift av PostScript och
+        <seg> GPL Ghostscript används för förhandsvisning och utskrift av PostScript och
  PDF. Det kan visa PostScript- och PDF-dokument i en X11-miljö, vanligtvis som
  bakände till ett program som ghostview.
  .
- Detta paket innehåller gemensamma arkitekturoberoende filer som behövs av GPL
- Ghostscript-biblioteket.
+ Detta paket tillhandahåller gemensamma arkitekturoberoende filer som behövs av
+ GPL Ghostscript-biblioteket.
  .
  Som standard använder GPL Ghostscript ett typsnitt från paketet fonts-droid
  för att approximera glyfer i PDF-filer där det begärda CJK-TrueType-typsnittet
- saknas. Om fonts-droid inte är installerat återges dessa glyfer som punkter.</seg>
+ saknas. Om paketet fonts-droid inte är installerat visas dessa glyfer som
+ punkter.</seg>
       </tuv>
     </tu>
     <tu tuid="4e59dcd743ce8f0dc5f4d25dc71508cef5fb8a38f7ea1b283c97a3f3b9e6657f">
@@ -10205,6 +10496,24 @@
  .
  Detta paket innehåller huvudfiler och statiska bibliotek som behövs för att
  utveckla GTK-program.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="13403d7a604e45bf1a58fd82a0433d81260558667cceb68265644e288c098595">
+      <prop type="x-ddtp-package">libgtkd-3-0</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> GTK+ is a multi-platform toolkit for creating graphical user interfaces.
+ Offering a complete set of widgets, GTK+ is suitable for projects ranging
+ from small one-off tools to complete application suites.
+ .
+ This package contains runtime files needed for applications written in D.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GTK+ är en verktygslåda för att skapa grafiska användargränssnitt på flera
+ plattformar. Med sin kompletta uppsättning gränssnittskomponenter passar GTK+
+ för allt från små engångsverktyg till kompletta programsviter.
+ .
+ Detta paket innehåller de körningsfiler som behövs för program skrivna i D.</seg>
       </tuv>
     </tu>
     <tu tuid="fe661df37fec0422123b6de5af841c6e2b3be0d2d4a258f8caa9892ba9b2881a">
@@ -10373,6 +10682,20 @@
  .
  Detta paket innehåller de delade biblioteken och bör bara installeras om andra
  paket är beroende av dem.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3d534a6b4c6b02dbb1ea5e62ff0d761326122b72bbb4c017ad2ba2654e7a93f8">
+      <prop type="x-ddtp-package">r-cran-vipor</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Generate a violin point plot, a combination of a violin/histogram
+ plot and a scatter plot by offsetting points within a category based on their
+ density using quasirandom noise.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Skapa ett violinpunktdiagram, en kombination av ett violin- eller
+ histogramdiagram och ett spridningsdiagram, genom att förskjuta punkter inom
+ en kategori efter deras densitet med hjälp av kvasislumpmässigt brus.</seg>
       </tuv>
     </tu>
     <tu tuid="d30b9ca091b15ecde8322b82d6311010bfd8cd10bb376fd7f2868964d252098f">
@@ -17866,6 +18189,27 @@
  Detta paket innehåller filer som är gemensamma för alla mål.</seg>
       </tuv>
     </tu>
+    <tu tuid="c1fcd1b36f74fabca29f5285d809fa458b395928f9c2d9ac4cd82f72ec3af20e">
+      <prop type="x-ddtp-package">gcc-mingw-w64-i686-win32</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> MinGW-w64 provides a development and runtime environment for 32- and
+ 64-bit (x86 and x64) Windows applications using the Windows API and
+ the GNU Compiler Collection (gcc).
+ .
+ This package contains the C compiler, supporting
+ cross-compiling to 32-bit MinGW-w64 targets, using the Win32
+ threading model.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> MinGW-w64 tillhandahåller en utvecklings- och körningsmiljö för 32- och
+ 64-bitars Windows-program (x86 och x64) som använder Windows API och GNU
+ Compiler Collection (gcc).
+ .
+ Detta paket innehåller C-kompilatorn med stöd för korskompilering till
+ 32-bitars MinGW-w64-mål med Win32-trådmodellen.</seg>
+      </tuv>
+    </tu>
     <tu tuid="b7835ba2820fa6fd7988a0b2b4211051e1735045ffc0e8e5469c1a4e58da32d5">
       <prop type="x-ddtp-package">gcc-mingw-w64-x86-64-win32</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -21965,6 +22309,24 @@
  funktioner som inte finns i C API.</seg>
       </tuv>
     </tu>
+    <tu tuid="b0f3b8b8c54e57c039c312ffcf9709572364022699ee424768f4bd8e0d8a19eb">
+      <prop type="x-ddtp-package">python3-pysmi</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> PySMI is a pure-Python implementation of SNMP SMI MIB parser. This
+ tool is designed to turn ASN.1 MIBs into various formats. As of this
+ moment, JSON and pysnmp modules can be generated from ASN.1 MIBs.
+ .
+ This package contains the Python 3.x module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> PySMI är en implementation av en SNMP SMI MIB-tolk helt i Python. Verktyget är
+ avsett att omvandla ASN.1 MIB:er till olika format. För närvarande kan JSON-
+ och pysnmp-moduler genereras från ASN.1 MIB:er.
+ .
+ Detta paket innehåller modulen för Python 3.x.</seg>
+      </tuv>
+    </tu>
     <tu tuid="e51ab03003e8ff045bfd6f0a2ffded25306674c677e20f0c2e3bd1f5ba2d93d5">
       <prop type="x-ddtp-package">python3-torch</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -23215,6 +23577,24 @@
  skilts ut för att minska paketets storlek något.</seg>
       </tuv>
     </tu>
+    <tu tuid="840ba15a83dffca3456c0bdbdc8e859d5fd08801c8c26a0b7453fdf1c3bd6d1e">
+      <prop type="x-ddtp-package">python3-rdflib</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> RDFLib is a Python library for working with the RDF W3C standard. The
+ library contains RDF parsers/serializers and both in-memory and
+ persistent Graph backend.
+ .
+ This package contains the Python 3 version of RDFLib.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> RDFLib är ett Python-bibliotek för arbete med W3C-standarden RDF. Biblioteket
+ innehåller RDF-tolkar och serialiserare samt en grafbakände både i minnet och
+ med beständig lagring.
+ .
+ Detta paket innehåller Python 3-versionen av RDFLib.</seg>
+      </tuv>
+    </tu>
     <tu tuid="4378dddae6530c8919a3fc7f05e6807547bb7953e8d6deaa263b6e6abc481554">
       <prop type="x-ddtp-package">libre2-11</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -23299,6 +23679,34 @@
  befintliga program.
  .
  Detta paket innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="853a78703a3fcefed13cd0a240e01d327e1c1c22a5f8d4dea003a2dd270457fa">
+      <prop type="x-ddtp-package">librime1t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> RIME is the acronym of Rime Input Method Engine.
+ .
+ RIME is a lightweight, extensible input method engine supporting various input
+ schematas including glyph-based input methods, romanization-based input methods
+ as well as those for Chinese dialects. It has the ability to compose phrases
+ and sentences intelligently and provide very accurate traditional Chinese
+ output. RIME's cross-platform core library is written in C++, and can work
+ consistently on different platforms with OS-specific wrappers.
+ .
+ This package provides the core library of RIME.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> RIME är en förkortning av Rime Input Method Engine.
+ .
+ RIME är en lättviktig och utbyggbar motor för inmatningsmetoder som stöder
+ olika inmatningsscheman, däribland teckenbaserade metoder,
+ romaniseringsbaserade metoder och metoder för kinesiska dialekter. Den kan
+ sätta samman fraser och meningar intelligent och ge mycket exakt traditionell
+ kinesisk text. RIMEs plattformsoberoende kärnbibliotek är skrivet i C++ och
+ kan fungera enhetligt på olika plattformar med operativsystemspecifika omslag.
+ .
+ Detta paket tillhandahåller RIMEs kärnbibliotek.</seg>
       </tuv>
     </tu>
     <tu tuid="4668545863f2ea79de7ffef6b94b6945bf0d2015c1debda5e21d259ef13c4682">
@@ -26804,6 +27212,32 @@
  Detta paket innehåller C++-bindningsbiblioteken för MPI-bygget av ADIOS2.</seg>
       </tuv>
     </tu>
+    <tu tuid="3f39c7917cfe648a9c1a0da90109d58cd3a90428b438e2f8c915fc7ab1c8da90">
+      <prop type="x-ddtp-package">libadios2-mpi-core-2.12</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The Adaptable IO System (ADIOS) provides a simple, flexible way for
+ scientists to describe the data in their code that may need to be
+ written, read, or processed outside of the running simulation. By
+ providing an external to the code XML file describing the various
+ elements, their types, and how you wish to process them this run, the
+ routines in the host code (either Fortran or C) can transparently
+ change how they process the data.
+ .
+ This package contains the core libraries for the MPI build of
+ ADIOS2.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Adaptable IO System (ADIOS) ger forskare ett enkelt och flexibelt sätt att
+ beskriva vilka data i deras kod som behöver skrivas, läsas eller bearbetas
+ utanför den körande simuleringen. Genom att använda en XML-fil utanför koden
+ som beskriver de olika elementen, deras typer och hur de ska bearbetas kan
+ rutinerna i värdkoden (antingen Fortran eller C) ändra sitt beteende
+ transparent.
+ .
+ Detta paket innehåller kärnbiblioteken för MPI-bygget av ADIOS2.</seg>
+      </tuv>
+    </tu>
     <tu tuid="d274a5565e0a2992d5a3ac4caf2eeb197935297bcbaf147d37c1581bab5a1f80">
       <prop type="x-ddtp-package">android-libboringssl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -27939,6 +28373,26 @@
  Detta paket innehåller filer för utveckling.</seg>
       </tuv>
     </tu>
+    <tu tuid="6bd5bb76543ea99925b2d5b2dc91bceb1f7f03cf3bc1eb8a81c5acba37a12df6">
+      <prop type="x-ddtp-package">lomiri-online-accounts-client-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The LomiriOnlineAccountsClient library offers an API for applications to
+ invoke the Lomiri's Online Accounts system settings in order to request
+ the creation/configuration of accounts.
+ .
+ This package contains localization files for LomiriOnlineAccountsClient
+ tools.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Biblioteket LomiriOnlineAccountsClient erbjuder ett API som låter program
+ öppna systeminställningarna för Lomiris nätkonton för att begära att konton
+ skapas eller konfigureras.
+ .
+ Detta paket innehåller lokaliseringsfiler för verktygen i
+ LomiriOnlineAccountsClient.</seg>
+      </tuv>
+    </tu>
     <tu tuid="7ba7867230802d47237f6efeeb1b6efc1a85600702c9e5e5120591a918cc3cf6">
       <prop type="x-ddtp-package">libtexlua53-5</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -28515,6 +28969,37 @@
         <seg> FysikFS-filsystemabstraktionsbiblioteket tillhandahåller ett enkelt
  C-gränssnitt som hjälper spelprogrammerare att använda spelresurser som är
  paketerade i många olika typer av arkivfiler.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="557632776ff0c74fd947107203c1cca14b751057e47772671146e13d88ec405f">
+      <prop type="x-ddtp-package">r-cran-pammtools</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The Piece-wise exponential (Additive Mixed) Model (PAMM; Bender and others
+ (2018) &lt;doi: 10.1177/1471082X17748083&gt;) is a powerful model class for the
+ analysis of survival (or time-to-event) data, based on Generalized Additive
+ (Mixed) Models (GA(M)Ms). It offers intuitive specification and robust
+ estimation of complex survival models with stratified baseline hazards,
+ random effects, time-varying effects, time-dependent covariates and cumulative
+ effects (Bender and others (2019)), as well as support for left-truncated
+ data as well as competing risks, recurrent events and multi-state settings.
+ pammtools provides tidy workflow for survival analysis with PAMMs, including
+ data simulation, transformation and other functions for data preprocessing
+ and model post-processing as well as visualization.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Den styckvis exponentiella additiva (blandade) modellen (PAMM, Bender med
+ flera (2018) &lt;doi: 10.1177/1471082X17748083&gt;) är en kraftfull modellklass för
+ analys av överlevnadsdata (eller tid till händelse), baserad på generaliserade
+ additiva (blandade) modeller, GA(M)M. Den erbjuder intuitiv specifikation och
+ robust skattning av komplexa överlevnadsmodeller med stratifierade
+ basriskfunktioner, slumpmässiga effekter, tidsvarierande effekter,
+ tidsberoende kovariater och kumulativa effekter (Bender med flera (2019)). Den
+ stöder även vänstertrunkerade data, konkurrerande risker, återkommande
+ händelser och flertillståndsmodeller. pammtools erbjuder ett enhetligt
+ arbetsflöde för överlevnadsanalys med PAMM, inklusive datasimulering,
+ transformering och andra funktioner för förbehandling av data, efterbehandling
+ av modeller och visualisering.</seg>
       </tuv>
     </tu>
     <tu tuid="c9f50e7161c06c80055f41525b2989f2023175212a91f4a87b05c4d5844d4244">
@@ -29610,6 +30095,20 @@
         <seg> Om skärmen för LXQt
  .
  Paketet innehåller LXQt om skärmen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="20e4ae4ec2684f03d502eea94aaa76fcd0937a98c9010711cb0371ed1cef0e43">
+      <prop type="x-ddtp-package">recordmydesktop</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The application produces an ogg-encapsulated theora-vorbis file.
+ recordMyDesktop tries to be as unobstrusive as possible by proccessing only
+ regions of the screen that have changed</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Programmet skapar en fil med Theora-video och Vorbis-ljud i Ogg-format.
+ recordMyDesktop försöker påverka systemet så lite som möjligt genom att bara
+ bearbeta de delar av skärmen som har ändrats.</seg>
       </tuv>
     </tu>
     <tu tuid="fcc8d95236a95b6835615380994f6ab66d8362da09152962db249c26ea9c511a">
@@ -30867,6 +31366,23 @@
  (non-volatile memory device) i Linuxkärnan.</seg>
       </tuv>
     </tu>
+    <tu tuid="c4900ab01b875e9d9a6cf812225c65d265dbb047002ae622da704d3828fc72a8">
+      <prop type="x-ddtp-package">python3-oslo.i18n</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The oslo.i18n library contain utilities for working with internationalization
+ (i18n) features, especially translation for text strings in an application or
+ library.
+ .
+ This package contains the Python 3.x module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Biblioteket oslo.i18n innehåller verktyg för internationalisering (i18n),
+ särskilt översättning av textsträngar i ett program eller bibliotek.
+ .
+ Detta paket innehåller modulen för Python 3.x.</seg>
+      </tuv>
+    </tu>
     <tu tuid="5424e05480eabc34d89de19aae6a5a28dcc14ed920474856ad7761b2c0e5c9c7">
       <prop type="x-ddtp-package">krdp</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -31144,6 +31660,64 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> Paketet quantreg tillhandahåller kvantilregression och relaterade metoder.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="593e9cb7794685af1f5d7183df0b732cb0416fb3b60b2f234fa2d9cf3e3a79d3">
+      <prop type="x-ddtp-package">r-cran-afex</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The r-cran-afex package is a GNU R package providing convenience
+ functions for analyzing factorial experiments using ANOVA or mixed
+ models. aov_ez(), aov_car(), and aov_4() allow specification of between,
+ within (i.e., repeated- measures), or mixed between-within (i.e., split-
+ plot) ANOVAs for data in long format (i.e., one observation per row),
+ potentially aggregating multiple observations per individual and cell of
+ the design. mixed() fits mixed models using lme4::lmer() and computes
+ p-values for all fixed effects using either Kenward-Roger approximation
+ for degrees of freedom (LMM only), parametric bootstrap (LMMs and
+ GLMMs), or likelihood ratio tests (LMMs and GLMMs). afex uses type 3
+ sums of squares as default (imitating commercial statistical software).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Paketet r-cran-afex är ett GNU R-paket med praktiska funktioner för att
+ analysera faktoriella experiment med ANOVA eller blandade modeller.
+ Funktionerna aov_ez(), aov_car() och aov_4() låter användaren ange ANOVA för
+ mellangruppsdesign, inomgruppsdesign (upprepade mätningar) eller blandad
+ design (split-plot) för data i långt format, med en observation per rad. Flera
+ observationer per individ och cell i försöksdesignen kan då aggregeras.
+ mixed() anpassar blandade modeller med lme4::lmer() och beräknar p-värden för
+ alla fasta effekter med Kenward–Roger-approximation för frihetsgrader (endast
+ LMM), parametrisk bootstrap (LMM och GLMM) eller likelihoodkvottest (LMM och
+ GLMM). afex använder som standard kvadratsummor av typ 3, som i kommersiell
+ statistikprogramvara.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="44d10252b3797412b69a826f351b0e80747405de7fa16be782925c7fba880eaa">
+      <prop type="x-ddtp-package">r-cran-hypergeo</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The r-cran-hypergeo package is a GNU R package providing the Gaussian
+ hypergeometric function for complex numbers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Paketet r-cran-hypergeo är ett GNU R-paket som tillhandahåller den gaussiska
+ hypergeometriska funktionen för komplexa tal.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a741a345bac0ead28d7977773862c27360e12c516d4111b7109375fd214347b8">
+      <prop type="x-ddtp-package">r-cran-lsmeans</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> The r-cran-lsmeans package is a GNU R package to obtain least-squares
+ means for many linear, generalized linear, and mixed models.
+ Additionally it can compute contrasts or linear functions of least-
+ squares means, and comparisons of slopes.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Paketet r-cran-lsmeans är ett GNU R-paket för att beräkna minsta
+ kvadratmedelvärden för många linjära, generaliserade linjära och blandade
+ modeller. Det kan också beräkna kontraster eller linjära funktioner av minsta
+ kvadratmedelvärden och jämföra lutningar.</seg>
       </tuv>
     </tu>
     <tu tuid="5b96d82eda6f4028c5bbf489582a4a80bbd503e9a1310faa7e25809edcd60872">
@@ -31885,6 +32459,48 @@
  utskrivbara.
  .
  Detta paket innehåller Python 3-modulen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="99c53311be3a633017bf63e0664fda62ff9db45b100f37f28a567dc278f112be">
+      <prop type="x-ddtp-package">ruby-base64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This Ruby library provides methods to easily encode and decode binary data
+ using a Base64 representation.
+ .
+ The purpose of using base64 to encode data is that it translates any
+ binary data into purely printable characters.
+ .
+ This package provides a newer version than the one bundled with the current
+ ruby interpreter.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta Ruby-bibliotek tillhandahåller metoder för att koda och avkoda binärdata
+ med Base64.
+ .
+ Syftet med att använda Base64 för kodning är att översätta alla binärdata till
+ enbart utskrivbara tecken.
+ .
+ Detta paket tillhandahåller en nyare version än den som följer med den
+ aktuella Ruby-tolken.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c977cf1fa44536aedfa7c0a02d9a3186354798e8af15f69c5fa2a799e5948524">
+      <prop type="x-ddtp-package">linux-modules-7.3.11+deb14-amd64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This contains the kernel modules for Linux 7.3.11 on PCs with AMD64, Intel
+ 64 or VIA Nano processors.
+ .
+ This does not provide a complete kernel installation.  You should normally
+ install linux-image-7.3.11+deb14-amd64.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta innehåller kärnmodulerna för Linux 7.3.11 på datorer med AMD64-, Intel
+ 64- eller VIA Nano-processorer.
+ .
+ Detta ger ingen fullständig kärninstallation. Du bör normalt installera
+ linux-image-7.3.11+deb14-amd64.</seg>
       </tuv>
     </tu>
     <tu tuid="0d2a038c941635b74462079ece2c348d5a785f0d073ad643f4204dc42143386a">
@@ -33209,6 +33825,40 @@
  95.</seg>
       </tuv>
     </tu>
+    <tu tuid="ae37f626670a1352d0a9c4d8a5e4eca635cb76ea0e02cad5865edfe5038bc11c">
+      <prop type="x-ddtp-package">hunspell-de-at</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This is the German (Austria) dictionary (de-AT-1996) for use with the
+ hunspell spellchecker.
+ .
+ Most notably this variant contains some special Austrian words.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är den tyskspråkiga ordboken för Österrike (de-AT-1996) för användning
+ med stavningskontrollen hunspell.
+ .
+ Denna variant innehåller framför allt några särskilda österrikiska ord.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0f5b197dda97854b473502d199fb3691ca9af923b9f0f015877cca8284158d22">
+      <prop type="x-ddtp-package">hunspell-de-ch</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This is the German (Switzerland, Liechtenstein) dictionary (de-CH-1996)
+ for use with the hunspell spellchecker.
+ .
+ Most notably this variant supports swiss spelling.  This includes some
+ Swiss words, as well as ss instead of German sz ligature.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är den tyskspråkiga ordboken för Schweiz och Liechtenstein (de-CH-1996)
+ för användning med stavningskontrollen hunspell.
+ .
+ Denna variant stöder schweizisk stavning. Det omfattar några schweiziska ord
+ och användning av ss i stället för det tyska tecknet ß.</seg>
+      </tuv>
+    </tu>
     <tu tuid="038985e64430fc881f5e04e60d50ab8b862d12bc698762387432e4d976fe7ddf">
       <prop type="x-ddtp-package">fonts-adf-gillius</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -34299,6 +34949,20 @@
  dynamiska bindningar.</seg>
       </tuv>
     </tu>
+    <tu tuid="8eccb7feb5737bf99ea08cd579f8823e9bef21c90c76d2d3a2f50e5e65f0a042">
+      <prop type="x-ddtp-package">libx32itm1</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This manual documents the usage and internals of libitm. It provides
+ transaction support for accesses to the memory of a process, enabling
+ easy-to-use synchronization of accesses to shared memory by several threads.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Denna handbok beskriver hur libitm används. Det ger stöd för transaktioner vid
+ åtkomst till minne i en process och gör det möjligt att enkelt synkronisera
+ åtkomsten från flera trådar.</seg>
+      </tuv>
+    </tu>
     <tu tuid="5641e6fb3b3ad0408dd0e08d80373ac6bf2452353873b80d78b8cfbe4d948afc">
       <prop type="x-ddtp-package">mpi-default-bin</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -35017,6 +35681,20 @@
  stödja lokala skript som vill kommunicera via XenStore.</seg>
       </tuv>
     </tu>
+    <tu tuid="b0d67f9a66d93d4111bcd32f23dc48aefc30f68d461743b27cb4d43be04caea5">
+      <prop type="x-ddtp-package">linux-base-7.3.11+deb14-amd64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains files for Linux 7.3.11 on PCs with AMD64, Intel 64
+ or VIA Nano processors that are used for both installing the kernel and
+ building additional modules.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller filer för Linux 7.3.11 på datorer med AMD64-, Intel 64-
+ eller VIA Nano-processorer. Filerna används både för att installera kärnan och
+ för att bygga ytterligare moduler.</seg>
+      </tuv>
+    </tu>
     <tu tuid="377edd39934deb8d5a072d0a091c064484bb242be8f9f73de88426f6a5f1be2d">
       <prop type="x-ddtp-package">libluajit-5.1-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -35134,6 +35812,22 @@
       <tuv xml:lang="sv">
         <seg> Detta paket innehåller libevview, som tillhandahåller GTK+-widgetar för att
  visa dokument.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="286046924e1873ef856326851b560a8ab505661a00f26d19fdf0aebc34966d0e">
+      <prop type="x-ddtp-package">python3-django-mailman3</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains libraries and templates for Django-based interfaces
+ interacting with Mailman.
+ .
+ This package contains the Python 3 version of the library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller bibliotek och mallar för Django-baserade gränssnitt som
+ samverkar med Mailman.
+ .
+ Detta paket innehåller versionen av biblioteket för Python 3.</seg>
       </tuv>
     </tu>
     <tu tuid="344113c8126e7e452c678df16b998fcffe053196c92301eaaf7ea6659c6415f3">
@@ -36263,40 +36957,6 @@
  objektigenkänning, kamerakalibrering och 3D-rekonstruktion.</seg>
       </tuv>
     </tu>
-    <tu tuid="9d4e5dce98072f1db819c21c0c1cb41b049bf530bf71396cf39e3aad6afed013">
-      <prop type="x-ddtp-package">libopencv-photo-dev</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> This package contains the header files and static library needed to compile
- applications that use OpenCV (Open Computer Vision) computational photography
- library.
- .
- The Open Computer Vision Library is a collection of algorithms and sample
- code for various computer vision problems. The library is compatible with
- IPL (Intel's Image Processing Library) and, if available, can use IPP
- (Intel's Integrated Performance Primitives) for better performance.
- .
- OpenCV provides low level portable data types and operators, and a set
- of high level functionalities for video acquisition, image processing and
- analysis, structural analysis, motion analysis and object tracking, object
- recognition, camera calibration and 3D reconstruction.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Detta paket innehåller huvudfiler och det statiska bibliotek som behövs för
- att kompilera program som använder OpenCV:s (Open Computer Vision) bibliotek
- för beräkningsbaserad fotografi.
- .
- Open Computer Vision Library är en samling algoritmer och exempelkod för olika
- datorvisionsproblem. Biblioteket är kompatibelt med IPL (Intels Image
- Processing Library) och kan, om det finns tillgängligt, använda IPP (Intels
- Integrated Performance Primitives) för bättre prestanda.
- .
- OpenCV tillhandahåller lågnivådatatyper och operatorer med stöd för flera
- plattformar samt en uppsättning högnivåfunktioner för bildinsamling,
- bildbehandling och analys, strukturanalys, rörelseanalys och objektspårning,
- objektigenkänning, kamerakalibrering och 3D-rekonstruktion.</seg>
-      </tuv>
-    </tu>
     <tu tuid="3879943cadaad408bfa02e21c74ec2908030f3d47bea783c9a3e0a30d89e2bb4">
       <prop type="x-ddtp-package">libopencv-core-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -36944,6 +37604,30 @@
  Boost Filesystem Library tillhandahåller portabla funktioner för att undersöka
  och ändra sökvägar, filer och kataloger. Målet är att underlätta portabla
  skriptliknande operationer inifrån C++-program.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f58640d0b92955a585a92e58b16414adcd870d21c04710d1e985e118cc83117c">
+      <prop type="x-ddtp-package">libboost-filesystem-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package forms part of the Boost C++ Libraries collection.
+ .
+ The Boost Filesystem Library provides portable facilities to query and
+ manipulate paths, files, and directories.  The goal is to
+ facilitate portable script-like operations from within C++ programs.
+ .
+ This package is a dependency package, which depends on Debian's default
+ Boost version (currently 1.92).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket ingår i samlingen Boost C++ Libraries.
+ .
+ Boost Filesystem Library tillhandahåller portabla funktioner för att undersöka
+ och hantera sökvägar, filer och kataloger. Målet är att underlätta portabla
+ skriptliknande operationer inifrån C++-program.
+ .
+ Detta är ett beroendepaket som beror på Debians standardversion av Boost (för
+ närvarande 1.92).</seg>
       </tuv>
     </tu>
     <tu tuid="04897041d1dd48a52c24c57a3f6104f70256f2b551f2a1e7052e2aa025ec94de">
@@ -39386,6 +40070,26 @@
  Toolbx var tidigare känt som Container Toolbox.</seg>
       </tuv>
     </tu>
+    <tu tuid="ece122f950fafce176ce8f3bb650c18ffe685e7f98bff6a8468468a90e7fef5a">
+      <prop type="x-ddtp-package">r-cran-ade4</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Tools for multivariate data analysis. Several methods are provided for
+ the analysis (i.e., ordination) of one-table (e.g., principal component
+ analysis, correspondence analysis), two-table (e.g., coinertia analysis,
+ redundancy analysis), three-table (e.g., RLQ analysis) and K-table
+ (e.g., STATIS, multiple coinertia analysis). The philosophy of the package is
+ described in Dray and Dufour (2007) &lt;doi:10.18637/jss.v022.i04&gt;.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Verktyg för multivariat dataanalys. Här finns flera metoder för analys
+ (ordination) av en tabell, exempelvis principalkomponentanalys och
+ korrespondensanalys, av två tabeller, exempelvis koinertianalys och
+ redundansanalys, av tre tabeller, exempelvis RLQ-analys, och av K-tabeller,
+ exempelvis STATIS och multipel koinertianalys. Paketets grundidé beskrivs av
+ Dray och Dufour (2007) &lt;doi:10.18637/jss.v022.i04&gt;.</seg>
+      </tuv>
+    </tu>
     <tu tuid="9615d90f1f2dbb8dc3cea8cb19dc53554d600f6e9f6611f5b3cf88f051ad9f23">
       <prop type="x-ddtp-package">r-cran-tidyr</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -41111,6 +41815,28 @@
  inställningar, till exempel ikontemat.
  .
  Detta paket tillhandahåller gränssnittet LXQt qtplugin.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="48da5cdd96c80a30fa00f626f99cb9d87a0079b451f95fb34294517bbbd676e1">
+      <prop type="x-ddtp-package">r-cran-tmb</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> With this tool, a user should be able to quickly implement complex random
+ effect models through simple C++ templates. The package combines 'CppAD'
+ (C++ automatic differentiation), 'Eigen' (templated matrix-vector library)
+ and 'CHOLMOD' (sparse matrix routines available from R) to obtain an efficient
+ implementation of the applied Laplace approximation with exact derivatives.
+ Key features are: Automatic sparseness detection, parallelism through 'BLAS'
+ and parallel user templates.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Med detta verktyg kan användaren snabbt implementera komplexa modeller med
+ slumpmässiga effekter genom enkla C++-mallar. Paketet kombinerar CppAD
+ (automatisk derivering i C++), Eigen (ett mallbibliotek för matris- och
+ vektoroperationer) och CHOLMOD (rutiner för glesa matriser som finns i R) för
+ en effektiv implementation av Laplaceapproximationen med exakta derivator.
+ Viktiga funktioner är automatisk identifiering av gleshet, parallellism genom
+ BLAS och parallella användarmallar.</seg>
       </tuv>
     </tu>
     <tu tuid="5ea1ad35fccea8e5bfc3a9c48d8780e68561f12ed3027738b3a9de8a21c03b4c">
@@ -43889,6 +44615,26 @@
  är avsedd att stödjas i framtiden.</seg>
       </tuv>
     </tu>
+    <tu tuid="de0bfa44e9fb1fae3bb76c6aaffd8b770435b48f662fc1e1b68b33b3f5a9e8ce">
+      <prop type="x-ddtp-package">libevdev-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> libevdev is a wrapper library for evdev devices. It provides
+ functions covering the common tasks when dealing with evdev devices,
+ thus avoiding erroneous ioctls and other errors.
+ .
+ This package contains the files required to build software using
+ libevdev.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> libevdev är ett omslagsbibliotek för evdev-enheter. Det tillhandahåller
+ funktioner för vanliga uppgifter vid hantering av evdev-enheter och hjälper
+ därmed till att undvika felaktiga ioctl-anrop och andra fel.
+ .
+ Detta paket innehåller de filer som krävs för att bygga programvara med
+ libevdev.</seg>
+      </tuv>
+    </tu>
     <tu tuid="1c897a171c10b78207407e7fb70d9bc124912ac1c6a5d9077541caadc9fd0eb6">
       <prop type="x-ddtp-package">libfreenect0.5t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -45564,6 +46310,32 @@
  policy för delade minnessegment eller filer.</seg>
       </tuv>
     </tu>
+    <tu tuid="6b18e000b723e1256c92c08456887097a10661f0afc8a14d7330cb112bf59aa8">
+      <prop type="x-ddtp-package">libdnnl3.6</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> oneAPI Deep Neural Network Library (oneDNN) is an open-source performance
+ library for deep learning applications. The library includes basic building
+ blocks for neural networks optimized for Intel Architecture Processors and
+ Intel Processor Graphics.
+ .
+ oneDNN is intended for deep learning applications and framework developers
+ interested in improving application performance on Intel CPUs and GPUs.
+ .
+ This package contains the shared object.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> oneAPI Deep Neural Network Library (oneDNN) är ett bibliotek med öppen källkod
+ för hög prestanda i program för djupinlärning. Biblioteket innehåller
+ grundläggande byggblock för neurala nätverk optimerade för Intel
+ Architecture-processorer och Intel Processor Graphics.
+ .
+ oneDNN riktar sig till utvecklare av djupinlärningsprogram och ramverk som
+ vill förbättra prestandan på Intels processorer och grafikprocessorer.
+ .
+ Detta paket innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="7633a886c1c5c69edd7a6b41989c4bf987228a9cb41d1402b47895087eb0e5f2">
       <prop type="x-ddtp-package">libpasswdqc1</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -46963,6 +47735,24 @@
  Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="cc546a11be90cb53daa115987a0cce3179144c6013fd454587ef5a28892b495f">
+      <prop type="x-ddtp-package">xcape</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> xcape allows you to use a modifier key as another key when pressed and
+ released on its own.  Note that it is slightly slower than pressing the
+ original key, because the pressed event does not occur until the key is
+ released.  The default behaviour is to generate the Escape key when Left
+ Control is pressed and released on its own.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> xcape låter dig använda en modifierartangent som en annan tangent när den
+ trycks ned och släpps ensam. Det går något långsammare än att trycka på den
+ ursprungliga tangenten, eftersom nedtryckningshändelsen inte inträffar förrän
+ tangenten släpps. Som standard genereras ett tryck på Escape när vänster
+ Control trycks ned och släpps ensam.</seg>
+      </tuv>
+    </tu>
     <tu tuid="49a1a07feac842c6ca6ce09279570a1b12a749c97e4b1ba74ae9801915e0781c">
       <prop type="x-ddtp-package">xdg-desktop-portal-lxqt</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -47378,6 +48168,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>ADIOS2 Adaptable IO System för simuleringar – C++-bindningsbibliotek (MPI)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="088c2e141409cc261a6479a0caf439b4c38b4fcd210bbda91ac3412c98a78aa4">
+      <prop type="x-ddtp-package">libadios2-mpi-core-2.12</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>ADIOS2 Adaptable IO system for simulations - core libraries (MPI)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Anpassningsbart in- och utmatningssystem för simuleringar – kärnbibliotek (MPI)</seg>
       </tuv>
     </tu>
     <tu tuid="ed6c2902aa05e07b991cf2640e9e2db238cb91cec2540a08b4875ab79c26dce2">
@@ -48258,6 +49058,16 @@
         <seg>Analys av komplexa undersökningsurval</seg>
       </tuv>
     </tu>
+    <tu tuid="93b01f77c3e5c9715d8f1b99c4b35b602f1dbff1e866d8db42acf435e6bc975f">
+      <prop type="x-ddtp-package">r-cran-ade4</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Analysis of Ecological Data: Exploratory and Euclidean Methods in Environmental Sciences</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Analys av ekologiska data med explorativa och euklidiska metoder</seg>
+      </tuv>
+    </tu>
     <tu tuid="279dc0447f7ac7288bd781fa8d2c8852985a755a2cd43803533b1d465db593ca">
       <prop type="x-ddtp-package">android-libbase</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -48426,6 +49236,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Augeas-bibliotek och API för redigering av konfiguration</seg>
+      </tuv>
+    </tu>
+    <tu tuid="7d835e97288c379755ed4b5c2e21a8b7901889b3a87ed20a4cf0ff7f4c0b6ca1">
+      <prop type="x-ddtp-package">hunspell-de-at</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Austrian (German) dictionary for hunspell</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Österrikisk tysk ordbok för hunspell</seg>
       </tuv>
     </tu>
     <tu tuid="7f99b857090225eac03040768004217cde7b9dd2145dcc459047b600cd154124">
@@ -48662,6 +49482,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Berkeley v5.3 databasbibliotek [utveckling]</seg>
+      </tuv>
+    </tu>
+    <tu tuid="44a17ef024d0335dd57eaaba5ae1f792ea3e0e6bfce7561ecca41b264464a865">
+      <prop type="x-ddtp-package">r-cran-brglm2</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Bias Reduction in Generalized Linear Models</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Biasreduktion i generaliserade linjära modeller</seg>
       </tuv>
     </tu>
     <tu tuid="8d34f20e2c3b3d5efc75769b1e8656e288c298cf27baced5f2ae50111b808ac4">
@@ -49170,6 +50000,16 @@
         <seg>Fånga C-nivåutdata i kontextförvaltare</seg>
       </tuv>
     </tu>
+    <tu tuid="e2eb38b6ec71aa8d6a326f5d75bcedef16766eb11f6deaf6f7f170824a52c796">
+      <prop type="x-ddtp-package">recordmydesktop</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Captures audio-video data of a Linux desktop session</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Spelar in ljud och bild från en Linux-skrivbordssession</seg>
+      </tuv>
+    </tu>
     <tu tuid="37afdf2cc5efa68e73db69565c00195f4cc694c8ffcb7671417a52fb1b1ea50a">
       <prop type="x-ddtp-package">firefox-esr-l10n-ca</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -49281,6 +50121,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Verktyg för konvertering av teckenuppsättningar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="764499c2bbcf47ff2894ee562b041eaeb6c8a946f9f6d389242b13b209e2c32d">
+      <prop type="x-ddtp-package">libbtrfsutil1t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Checksumming Copy on Write Filesystem utilities (runtime util library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för Btrfs-filsystem med kontrollsummor – körbibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="dba746dda0d603833fb53260f266169ae7e1133c477261edfbc687bd120292be">
@@ -49783,6 +50633,16 @@
         <seg>System för konfigurationshantering, distribution och körning av uppgifter</seg>
       </tuv>
     </tu>
+    <tu tuid="451b7b59f28ce5de1eceed629532d270743d8838dc70fd712477a8bd979de205">
+      <prop type="x-ddtp-package">xcape</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Configure modifier keys to act as other keys when pressed and released</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Låt modifierartangenter fungera som andra tangenter när de trycks ned och släpps</seg>
+      </tuv>
+    </tu>
     <tu tuid="b95fd00d81a7a897d216f7d73551d256eb9041db10699e5eeaf88efb8dbabeb0">
       <prop type="x-ddtp-package">alsa-tools</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -50245,6 +51105,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Definiera egenskap på ett objekt</seg>
+      </tuv>
+    </tu>
+    <tu tuid="090c9b56f7b7e081ad647884254ab1e5d27220dd98a8d3f55b3601c84dc1e029">
+      <prop type="x-ddtp-package">r-cran-dbscan</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Density-Based Spatial Clustering of Applications with Noise (DBSCAN) and Related Algorithms</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Täthetsbaserad rumslig klustring med brus (DBSCAN) och relaterade algoritmer</seg>
       </tuv>
     </tu>
     <tu tuid="460c50beae516e82de07bfd96f0794c8fa3cd7b28ad4303e774bb162591c4663">
@@ -51018,6 +51888,16 @@
         <seg>FFmpeg-bibliotek för in- och utdataenheter (utvecklingsfiler)</seg>
       </tuv>
     </tu>
+    <tu tuid="4c593dddbf859a01c39d5dd314da2342628862b02649fe0ecb9b812a24d39892">
+      <prop type="x-ddtp-package">libavdevice-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>FFmpeg library for handling input and output devices - development files</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>FFmpeg-bibliotek för in- och utenheter – utvecklingsfiler</seg>
+      </tuv>
+    </tu>
     <tu tuid="5b68b0d5869eb678fa5b1b9d2e6073e3892bc18a72e73e63def5579e6bb42781">
       <prop type="x-ddtp-package">libavdevice63</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -51714,6 +52594,16 @@
         <seg>Delat GC-bibliotek för Scheme-tolken sigscheme</seg>
       </tuv>
     </tu>
+    <tu tuid="36be491bb9418330e4021df5fb7d356cb4aeaded67de1cac464510799a8d4f29">
+      <prop type="x-ddtp-package">lib32quadmath0</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GCC Quad-Precision Math Library (32bit)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GCC-bibliotek för matematik med fyrdubbel precision (32 bitar)</seg>
+      </tuv>
+    </tu>
     <tu tuid="c8772e5b44f8898a8caea91a32547e975c7cc45c072da0e6338ba414eb5057db">
       <prop type="x-ddtp-package">lib32quadmath0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -51952,6 +52842,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>GNU C-kompilator (korskompilator för avr)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="11b99a1127ed841903719615e57e14e7c26425446fc1f4ecd6c851661ba1fec4">
+      <prop type="x-ddtp-package">gcc-mingw-w64-i686-win32</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU C compiler for MinGW-w64, Win32/Win32</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU C-kompilator för MinGW-w64, Win32/Win32</seg>
       </tuv>
     </tu>
     <tu tuid="c3d5c2fcb2f15ad0e671e82d23e06aa7589819f38d249277895e4a575875b732">
@@ -52224,6 +53124,16 @@
         <seg>GNU R-paket för noggranna numeriska derivator</seg>
       </tuv>
     </tu>
+    <tu tuid="07774dcc22d00e832a5e57814c28e344cb4cc1ff8e2618d8f31098288fb21e9b">
+      <prop type="x-ddtp-package">r-cran-afex</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU R package for analyzing factorial experiments using ANOVA or mixed models</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU R-paket för faktoriella experiment med ANOVA eller blandade modeller</seg>
+      </tuv>
+    </tu>
     <tu tuid="f1ca81d5fec8f6acbcce1898ed50bf76fb9fe25db506bc18fa86368fcee6c173">
       <prop type="x-ddtp-package">r-cran-sparsem</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -52384,6 +53294,16 @@
         <seg>GNU R-paket med R-bindningar till Markdown-renderingsbiblioteket Sundown</seg>
       </tuv>
     </tu>
+    <tu tuid="c8b37e5a1ef5c6ff8c5c286e2d626a7c8814316efa042c4202fb4b47408e9599">
+      <prop type="x-ddtp-package">r-cran-lsmeans</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU R package providing least-squares means for various classes of models</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU R-paket för minsta kvadratmedelvärden i olika modellklasser</seg>
+      </tuv>
+    </tu>
     <tu tuid="adb05be5ad10223de29c734e216e85e1734f05f0a3394fbc49bdd3ef6a19cead">
       <prop type="x-ddtp-package">r-cran-rcolorbrewer</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -52392,6 +53312,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>GNU R-paket som tillhandahåller lämpliga färgpaletter</seg>
+      </tuv>
+    </tu>
+    <tu tuid="dd563c81390e5d0a8b38b13e3eb22a7f918a56d17e460a3798ff5a05584d7b2c">
+      <prop type="x-ddtp-package">r-cran-hypergeo</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU R package providing the Gaussian hypergeometric for complex numbers</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU R-paket med den gaussiska hypergeometriska funktionen för komplexa tal</seg>
       </tuv>
     </tu>
     <tu tuid="d6110e1b174d1fd8e769e2bb83d17f3dcce743ffe47c04c934f577be337913ac">
@@ -52464,6 +53394,16 @@
         <seg>GNU R-paket med diverse funktioner från statistikavdelningen (e1071)</seg>
       </tuv>
     </tu>
+    <tu tuid="f9bcb14499c0ba647af3d618ec2c4cac781eb4a0bcfaa7d65fed7c2e4d5862db">
+      <prop type="x-ddtp-package">r-cran-vipor</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU R plot categorical data using quasirandom noise and density estimates</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Violinpunktdiagram för kategoriska data i GNU R</seg>
+      </tuv>
+    </tu>
     <tu tuid="bcbf3673f41a7a6a9bf52b7cb247c42c77ad731132ec28f502eede657851c48e">
       <prop type="x-ddtp-package">r-cran-triebeard</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -52532,6 +53472,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>GNU:s C++-standardbibliotek v3 (x32)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="776eb60b32228aa0e6ceb667f760dbe237cc1b71ab69ec887f3bf11286b0dba7">
+      <prop type="x-ddtp-package">libx32itm1</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU Transactional Memory Library (x32)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU-bibliotek för transaktionsminne (x32)</seg>
       </tuv>
     </tu>
     <tu tuid="9ce4efc95e5c40958982618eb8a8d11edf60added0be7e852307d4ca4515c5d6">
@@ -52936,6 +53886,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>GTK+-baserad UVC-visare – körfiler</seg>
+      </tuv>
+    </tu>
+    <tu tuid="1ae4cae750dc21944242b8660d87f0984af9bd4c11239e69d299e66f04d94125">
+      <prop type="x-ddtp-package">libgtkd-3-0</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GTK+ graphical user interface library - D bindings</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GTK+-bibliotek för grafiska användargränssnitt – D-bindningar</seg>
       </tuv>
     </tu>
     <tu tuid="8967bce2cd608055be86be9c22019c41479022616decd298a27be08013ffa881">
@@ -54032,6 +54992,16 @@
  SAML-autentisering, så att du därefter kan ansluta med programmet OpenConnect.</seg>
       </tuv>
     </tu>
+    <tu tuid="309c1f1dd40567bcdc53f2508c6dd68cd829e9510c556f71e2c19b74313ae3c3">
+      <prop type="x-ddtp-package">r-cran-paramhelpers</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Helpers for Parameters in Black-Box Optimization, Tuning and Machine Learning</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Hjälpfunktioner för parametrar i svartlådeoptimering och maskininlärning</seg>
+      </tuv>
+    </tu>
     <tu tuid="ba8bf14eac51309f76e4fa87c1acf4bdf7b79dc61cfdba693a307664842b1447">
       <prop type="x-ddtp-package">hwloc-nox</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -54508,6 +55478,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Intelligent plattformsadministrationsgränssnitt (för servrar)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d50e1b52e11353c257440a19d9b07c65adf6c4a6ad11e30e8bbc0f804aba5d1a">
+      <prop type="x-ddtp-package">r-cran-shinystan</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Interactive Visual and Numerical Diagnostics and Posterior Analysis for Bayesian Models</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Interaktiv visuell och numerisk diagnostik och posterioranalys för Bayesmodeller</seg>
       </tuv>
     </tu>
     <tu tuid="5fc79dfa4932529adca9bf057f2d139f2dc9e116ca6633aa2aba952df89c8e85">
@@ -55839,6 +56819,26 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Linter för YAML-filer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="00dbd1b07c4ede8ae3436f4487705119e27051034fdbbff0dd815abf09e785de">
+      <prop type="x-ddtp-package">linux-base-7.3.11+deb14-amd64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Linux 7.3.11 for 64-bit PCs (base files)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Linux 7.3.11 för 64-bitars datorer (basfiler)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="1a3d8c2336af922a8c24e49f2a1afb745784f5f9c25710bf13e8380a307ddee6">
+      <prop type="x-ddtp-package">linux-modules-7.3.11+deb14-amd64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Linux 7.3.11 for 64-bit PCs (modules)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Linux 7.3.11 för 64-bitars datorer (moduler)</seg>
       </tuv>
     </tu>
     <tu tuid="9207c1cd047865651971541f6e7527e3d11ad2c37987b5981c35a2a4345cb70e">
@@ -59388,6 +60388,16 @@
         <seg>Beständig nyckel-värde-databas med nätverksgränssnitt (klient)</seg>
       </tuv>
     </tu>
+    <tu tuid="1a1ef09380fcc4bad16d9743888feff75a2280f67ae81278d9658ae696fd7561">
+      <prop type="x-ddtp-package">r-cran-pammtools</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Piece-Wise Exponential Additive Mixed Modeling Tools for Survival Analysis</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för styckvis exponentiella additiva blandade modeller</seg>
+      </tuv>
+    </tu>
     <tu tuid="fe3a28c2f3ae6bd11439bae47c98cc0b0d93b026208ca4189d9b0d31acd4b124">
       <prop type="x-ddtp-package">mactelnet-client</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -59927,6 +60937,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Python 3-gränssnitt för libparted</seg>
+      </tuv>
+    </tu>
+    <tu tuid="84465d4e985721916e6307a71340db246a9cfca6e721b480e703e653aeb4c1e5">
+      <prop type="x-ddtp-package">python3-rdflib</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Python 3 library containing an RDF triple store and RDF parsers/serializers</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Python 3-bibliotek med RDF-trippellager och RDF-tolkar och -serialiserare</seg>
       </tuv>
     </tu>
     <tu tuid="b915dc0e36df7afab4c173694b97d85e272e2b7918f1d8059ac5e7bc3fe2edec">
@@ -60824,6 +61844,16 @@
         <seg>Skattning av regressionsmodeller med brytpunkter (ev. slumpmässiga effekter)</seg>
       </tuv>
     </tu>
+    <tu tuid="06d653ee1ea494a8cef8db1b395cebc25d8bd83cf87168d28a9390543ea6c6b3">
+      <prop type="x-ddtp-package">r-cran-segmented</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Regression Models with Break-Points / Change-Points Estimation (with Possibly Random Effects)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skattning av regressionsmodeller med brytpunkter och förändringspunkter</seg>
+      </tuv>
+    </tu>
     <tu tuid="f449572a1677f340e68a0e8eafe9b4540a43e1c9b5bd227b23bb8d351438b07c">
       <prop type="x-ddtp-package">librelp0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -60882,6 +61912,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Pythonmoduler för den funktionsrika utvecklingsmiljön Spyder</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0ca384839f12b557b3307ef83281ef9442ea056ab51d90f55ea048d7f724b9de">
+      <prop type="x-ddtp-package">librime1t64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Rime Input Method Engine - core library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rime Input Method Engine – kärnbibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="e3948e535c3055581f469aeb4fe267eee07c48f8b3762bc53cce8332e7c82079">
@@ -61105,6 +62145,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Utvecklingsfiler för SNMP (Enkelt näthanteringsprotokoll)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c3d4d85e2b85a1224d8a450710343b58dbf67c7dd433a666a0b959d983ae86e6">
+      <prop type="x-ddtp-package">python3-pysmi</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>SNMP SMI/MIB Parser</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>SNMP SMI/MIB-tolk</seg>
       </tuv>
     </tu>
     <tu tuid="856a0c056a55c07fe4b5bc1b87cee0e88d1b77e15398a5f63b53426cbbee8738">
@@ -61854,6 +62904,16 @@
         <seg>Enkel musikspelare med fokus på Plasma-integration och integritet</seg>
       </tuv>
     </tu>
+    <tu tuid="3f4c3d64b7fc3ceb2f0e2f7e170655f4dd79d778447cfaf2aca12067eaa9485b">
+      <prop type="x-ddtp-package">apticron-systemd</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Simple tool to mail about pending package updates - systemd version</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Enkelt verktyg som skickar e-post om väntande paketuppdateringar</seg>
+      </tuv>
+    </tu>
     <tu tuid="4163bfa72884262e08bedc6cdaaaab3f3cd5cdec80d0ba902ffd5322eea9e472">
       <prop type="x-ddtp-package">gnome-console</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -62468,6 +63528,16 @@
         <seg>Svenskt språkpaket (Sverige) för Firefox ESR</seg>
       </tuv>
     </tu>
+    <tu tuid="9caa755b5eb4c79e1eaf2d9c6fd51b1a32edf8f10128d1a86e932098ad8a0359">
+      <prop type="x-ddtp-package">hunspell-de-ch</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Swiss (German) dictionary for hunspell</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Schweizisk tysk ordbok för hunspell</seg>
+      </tuv>
+    </tu>
     <tu tuid="4aefcb4b9fad5cf4445e7f841441cde5e8ddb106e1df88c77fc6fc8d6a5e4563">
       <prop type="x-ddtp-package">iswiss</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -62806,6 +63876,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Telnet/SSH-klient för X</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5dcbfe60f8b0002c9945f26b86fc775529dbf4c9bf2f1bad96271833491d0e6e">
+      <prop type="x-ddtp-package">r-cran-tmb</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Template Model Builder: A General Random Effect Tool Inspired by 'ADMB'</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Template Model Builder, ett verktyg för slumpmässiga effekter</seg>
       </tuv>
     </tu>
     <tu tuid="1883a44331f313b9da3e213c0d5f3bf5083d9132d8832402e001be536950c3fa">
@@ -64021,6 +65101,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Verktyg för att inspektera Python-typannoteringar under körning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="da4b39a11aa91fdda84fe1a879c472fd90bbe8d2cf0b37592dd0199ca8f07a0f">
+      <prop type="x-ddtp-package">lomiri-online-accounts-client-common</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Tools to interact with the Lomiri Online Accounts panel - translation files</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för samverkan med Lomiri Online Accounts-panelen – översättningar</seg>
       </tuv>
     </tu>
     <tu tuid="10775df1b3df405d196be0b322f51cee07b30f990283cdd41540a1ea3af31ce3">
@@ -66230,6 +67320,16 @@
         <seg>resursförvaltare för kluster</seg>
       </tuv>
     </tu>
+    <tu tuid="7fd794e75dcf35f6b2bab533612a18ea5b1dc024579a542d887bf08fcc726cd0">
+      <prop type="x-ddtp-package">pacemaker-cli-utils</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>cluster resource manager command line utilities</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kommandoradsverktyg för resurshantering i kluster</seg>
+      </tuv>
+    </tu>
     <tu tuid="390b597ae5fe186af7aba0582e900d870ef98df31c4fe000844f662521559a8c">
       <prop type="x-ddtp-package">pacemaker-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -67288,16 +68388,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Utvecklingsfiler för libopencv-ml410</seg>
-      </tuv>
-    </tu>
-    <tu tuid="f88b9b02ea8d447e238100c155c40dab8cd5761fe6d8f18641ed7fe72be89625">
-      <prop type="x-ddtp-package">libopencv-photo-dev</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>development files for libopencv-photo410</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Utvecklingsfiler för libopencv-photo410</seg>
       </tuv>
     </tu>
     <tu tuid="328dfd782eb7f839e44132fcfcea360b27d2d24ea1d95188a5803f077e3f466a">
@@ -71275,6 +72365,16 @@
         <seg>oneAPI Deep Neural Network Library (oneDNN) – bibliotek</seg>
       </tuv>
     </tu>
+    <tu tuid="4dc7edaa525039b27c0b1fd758bcf229d0444ee0e0da70a15c59f08b5ec67a81">
+      <prop type="x-ddtp-package">libdnnl3.6</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>oneAPI Deep Neural Network Library (oneDNN) (lib)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>oneAPI-bibliotek för djupa neurala nätverk (oneDNN) – bibliotek</seg>
+      </tuv>
+    </tu>
     <tu tuid="120b5b3fcf182b16a88dc3520ff1648367d56445de945644423c6eab91530abd">
       <prop type="x-ddtp-package">libdnnl3.6</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -72407,6 +73507,16 @@
         <seg>QtQuick-komponenter för mobilt bruk – privata layouter</seg>
       </tuv>
     </tu>
+    <tu tuid="c6ee5fb9146d8d3b7734c862062f9d9655698144ced5a6a4157b15f948d5e750">
+      <prop type="x-ddtp-package">libcarp-assert-more-perl</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>set of convenient assertions easier to use than libcarp-assert-perl</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Uppsättning praktiska påståenden som är enklare att använda än Carp::Assert</seg>
+      </tuv>
+    </tu>
     <tu tuid="00feedb96dd20f1f760c8d8f51f03caf9255343f27e0eb3fdd9efa5193eb9cf0">
       <prop type="x-ddtp-package">libkf6konqsettings7</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -73024,6 +74134,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Mycket lätt och snabb JSON-tolk för cykliska strukturer – Node-bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0189dd53c6dfb56c44b5bdfcdcd98f3ec369c17599f8cbfd80753ce07e79a0b7">
+      <prop type="x-ddtp-package">ruby-base64</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>support for encoding and decoding binary data using a Base64 representation</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Stöd för kodning och avkodning av binärdata med Base64</seg>
       </tuv>
     </tu>
     <tu tuid="7f380c4da9ca60754dbfc55c90a932bf6187ec0e922e71efcd54d30cd0ac18a5">
@@ -74204,6 +75324,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek för radbrytning av ord för NodeJS</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f636c9b01b1741322c6a169a3d41fd908a0eaacac00b1a121111f55137598e9e">
+      <prop type="x-ddtp-package">libevdev-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>wrapper library for evdev devices - development files</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Omslagsbibliotek för evdev-enheter – utvecklingsfiler</seg>
       </tuv>
     </tu>
     <tu tuid="6af6c816b40b054fd2fadbbd8cbe69a96b9e9f2220e042335b5b07d57f4db9a1">
