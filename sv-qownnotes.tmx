@@ -188,4 +188,12 @@ exportfilerna stänger du av &lt;strong x-id="1"&gt;Återge Markdown-anropsrutor
 
 &amp;lt;!-- Exempel på hur du frågar efter indata från användaren --&amp;gt;
 
-- `read -p "PR ID: " id &amp;amp;&amp;amp; git fetch origin pull/$id/head:pull-$id &amp;amp;&amp;amp; git checkout pull-$id` Ange pull requestens ID och checka ut den</seg></tuv></tu><tu tuid="25478"><prop type="project">crowdin:qownnotes</prop><tuv xml:lang="en"><seg>`GET /suggest?q=home`</seg></tuv><tuv xml:lang="sv"><seg>`GET /suggest?q=home`</seg></tuv></tu></body></tmx>
+- `read -p "PR ID: " id &amp;amp;&amp;amp; git fetch origin pull/$id/head:pull-$id &amp;amp;&amp;amp; git checkout pull-$id` Ange pull requestens ID och checka ut den</seg></tuv></tu><tu tuid="25478"><prop type="project">crowdin:qownnotes</prop><tuv xml:lang="en"><seg>`GET /suggest?q=home`</seg></tuv><tuv xml:lang="sv"><seg>`GET /suggest?q=home`</seg></tuv></tu><tu tuid="24543"><prop type="project">crowdin:qownnotes</prop><tuv xml:lang="en"><seg>- `echo I am a command` I am a description #tag1 #tag2 #tag3
+
+* `echo I am also a command` I am a description #tag3 #tag4 #tag5
+
+- cmd: `echo I will be found in the current note` This command will be found in the current note regardless of note tags
+
+&amp;lt;!-- Example for asking for user input --&amp;gt;
+
+- `read -p "PR ID: " id &amp;amp;&amp;amp; git fetch origin pull/$id/head:pull-$id &amp;amp;&amp;amp; git checkout pull-$id` Ask for pull request ID and checkout pull request</seg></tuv><tuv xml:lang="sv"><seg>- `echo I am a command` Jag är en beskrivning #tag1 #tag2 #tag3\n\n* `echo I am also a command` Jag är en beskrivning #tag3 #tag4 #tag5\n\n- cmd: `echo I will be found in the current note` Det här kommandot hittas i den aktuella anteckningen oavsett anteckningens etiketter\n\n&amp;lt;!-- Exempel på hur du frågar efter indata från användaren --&amp;gt;\n\n- `read -p "PR ID: " id &amp;amp;&amp;amp; git fetch origin pull/$id/head:pull-$id &amp;amp;&amp;amp; git checkout pull-$id` Fråga efter pull requestens ID och checka ut den</seg></tuv></tu></body></tmx>
