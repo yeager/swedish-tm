@@ -202,7 +202,7 @@
  Grid och USGS ASCII DEM.</seg>
       </tuv>
     </tu>
-    <tu tuid="a818cd374099a0f1ed5b5ca8e1166b1d1594f101ffecc99270a68ff66eecfec4">
+    <tu tuid="25afc49435cf8896d85239b801bc5b13d0c0897414d599e21bbbbaba2dba436c">
       <prop type="x-ddtp-package">ruby-globalid</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -218,17 +218,17 @@
  This package is part of the dependencies for the Ruby on Rails framework.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> En global ID är en app-omfattande URI av formen gid://YourApp/Some::Model/id
- som unikt identifierar en modellinstans.
+        <seg> Ett globalt ID är en URI som gäller i hela programmet, på formen
+ gid://YourApp/Some::Model/id, och som unikt identifierar en modellinstans.
  .
- Detta är användbart när du behöver en enda identifierare för att referera till
- olika klasser av objekt, till exempel vid jobbschemaläggning, när man behöver
- referera till ett modellobjekt istället för att serialisera objektet självt.
- Ett annat exempel är en rullgardinsmeny med alternativ som består av både
- användare och grupper. Man har då en universell identifierare som fungerar för
- objekt i båda klasserna.
+ Det är användbart när du behöver en enda identifierare för att referera
+ till olika klasser av objekt. Vid jobbschemaläggning kan du exempelvis
+ referera till ett modellobjekt i stället för att serialisera själva
+ objektet. Ett annat exempel är en rullgardinsmeny med alternativ som
+ omfattar både användare och grupper. Då har du en universell identifierare
+ som fungerar för objekt av båda klasserna.
  .
- Detta paket är en del av beroendena för Ruby on Rails-ramverket.</seg>
+ Detta paket ingår i beroendena för Ruby on Rails-ramverket.</seg>
       </tuv>
     </tu>
     <tu tuid="a196068b6869b2aa30006d604f42312167ef9a7a6fc64edcefa4643d2bd37730">
@@ -1081,7 +1081,7 @@
  Detta paket innehåller de delade biblioteken.</seg>
       </tuv>
     </tu>
-    <tu tuid="b4671199d2f0a2ea07c933d84f1d822f1dc476d7abbe3816b930d2a49a73b67a">
+    <tu tuid="2b27417bb86467d52dda7a54b79579c0d3af77d93455c5b4d15f001dbf58d6af">
       <prop type="x-ddtp-package">libghc-regex-tdfa-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -1099,15 +1099,15 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> En ren Haskell alternativ till GHC text.Regex modul (med vissa förbättringar).
- Text.Regex modulen marskalkar data fram och tillbaka till c-arrays för att
- ringa libc och detta är alldeles för långsam (och strikt).
+        <seg> Ett alternativ i ren Haskell till GHC:s modul Text.Regex, med vissa
+ förbättringar. Text.Regex-modulen överför data fram och tillbaka till
+ C-arrayer för att anropa libc, vilket är alldeles för långsamt och strikt.
  .
- Den här modulen tolkar reguljära uttryck Strängar med hjälp av en Parsec-
- parser och skapar en intern datastruktur (Text.Regex.Lazy.Pattern). Den
- omvandlas sedan till en DFA- tabell för matchning mot inmatningssträngen
- String eller FastPackedString. Inmatningssträngen förbrukas latily, så det kan
- vara en godtyckligt lång eller oändlig källa.
+ Denna modul tolkar strängar med reguljära uttryck med en Parsec-tolk och
+ skapar en intern datastruktur (Text.Regex.Lazy.Pattern). Den omvandlas
+ sedan till en DFA-tabell för matchning mot indatasträngen String eller
+ FastPackedString. Indatasträngen förbrukas efter hand och kan därför vara
+ godtyckligt lång eller komma från en oändlig källa.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -10828,7 +10828,7 @@
  ett Perl-baserat modulbibliotek, stöd för PNG-bilder och sidotitlar, med mera.</seg>
       </tuv>
     </tu>
-    <tu tuid="b1d1290946fb0130b3896e24ef7ff1e833732ad338a6255535a8dbeecd193e32">
+    <tu tuid="0f4267a40524ceb6e5997920bf6c299e0c0a73508a1b1c61143cab57f1daf7b8">
       <prop type="x-ddtp-package">python3-fabio</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -10842,12 +10842,12 @@
  This is the Python 3 version of the package.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> FabIO är ett I/O-bibliotek för bilder producerade av 2D-röntgendetektorer och
- skrivna i Python. FabIO stöder bilddetektorer från ett dussin företag
- (inklusive Mar, Dectris, ADSC, Hamamatsu, Oxford,...), för totalt 20 olika
- filformat (som CBF, EDF, TIFF,...) och erbjuder ett enhetligt gränssnitt till
- sina rubriker (som en Python ordbok) och datauppsättningar (som en numpy
- ndarray av heltal eller flottar)
+        <seg> FabIO är ett in- och utmatningsbibliotek för bilder från 2D-röntgendetektorer
+ och är skrivet i Python. FabIO stöder bilddetektorer från ett dussin företag
+ (bland annat Mar, Dectris, ADSC, Hamamatsu och Oxford) och totalt 20 olika
+ filformat (som CBF, EDF och TIFF). Det erbjuder ett enhetligt gränssnitt till
+ deras huvuddata som en Python-ordbok och deras datamängder som en
+ numpy-ndarray med heltal eller flyttal
  .
  Detta är Python 3-versionen av paketet.</seg>
       </tuv>
@@ -11498,7 +11498,7 @@
  är ett enkelt gränssnitt till DirHandle och sort().</seg>
       </tuv>
     </tu>
-    <tu tuid="a7b1b74f0850b449c077faef8478690f3c7a02d61c7ee18cc150f330c7c460ea">
+    <tu tuid="03f31b369424a4f09b6dceba6766e6367ad0335fc74daf3cd45a074bb6111804">
       <prop type="x-ddtp-package">libfilehandle-unget-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -11508,11 +11508,11 @@
  the filehandle refers to a stream for which you can't just seek() backwards.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> FileHandle::Unget är en Perl-modul som är en direkt ersättning för
- standardmodulen FileHandle. Den gör det möjligt att placera tillbaka mer än en
- byte på ingången. Den tillhandahåller också ungets för att ta bort en sträng,
- vilket är användbart om filhandtaget refererar till en ström som du inte bara
- kan söka bakåt i med seek().</seg>
+        <seg> FileHandle::Unget är en Perl-modul som direkt kan ersätta
+ standardmodulen FileHandle. Den gör det möjligt att återföra mer än en
+ byte till indata. Den tillhandahåller också ungets för att återföra en
+ sträng, vilket är användbart om filhandtaget avser en ström där du inte
+ bara kan använda seek() för att gå bakåt.</seg>
       </tuv>
     </tu>
     <tu tuid="5b4cc8b7cabd1e0027d9281f8beac4ab3dff2db9e13fa3a7e7aecedd350a266b">
@@ -23925,7 +23925,7 @@
  Detta paket innehåller själva fönsterhanteraren marco.</seg>
       </tuv>
     </tu>
-    <tu tuid="257c6afc1226e7488eb749dc79798b61a189d5b66a6f81dbb5e4cb92c3871dab">
+    <tu tuid="fd6ea6e4b5f2b8a6b017841004f457310c7f6dc739fd55e112d099205cbc772f">
       <prop type="x-ddtp-package">libmariadb-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -23933,9 +23933,9 @@
  connect applications developed in Java to MariaDB and MySQL databases.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> MariaDB Connector/J är en ren Java JDBC 4.5-kompatibel drivrutin som används
- för att ansluta program som utvecklats i Java till MariaDB och
- MySQL-databaser.</seg>
+        <seg> MariaDB Connector/J är en ren Java-drivrutin som är kompatibel med
+ JDBC 4.5 och används för att ansluta program utvecklade i Java till
+ MariaDB- och MySQL-databaser.</seg>
       </tuv>
     </tu>
     <tu tuid="f3cb22da9900a1642248bafabffe81191c7e77b4eb1ae6a05c53e701b84f839e">
@@ -27238,7 +27238,7 @@
  informera villkorliga uttryck i Puppet.</seg>
       </tuv>
     </tu>
-    <tu tuid="545f2c63914d0234858c02d5b096fdca7f4b064bd94e1205b72ebeb65ded412c">
+    <tu tuid="908f5ccf645d5e3eecd09dcee09fe77e90b38e246964630ee2a21d0b4fa4f16c">
       <prop type="x-ddtp-package">libopenhmd0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -27249,9 +27249,9 @@
  This package provides the shared library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> OpenHMD syftar till att tillhandahålla ett API med fri och öppen källkod och
- drivrutiner för uppslukande teknik, såsom huvudmonterade displayer med inbyggd
- huvudspårning.
+        <seg> OpenHMD syftar till att tillhandahålla ett API med fri och öppen källkod
+ samt drivrutiner för immersiv teknik, såsom huvudmonterade displayer med
+ inbyggd huvudspårning.
  .
  Detta paket tillhandahåller det delade biblioteket.</seg>
       </tuv>
@@ -29073,7 +29073,7 @@
  förfrågningar med hjälp av direktivet 'enable_if' i din app.psgi.</seg>
       </tuv>
     </tu>
-    <tu tuid="d5bc67d91810019fdaac8216f382a29c58b79592731d17ef899107c2c16fcd29">
+    <tu tuid="4273f208ea15e18bef05d1af8e4956d420fc033a7d090b5c856831246a4a17b4">
       <prop type="x-ddtp-package">planner-data</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -29084,11 +29084,11 @@
  arch-independent files.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Planner är ett projekthanteringsprogram som stöder Gantt diagram,
+        <seg> Planner är ett projektledningsprogram med stöd för Gantt-diagram,
  resursfördelning och integration med andra GNOME-program.
  .
- Detta paket innehåller datafiler för planerare som bilder, ikoner och
- ärkoberoende filer.</seg>
+ Detta paket innehåller datafiler för Planner, exempelvis bilder, ikoner
+ och arkitekturoberoende filer.</seg>
       </tuv>
     </tu>
     <tu tuid="2f305d0e3e5b797b8afcac5828a28444496711246c834a7e98f944f6c4d87d00">
@@ -30489,7 +30489,7 @@
  Detta paket innehåller modulen för Python 3.</seg>
       </tuv>
     </tu>
-    <tu tuid="c65d768a3c4e056867d342e3b6759ccba21e00fcee499c26cf21fe63bb50a38f">
+    <tu tuid="3377a6ba55c09aebbcafd8e56394a90666274556341b071a08a6a44a5b8cfa79">
       <prop type="x-ddtp-package">python3-gphoto2</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -30501,10 +30501,11 @@
  This package installs the library for Python 3.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Python- gphoto2 är ett omfattande Python- gränssnitt (eller bindning) till
- libgphoto2. Det är byggt med SWIG för att automatiskt generera
- gränssnittskoden. Det ger direkt tillgång till nästan alla libgphoto2-
- funktioner, men ibland på ett ganska o- Pythoniskt sätt.
+        <seg> Python-gphoto2 är ett omfattande Python-gränssnitt, eller en bindning,
+ till libgphoto2. Det byggs med SWIG för att automatiskt generera
+ gränssnittskoden. Det ger direkt åtkomst till nästan alla funktioner i
+ libgphoto2, men ibland på ett sätt som inte är särskilt idiomatiskt i
+ Python.
  .
  Detta paket installerar biblioteket för Python 3.</seg>
       </tuv>
@@ -40577,7 +40578,7 @@
  Data::Compare::Plugins. Det ingår här och är inget separat paket.</seg>
       </tuv>
     </tu>
-    <tu tuid="68d641e3672ae845b5e339352ed7c15a1aa061515044b123c2cbd42d845f46e3">
+    <tu tuid="3c7a1b871f54dad2776e38c2f83d7b3db4482ae9a9c555d9841f3d4f772c0db6">
       <prop type="x-ddtp-package">libeclipse-osgi-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -40589,13 +40590,12 @@
  This package contains the org.eclipse.osgi bundle.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Equinox Framework-komponenten har till uppgift att vara ett fullständigt
- genomförande av OSGi Core Framework R4-specifikationen. Dessutom producerar
- Framework-komponenten bärraketer, bootstrap-infrastruktur och
- tillämpningsmodeller som underlättar användningen av Equinox OSGi i
- slutanvändarproduktscenarier.
+        <seg> Komponenten Equinox Framework ska vara en fullständig implementation av
+ specifikationen OSGi Core Framework R4. Komponenten skapar också
+ startprogram, infrastruktur för uppstart och tillämpningsmodeller som
+ underlättar användningen av Equinox OSGi i produkter för slutanvändare.
  .
- Detta paket innehåller org.eclipse.osgi bunten.</seg>
+ Detta paket innehåller paketet org.eclipse.osgi.</seg>
       </tuv>
     </tu>
     <tu tuid="9d61a0043d47d441759cf5c6725df96da756b298166ba270edbd685c3ba20357">
@@ -42568,7 +42568,7 @@
  ident) som kan användas av andra program som installerats på systemet.</seg>
       </tuv>
     </tu>
-    <tu tuid="fb7760a465660919ee3fd89d2ca0bbc7e4ac6d50b3f3bb84fceb5b23c9613aa9">
+    <tu tuid="fa38ce232d9182fd233fe5a9101fa4c06856ff37cf2658f4cc294fb18e98c7d7">
       <prop type="x-ddtp-package">libsdl2-gfx-1.0-0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -42580,12 +42580,12 @@
  This package contains the SDL2_gfx runtime library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> SDL2_gfx-biblioteket är en förlängning till SDL2-biblioteket som
- tillhandahåller grundläggande antialiaserade ritrutiner som linjer, cirklar
- eller polygoner, en interpolerande rotozoomer för SDL2-ytor, ramkontroll och
- MMX-bildfilter.
+        <seg> SDL2_gfx är ett tillägg till SDL2-biblioteket som tillhandahåller
+ grundläggande kantutjämnade ritrutiner för exempelvis linjer, cirklar och
+ polygoner, interpolerad rotation och skalning av SDL2-ytor, styrning av
+ bildfrekvensen och MMX-bildfilter.
  .
- Detta paket innehåller SDL2_gfx-runtime-biblioteket.</seg>
+ Detta paket innehåller SDL2_gfx-biblioteket för körning.</seg>
       </tuv>
     </tu>
     <tu tuid="78ab147739c78507e38a15a5e487debd6a2df4a09d6b16dbf6e4b2747952ec42">
@@ -45549,7 +45549,7 @@
  Detta paket innehåller verktygen.</seg>
       </tuv>
     </tu>
-    <tu tuid="7d075ef818423d5b94db4538203309f98ea7104cdf43ef3739eba2a55fd14017">
+    <tu tuid="38533787ad6d61d1ddd03af27df9b468ea01845f7c148752c7984a268332b58f">
       <prop type="x-ddtp-package">libfixposix4t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -45559,10 +45559,10 @@
  This package contains the shared library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Syftet med libfixposix är att erbjuda ersättning för delar av POSIX vars
- beteende är inkonsekvent för *NIX-smaker.
+        <seg> Syftet med libfixposix är att erbjuda ersättningar för delar av POSIX vars
+ beteende varierar mellan olika *NIX-varianter.
  .
- Paketet innehåller det delade biblioteket.</seg>
+ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="2c09c04f552d56b25e2a713541dfa8187632039a40c337e550161fdd78b93887">
@@ -46554,7 +46554,7 @@
  i OCaml-program.</seg>
       </tuv>
     </tu>
-    <tu tuid="adb3bc8298733a52aea7ebdd383b1932388aa88899553cf17453290367124c41">
+    <tu tuid="8147ac9254692c853081f537ebbe313bc18e2db1e609d3c257fdfacfe5afb352">
       <prop type="x-ddtp-package">libmysql-ocaml</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -46564,10 +46564,12 @@
  This package contains only the shared runtime stub libraries.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Det här OCaml- biblioteket har gränssnitt mot MySql C-biblioteket. Det kan
- användas för att komma åt och ändra MySql-databaser från OCaml-program.
+        <seg> Detta OCaml-bibliotek tillhandahåller ett gränssnitt mot MySQL:s
+ C-bibliotek. Det kan användas för att komma åt och ändra MySQL-databaser
+ från OCaml-program.
  .
- Detta paket innehåller endast de delade runtime-stub-biblioteken.</seg>
+ Detta paket innehåller endast de delade biblioteken med stubbar för
+ körning.</seg>
       </tuv>
     </tu>
     <tu tuid="f5cf0d83ae9443b02df9299fff06961da78700feb3366306eb84e908fbd46a3b">
@@ -47575,7 +47577,7 @@
  regular och bold.</seg>
       </tuv>
     </tu>
-    <tu tuid="c983859e6f9ee77388f5fc1cc823ddf030ffe3cea89163f9e8d24d5dba14fcf4">
+    <tu tuid="ec7425217023b457a7e956bb88ac515ae1492b5c74142d9a18bd953138899543">
       <prop type="x-ddtp-package">libfdt-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -47584,7 +47586,7 @@
  This package contains the files needed for development against libfdt.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Det här är ett bibliotek med funktioner för att hantera platta enhetsträd.
+        <seg> Detta bibliotek innehåller funktioner för att hantera platta enhetsträd.
  .
  Detta paket innehåller de filer som behövs för utveckling mot libfdt.</seg>
       </tuv>
@@ -48460,7 +48462,7 @@
  variant av Gill sans.</seg>
       </tuv>
     </tu>
-    <tu tuid="76de684581fb0595e1b0a1b7eeb574913d7fed3cd4805fdb79f8456e61575578">
+    <tu tuid="dc83d689c7e748f1bd9af28998ad67f7387acf4b1fffefb4ff946f8cb1104f75">
       <prop type="x-ddtp-package">liblablgtk3-ocaml-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -48470,8 +48472,9 @@
  This package contains the development files of lablgtk.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta är OCaml-bindningen för GTK+ version 3. GTK står för GIMP Toolkit, ett
- verktygskit med flera plattformar för att skapa grafiska användargränssnitt.
+        <seg> Detta är OCaml-bindningen för GTK+ version 3. GTK står för GIMP Toolkit,
+ en verktygslåda för att skapa grafiska användargränssnitt på flera
+ plattformar.
  .
  Detta paket innehåller utvecklingsfilerna för lablgtk.</seg>
       </tuv>
@@ -49820,7 +49823,7 @@
  kärnan och användarutrymmet och för eventuell lagring i filer på disk.</seg>
       </tuv>
     </tu>
-    <tu tuid="e34429494874b3ac97b1a1e349f7efc6af8c0c2f33d3984fd2f02a8ac52efd1b">
+    <tu tuid="94175492e25c8f4d7925788c1b864e7788305dd6d63bc9a82e566cae82b9b77b">
       <prop type="x-ddtp-package">libcec8</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -49831,7 +49834,7 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> Detta bibliotek ger stöd för adaptern Pulse-Eight USB-CEC och annan
- CEC-kompatibel hårdvara, till exempel Raspberry Pi.
+ CEC-kompatibel hårdvara, exempelvis Raspberry Pi.
  .
  Detta paket tillhandahåller det delade biblioteket.</seg>
       </tuv>
@@ -49868,7 +49871,7 @@
  fungerar som förväntat.</seg>
       </tuv>
     </tu>
-    <tu tuid="cdf8962282b14c54aa7ebf23bc03d3aa6fbdaaa82990bb2ec7a4681e5b500efe">
+    <tu tuid="4c23fd9267e4f638c8180043c85ab216a02d94ae04f2ccffabd2c90d49819362">
       <prop type="x-ddtp-package">libhsa-runtime-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -49878,11 +49881,11 @@
  This package contains the development headers.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta bibliotek tillhandahåller användarläges API-gränssnitt som krävs för
- värdprogram för att starta beräkning av kärnor till tillgängliga HSA
- ROCm-kärnagenter.
+        <seg> Detta bibliotek tillhandahåller API-gränssnitt i användarläge som
+ värdprogram behöver för att starta beräkningskärnor på tillgängliga
+ HSA ROCm-kärnagenter.
  .
- Paketet innehåller utvecklingsrubrikerna.</seg>
+ Detta paket innehåller headerfilerna för utveckling.</seg>
       </tuv>
     </tu>
     <tu tuid="1b9af242442b3c3bd6a9e8ab5ebb1aa562e8ba3a84599b83aac58575ffc9bd7a">
@@ -50222,7 +50225,7 @@
  AbstractMarkup.</seg>
       </tuv>
     </tu>
-    <tu tuid="dbddb52d77bfd25e699120ade61e1b9baa4477dc532978309480fbddeff533ed">
+    <tu tuid="93bbf119fa87d11126298f6cd358bdf6ce463b8a8eecf89a81b64cdb83af434c">
       <prop type="x-ddtp-package">node-es6-iterator</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -50231,9 +50234,10 @@
  Node.js is an event-based server-side JavaScript engine.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Denna modul tillhandahåller iterator-abstraction baserad på ES6-specifikation.
+        <seg> Denna modul tillhandahåller en abstraktion för iteratorer baserad på
+ ES6-specifikationen.
  .
- Node.js är en händelsebaserad server-side JavaScript-motor.</seg>
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
     <tu tuid="098043f78398320c92fba1373f09322102b8871f1f547991682c55b87b29834c">
@@ -50987,7 +50991,7 @@
  hantera datum och tid i GNU R.</seg>
       </tuv>
     </tu>
-    <tu tuid="b7779538d8c05c5844b5956e0a0108aa8ca79bc8cac81ca9995c2c470a751f36">
+    <tu tuid="368fdfda1056462915efe23116bc12f5eb7a509e233405f0b80f91310fe588f3">
       <prop type="x-ddtp-package">libcamel1.2-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -51001,14 +51005,15 @@
  distributed suite from Novell, Inc.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta paket innehåller sidhuvudfiler och statiskt bibliotek för libcamel.
+        <seg> Detta paket innehåller headerfiler och ett statiskt bibliotek för
+ libcamel.
  .
- Camel är ett bibliotek för allmänna meddelanden. Det stöder
- standardmeddelandesystemet för att ta emot och skicka meddelanden. Det är
- meddelandegränssnittet för Evolution.
+ Camel är ett allmänt meddelandebibliotek. Det stöder det standardiserade
+ systemet för att ta emot och skicka meddelanden. Det är
+ meddelandebakänden för Evolution.
  .
- Evolution är en integrerad svit för e-post, kalender, uppgifter och
- adressböcker från Novell, Inc.</seg>
+ Evolution är en integrerad programsvit från Novell, Inc. för e-post,
+ kalender, uppgifter och adressbok.</seg>
       </tuv>
     </tu>
     <tu tuid="ea5b20a88dcae05d26f01da27d001f221c093b67c31a27668d4038ef5e04fb8d">
@@ -56089,7 +56094,7 @@
  Cabinet-databasbiblioteket.</seg>
       </tuv>
     </tu>
-    <tu tuid="8f9b9def1fa194201b8b24cb3783812fd80ad5316de9f48e8776e4dbaacf7ee9">
+    <tu tuid="dc8eb03a732d7dea81e052ace73bc8b41170baf806df0de274baa8a3ac524e83">
       <prop type="x-ddtp-package">tone-generator</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -56102,11 +56107,11 @@
  This package provides the core daemon.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Tone Generator är enkel demon som ger generation av uppspelningstoner för DTMF
- (dialer knappsats toner), call progress indikation och andra diverse telefoni
- relaterade toner.
+        <seg> Tone Generator är en enkel demon som skapar toner för uppspelning av
+ DTMF (toner från knappsatsen), indikering av samtalsförlopp och andra
+ diverse telefonirelaterade toner.
  .
- Tone Generator behövs av telefon stacken i Lomiri.
+ Tone Generator behövs av telefonistacken i Lomiri.
  .
  Detta paket tillhandahåller kärndemonen.</seg>
       </tuv>
@@ -58597,7 +58602,7 @@
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
       </tuv>
     </tu>
-    <tu tuid="10f672d28febf8b28449156db93330a00a6197f9595df7b46cd30a989a195952">
+    <tu tuid="edd88bb5274b8bda78e201c17d74f6a9b68d673bc327ef74302c20d601fcc04d">
       <prop type="x-ddtp-package">libghc-base-compat-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -58609,7 +58614,7 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Med detta paket kan du förbjuda CPP från din kod. Se README på
+        <seg> Med detta paket kan du undvika CPP i din kod. Se README på
  &lt;https://github.com/sol/base-compat#readme&gt; för att se vad som omfattas.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
@@ -61317,7 +61322,7 @@
  och klarar det på bara 4 kb. Ge den en kvast så städar den också ditt kontor.</seg>
       </tuv>
     </tu>
-    <tu tuid="12f58a770d9d7d8eb5c946805bcb0660706202642ca22dcc804690af3ba828d6">
+    <tu tuid="2413f1070cf222ae713b47c2d7e68e5fc15a27ccec9c48cecda09348a2246f50">
       <prop type="x-ddtp-package">icoextract-thumbnailer</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -61328,11 +61333,11 @@
  supporting Freedesktop.org thumbnailers.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> icoextrakt är ett ikonextraktorbibliotek för Windows körbara program
+        <seg> icoextract är ett bibliotek som extraherar ikoner ur körbara Windows-filer
  (.exe/.dll/.mun).
  .
- Detta paket installerar en Windows körbar miniatyrbild för filhanterare som
- stöder Freedesktop.org miniatyrbildare.</seg>
+ Detta paket installerar en miniatyrbildsskapare för körbara Windows-filer
+ för filhanterare som stöder Freedesktop.orgs miniatyrbildsskapare.</seg>
       </tuv>
     </tu>
     <tu tuid="a31513d1b2680eb1d14a035c34dcc3ba3ead48230ce0b8bbcc79af77a9d3b580">
@@ -63077,7 +63082,7 @@
  programvara som använder libnfc.</seg>
       </tuv>
     </tu>
-    <tu tuid="d534f74be512d58d240d448160412ded02c18bfd5cba33c99996a24f667fb105">
+    <tu tuid="13186dc5d8d8aeb6b11283b47bd41a54285c835dae8444198361ebb3b828a0a4">
       <prop type="x-ddtp-package">libnjb5</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -63090,12 +63095,13 @@
  This package contains the shared library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> libnjb är ett C-bibliotek och API för att kommunicera med Creative NOMAD
- JukeBox och Dell DJ digitalt ljud. Protokollet dessa enheter använder kallas
- förmodligen PDE (Portable Digital Entertainment Protocol) på Creative. Nyare
- enheter som använder Microsoft MTP (Media Transfer Protocol) stöds inte.
+        <seg> libnjb är ett C-bibliotek och API för kommunikation med Creative NOMAD
+ JukeBox och Dell DJ för digitalt ljud. Protokollet som enheterna använder
+ kallas förmodligen PDE (Portable Digital Entertainment protocol) hos
+ Creative. Nyare enheter som använder Microsoft MTP (Media Transfer
+ Protocol) stöds inte.
  .
- Paketet innehåller det delade biblioteket.</seg>
+ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="4cb62efaf28731423672455eafccb4fb1c9abe650c1a72edda2573e84fd72153">
@@ -64517,7 +64523,7 @@
  Detta paket tillhandahåller @babel/helper-define-polyfill-provider.</seg>
       </tuv>
     </tu>
-    <tu tuid="6605e45d5401b6783041d16f0ac619542afaf89a71d1f435cc100e521cf16ac3">
+    <tu tuid="2c6c7cafcc81da1c7f26c17bc96bc5c8cf94d8a421a14e17e5c1260dbc84b3a7">
       <prop type="x-ddtp-package">node-combined-stream</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -64527,8 +64533,8 @@
  Node.js is an event-based server-side javascript engine.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Nodkombinerad ström kan användas för att lägga till flera strömmar en efter
- en.
+        <seg> node-combined-stream kan användas för att lägga samman flera strömmar
+ efter varandra.
  .
  Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
@@ -64549,7 +64555,7 @@
  Node.js är en händelsebaserad server-side JavaScript-motor.</seg>
       </tuv>
     </tu>
-    <tu tuid="3b2946deb7cab0a649b50b0a6da028639ca8ad3263322af81c82f449622a8998">
+    <tu tuid="b29e8e2ee2b5e3e618ec6ea0ecd6efa60eeab97a62a4e0219316086335627a1a">
       <prop type="x-ddtp-package">node-form-data</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -64562,10 +64568,10 @@
  Node.js is an event-based server-side javascript engine.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Node-form-data kan användas för att skicka formulär och filuppladdningar till
- andra webbapplikationer.
+        <seg> node-form-data kan användas för att skicka formulär och uppladdade
+ filer till andra webbapplikationer.
  .
- API:et för denna modul är inspirerat av specifikationen w3c XMLHttpRequest.
+ Modulens API är inspirerat av specifikationen w3c XMLHttpRequest.
  .
  Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
@@ -66885,14 +66891,14 @@
         <seg>API och kommandon för bearbetning av SPIR-V-moduler (verktyg)</seg>
       </tuv>
     </tu>
-    <tu tuid="2a4a015631db3e68cd9c6a35e382cd714b6841fd30f4cb46c4dd397e597fac30">
+    <tu tuid="fc5b6f98df72e1421a43b721abbeb5a5c040634acf886fd0217abbe5f8c9f8e7">
       <prop type="x-ddtp-package">libopenhmd0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>API and drivers for immersive technology (shared library)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>API och drivkrafter för uppslukande teknik (delat bibliotek)</seg>
+        <seg>API och drivrutiner för immersiv teknik (delat bibliotek)</seg>
       </tuv>
     </tu>
     <tu tuid="4139dff0ebb73a64f490821c475912e04c2d08a665ec4497d19f491154f8ae16">
@@ -67953,14 +67959,14 @@
         <seg>Apogee Library för kamerastyrning</seg>
       </tuv>
     </tu>
-    <tu tuid="b96d88a618ec9bcec8e09d5bff985f8e9d5d88648579f0b6254636b0790598b0">
+    <tu tuid="b68d572b83f256054d3caaa49d4f432e97add56073b1efd7b6ba5d5b801e94df">
       <prop type="x-ddtp-package">node-combined-stream</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Append streams one after another - module for Node.js</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Lägg till strömmar en efter en - modul för Node.js</seg>
+        <seg>Sammanfogar strömmar efter varandra – modul för Node.js</seg>
       </tuv>
     </tu>
     <tu tuid="0d039b9b527312dfa36feed859c7cef23cf3229eb46b9753fff5bc8ca91a191a">
@@ -70123,24 +70129,24 @@
         <seg>lösenfrasgenerator från ordlistor</seg>
       </tuv>
     </tu>
-    <tu tuid="64ef800bf9620047c5ac838afafc62d8b897c5b694de90c0052bf0e866860b02">
+    <tu tuid="9a81be0f9f2179ad4adbd7f481a9387b5e5524745379dfd4ce91c89a652b385d">
       <prop type="x-ddtp-package">node-form-data</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Create multipart/form-data streams module for Node.js</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Skapa multipart/form-dataströmmar-modul för Node.js</seg>
+        <seg>Skapar multipart/form-data-strömmar – modul för Node.js</seg>
       </tuv>
     </tu>
-    <tu tuid="00d329de4ba28b4a83b504dfbbe0a91c00a52a4ab342a4684229f7a1ac4f65f9">
+    <tu tuid="ceb83798f72711af8296b517ccceebd48f30777b5794b496f441b85f9b557779">
       <prop type="x-ddtp-package">libnjb5</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Creative Labs Nomad Jukebox library</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Creative Labs Nomad Jukebox bibliotek</seg>
+        <seg>Bibliotek för Creative Labs Nomad Jukebox</seg>
       </tuv>
     </tu>
     <tu tuid="adf165e6a3240791e4b5329e0b839d75034c31f6100e0e83bc59941ea30d8e18">
@@ -70423,14 +70429,14 @@
         <seg>Datafiler för Tux Paint, ett ritprogram för barn</seg>
       </tuv>
     </tu>
-    <tu tuid="7b5d3f4e860ff3303de21a05b912ef213271ff30745bfbd70553eb499e8af734">
+    <tu tuid="dd1e588ca6cf56d5cd1d40e50625c6f16666b86024e96dfc1ec62e0c07069a23">
       <prop type="x-ddtp-package">planner-data</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Data files for planner</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Datafiler för planerare</seg>
+        <seg>Datafiler för Planner</seg>
       </tuv>
     </tu>
     <tu tuid="d496a1df8946dec999749358f7900336548e2026e147202dfc1c519081c0c58b">
@@ -71082,14 +71088,14 @@
         <seg>kompatibilitetstillägg för ECMAScript 5 i äldre JavaScript-motorer (bibliotek)</seg>
       </tuv>
     </tu>
-    <tu tuid="88a1b65aeaee510fdcb3c49057129b3179b8f32a3012db5951f0358278bac86d">
+    <tu tuid="01f891e80c47d6f15e0f5c7eaa40c6aa71de128c0b4fd2ef831a726f947ad0ac">
       <prop type="x-ddtp-package">node-es6-iterator</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>ECMAScript 6 Iterator interface</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>ECMAScript 6 Iterator gränssnitt</seg>
+        <seg>ECMAScript 6-gränssnitt för iteratorer</seg>
       </tuv>
     </tu>
     <tu tuid="9892aa2827e9e9941e5765a181c00e6e563a223b4bf69895b161da1c272ce901">
@@ -71172,14 +71178,14 @@
         <seg>Eclipse huvudjobb</seg>
       </tuv>
     </tu>
-    <tu tuid="40a33b61052396013da1490715c39f90c2f47573a560d7cdf1494ef257e258fb">
+    <tu tuid="7bc30a04a3e1c8528e8e280f5db99907d7b1acea65a9c77e02340473fca11cc1">
       <prop type="x-ddtp-package">libeclipse-osgi-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Eclipse OSGi System Bundle</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Eclipse OSGi Systembund</seg>
+        <seg>Eclipse OSGi-systempaket</seg>
       </tuv>
     </tu>
     <tu tuid="2d660de547a9a03abbdda731990ef32bfde0954186646abebc5cf0d491bb5fec">
@@ -72179,14 +72185,14 @@
  diskuteras i Fasola et al. (2018, &lt;doi:10.1007/s00180-017-0740-4&gt;).</seg>
       </tuv>
     </tu>
-    <tu tuid="8e12c77e72b3f475fce90840649a14d2cbb2ad8df0be99493afebb8ff692c248">
+    <tu tuid="0b1c65727041f81b6b13b98468b635368bd262d93ad99a9bf9d616caceaffa09">
       <prop type="x-ddtp-package">libfdt-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Flat Device Trees manipulation library - development files</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Flat Device Trees manipuleringsbibliotek - utvecklingsfiler</seg>
+        <seg>Bibliotek för hantering av platta enhetsträd – utvecklingsfiler</seg>
       </tuv>
     </tu>
     <tu tuid="39f235838bd81f2b0fa987c5578873ced7a7db5cd1d10682a3082a3a1a6bd3cc">
@@ -75029,14 +75035,14 @@
         <seg>HPROF-konverterare</seg>
       </tuv>
     </tu>
-    <tu tuid="7904623a1e28bf37a968c648a9cfcad57ac82ccad49fe96c06cc7fdf7126d977">
+    <tu tuid="3a5de1bd4f11fabcc58237d1b4ec6594d65638d6cae59b11b16017f1c2461cf6">
       <prop type="x-ddtp-package">libhsa-runtime-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>HSA Runtime API and runtime for ROCm - development files</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>HSA Runtime API och körtid för ROCm - utvecklingsfiler</seg>
+        <seg>HSA Runtime-API och körningsmiljö för ROCm – utvecklingsfiler</seg>
       </tuv>
     </tu>
     <tu tuid="161609ba562ede224b01701eae455f4ab1dc1c12368089a83e3b82b043000a5a">
@@ -75294,14 +75300,14 @@
         <seg>Haskell-bibliotek för differenslistor</seg>
       </tuv>
     </tu>
-    <tu tuid="e0d09e9193cf4b3ece344d19aacf492b8a06a8e3683645547f2abc63d0e3d47a">
+    <tu tuid="6be90aada2b0d7ea4ace2de72be81c3ddd6e5b12b08d9e09394f64b17f999cfe">
       <prop type="x-ddtp-package">libghc-regex-tdfa-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Haskell library for a tagged DFA regex engine</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Haskell bibliotek för en taggad DFA regex motor</seg>
+        <seg>Haskell-bibliotek för en taggad DFA-motor för reguljära uttryck</seg>
       </tuv>
     </tu>
     <tu tuid="7740ec9ef1181c9885ce135a87a6437461e39e9505ba214e31b5de015b0a390c">
@@ -75597,14 +75603,14 @@
         <seg>HydraSDR RFOne programvara definierad radiomottagare - bibliotek</seg>
       </tuv>
     </tu>
-    <tu tuid="9386521c57d51d01ec40cc28ce4a4b9455e3dafaede452fd6658ea90ecc95a36">
+    <tu tuid="c9ea930bdd9b5c8be999b9a641f4fc9bb1538e3db6a2d3cbae66be02cefc21c1">
       <prop type="x-ddtp-package">python3-fabio</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>I/O library for images produced by 2D X-ray detector - Python3</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>I/O-bibliotek för bilder producerade av 2D-röntgendetektor - Python3</seg>
+        <seg>In- och utmatningsbibliotek för bilder från 2D-röntgendetektorer – Python 3</seg>
       </tuv>
     </tu>
     <tu tuid="e247094996d33500712fbd4804d744eb1736393b77c9de17407050fbb0db8455">
@@ -76555,14 +76561,14 @@
         <seg>Bibliotek för krympning, optimering och obfuskering av Java-klassfiler</seg>
       </tuv>
     </tu>
-    <tu tuid="f7c576bb2f9d4f1fe9b4ebd5c937d04dc018c213f294832457882e2527716164">
+    <tu tuid="f30d454690112edf5d3fe0c3d6e1bf62c7aa46e83edba7f4fd48cfa380e8fd9f">
       <prop type="x-ddtp-package">libmariadb-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Java database driver for MariaDB and MySQL</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Java databasdrivrutin för MariaDB och MySQL</seg>
+        <seg>Java-databasdrivrutin för MariaDB och MySQL</seg>
       </tuv>
     </tu>
     <tu tuid="10c0ad0af0bb999a747f369c779b3e3bda579d4e094dc45dd2f1d9487f6f6adf">
@@ -79433,24 +79439,24 @@
         <seg>OCCT-modul som ligger till grund för alla andra OCCT-klasser</seg>
       </tuv>
     </tu>
-    <tu tuid="38ea7ff83bbcff7f5c82cdcc6428cf8dfdf650c4f372608b72e68d67febe6913">
+    <tu tuid="f1a01dc652d52f7c25817d8cc68ad58868fd1097e9904a0d1c96821b9d56ffda">
       <prop type="x-ddtp-package">libmysql-ocaml</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>OCaml bindings for MySql (runtime package)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>OCaml-bindningar för MySql (runtime-paket)</seg>
+        <seg>OCaml-bindningar för MySQL (körningspaket)</seg>
       </tuv>
     </tu>
-    <tu tuid="5af1e60335c057bdc455e0a9f893f793015cda41984d5afacecc2ff685628e7d">
+    <tu tuid="c6e48a4c5a6f9daca75fc5046c3acdd59d849dcb8d99e303c5cab5d920253ce5">
       <prop type="x-ddtp-package">liblablgtk3-ocaml-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>OCaml bindings to Gtk+ version 3 (development files)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>OCaml-bindningar till Gtk+ version 3 (utvecklingsfiler)</seg>
+        <seg>OCaml-bindningar för GTK+ version 3 (utvecklingsfiler)</seg>
       </tuv>
     </tu>
     <tu tuid="9d93a328d8418b5b8330a7b2884ffcdfc9554c55a184a51696ad805ca776e0bc">
@@ -81993,14 +81999,14 @@
         <seg>Perl-modul med rutiner för hantering av symboltabeller (XS-version)</seg>
       </tuv>
     </tu>
-    <tu tuid="a2fe81353ce7b07d1777ced0fa84ee76b742a04fe6e0005fd0292860ff1adad3">
+    <tu tuid="e96fd43ec30bdf4eb1d0a8363c04eba1596a81b505da5353c0f4abdc214a32cd">
       <prop type="x-ddtp-package">libfilehandle-unget-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Perl module that allows ungetting of multiple bytes</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Perl-modul som möjliggör återställning av flera byte</seg>
+        <seg>Perl-modul för att återföra flera byte till indataströmmen</seg>
       </tuv>
     </tu>
     <tu tuid="8575b2094af8bf4111c8a5987a545d58bfa964ddaba6a71bfa4bfca0ee46cc8c">
@@ -83264,14 +83270,14 @@
         <seg>Python-gränssnitt till Graphviz dot</seg>
       </tuv>
     </tu>
-    <tu tuid="6a514c6cc6ff9b75a4a148d77fff1162e9644e5c5f38057d11721ed18ec7c64d">
+    <tu tuid="9843c41c9855616d5b9d92d9fd4c0bd33b6088d0ee3a89e7e508c02f0e3b1cdf">
       <prop type="x-ddtp-package">python3-gphoto2</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Python interface to libgphoto2 (Python 3)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Python- gränssnitt till libgphoto2 (Python 3)</seg>
+        <seg>Python-gränssnitt till libgphoto2 (Python 3)</seg>
       </tuv>
     </tu>
     <tu tuid="202a48eb12abf794f816373b4bcde5087ee1c90579bd0bc913e0cbb94068b3ba">
@@ -86233,14 +86239,14 @@
         <seg>Visa Markdown på kommandoraden</seg>
       </tuv>
     </tu>
-    <tu tuid="e56435e56e274428fcb8e7af6613edea6a547599e35678f504b0c923d2571455">
+    <tu tuid="73cad7e0ac705180c21cc5b93460df8d295d08da3251b8a5984164e723b24e28">
       <prop type="x-ddtp-package">libfixposix4t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Replacement for inconsistent parts of POSIX (runtime)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Ersättning för inkonsekventa delar av POSIX (löptid)</seg>
+        <seg>Ersättningar för inkonsekventa delar av POSIX (körning)</seg>
       </tuv>
     </tu>
     <tu tuid="7a4269caecaa9e62fab0b7c4daea4f5cb0766851901725f3f4ad2e84345e1f7a">
@@ -88747,14 +88753,14 @@
         <seg>Telepatiramverk - Qt 5 bibliotek</seg>
       </tuv>
     </tu>
-    <tu tuid="ec5456c0d9f038a81d091021c05576f072ae099e4b5fb94d50e0447b6b68bfb8">
+    <tu tuid="bed189d0522fd2f699c35a66d87264cec79287de0b67d88385a8c58742abd729">
       <prop type="x-ddtp-package">tone-generator</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Telephony Tone Generator (daemon)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Generator för telefoniton (daemon)</seg>
+        <seg>Trongenerator för telefoni (demon)</seg>
       </tuv>
     </tu>
     <tu tuid="002d43f948d96b7ca0d3ba8da4604ae6b64374513ca2dbdab403b5c2a0cca220">
@@ -90287,14 +90293,14 @@
         <seg>URI-manipulering</seg>
       </tuv>
     </tu>
-    <tu tuid="e99fdec6848599036cff83a79664241c0b935c8f129b55da4ed43374f85a222c">
+    <tu tuid="60bd540f8b3d2ead6f7cfdec237065c5ef7a9a718dac8fe149a836a3c5e2eed1">
       <prop type="x-ddtp-package">libcec8</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>USB CEC Adaptor communication Library (shared library)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>USB CEC Adaptor-kommunikationsbiblioteket (delat bibliotek)</seg>
+        <seg>Bibliotek för kommunikation med USB-CEC-adaptrar (delat bibliotek)</seg>
       </tuv>
     </tu>
     <tu tuid="ffa21f8e5bdc4b6632271bfa85e62d9de6ca12459d14c9bccb3f4d9f518ac72e">
@@ -93459,14 +93465,14 @@
         <seg>kompatibilitets-API mellan asyncio, Twisted och Trollius – Python 3.x</seg>
       </tuv>
     </tu>
-    <tu tuid="5cb7d0f6749eb5e6cf4a25a0a780746b110d665c4a6aca8a880aedac1ef5ad8b">
+    <tu tuid="9a24d867777a0862b6e78453d69fd5af11855b0272eb735dde990cf4c0487956">
       <prop type="x-ddtp-package">libghc-base-compat-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>compatibility layer for base</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Kompatibilitetsskikt för bas</seg>
+        <seg>Kompatibilitetslager för base</seg>
       </tuv>
     </tu>
     <tu tuid="1c39496cfa8fe47f3b816c933cf4f9312e179002bd5bc963647dcfcb16e1be12">
@@ -94583,14 +94589,14 @@
         <seg>tillägg för ritning och grafiska effekter till SDL</seg>
       </tuv>
     </tu>
-    <tu tuid="a5268ef9a4be4cd40269d8661b1a6bcb1db9d55a1ea21c035a794c25584df54d">
+    <tu tuid="b78c1474c703285904648618602143bc92636d6dd76bd4306141a3f92231990e">
       <prop type="x-ddtp-package">libsdl2-gfx-1.0-0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>drawing and graphical effects extension for SDL2</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>ritnings- och grafisk effektförlängning för SDL2</seg>
+        <seg>Tillägg för ritning och grafiska effekter i SDL2</seg>
       </tuv>
     </tu>
     <tu tuid="9b93448cc80707a2c57b5a1d239532a1c667e464f609a91f6f78e083197709d8">
@@ -100275,14 +100281,14 @@
         <seg>realtidssystem för datormusik och grafik – verktygsprogram</seg>
       </tuv>
     </tu>
-    <tu tuid="4318794eff35a648d0a4b3b7a189c0c9ee1f158b928de780911bc2021df0531d">
+    <tu tuid="4acf4941489aaf3d434974d43fccabe235c172fcf492a961544c2707e90c8be6">
       <prop type="x-ddtp-package">ruby-globalid</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>reference models by URI for Ruby on Rails</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>referensmodeller av URI för Ruby on Rails</seg>
+        <seg>Referera till modeller via URI för Ruby on Rails</seg>
       </tuv>
     </tu>
     <tu tuid="6692e778669a5465bcd563cb716c126e1299c75194c972cd986472a7722d35b0">
@@ -101824,14 +101830,14 @@
         <seg>Miniatyrbildsgenerator för EPUB- och MOBI-böcker</seg>
       </tuv>
     </tu>
-    <tu tuid="7021ced9715f2620b88dd552890128b6adeafeac955b68c22f58422e76071735">
+    <tu tuid="5e8b648f475d60de9088ce39deb7a90296954c77b5baf3f98398cc34667066fa">
       <prop type="x-ddtp-package">icoextract-thumbnailer</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>thumbnailer for Windows executables</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>miniatyrbild för Windows körbara program</seg>
+        <seg>Skapar miniatyrbilder av Windows-program</seg>
       </tuv>
     </tu>
     <tu tuid="ed630fbf01d15487f9723e557e75e901ba3a8be2340c5ae8be219b1427cc944c">
