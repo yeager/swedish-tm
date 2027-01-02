@@ -615,6 +615,33 @@
  igen.</seg>
       </tuv>
     </tu>
+    <tu tuid="2a53690df0c264994fed6220d34f2960a167ebb091539ff5c4ccf3b57021a42c">
+      <prop type="x-ddtp-package">ceph-fuse</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Ceph is a distributed network file system designed to provide
+ excellent performance, reliability, and scalability.  This is a
+ FUSE-based client that allows one to mount a Ceph file system without
+ root privileges.
+ .
+ Because the FUSE-based client has certain inherent performance
+ limitations, it is recommended that the native Linux kernel client
+ be used if possible.  If it is not practical to load a kernel module
+ (insufficient privileges, older kernel, etc.), then the FUSE client will
+ do.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ceph är ett distribuerat nätverksfilsystem som utformats för att ge hög
+ prestanda, tillförlitlighet och skalbarhet. Detta är en FUSE-baserad klient
+ som gör det möjligt att montera ett Ceph-filsystem utan root-rättigheter.
+ .
+ Eftersom den FUSE-baserade klienten har vissa inbyggda prestandabegränsningar
+ rekommenderas Linux inbyggda kärnklient om möjligt. Om det inte är praktiskt
+ att läsa in en kärnmodul, till exempel på grund av otillräckliga rättigheter
+ eller en äldre kärna, fungerar FUSE-klienten.</seg>
+      </tuv>
+    </tu>
     <tu tuid="4fda4ed397eca6d61942b3f50f9d3db03f1db54d06d73b10e1cc4efaeac3cfdb">
       <prop type="x-ddtp-package">libchromaprint1</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -1051,6 +1078,29 @@
   - Transparent nätverksåtkomst
   - Möjlighet att ångra och göra om
   - Betyg, kommentarer och taggar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="20a25e6b87d93a172dfe0a353fdbc7d8982080cffa4ed093eb2085daaa0ecbd3">
+      <prop type="x-ddtp-package">dovecot-managesieved</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-420-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Dovecot is a mail server whose major goals are security and extreme
+ reliability. It tries very hard to handle all error conditions and verify
+ that all data is valid, making it nearly impossible to crash. It supports
+ mbox/Maildir and its own dbox/mdbox formats, and should also be pretty
+ fast, extensible, and portable.
+ .
+ This package contains the Dovecot ManageSieve server.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Dovecot är en e-postserver vars främsta mål är säkerhet och mycket hög
+ tillförlitlighet. Den anstränger sig för att hantera alla feltillstånd och
+ kontrollera att alla data är giltiga, vilket gör den nästan omöjlig att
+ krascha. Den stöder mbox/Maildir och sina egna format dbox/mdbox och bör också
+ vara ganska snabb, utbyggbar och portabel.
+ .
+ Detta paket innehåller Dovecots ManageSieve-server.</seg>
       </tuv>
     </tu>
     <tu tuid="e74c40e932a3a83cc1493a38388b064c62d916a2d83e4226baba2197eb5d4f0c">
@@ -3747,6 +3797,23 @@
  Detta paket innehåller de arkitekturoberoende filerna.</seg>
       </tuv>
     </tu>
+    <tu tuid="914d11346f67e3beb40578466b93b1ca18ae1d1578ad707ca4a2ce858fd82a8e">
+      <prop type="x-ddtp-package">python3-portend</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-420-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Portend is a module to monitor TCP ports for bound or unbound states.
+ It provides routines to wait for a port to become free or occuopied,
+ check the current state of a port, or identify a suitable port
+ available for binding locally.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Portend är en modul för att övervaka om TCP-portar är bundna eller obundna.
+ Den tillhandahåller rutiner för att vänta tills en port blir ledig eller
+ upptagen, kontrollera en ports aktuella tillstånd eller identifiera en lämplig
+ port som är tillgänglig för lokal bindning.</seg>
+      </tuv>
+    </tu>
     <tu tuid="720bb965dd2358d2f625cda2b17a581c43bb159ba05c78c19c9f106f716f8e53">
       <prop type="x-ddtp-package">python3-powerline</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -3800,6 +3867,41 @@
  uppsättning oalignerade sekvenser identifierar ProDA alla homologa regioner
  som förekommer i en eller flera sekvenser och returnerar en samling lokala
  multipla aligneringar för dessa regioner.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f6b8eeeea51d5524e295b39c069b4713d8ba4292c6858492a63d8650f0aa57ed">
+      <prop type="x-ddtp-package">proftpd-core</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-420-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> ProFTPD is a powerful modular FTP/SFTP/FTPS server. This File Transfer
+ Protocol daemon supports also hidden directories, virtual hosts, and
+ per-directory ".ftpaccess" files. It uses a single main configuration
+ file, with a syntax similar to Apache.
+ .
+ Because of the advanced design, anonymous-FTP directories can have
+ an arbitrary internal structure (bin, lib, etc, and special files are
+ not needed). Advanced features such as multiple password files and
+ upload/download ratios are also supported.
+ .
+ This package contains the daemon and all main modules used for
+ common configurations. If you need database-centric authentication
+ install the suitable proftpd-mod suggested package.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> ProFTPD är en kraftfull modulär FTP-/SFTP-/FTPS-server. Denna FTP-demon stöder
+ även dolda kataloger, virtuella värdar och ”.ftpaccess”-filer per katalog. Den
+ använder en enda huvudsaklig konfigurationsfil med en syntax som liknar
+ Apaches.
+ .
+ Den avancerade utformningen gör att anonyma FTP-kataloger kan ha en godtycklig
+ intern struktur (bin, lib med mera) utan att särskilda filer behövs. Även
+ avancerade funktioner som flera lösenordsfiler och förhållanden mellan
+ uppladdning och nedladdning stöds.
+ .
+ Detta paket innehåller demonen och alla huvudmoduler som används för vanliga
+ konfigurationer. Om du behöver databascentrerad autentisering kan du
+ installera det lämpliga föreslagna proftpd-mod-paketet.</seg>
       </tuv>
     </tu>
     <tu tuid="828293d385fc7d63679b383cf0b4909655f762a8321f40541431de3e254acc14">
@@ -4837,6 +4939,21 @@
  Detta paket innehåller Python 3-versionen av biblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="63650236c65c82129c1332b65aac4e4680a81df17ba47cc97bc9d129f75d6eee">
+      <prop type="x-ddtp-package">erlang-crypto</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> The Crypto Application provides functions for computation of message
+ digests, encryption and decryption functions. It uses OpenSSL for
+ actual calculations.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Crypto Application tillhandahåller funktioner för att beräkna
+ meddelandesammandrag samt kryptera och dekryptera. Det använder OpenSSL för
+ själva beräkningarna.</seg>
+      </tuv>
+    </tu>
     <tu tuid="9669cdaf7401a406d1d8f44e80ec47869775db199f9a6e723daffc15f9e5b15a">
       <prop type="x-ddtp-package">libfreesrp0</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -5738,6 +5855,19 @@
  annan arkitektur än den primära.</seg>
       </tuv>
     </tu>
+    <tu tuid="e54ac9057837fdc31ae530f828b674109ffae634e30fb4ac7b0797228c5ed4b9">
+      <prop type="x-ddtp-package">libsignal-protocol-c2.3.2</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-420-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> This is a ratcheting forward secrecy protocol that works in
+ synchronous and asynchronous messaging environments.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är ett protokoll med fortlöpande nyckeländring och framåtsekretess som
+ fungerar i synkrona och asynkrona meddelandemiljöer.</seg>
+      </tuv>
+    </tu>
     <tu tuid="3cb4f1fa6a0e1c2eece332615681f079e83c10e1c05910945a5a767d1aa8b1dd">
       <prop type="x-ddtp-package">python3-tdb</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -5755,6 +5885,31 @@
  transaktioner.
  .
  Detta paket innehåller Python 3-bindningarna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="7c05f4ea7651f00f0b58d4205780c7380292db320ece4215a13afb2421fe9caa">
+      <prop type="x-ddtp-package">ifenslave</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> This is a tool to attach and detach slave network interfaces to a bonding
+ device. A bonding device will act like a normal Ethernet network device to
+ the kernel, but will send out the packets via the slave devices using a simple
+ round-robin scheduler. This allows for simple load-balancing, identical to
+ "channel bonding" or "trunking" techniques used in switches.
+ .
+ The kernel must have support for bonding devices for ifenslave to be useful.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är ett verktyg för att ansluta och koppla bort underordnade
+ nätverksgränssnitt till en sammanlänkningsenhet. En sådan enhet fungerar som
+ en vanlig Ethernet-nätverksenhet för kärnan men skickar paketen via de
+ underordnade enheterna med en enkel schemaläggare av typen round-robin. Det
+ ger enkel lastbalansering, motsvarande teknikerna ”channel bonding” eller
+ ”trunking” i switchar.
+ .
+ Kärnan måste ha stöd för sammanlänkningsenheter för att ifenslave ska vara
+ användbart.</seg>
       </tuv>
     </tu>
     <tu tuid="500e1c128ce545ceccff88cce1e3fea01a41d5c838bee83eaadd459837e69b6b">
@@ -8531,6 +8686,50 @@
  printer-driver-foo2zjs.</seg>
       </tuv>
     </tu>
+    <tu tuid="61a2a3e03b17f0864ef8dc81515dd8a560327ad0c724166c820831473a0e5cce">
+      <prop type="x-ddtp-package">gufw</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> gufw is an easy and intuitive way to manage your Linux firewall. It supports
+ common tasks such as allowing or blocking pre-configured, common p2p, or
+ individual port(s), and many others!</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> gufw är ett enkelt och intuitivt sätt att hantera Linux-brandväggen. Det
+ stöder vanliga uppgifter som att tillåta eller blockera förkonfigurerade
+ alternativ, vanliga p2p-alternativ eller enskilda portar, med mera!</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3dc63b12d11291c759daa45a00497dcf5b1cb57cb36e5b4c3418e3678d56e135">
+      <prop type="x-ddtp-package">ipxe-qemu</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> iPXE is network boot firmware.  It supports a variety of network cards,
+ including some wireless cards, and variety of network protocols (traditional
+ DHCP, BOOTP and TFTP and also HTTP, iSCSI, SAN via FCoE and Infiniband). It
+ supports scripting.
+ .
+ It is possible to use iPXE as a PXE ROM in the network card or to
+ chainload it from other boot methods.
+ .
+ This package provides boot code for the qemu emulated network cards
+ as boot ROMs.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> iPXE är fast programvara för nätverksstart. Det stöder flera nätverkskort,
+ däribland vissa trådlösa kort, och flera nätverksprotokoll, däribland
+ traditionella DHCP, BOOTP och TFTP samt HTTP, iSCSI, SAN via FCoE och
+ Infiniband. Det stöder skript.
+ .
+ Det är möjligt att använda iPXE som PXE-ROM på nätverkskortet eller att
+ kedjeladda det från andra startmetoder.
+ .
+ Detta paket tillhandahåller startkod som start-ROM för de nätverkskort som
+ qemu emulerar.</seg>
+      </tuv>
+    </tu>
     <tu tuid="eae971eb1982e73ff556cf53293764edb57ad1918efc8fe94a32933fec88e888">
       <prop type="x-ddtp-package">imv</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -9244,6 +9443,23 @@
  utsträckning, så diskutrymme används bara när det är absolut nödvändigt.</seg>
       </tuv>
     </tu>
+    <tu tuid="da2c7e79ed326f56ec0dadf6c6e20bda76c977673dedc96ac4a5de10c48788a9">
+      <prop type="x-ddtp-package">librtlsdr0</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> rtl-sdr is a software defined radio (SDR) receiver software for certain
+ low-cost DVB-T/DAB(+) USB dongles based on the Realtek RTL2832U chip.
+ .
+ This package contains the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> rtl-sdr är en mjukvarudefinierad radiomottagare (SDR) för vissa billiga
+ DVB-T/DAB(+)-USB-enheter som bygger på kretsen Realtek RTL2832U.
+ .
+ Detta paket innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="059c83bc721becc0f94e6872c922dc1ac3c4d1f9c647a8453e08c08af8be9474">
       <prop type="x-ddtp-package">samplv1</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -9945,6 +10161,17 @@
         <seg>Uppräkningstypen `Either` med varianterna `Left` och `Right` är en generell sumtyp med två fall – Rust-källkod</seg>
       </tuv>
     </tu>
+    <tu tuid="295b63ab004ceaffa1950e5c7083be7b11025594a76735f8733780d0ed2ed8cc">
+      <prop type="x-ddtp-package">erlang-crypto</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Erlang/OTP cryptographic modules</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kryptografiska moduler för Erlang/OTP</seg>
+      </tuv>
+    </tu>
     <tu tuid="d669f19badf92515a006e2d885a0cf565a2696f7aa6102a9b1fa4eea342da5bd">
       <prop type="x-ddtp-package">libfolks-eds26</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -10020,6 +10247,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Grafikvisaren Eye of MATE (gemensamma filer)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="db3bff458265ca709c7599eef98d80692d0405da32064bc7eab8046b88682d59">
+      <prop type="x-ddtp-package">ceph-fuse</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>FUSE-based client for the Ceph distributed file system</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>FUSE-baserad klient för det distribuerade filsystemet Ceph</seg>
       </tuv>
     </tu>
     <tu tuid="1ffce4f6faad5d5da5a29274ed5b8960cd84efaf5db6c6192af0117b3f528b76">
@@ -10858,6 +11096,17 @@
         <seg>PNG-bibliotek – verktyg (version 1.6)</seg>
       </tuv>
     </tu>
+    <tu tuid="33c9cc8f71d13062399d1ccaab8b8134b54d80ad6b9f10c1a6c26c23e2e6bcab">
+      <prop type="x-ddtp-package">ipxe-qemu</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>PXE boot firmware - ROM images for qemu</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>PXE-startfast programvara – ROM-avbilder för qemu</seg>
+      </tuv>
+    </tu>
     <tu tuid="3c0ba06a21654f7c6465672593d7d7d47ad6d3a9433e7ae2c36b7c9a62416a70">
       <prop type="x-ddtp-package">python3-nest-asyncio</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -11243,6 +11492,17 @@
         <seg>Python-bibliotek för numeriska beräkningar (headerfiler för Python 3)</seg>
       </tuv>
     </tu>
+    <tu tuid="67c1fafa6fe621a391769a476f7b7a10a6133c99ebe78c53c976f9f68e5c4bbb">
+      <prop type="x-ddtp-package">python3-portend</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-420-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Python module to monitor TCP port states</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Python-modul för att övervaka TCP-portars tillstånd</seg>
+      </tuv>
+    </tu>
     <tu tuid="a78644ecf0c5476575d93cadbd2654098ecf2ef7d3fe10a51f9f05ca0e552d76">
       <prop type="x-ddtp-package">python3-reportbug</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -11584,6 +11844,17 @@
         <seg>Verktyg för e-post om väntande paketuppdateringar – cron-version</seg>
       </tuv>
     </tu>
+    <tu tuid="60dd2786bd6b747c3882190f3ee2a9991a9fcbfff8eec53cb525c24833aefc9d">
+      <prop type="x-ddtp-package">librtlsdr0</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Software defined radio receiver for Realtek RTL2832U (library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Mjukvarudefinierad radiomottagare för Realtek RTL2832U (bibliotek)</seg>
+      </tuv>
+    </tu>
     <tu tuid="79e05b454bdb7f69865cc6be6f73acdfc9cc30d807f2621fb664242e053987a4">
       <prop type="x-ddtp-package">libfreesrp0</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -11835,6 +12106,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Leverantörsneutralt bibliotek för GL-dispatch – OpenGL-utvecklingsfiler</seg>
+      </tuv>
+    </tu>
+    <tu tuid="602f37700b066159723c318a7c555fe1a59f30ce0518b7aae05739a2baaef59d">
+      <prop type="x-ddtp-package">proftpd-core</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-420-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Versatile, virtual-hosting FTP daemon - binaries</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Mångsidig FTP-demon med virtuellt värdskap – binärfiler</seg>
       </tuv>
     </tu>
     <tu tuid="218797f2036a51de5c832b7f2506c8849d13e1008beb9186df72a2750d617d3d">
@@ -12277,6 +12559,17 @@
         <seg>Kombinerbar iterator för nyckelordsargument (Python 3)</seg>
       </tuv>
     </tu>
+    <tu tuid="d97ce6effd750056029e746ab84a8633f789ab1a9e5c781ec06057cfb1fd587c">
+      <prop type="x-ddtp-package">ifenslave</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>configure network interfaces for parallel routing (bonding)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Konfigurera nätverksgränssnitt för parallell dirigering (bonding)</seg>
+      </tuv>
+    </tu>
     <tu tuid="9a2442316b574a6d1765e0356a93ee87307ed8efefa20e5208940ec2044956ae">
       <prop type="x-ddtp-package">waydroid</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -12517,6 +12810,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Grafiskt verktyg för att aktivera och inaktivera GNOME Shell-tillägg – övergångspaket</seg>
+      </tuv>
+    </tu>
+    <tu tuid="01653051c9b6433dbde98758d11eefd8eefac768541a25f200aedaf01b090a35">
+      <prop type="x-ddtp-package">gufw</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-419-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>graphical user interface for ufw</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Grafiskt gränssnitt för ufw</seg>
       </tuv>
     </tu>
     <tu tuid="d6dbef37ba8ef20f516f0e087bc3177fea881fd05c011a3296ad5336412b60ee">
@@ -13212,6 +13516,17 @@
         <seg>Skyddar datorer mot oavsiktliga avstängningar och omstarter</seg>
       </tuv>
     </tu>
+    <tu tuid="456b7f00aa533b62154ccf0afea01eacb655fefbfba6f1888ae549473c4d57eb">
+      <prop type="x-ddtp-package">libsignal-protocol-c2.3.2</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-420-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>ratcheting forward secrecy protocol for synchronous and asynchronous messaging</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Protokoll med fortlöpande nyckeländring och framåtsekretess för meddelanden</seg>
+      </tuv>
+    </tu>
     <tu tuid="35b01cb032269ac008419c524c1bfa355d0a0613a82dc8edcd808c468417cf37">
       <prop type="x-ddtp-package">php-google-recaptcha</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -13265,6 +13580,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Skärmsläckare och skärmlås integrerade med Xfce-skrivbordet</seg>
+      </tuv>
+    </tu>
+    <tu tuid="78325cb3d08484a4dcd0567625c112a79741480951859e2e53538d7c73174a0f">
+      <prop type="x-ddtp-package">dovecot-managesieved</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-420-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>secure POP3/IMAP server - ManageSieve server</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Säker POP3-/IMAP-server – ManageSieve-server</seg>
       </tuv>
     </tu>
     <tu tuid="d5d3c712d1ad711077abe0a70e943aa6016cb443d3534fa82bbe70f99c63d25e">
