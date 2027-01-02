@@ -82,6 +82,23 @@
  detta paket inte längre i ”spdep”, men kan hittas i ”spatialreg”.</seg>
       </tuv>
     </tu>
+    <tu tuid="e035672e3e6b04605dfc39f800ce9f225e2080f94f59cb460589033b1f1f6581">
+      <prop type="x-ddtp-package">libsfdo0</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> A collection of libraries which implement some of the freedesktop.org
+ specifications.
+ .
+ This package contains the C library shared libraries.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En samling bibliotek som implementerar vissa av freedesktop.org:s
+ specifikationer.
+ .
+ Detta paket innehåller de delade C-biblioteken.</seg>
+      </tuv>
+    </tu>
     <tu tuid="786e39ba001a1820d71bc17e09c11ef111ca6048f3a67c5c8166b4138df2c87b">
       <prop type="x-ddtp-package">ruby-text</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -342,34 +359,6 @@
  pixelformat. Det konverterar mellan de många bufferttyper som bilder kan
  lagras i. Babl hjälper både med befintliga pixelformat och med att skapa nya
  och ovanliga format.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="b3704d412a83ff43121ff358dce89eca1869ff959b6b168a7cb21ec6c8f98ce6">
-      <prop type="x-ddtp-package">bison</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-parent-reviewed-375-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg> Bison is a general-purpose parser generator that converts a
- grammar description for an LALR(1) context-free grammar into a C
- program to parse that grammar.  Once you are proficient with Bison, you
- may use it to develop a wide range of language parsers, from those used
- in simple desk calculators to complex programming languages.
- .
- Bison is upward compatible with Yacc: all properly-written Yacc
- grammars ought to work with Bison with no change.  Anyone familiar with
- Yacc should be able to use Bison with little trouble.  Documentation of
- the program is in the bison-doc package.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Bison är en allmän parsergenerator som omvandlar en grammatikbeskrivning för
- en kontextfri LALR(1)-grammatik till ett C-program som tolkar grammatiken. När
- du behärskar Bison kan du utveckla en mängd språkparserar, från sådana som
- används i enkla bordsräknare till komplexa programspråk.
- .
- Bison är uppåtkompatibelt med Yacc: alla korrekt skrivna Yacc-grammatiker bör
- fungera med Bison utan ändringar. Den som är bekant med Yacc bör kunna använda
- Bison utan större besvär. Dokumentation för programmet finns i paketet
- bison-doc.</seg>
       </tuv>
     </tu>
     <tu tuid="99f115f2919a95ea3eddb91ad1aab5e3871aa5852b3067a53de1e09af943449c">
@@ -735,38 +724,6 @@
  är utspridda över hundratals filer. Dess tvåpassarkitektur gör det möjligt att
  avkoda hundratals megabyte i en genomgång utan att använda mycket virtuellt
  minne.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="ec9b2ec3397c31719b112cec8596991345e95a57787291d2f6cec1883a55dbfa">
-      <prop type="x-ddtp-package">python3-coverage</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-parent-reviewed-377-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg> Coverage.py is a tool for measuring code coverage of Python programs.
- It monitors your program, noting which parts of the code have been
- executed, then analyzes the source to identify code that could have
- been executed but was not.
- .
- Coverage measurement is typically used to gauge the effectiveness of
- tests. It can show which parts of your code are being exercised by
- tests, and which are not.
- .
- This package installs the Python version 3 ‘coverage’ library, and the
- ‘python3-coverage’ program to perform and report coverage tests.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Coverage.py är ett verktyg för att mäta kodtäckning i Python-program. Det
- övervakar programmet och noterar vilka delar av koden som har körts, och
- analyserar sedan källkoden för att identifiera kod som kunde ha körts men inte
- gjorde det.
- .
- Mätning av kodtäckning används vanligen för att bedöma hur effektiva testerna
- är. Den kan visa vilka delar av koden som körs av testerna och vilka som inte
- gör det.
- .
- Detta paket installerar Python 3-versionen av biblioteket ”coverage” och
- programmet ”python3-coverage” för att utföra och rapportera
- kodtäckningstester.</seg>
       </tuv>
     </tu>
     <tu tuid="6ae32da84f2b83c69ab23e0f7e31f2ea785405a44f7240cd0a1ad7f2154a0a94">
@@ -1196,6 +1153,48 @@
  använder Raft-konsensusprotokollet.</seg>
       </tuv>
     </tu>
+    <tu tuid="910c12ba890e1684a07b61a603a16c6ebfb1c9a921851ba218f6b2fd07f339e0">
+      <prop type="x-ddtp-package">libgdal39</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-398-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> GDAL is a translator library for raster geospatial data formats.
+ As a library, it presents a single abstract data model to the
+ calling application for all supported formats. The related OGR
+ library (which lives within the GDAL source tree) provides
+ a similar capability for simple features vector data.
+ .
+ GDAL supports many popular data formats, including commonly used
+ ones (GeoTIFF, JPEG, PNG and more) as well as the ones used in
+ GIS and remote sensing software packages (ERDAS Imagine,
+ ESRI Arc/Info, ENVI, PCI Geomatics). Also supported many remote
+ sensing and scientific data distribution formats such as HDF,
+ EOS FAST, NOAA L1B, NetCDF, FITS.
+ .
+ OGR library supports popular vector formats like ESRI Shapefile,
+ TIGER data, S57, MapInfo File, DGN, GML and more.
+ .
+ This package contains the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GDAL är ett konverteringsbibliotek för geospatiala rasterdataformat. Som
+ bibliotek presenterar det en enda abstrakt datamodell för det anropande
+ programmet för alla format som stöds. Det närbesläktade biblioteket OGR, som
+ ingår i GDAL:s källkodsträd, ger motsvarande möjligheter för vektordata av
+ typen Simple Features.
+ .
+ GDAL stöder många populära dataformat, däribland vanliga format (GeoTIFF,
+ JPEG, PNG med flera) och format som används i GIS- och fjärranalysprogram
+ (ERDAS Imagine, ESRI Arc/Info, ENVI, PCI Geomatics). Det stöder också många
+ format för fjärranalys och vetenskaplig datadistribution, såsom HDF, EOS FAST,
+ NOAA L1B, NetCDF och FITS.
+ .
+ OGR-biblioteket stöder populära vektorformat som ESRI Shapefile, TIGER-data,
+ S57, MapInfo File, DGN, GML med flera.
+ .
+ Detta paket innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="c43d01c6cfd050a6d774fa560097627d1aaf71c3e6306253886d4eb130eea713">
       <prop type="x-ddtp-package">libglib2.0-dev</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -1258,39 +1257,6 @@
  verktyg som behövs för att kompilera GLib-program och är i de flesta fall det
  lämpligaste paketet att ange som byggberoende. För paket på lägre nivå som är
  inblandade i grundläggande uppbyggnad av nya arkitekturer kan man överväga att byta beroenden till
- libgio-2.0-dev.
- .
- GObject-introspektionsmetadata för biblioteket ingår inte här utan finns i
- paketet gir1.2-glib-2.0-dev.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="c70aa837ddebb12c223a8a56432b22fd7fcbcb0949f815bb5fea790c9684b330">
-      <prop type="x-ddtp-package">libglib2.0-dev</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-parent-reviewed-376-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg> GLib is a library containing many useful C routines for things such
- as trees, hashes, lists, and strings.  It is a useful general-purpose
- C library used by projects such as GTK, GIMP, and GNOME.
- .
- This package provides most of the development headers, libraries and
- utilities needed to compile GLib programs, and in most cases is the
- most appropriate package to use as a build-dependency.
- For lower-level packages that are involved in architecture bootstrapping,
- consider switching dependencies to libgio-2.0-dev.
- .
- GObject-Introspection metadata for this library is not included here, and
- can be found in the gir1.2-glib-2.0-dev package.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> GLib är ett bibliotek med många användbara C-rutiner för bland annat träd,
- hashvärden, listor och strängar. Det är ett allmännyttigt C-bibliotek som
- används av projekt som GTK, GIMP och GNOME.
- .
- Detta paket tillhandahåller de flesta headerfiler för utveckling, bibliotek och
- verktyg som behövs för att kompilera GLib-program och är i de flesta fall det
- lämpligaste paketet att ange som byggberoende. För paket på lägre nivå som är
- inblandade i uppstart av arkitekturer kan man överväga att byta beroenden till
  libgio-2.0-dev.
  .
  GObject-introspektionsmetadata för biblioteket ingår inte här utan finns i
@@ -2120,24 +2086,6 @@
  Detta paket innehåller modulen för Python 3.</seg>
       </tuv>
     </tu>
-    <tu tuid="09ad5589fac7c844e9213c98b102c0b06de0feaf26b3fb23bc77bf9265b73d4d">
-      <prop type="x-ddtp-package">python3-jedi</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-parent-reviewed-375-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg> Jedi is an autocompletion tool for Python. It works. With and without syntax
- errors. Sometimes it sucks, but that's normal in dynamic languages. But it
- sucks less than other tools. It understands almost all of the basic Python
- syntax elements including many builtins.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Jedi är ett verktyg för automatisk komplettering i Python. Det fungerar med
- och utan syntaxfel. Ibland fungerar det dåligt, men det är normalt för
- dynamiska språk. Det fungerar dock mindre dåligt än andra verktyg. Det förstår
- nästan alla grundläggande syntaxelement i Python, däribland många inbyggda
- funktioner.</seg>
-      </tuv>
-    </tu>
     <tu tuid="89cc7629e5c169c1a3c60da09d40604fa3c9fcb887ed03115037efd155370ade">
       <prop type="x-ddtp-package">python3-jedi</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -2154,6 +2102,19 @@
  dynamiska språk. Det fungerar dock mindre dåligt än andra verktyg. Det förstår
  nästan alla grundläggande syntaxelement i Python, däribland många inbyggda
  namn.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d19f15809249092af2c93a4d58b24b870f07eecbe10658f360185269f59aa86d">
+      <prop type="x-ddtp-package">kio-gdrive</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> KIO GDrive enables KIO-aware applications (such as Dolphin, Kate
+ or Gwenview) to access and edit Google Drive files in the cloud.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> KIO GDrive gör det möjligt för KIO-anpassade program, såsom Dolphin, Kate och
+ Gwenview, att komma åt och redigera Google Drive-filer i molnet.</seg>
       </tuv>
     </tu>
     <tu tuid="190100e199852c31f0e24238ddf024e6e6291ce8919b5a8ca1025bf853371538">
@@ -2286,6 +2247,25 @@
         <seg> Biblioteket kan läsa och skriva Paradox-databasfiler. Alla versioner av
  Paradox stöds. Stora binärobjekt kan bara läsas. Primärindexfiler kan läsas
  och skrivas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c340487a9a83617f2fb26fdf36941bb9f5fce053ef07a8b87ff52e736a14b567">
+      <prop type="x-ddtp-package">libreoffice-evolution</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> LibreOffice is a full-featured office productivity suite that provides
+ a near drop-in replacement for Microsoft(R) Office.
+ .
+ This package allows LibreOffice to access Evolution address books.
+ You need to install evolution separately.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> LibreOffice är en fullfjädrad kontorssvit som ger en nästan direkt ersättning
+ för Microsoft(R) Office.
+ .
+ Detta paket gör det möjligt för LibreOffice att komma åt Evolutions
+ adressböcker. Du måste installera evolution separat.</seg>
       </tuv>
     </tu>
     <tu tuid="08409632625321967de831bf955edb06f699c4236fffd5a1b8c61aa5222efc62">
@@ -3002,41 +2982,6 @@
  justering av indragsnivåer.</seg>
       </tuv>
     </tu>
-    <tu tuid="7284edc792736e41e7ee799c6b2980c7f239edbcc90eb1c3317ade2c9be26f57">
-      <prop type="x-ddtp-package">pluma</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-parent-reviewed-378-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg> Pluma is a text editor which supports most standard editor features,
- extending this basic functionality with other features not usually
- found in simple text editors. Pluma is a graphical application which
- supports editing multiple text files in one window (known sometimes as
- tabs or MDI).
- .
- Pluma fully supports international text through its use of the
- Unicode UTF-8 encoding in edited files. Its core feature set includes syntax
- highlighting of source code, auto indentation and printing and print preview
- support.
- .
- Pluma is also extensible through its plugin system, which currently
- includes support for spell checking, comparing files, viewing CVS
- ChangeLogs, and adjusting indentation levels.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Pluma är en textredigerare som stöder de flesta vanliga redigeringsfunktioner
- och utökar dem med funktioner som inte brukar finnas i enkla textredigerare.
- Pluma är ett grafiskt program som stöder redigering av flera textfiler i ett
- fönster, ibland kallat flikar eller MDI.
- .
- Pluma stöder internationell text fullt ut genom att använda Unicode-kodningen
- UTF-8 i redigerade filer. Kärnfunktionerna omfattar syntaxmarkering av
- källkod, automatisk indragning samt utskrift och förhandsgranskning.
- .
- Pluma kan också utökas genom sitt insticksprogramsystem, som för närvarande
- stöder stavningskontroll, filjämförelse, visning av CVS-ändringsloggar och
- justering av indragsnivåer.</seg>
-      </tuv>
-    </tu>
     <tu tuid="91bab7720476facb0f564c75c0a13bc34d5ec3c3e36b2a5f28dd23aeeefd9677">
       <prop type="x-ddtp-package">gir1.2-pluma-1.0</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -3067,51 +3012,6 @@
  och utökar dem med funktioner som inte brukar finnas i enkla textredigerare.
  Pluma är ett grafiskt program som stöder redigering av flera textfiler i ett
  fönster med flikar eller MDI.
- .
- Pluma stöder internationell text fullt ut genom att använda Unicode-kodningen
- UTF-8 i redigerade filer. Kärnfunktionerna omfattar syntaxmarkering av
- källkod, automatisk indragning samt utskrift och förhandsgranskning.
- .
- Pluma kan också utökas genom sitt insticksprogramsystem, som för närvarande
- stöder stavningskontroll, filjämförelse, visning av CVS-ändringsloggar och
- justering av indragsnivåer.
- .
- Detta paket innehåller introspektionsdata för Pluma.
- .
- De kan användas av paket som använder formatet GIRepository för att generera
- dynamiska bindningar.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="a4d2c65a1abbcb4e317d031e69f7a0ddf88b63bebf6817aac3301905004c2f96">
-      <prop type="x-ddtp-package">gir1.2-pluma-1.0</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-parent-reviewed-379-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg> Pluma is a text editor which supports most standard editor features,
- extending this basic functionality with other features not usually
- found in simple text editors. Pluma is a graphical application which
- supports editing multiple text files in one window (known sometimes as
- tabs or MDI).
- .
- Pluma fully supports international text through its use of the
- Unicode UTF-8 encoding in edited files. Its core feature set includes syntax
- highlighting of source code, auto indentation and printing and print preview
- support.
- .
- Pluma is also extensible through its plugin system, which currently
- includes support for spell checking, comparing files, viewing CVS
- ChangeLogs, and adjusting indentation levels.
- .
- This package contains introspection data for Pluma.
- .
- It can be used by packages using the GIRepository format to generate
- dynamic bindings.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Pluma är en textredigerare som stöder de flesta vanliga redigeringsfunktioner
- och utökar dem med funktioner som inte brukar finnas i enkla textredigerare.
- Pluma är ett grafiskt program som stöder redigering av flera textfiler i ett
- fönster, ibland kallat flikar eller MDI.
  .
  Pluma stöder internationell text fullt ut genom att använda Unicode-kodningen
  UTF-8 i redigerade filer. Kärnfunktionerna omfattar syntaxmarkering av
@@ -3166,45 +3066,6 @@
  Detta paket innehåller de arkitekturoberoende filerna.</seg>
       </tuv>
     </tu>
-    <tu tuid="8f92937c0394999d2bc30c92a8c3fc0ddd53fc080063c652b151c84efd98342e">
-      <prop type="x-ddtp-package">pluma-common</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-parent-reviewed-378-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg> Pluma is a text editor which supports most standard editor features,
- extending this basic functionality with other features not usually
- found in simple text editors. Pluma is a graphical application which
- supports editing multiple text files in one window (known sometimes as
- tabs or MDI).
- .
- Pluma fully supports international text through its use of the
- Unicode UTF-8 encoding in edited files. Its core feature set includes syntax
- highlighting of source code, auto indentation and printing and print preview
- support.
- .
- Pluma is also extensible through its plugin system, which currently
- includes support for spell checking, comparing files, viewing CVS
- ChangeLogs, and adjusting indentation levels.
- .
- This package contains the architecture independent files.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Pluma är en textredigerare som stöder de flesta vanliga redigeringsfunktioner
- och utökar dem med funktioner som inte brukar finnas i enkla textredigerare.
- Pluma är ett grafiskt program som stöder redigering av flera textfiler i ett
- fönster, ibland kallat flikar eller MDI.
- .
- Pluma stöder internationell text fullt ut genom att använda Unicode-kodningen
- UTF-8 i redigerade filer. Kärnfunktionerna omfattar syntaxmarkering av
- källkod, automatisk indragning samt utskrift och förhandsgranskning.
- .
- Pluma kan också utökas genom sitt insticksprogramsystem, som för närvarande
- stöder stavningskontroll, filjämförelse, visning av CVS-ändringsloggar och
- justering av indragsnivåer.
- .
- Detta paket innehåller de arkitekturoberoende filerna.</seg>
-      </tuv>
-    </tu>
     <tu tuid="720bb965dd2358d2f625cda2b17a581c43bb159ba05c78c19c9f106f716f8e53">
       <prop type="x-ddtp-package">python3-powerline</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -3222,6 +3083,23 @@
  och Qtile.
  .
  Detta paket innehåller Powerline-modulen för Python 3.x.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a088ba8008a2768e505136c8801667777e6f53e97f5537061960c7731b243204">
+      <prop type="x-ddtp-package">libpresage-data</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Presage is an intelligent predictive text entry platform.
+ .
+ This package contains the sample statistical data files and
+ abbreviation files needed by presage.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Presage är en intelligent plattform för prediktiv textinmatning.
+ .
+ Detta paket innehåller exempelfilerna med statistiska data och förkortningsfilerna som
+ behövs av presage.</seg>
       </tuv>
     </tu>
     <tu tuid="4eaa681e81bf5815c465682fef655c6b898cb4125ec0c15b96e96b9ed2a357d0">
@@ -3332,6 +3210,27 @@
  Colorama tillhandahåller genvägar för att generera dessa sekvenser.
  .
  Detta paket tillhandahåller modulen för Python 3.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="29eb8d39e358ca5be5df4e1e7f52d2d7ffb103bc7d005cc505f990ccd223b3af">
+      <prop type="x-ddtp-package">qemu-system-riscv</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> QEMU is a fast processor emulator: currently the package supports
+ riscv emulation. By using dynamic translation it achieves
+ reasonable speed while being easy to port on new host CPUs.
+ .
+ This package provides the full system emulation binaries to emulate
+ the following riscv hardware: riscv32 riscv64.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> QEMU är en snabb processoremulator: paketet stöder för närvarande
+ riscv-emulering. Genom dynamisk översättning blir hastigheten rimlig samtidigt
+ som det är enkelt att porta till nya värdprocessorer.
+ .
+ Detta paket innehåller binärfiler för fullständig systememulering av följande
+ riscv-maskinvara: riscv32 och riscv64.</seg>
       </tuv>
     </tu>
     <tu tuid="3813455da66586e80db8ea901f0e1eede481533e9e886a4ac8997f56feb1a94e">
@@ -3455,24 +3354,6 @@
  qdbus är ett verktyg för att lista D-Bus-tjänster och deras egenskaper.</seg>
       </tuv>
     </tu>
-    <tu tuid="2bb1a040115b2783e6e28abf8659e6326a2e110b5be8d7a376f9a575da64f5aa">
-      <prop type="x-ddtp-package">qdbus-qt6</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-live-ready-qt-reviewed-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg> Qt is a cross-platform C++ application framework. Qt's primary feature
- is its rich set of widgets that provide standard GUI functionality.
- .
- qdbus is a tool for listing D-Bus services and its properties.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Qt är ett plattformsoberoende C++-ramverk för programutveckling. Qt:s främsta
- egenskap är dess rika uppsättning grafiska komponenter som tillhandahåller
- standardfunktioner för grafiska gränssnitt.
- .
- qdbus är ett verktyg för att lista D-Bus-tjänster och dess egenskaper.</seg>
-      </tuv>
-    </tu>
     <tu tuid="cdc27d3e9a412a0699c9c0c98fc141da5a534917d633b6055bd99a0d66268dd6">
       <prop type="x-ddtp-package">quodlibet</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -3524,6 +3405,35 @@
  servermiljöer (filutmatning) och som ersättning för andra enheter som saknar
  Cairos funktioner, såsom alfastöd eller kantutjämning. Bakändarna är modulära,
  så att valfri delmängd av dem stöds.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="64dc1a45a8ae62ca5e32e5a63bfe3fbc4166b96cffea8e7321693f44bbccc391">
+      <prop type="x-ddtp-package">librime-data</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> RIME is the acronym of Rime Input Method Engine.
+ .
+ RIME is a lightweight, extensible input method engine supporting various input
+ schematas including glyph-based input methods, romanization-based input methods
+ as well as those for Chinese dialects. It has the ability to compose phrases
+ and sentences intelligently and provide very accurate traditional Chinese
+ output. RIME's cross-platform core library is written in C++, and can work
+ consistently on different platforms with OS-specific wrappers.
+ .
+ This package depends on the necessary and recommended schema data of RIME.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> RIME är en akronym för Rime Input Method Engine.
+ .
+ RIME är en lättviktig, utbyggbar motor för inmatningsmetoder som stöder olika
+ inmatningsscheman, däribland teckenbaserade metoder, romaniseringsbaserade
+ metoder och metoder för kinesiska dialekter. Den kan på ett intelligent sätt
+ sätta samman fraser och meningar och ge mycket exakt traditionell kinesisk
+ text. RIME:s plattformsoberoende kärnbibliotek är skrivet i C++ och kan
+ fungera enhetligt på olika plattformar med anpassningslager för respektive operativsystem.
+ .
+ Detta paket beror på nödvändiga och rekommenderade schemadata för RIME.</seg>
       </tuv>
     </tu>
     <tu tuid="cf7596053e49f982e3aec02f2fc314dd1d9187443a1d44672c638a4cdd49c57b">
@@ -3625,6 +3535,29 @@
  valutasymbolen för den georgiska larin, som ska publiceras i Unicode 8.0.
  .
  Detta paket innehåller slab serif-typsnittet i typsnittsfamiljen Roboto.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d9dc30ad3ea6b148cdd9c178653409d89bd171b47a110b31f534351de97647b4">
+      <prop type="x-ddtp-package">s-nail</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> S-nail is a mail processing system with a command syntax reminiscent
+ of ed(1) with lines replaced by messages. It is intended to provide
+ the functionality of the POSIX mailx(1) command and offers (mostly
+ optional) extensions for line editing, IDNA, MIME, S/MIME, SMTP and
+ POP3 (and IMAP). It is usable as a mail batch language. S-nail is a
+ derivative of Heirloom mailx, formerly known as nail, which
+ itself is based upon Berkeley Mail that has a history back to the 70s.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> S-nail är ett e-postsystem med en kommandosyntax som påminner om ed(1), med
+ meddelanden i stället för rader. Det är avsett att tillhandahålla funktionerna
+ i POSIX-kommandot mailx(1) och erbjuder mestadels valfria tillägg för
+ radredigering, IDNA, MIME, S/MIME, SMTP och POP3 (samt IMAP). Det kan användas
+ som skriptspråk för batchhantering av e-post. S-nail härstammar från Heirloom mailx,
+ tidigare känt som nail, som i sin tur bygger på Berkeley Mail med historia
+ tillbaka till 1970-talet.</seg>
       </tuv>
     </tu>
     <tu tuid="ea88a519e2d9295c8285394ed3a959324040e304812615a0d93a2c8b4f0c984b">
@@ -5211,6 +5144,39 @@
  vilket normalt görs med hjälp av cloud-init.</seg>
       </tuv>
     </tu>
+    <tu tuid="7ef689858c2ce9eb705c1d209b5a74867749023a04a4a7b4aabd1937de3deced">
+      <prop type="x-ddtp-package">opencv-data</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains some architecture independent files useful for
+ development with OpenCV.
+ .
+ The Open Computer Vision Library is a collection of algorithms and sample
+ code for various computer vision problems. The library is compatible with
+ IPL (Intel's Image Processing Library) and, if available, can use IPP
+ (Intel's Integrated Performance Primitives) for better performance.
+ .
+ OpenCV provides low level portable data types and operators, and a set
+ of high level functionalities for video acquisition, image processing and
+ analysis, structural analysis, motion analysis and object tracking, object
+ recognition, camera calibration and 3D reconstruction.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller vissa arkitekturoberoende filer som är användbara vid
+ utveckling med OpenCV.
+ .
+ Open Computer Vision Library är en samling algoritmer och exempelkod för olika
+ datorseendeproblem. Biblioteket är kompatibelt med IPL (Intels
+ bildbehandlingsbibliotek) och kan, om det finns tillgängligt, använda IPP
+ (Intels Integrated Performance Primitives) för bättre prestanda.
+ .
+ OpenCV tillhandahåller portabla datatyper och operatorer på låg nivå samt en
+ uppsättning funktioner på hög nivå för videoinhämtning, bildbehandling och
+ bildanalys, strukturanalys, rörelseanalys och objektspårning, objekterkänning,
+ kamerakalibrering och 3D-rekonstruktion.</seg>
+      </tuv>
+    </tu>
     <tu tuid="4afda3615c66df693f420965eb6424db4a15274bc65ed0b1855fdfee1adcc779">
       <prop type="x-ddtp-package">kate-data</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -5251,6 +5217,41 @@
  i Python 3.9.
  .
  Observera att nya projekt bör föredra asyncio.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f2e913b2433b8618aed8b960ec93892acdb620710ce5a24263da0f53f0b277d3">
+      <prop type="x-ddtp-package">libopencv-photo-dev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-398-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the header files and static library needed to compile
+ applications that use OpenCV (Open Computer Vision) computational photography
+ library.
+ .
+ The Open Computer Vision Library is a collection of algorithms and sample
+ code for various computer vision problems. The library is compatible with
+ IPL (Intel's Image Processing Library) and, if available, can use IPP
+ (Intel's Integrated Performance Primitives) for better performance.
+ .
+ OpenCV provides low level portable data types and operators, and a set
+ of high level functionalities for video acquisition, image processing and
+ analysis, structural analysis, motion analysis and object tracking, object
+ recognition, camera calibration and 3D reconstruction.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller headerfilerna och det statiska biblioteket som behövs
+ för att kompilera program som använder OpenCV:s (Open Computer Vision)
+ bibliotek för beräkningsfotografi.
+ .
+ Open Computer Vision Library är en samling algoritmer och exempelkod för olika
+ datorseendeproblem. Biblioteket är kompatibelt med IPL (Intels
+ bildbehandlingsbibliotek) och kan, om det finns tillgängligt, använda IPP
+ (Intels Integrated Performance Primitives) för bättre prestanda.
+ .
+ OpenCV tillhandahåller portabla datatyper och operatorer på låg nivå samt en
+ uppsättning funktioner på hög nivå för videoinhämtning, bildbehandling och
+ bildanalys, strukturanalys, rörelseanalys och objektspårning, objekterkänning,
+ kamerakalibrering och 3D-rekonstruktion.</seg>
       </tuv>
     </tu>
     <tu tuid="15f433d9381f1c5e34614a55ea9348b5ffaec2e29c7bf7af5f7548b57b5ed1ea">
@@ -6319,6 +6320,20 @@
       <tuv xml:lang="sv">
         <seg> Xfburn är ett verktyg som hjälper dig att bränna CD- och DVD-skivor. Det
  passar väl in i skrivbordsmiljön Xfce men kan användas överallt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="af1a81e044589b6c37fbdb116d0fd57bb9715dfc1cba765ace9fe3dac79ee34c">
+      <prop type="x-ddtp-package">python3-ydiff</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-398-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Ydiff is a Python module to view colored, incremental diff in a Git/Mercurial/
+ Svn workspace or from stdin, with side by side and auto pager support.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ydiff är en Python-modul för att visa färglagda, inkrementella differenser i
+ en Git/Mercurial/Svn-arbetskatalog eller från standardindata, med stöd för
+ visning sida vid sida och automatiskt anrop av ett sidvisningsprogram.</seg>
       </tuv>
     </tu>
     <tu tuid="5123a57a61511787f42a025eeb5867faae6fada39b19e456c20e94cc7b9725f0">
@@ -7674,6 +7689,17 @@
         <seg>Central Test Node, en DICOM-implementation för medicinsk avbildning</seg>
       </tuv>
     </tu>
+    <tu tuid="24235721cd88fb85f524a213c3ece810c9038fd191d15b870a5127f9aa795331">
+      <prop type="x-ddtp-package">python3-ydiff</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-398-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Colored, incremental diff with side by side and auto pager support (Python 3)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Färglagd inkrementell diff med sidjämförelse och sidvisning (Python 3)</seg>
+      </tuv>
+    </tu>
     <tu tuid="0ffc925a8503c714643a237adbff2ab54d4d5f025eab0a3505a5dc15b9fc36aa">
       <prop type="x-ddtp-package">gnuplot-data</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -7848,17 +7874,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Utvecklingsfiler för JPEG-biblioteket libjpeg-turbo</seg>
-      </tuv>
-    </tu>
-    <tu tuid="6ba90de688dd64a4b3fd43dd55c875ae95359a0b8520664bba13378af7fd704f">
-      <prop type="x-ddtp-package">libglib2.0-dev</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-agent-correction-glib-comparison.json, DDTP-agent-corrections-380-comparison.json, DDTP-parent-reviewed-376-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg>Development metapackage for the GLib family of libraries</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Utvecklingsmetapaket för biblioteksfamiljen GLib</seg>
       </tuv>
     </tu>
     <tu tuid="be64c7b3245445e58a711761b7090674f2ff2853d0426ebac72dffe79739ff4e">
@@ -8125,17 +8140,6 @@
         <seg>GNUstep GUI-bibliotek</seg>
       </tuv>
     </tu>
-    <tu tuid="42e0e73b04c39b833c0f10f1cf402e5acab8525705a723c914526f1a71f2da70">
-      <prop type="x-ddtp-package">gir1.2-pluma-1.0</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-agent-correction-pluma-comparison.json, DDTP-parent-reviewed-379-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg>GObject introspection data for Pluma</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>GObject-introspektionsdata för Pluma</seg>
-      </tuv>
-    </tu>
     <tu tuid="0da72e2122972371dcc051ad9e03c38541ff6665401b804dc37b54eb73b5753f">
       <prop type="x-ddtp-package">gstreamer1.0-gtk3</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -8178,6 +8182,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Generella abstraktioner för att skriva tjänster</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ca51908684e5b8d49ddf1fb29a79283e95b8ee53c112236f0a5eb080b45bff63">
+      <prop type="x-ddtp-package">libgdal39</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-398-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Geospatial Data Abstraction Library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för abstraktion av geospatiala data</seg>
       </tuv>
     </tu>
     <tu tuid="12d361ae4a2d8336412c0f5c856518e33b0e9a90e68fb1de5c401f491ef1ad8a">
@@ -8486,6 +8501,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>JavaScript-bibliotek för att upptäcka HTML5- och CSS3-stöd i webbläsaren</seg>
+      </tuv>
+    </tu>
+    <tu tuid="027a54bfb5aaccf9fb5fec64fce779843dbda3a3fbf8e16d54d31a9be1106526">
+      <prop type="x-ddtp-package">kio-gdrive</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>KIO access for GDrive</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>KIO-åtkomst till GDrive</seg>
       </tuv>
     </tu>
     <tu tuid="13a11351c6d97c4eb68cd3ff30988c3a0ba0065cdc0b33b6231dcb46b1acf325">
@@ -9104,6 +9130,17 @@
         <seg>Python 3-bibliotek för bearbetning av naturligt språk</seg>
       </tuv>
     </tu>
+    <tu tuid="52e1f241364135f73064f47230dff2fc74151961089568ccda1d9f6f54996bd5">
+      <prop type="x-ddtp-package">qemu-system-riscv</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>QEMU full system emulation binaries (riscv)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>QEMU:s binärfiler för fullständig systememulering (riscv)</seg>
+      </tuv>
+    </tu>
     <tu tuid="0e786e61460515ea5118d2d8b048ea499ddec033256ae62e327db429bfca589d">
       <prop type="x-ddtp-package">libqt5network5t64</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -9113,17 +9150,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Qt 5-modul för nätverk</seg>
-      </tuv>
-    </tu>
-    <tu tuid="c4fcdd77e7abd8100fe9e096a067799dc5f078fbc3d45e50ceb1e0dbec569f19">
-      <prop type="x-ddtp-package">qdbus-qt6</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-agent-correction-qdbus-comparison.json, DDTP-live-ready-qt-reviewed-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg>Qt 6 D-Bus application</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Qt 6-program för D-Bus</seg>
       </tuv>
     </tu>
     <tu tuid="5ef7f9f6944e09dd54a9935695dd3701db5800a26ed828d69079e3c89c16c160">
@@ -9201,6 +9227,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Implementation av konsensusprotokollet Raft – delat bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ff1de4ae27571a087206f3fcd0bbd155f8e20de69bc0576e64f5f038cb0354fc">
+      <prop type="x-ddtp-package">librime-data</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Rime Input Method Engine, the schema data (metapackage)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rime Input Method Engine, schemadata (metapaket)</seg>
       </tuv>
     </tu>
     <tu tuid="5f7e0485c8714cbdac2801149da2e21a2b3a685639d16b1bc92810a02e166409">
@@ -9665,17 +9702,6 @@
         <seg>XS-implementation av Levenshteins redigeringsavstånd</seg>
       </tuv>
     </tu>
-    <tu tuid="fbce809d2e402f733baa65222349b4f1b24fa41efd01c887862e97f958c229eb">
-      <prop type="x-ddtp-package">bison</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-agent-corrections-380-comparison.json, DDTP-parent-reviewed-375-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg>YACC-compatible parser generator</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>YACC-kompatibel parsergenerator</seg>
-      </tuv>
-    </tu>
     <tu tuid="6fc9512779ecf1ad4b2ce282de53490ceca159d410b158355e62f25f7e6f1048">
       <prop type="x-ddtp-package">libyajl2</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -9764,17 +9790,6 @@
         <seg>Hanterare och spelare för ljudbibliotek för GTK3</seg>
       </tuv>
     </tu>
-    <tu tuid="bf6f53b75d73d1b4d12c4e48d2776fce3937b60bbd4fe4f53dcd2e4434e9f0e1">
-      <prop type="x-ddtp-package">python3-jedi</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-agent-corrections-380-comparison.json, DDTP-parent-reviewed-375-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg>autocompletion tool for Python 3</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Verktyg för automatisk komplettering i Python 3</seg>
-      </tuv>
-    </tu>
     <tu tuid="d10ae24579bcea27af832d23691021a420d6854e0953c4eef1b38de3ef594304">
       <prop type="x-ddtp-package">system-config-printer-common</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -9839,17 +9854,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Verktyg för molngäster</seg>
-      </tuv>
-    </tu>
-    <tu tuid="4d937ec8efec1f5ee0055b544940df993a0db65a639d739a4c3ffcfed6afd20b">
-      <prop type="x-ddtp-package">python3-coverage</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-agent-corrections-380-comparison.json, DDTP-parent-reviewed-377-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg>code coverage tool for Python — Python 3</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Verktyg för kodtäckning i Python – Python 3</seg>
       </tuv>
     </tu>
     <tu tuid="455dc044b515fbc20e3e1074d433584a94cad8356ec2b6322d997f7efaefca6e">
@@ -10028,6 +10032,28 @@
         <seg>Datafiler för rhythmbox</seg>
       </tuv>
     </tu>
+    <tu tuid="be3cb12f43d42b7f978de043575ddf914afcfe6d6be648a3ba517d0f4db15421">
+      <prop type="x-ddtp-package">opencv-data</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>development data for opencv</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utvecklingsdata för OpenCV</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f88b9b02ea8d447e238100c155c40dab8cd5761fe6d8f18641ed7fe72be89625">
+      <prop type="x-ddtp-package">libopencv-photo-dev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-398-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>development files for libopencv-photo410</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utvecklingsfiler för libopencv-photo410</seg>
+      </tuv>
+    </tu>
     <tu tuid="66e8eca94b67b1516891f67d2bad58db871ce622f8504da31f7912fe75c3d8a0">
       <prop type="x-ddtp-package">python-yarl-doc</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -10092,6 +10118,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Snabb algoritm för förlustfri komprimering – utvecklingsfiler</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b90dd7021119131064fa70f36f0b395939f5e55c1eaa50091607a60b6e6e8862">
+      <prop type="x-ddtp-package">s-nail</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>feature-rich BSD mail(1)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Funktionsrik BSD mail(1)</seg>
       </tuv>
     </tu>
     <tu tuid="20619c5b24579863ecb5bc9911fef4a15465cc083e5ba17047582187f6fe24d4">
@@ -10215,6 +10252,17 @@
         <seg>Implementation av time.monotonic() – Python 3.x</seg>
       </tuv>
     </tu>
+    <tu tuid="8c0a8e2a2c648c969398e75c3ef13cac680290784d9b1a0adb0e10332f565053">
+      <prop type="x-ddtp-package">libpresage-data</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>intelligent predictive text entry platform (data files)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Intelligent plattform för prediktiv textinmatning (datafiler)</seg>
+      </tuv>
+    </tu>
     <tu tuid="6904c43b4f9e5daf86ddaca4e7b581f2878c16f92c2c32c72890bcc0a874cc96">
       <prop type="x-ddtp-package">libgdiplus</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -10257,6 +10305,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek som tidigare följde med Perl 4</seg>
+      </tuv>
+    </tu>
+    <tu tuid="828680def7a6dd0a0a46b10417e646b0be4e375c9e111f15250804e6d3415ee6">
+      <prop type="x-ddtp-package">libsfdo0</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>libraries implementing some of the freedesktop.org specs</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek som implementerar vissa av freedesktop.org:s specifikationer</seg>
       </tuv>
     </tu>
     <tu tuid="8b85718c6516c445ec1b48eb949f22d403b2ede5b3ff681835e89be2cda41a3e">
@@ -10556,6 +10615,17 @@
         <seg>Ramverk för grafer över hela nätverket (gemensamt)</seg>
       </tuv>
     </tu>
+    <tu tuid="d17cbbd5500bced17f7b2783adfad618067f12c1f0a8e1c4db5a4f21a58919d2">
+      <prop type="x-ddtp-package">libreoffice-evolution</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-397-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>office productivity suite -- Evolution addressbook support</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kontorssvit – stöd för Evolutions adressböcker</seg>
+      </tuv>
+    </tu>
     <tu tuid="f1b5eafa3d8cf3543945c03bddcd31e2e464f327147b8ef9453d1fb50cf7db7e">
       <prop type="x-ddtp-package">libreoffice-java-common</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -10565,28 +10635,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Kontorsprogramsvit – arkitekturoberoende Java-stödfiler</seg>
-      </tuv>
-    </tu>
-    <tu tuid="f8c6f69d207588e7f7b323096da0ffed3e137710bf4c1575d0ad8788f1dc9b27">
-      <prop type="x-ddtp-package">pluma</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-agent-correction-pluma-comparison.json, DDTP-parent-reviewed-378-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg>official text editor of the MATE desktop environment</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Officiell textredigerare för MATE-skrivbordet</seg>
-      </tuv>
-    </tu>
-    <tu tuid="be676b89d1f2934f2ecb906e189e9bb17c686367c8e8e1ffbbd90c36959d51bd">
-      <prop type="x-ddtp-package">pluma-common</prop>
-      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-agent-correction-pluma-comparison.json, DDTP-parent-reviewed-378-comparison.json</prop>
-      <tuv xml:lang="en">
-        <seg>official text editor of the MATE desktop environment (common files)</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Officiell textredigerare för MATE-skrivbordet (gemensamma filer)</seg>
       </tuv>
     </tu>
     <tu tuid="62aa4e84f228ee7c8fdf70c8d0b6864bbc48f20290cac536b92b4ab68b80190b">
