@@ -390,6 +390,59 @@
  paket är beroende av dem.</seg>
       </tuv>
     </tu>
+    <tu tuid="a0f83c77e28a1b64fec6ca4a3bf08fa97c73dea26177a2545cd5025bf9919ca9">
+      <prop type="x-ddtp-package">gnutls-bin</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> GnuTLS is a portable library which implements the Transport Layer
+ Security (TLS 1.0, 1.1, 1.2, 1.3) and Datagram
+ Transport Layer Security (DTLS 1.0, 1.2) protocols.
+ .
+ GnuTLS features support for:
+  - certificate path validation, as well as DANE and trust on first use.
+  - the Online Certificate Status Protocol (OCSP).
+  - public key methods, including RSA and Elliptic curves, as well as password
+    and key authentication methods such as SRP and PSK protocols.
+  - all the strong encryption algorithms, including AES and Camellia.
+  - CPU-assisted cryptography with VIA padlock and AES-NI instruction sets.
+  - HSMs and cryptographic tokens, via PKCS #11.
+ .
+ This package contains a commandline interface to the GNU TLS library, which
+ can be used to set up secure connections from e.g. shell scripts, debugging
+ connection issues or managing certificates.
+ .
+ Useful utilities include:
+  - TLS termination: gnutls-cli, gnutls-serv
+  - key and certificate management: certtool, ocsptool, p11tool
+  - credential management: srptool, psktool</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GnuTLS är ett portabelt bibliotek som implementerar protokollen Transport
+ Layer Security (TLS 1.0, 1.1, 1.2 och 1.3) och Datagram Transport Layer
+ Security (DTLS 1.0 och 1.2).
+ .
+ GnuTLS har stöd för:
+  - Validering av certifikatkedjor samt DANE och tillit vid första
+    användningen.
+  - Online Certificate Status Protocol (OCSP).
+  - Metoder med publika nycklar, däribland RSA och elliptiska kurvor, samt
+    metoder för lösenords- och nyckelautentisering såsom protokollen SRP och
+    PSK.
+  - Starka krypteringsalgoritmer, däribland AES och Camellia.
+  - CPU-stödd kryptografi med instruktionsuppsättningarna VIA PadLock och
+    AES-NI.
+  - HSM-enheter och kryptografiska token via PKCS #11.
+ .
+ Det här paketet innehåller ett kommandoradsgränssnitt till GNU
+ TLS-biblioteket. Det kan användas för att upprätta säkra anslutningar från
+ exempelvis skalskript, felsöka anslutningsproblem och hantera certifikat.
+ .
+ Användbara verktyg:
+  - TLS-terminering: gnutls-cli, gnutls-serv
+  - Hantering av nycklar och certifikat: certtool, ocsptool, p11tool
+  - Hantering av autentiseringsuppgifter: srptool, psktool</seg>
+      </tuv>
+    </tu>
     <tu tuid="7ac60ab09b747980ebc1e36c4406a7233658befdb78fc5bbac6c1b14fac8f34c">
       <prop type="x-ddtp-package">libgnutls28-dev</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -2963,6 +3016,42 @@
   tillgänglighetsstöd.</seg>
       </tuv>
     </tu>
+    <tu tuid="35c11ce0ba893a708a05f0796e4dbc83c4b3c235f76302d958560dc61a1fac60">
+      <prop type="x-ddtp-package">libxcb-glx0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the library files needed to run software using
+ libxcb-glx, the glx extension for the X C Binding.
+ .
+ The XCB library provides an interface to the X Window System protocol,
+ designed to replace the Xlib interface.  XCB provides several advantages over
+ Xlib:
+ .
+  * Size: small library and lower memory footprint
+  * Latency hiding: batch several requests and wait for the replies later
+  * Direct protocol access: one-to-one mapping between interface and protocol
+  * Thread support: access XCB from multiple threads, with no explicit locking
+  * Easy creation of new extensions: automatically generates interface from
+    machine-parsable protocol descriptions</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Det här paketet innehåller biblioteksfilerna som behövs för att köra program
+  som använder glx-tillägget libxcb-glx för X C Binding.
+  .
+  XCB-biblioteket tillhandahåller ett gränssnitt till protokollet för X Window
+  System och är avsett att ersätta Xlib-gränssnittet. XCB har flera fördelar
+  jämfört med Xlib:
+  .
+  * Storlek: litet bibliotek med mindre minnesavtryck
+  * Döljer latens: flera begäranden kan skickas i omgångar och svaren inväntas
+    senare
+  * Direkt protokollåtkomst: en ett-till-ett-mappning mellan gränssnittet och
+    protokollet
+  * Trådstöd: åtkomst till XCB från flera trådar utan uttrycklig låsning
+  * Enkelt att skapa nya tillägg: gränssnitt genereras automatiskt från
+    maskinläsbara protokollbeskrivningar</seg>
+      </tuv>
+    </tu>
     <tu tuid="8556f86983946ba97c8b61b4422ebed6073ff0165bafbe3cddc85db9e1d2676e">
       <prop type="x-ddtp-package">libxcb-render0</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -3750,6 +3839,36 @@
       till exempel pyenv-virtualenv för virtuella miljöer</seg>
       </tuv>
     </tu>
+    <tu tuid="aa0da37cdb21bcc7f6f8f2d2d01c91f75e8bd29e926e30ef1e69b005c7104743">
+      <prop type="x-ddtp-package">w3m</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> w3m is a text-based World Wide Web browser with IPv6 support.
+ It features excellent support for tables and frames. It can be used
+ as a standalone file pager, too.
+ .
+  * You can follow links and/or view images in HTML.
+  * Internet message preview mode, you can browse HTML mail.
+  * You can follow links in plain text if it includes URL forms.
+  * With w3m-img, you can view inline images.
+ .
+ This package provides Debian's w3m, forked from the original version
+ &lt;https://sourceforge.net/projects/w3m/&gt;.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  w3m är en textbaserad webbläsare med IPv6-stöd.
+  Den har utmärkt stöd för tabeller och ramar och kan också användas som
+  fristående filvisare.
+  .
+   * Det går att följa länkar och visa bilder i HTML.
+   * I förhandsvisningsläget för internetmeddelanden kan du läsa HTML-brev.
+   * Det går att följa länkar i ren text om den innehåller URL:er.
+   * Med w3m-img kan du visa inbäddade bilder.
+  .
+  Paketet tillhandahåller Debians w3m, en förgrening av originalversionen
+  &lt;https://sourceforge.net/projects/w3m/&gt;.</seg>
+      </tuv>
+    </tu>
     <tu tuid="0c5edef21e69ca625c5e0ce53a9897fcbf66033ded88d61c5fd27c23223d885d">
       <prop type="x-ddtp-package">wodim</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -4089,6 +4208,22 @@
  Detta paket ingår i KDE Frameworks 5.
  .
  Detta paket innehåller översättningarna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a4ef6a8c1f806c6d44503b1de97f49869ff02b6adee737b6f3887b289899fd84">
+      <prop type="x-ddtp-package">libsqlite3-mod-ceph</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>A SQLite3 VFS for storing and manipulating databases stored on Ceph's RADOS
+ distributed object store.
+ .
+ This packages contains the loadable extension module for SQLite3.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ett SQLite3-VFS för att lagra och hantera databaser i Cephs distribuerade
+ objektlager RADOS.
+ .
+ Detta paket innehåller den laddningsbara tilläggsmodulen för SQLite3.</seg>
       </tuv>
     </tu>
     <tu tuid="82cd71d6f6965833c11a7101c1cc517c7a9aa5cede4762ad0f16ac3c36450d2e">
@@ -5181,6 +5316,28 @@
         <seg> Ett program som hjälper till att redigera IMAP Sieve-filter.</seg>
       </tuv>
     </tu>
+    <tu tuid="9bd446606e5f76690d2334ba37aa6da0266215318a0d2e73d2c9c3e3ddf2519f">
+      <prop type="x-ddtp-package">caja-rename</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>An extension for the Caja file browser allowing users to rename multiple
+ files/folders in a single pass.
+ .
+ The application can change the case, insert, replace and delete strings,
+ as well as enumerate the selection. Any changes are instantly visible in
+ the preview list. The user interface strives to be as simple as
+ possible, without confusing advanced operations.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ett tillägg till filhanteraren Caja som låter användare byta namn på flera
+ filer eller mappar på en gång.
+ .
+ Programmet kan ändra skiftläge, infoga, ersätta och ta bort strängar samt
+ numrera det markerade urvalet. Alla ändringar syns genast i
+ förhandsgranskningslistan. Gränssnittet strävar efter att vara så enkelt som
+ möjligt utan förvirrande avancerade funktioner.</seg>
+      </tuv>
+    </tu>
     <tu tuid="0f4f0a295cd675931ef4c8a786e53324348eae9ccedc1eaec71fac54fd9769cc">
       <prop type="x-ddtp-package">gir1.2-caribou-1.0</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -5872,6 +6029,16 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
  standarder för Makefiler.</seg>
       </tuv>
     </tu>
+    <tu tuid="f6f0cc50a8b99607c37fbd0a3066dd84a473067d5de6720465e401429b873e41">
+      <prop type="x-ddtp-package">libavahi-gobject0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Avahi GObject library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Avahi GObject-bibliotek</seg>
+      </tuv>
+    </tu>
     <tu tuid="00f8392f7cdffb18b3c40544430f279895b1225d83598374eaa1e9c5d9970d00">
       <prop type="x-ddtp-package">libavahi-ui-gtk3-0</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -5902,6 +6069,28 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
  att titta på och personer att prata med.
  .
  Biblioteket innehåller en GTK+-komponent för att bläddra bland tjänster.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a8fc3059f0afbe71113ea02f2d97b26197583797ea6e522c309da25d4241ad2e">
+      <prop type="x-ddtp-package">libavahi-gobject0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Avahi is a fully LGPL framework for Multicast DNS Service Discovery.
+ It allows programs to publish and discover services and hosts
+ running on a local network with no specific configuration. For
+ example you can plug into a network and instantly find printers to
+ print to, files to look at and people to talk to.
+ .
+ This library contains the GObject wrapper for Avahi.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Avahi är ett ramverk helt under LGPL för tjänsteupptäckt via multicast-DNS.
+ Det låter program publicera och upptäcka tjänster och värdar som körs på ett
+ lokalt nätverk utan särskild konfiguration. Du kan exempelvis ansluta till ett
+ nätverk och genast hitta skrivare att skriva ut på, filer att titta på och
+ personer att tala med.
+ .
+ Detta bibliotek innehåller GObject-omslaget för Avahi.</seg>
       </tuv>
     </tu>
     <tu tuid="794975bc57b7cba5898ea4870f6fe59a2b9cfe413411e853db111cd65229cf0b">
@@ -6107,6 +6296,16 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
         <seg>grundläggande X-bitkartor</seg>
       </tuv>
     </tu>
+    <tu tuid="7ceb01d8d5181b27dfa02157dd45a085b0c66e05d58903ca61f60809f49cbbd5">
+      <prop type="x-ddtp-package">caja-rename</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Batch renaming extension for Caja</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>tillägg för massnamnbyte i Caja</seg>
+      </tuv>
+    </tu>
     <tu tuid="208649cfb7a7ec00ff312c1184ee874cfc0852f13bd5b5fd01cc8bea45d32097">
       <prop type="x-ddtp-package">libbatik-java</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -6150,6 +6349,28 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bauer DSP-bibliotek för omvandling från stereo till binauralt ljud</seg>
+      </tuv>
+    </tu>
+    <tu tuid="6defde28b50ab457af8b80ece8f2cecac1ef1986a9646b6a145954da25ae2dfe">
+      <prop type="x-ddtp-package">bcache-tools</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Bcache allows the use of SSDs to cache other block devices.
+ .
+ Documentation for the run-time interface is included in the kernel tree; in
+ Documentation/bcache.txt.
+ .
+ This package includes udev rules, initramfs support, and the utilities to
+ create a new bcache as well as inspect existing bcache partitions.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Bcache gör det möjligt att använda SSD:er som cache för andra blockenheter.
+ .
+ Dokumentation för körningsgränssnittet finns i kärnans källträd, i
+ Documentation/bcache.txt.
+ .
+ Detta paket innehåller udev-regler, initramfs-stöd och verktyg för att skapa
+ en ny bcache samt inspektera befintliga bcache-partitioner.</seg>
       </tuv>
     </tu>
     <tu tuid="6a2f6dbf622ce12b849e1d8cbc5a282f1efc3e36f3b943017ed234b8a4e21bce">
@@ -7460,6 +7681,16 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
         <seg>interaktivt plottningsprogram för kommandoraden – datafiler</seg>
       </tuv>
     </tu>
+    <tu tuid="486febda656946b17b20452456896841a8caf7683487b75fe1a55806776e1497">
+      <prop type="x-ddtp-package">node-nopt</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Command-line option parser for Node.js</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Tolkar kommandoradsalternativ för Node.js</seg>
+      </tuv>
+    </tu>
     <tu tuid="ac4797f0f6069ccc7ced684e93816f56c2abe363af455ffe2a75dcf682d1927f">
       <prop type="x-ddtp-package">cifs-utils</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -7558,6 +7789,16 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>gemensamma filer för GNUstep-kärnmiljön</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c9893a08d2514418fd4a11e6d77a8320880e472c8e5308ecbff854b881264d23">
+      <prop type="x-ddtp-package">android-sdk-common</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Common files of Android SDK base toolset</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gemensamma filer för Android SDK:s grundverktyg</seg>
       </tuv>
     </tu>
     <tu tuid="a81e7bb35b5da54bbc59fa8b67e46a0f21799f4a2dec4aab7277c3c150c8b5eb">
@@ -8817,6 +9058,66 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
  genom bubblebabble för att skapa nyckelns fingeravtryck.</seg>
       </tuv>
     </tu>
+    <tu tuid="e6962b8333a38cf45d303b412deb2d53955d88b8433c8789f4fb62bfbf1d9d12">
+      <prop type="x-ddtp-package">digikam</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Digital photo management program designed to import, organize, enhance, search
+ and export your digital images to and from your computer.
+ .
+ It provides a simple interface which makes importing and organizing digital
+ photographs a "snap". digiKam enables you to manage large numbers of
+ digital photographs in albums and to organize these photographs for easy
+ retrieval using tags (keywords), captions, collections, dates, geolocation
+ and searches. It has many features for viewing, organizing, processing and
+ sharing your images. Thus, digiKam is a formidable digital asset management
+ (DAM) software including powerful image editing functions.
+ .
+ An easy-to-use camera interface is provided, that will connect to your
+ digital camera and download photographs directly into digiKam albums.
+ More than 1000 digital cameras are supported by the gphoto2 library.
+ Of course, any media or card reader supported by your operating system
+ will interface with digiKam.
+ .
+ digiKam incorporates a fast Image Editor with many image editing tools.
+ You can use the Image Editor to view your photographs, comment and rate
+ them, correct, enhance and alter them. The editing power can be easily
+ extended by a set of plugins, the KDE Image Plugins Interface (manual)
+ .
+ While digiKam remains easy to use, it provides professional level features
+ by the dozens. It is fully 16 bit enabled including all available plugins,
+ supports RAW format conversion through libraw, DNG export and ICC color
+ management work flow.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ett program för hantering av digitala foton, utformat för att importera,
+ organisera, förbättra, söka efter och exportera dina digitala bilder till och
+ från datorn.
+ .
+ Det har ett enkelt gränssnitt som gör det smidigt att importera och organisera
+ digitala fotografier. digiKam låter dig hantera stora mängder digitala
+ fotografier i album och organisera dem för enkel åtkomst med taggar
+ (nyckelord), bildtexter, samlingar, datum, geolokalisering och sökningar. Det
+ har många funktioner för att visa, organisera, bearbeta och dela bilder.
+ digiKam är därmed ett kraftfullt verktyg för hantering av digitala tillgångar
+ (DAM) med avancerade bildredigeringsfunktioner.
+ .
+ Ett lättanvänt kameragränssnitt gör det möjligt att ansluta till din
+ digitalkamera och hämta fotografier direkt till digiKams album. Biblioteket
+ gphoto2 stöder över 1000 digitalkameror. Alla medie- eller kortläsare som
+ operativsystemet stöder fungerar förstås också med digiKam.
+ .
+ digiKam innehåller en snabb bildredigerare med många verktyg. Du kan använda
+ den för att visa fotografier, kommentera och betygsätta dem, korrigera,
+ förbättra och ändra dem. Redigeringsmöjligheterna kan enkelt utökas med
+ insticksmoduler via KDE Image Plugins Interface (manual).
+ .
+ Samtidigt som digiKam är lätt att använda erbjuder det mängder av funktioner
+ på professionell nivå. Det har fullt stöd för 16 bitar, inklusive alla
+ tillgängliga insticksmoduler, och stöder konvertering av RAW-format via
+ libraw, export till DNG och arbetsflöden för ICC-färghantering.</seg>
+      </tuv>
+    </tu>
     <tu tuid="15833f64ea3e8ae4be144d2a2f8042f88729d626fc8e9df540d6da330b5d6049">
       <prop type="x-ddtp-package">python3-dill</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -9361,6 +9662,22 @@ efter nya rader i både den gamla och den nya filen.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>specialkoda specialtecken för reguljära uttryck i Node.js</seg>
+      </tuv>
+    </tu>
+    <tu tuid="17c1d0bdba239683a5f6b63153d7b30b47ad0074e5c2202375b231b8f9df2356">
+      <prop type="x-ddtp-package">node-slice-ansi</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Escape codes are used for formatting, color, and other output options on video
+ text terminals.
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Escapesekvenser används för formatering, färg och andra utdataalternativ på
+ textterminaler.
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
     <tu tuid="e0ed802382a2bd4508f5abd566f1decc240bc4bb73d4b4e372ab3650cbc3a144">
@@ -10868,6 +11185,28 @@ annan fil.</seg>
         <seg>franskt språkpaket för Firefox ESR</seg>
       </tuv>
     </tu>
+    <tu tuid="76887b94e57607259411bbc79b17a7161042302f1a8c70ecaa57654776427cac">
+      <prop type="x-ddtp-package">node-nopt</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Full featured option parser, with support for :
+  * types (String, path, url, Number, Date, Boolean, NaN, Stream, Array)
+  * error handling
+  * abbreviations
+  * shorthands
+ .
+ Node.js is an event-based server-side javascript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Fullfjädrad alternativtolk med stöd för:
+ * typer (String, path, url, Number, Date, Boolean, NaN, Stream, Array)
+ * felhantering
+ * förkortningar
+ * kortformer
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
+      </tuv>
+    </tu>
     <tu tuid="00e949bb41fb57a1d27ba43be03aa27240dcb865e570544e51c446396b0a68f1">
       <prop type="x-ddtp-package">libfyaml0</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -11391,6 +11730,16 @@ annan fil.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>GNU:s standardbibliotek för C++ v3 (32-bitarsversion)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="81bba8dceaa1462949213aa1a0f544e057e9596c0bb72828b8492e05140a9caf">
+      <prop type="x-ddtp-package">gnutls-bin</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU TLS library - commandline utilities</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU TLS-biblioteket – kommandoradsverktyg</seg>
       </tuv>
     </tu>
     <tu tuid="bd60fe960462784b7aceed0fd47377051e3a47f2ae2d954688090e61d5ac2728">
@@ -12424,6 +12773,16 @@ annan fil.</seg>
  Detta paket innehåller GObject-introspektionsdata för geocode-glib.</seg>
       </tuv>
     </tu>
+    <tu tuid="d833229d01281b80809256d9f2a538ae407e726775e91449b867cf32ce74ab88">
+      <prop type="x-ddtp-package">libsqlite3-mod-spatialite</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Geospatial extension for SQLite - loadable module</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Geospatialt tillägg för SQLite – laddningsbar modul</seg>
+      </tuv>
+    </tu>
     <tu tuid="784dee7841c37d13c56c0e8d68fc81526198ef4e6d8aae899445068c41fe79ab">
       <prop type="x-ddtp-package">firefox-esr-l10n-de</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -12452,6 +12811,34 @@ annan fil.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Färger och stilar i Node.js-konsolen</seg>
+      </tuv>
+    </tu>
+    <tu tuid="65ae6a4c3839b2b4a67e350783aefe1708e2d6080dc7894b9a3fd81a31dd7025">
+      <prop type="x-ddtp-package">node-abbrev</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Get unique abbreviations for a set of strings - Node.js module</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skapa unika förkortningar för en mängd strängar – Node.js-modul</seg>
+      </tuv>
+    </tu>
+    <tu tuid="cf722c760091d23b4c4c230bff77e0202381addbca3a9193cc2510cce7cf75d6">
+      <prop type="x-ddtp-package">node-abbrev</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Given a set of strings, this module computes a list of distinct abbreviations.
+ This is handy for command-line scripts, or other cases where
+ one wants to be able to accept shorthands.
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Givet en mängd strängar beräknar denna modul en lista med entydiga
+ förkortningar. Det är användbart för kommandoradsskript eller andra fall där
+ man vill kunna godta förkortningar.
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
     <tu tuid="625e14abcc1d33239e6e78f51de3cb9d4e08ff835b24145dd8c950ff269d6577">
@@ -12895,6 +13282,16 @@ annan fil.</seg>
  Digest::-modul som argument.</seg>
       </tuv>
     </tu>
+    <tu tuid="0d089b4446c85a359a04b00692bde0353ffb964a1d57cc3a0d0eb0e04aadce53">
+      <prop type="x-ddtp-package">hprof-conv</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>HPROF Converter</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>HPROF-konverterare</seg>
+      </tuv>
+    </tu>
     <tu tuid="c9fff813e77092a222f98f94c925174a89bbd2b9c81206676be23acbe36c87a1">
       <prop type="x-ddtp-package">libhsa-runtime64-1</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -13199,6 +13596,16 @@ Se paketet libxcursor1 för mer information.</seg>
         <seg>Hierarkisk vy av datorn – delade bibliotek</seg>
       </tuv>
     </tu>
+    <tu tuid="a09a4c1768b1d4c33096053cffc5ee8609294f20b44e6a809b45e96ed26c2c82">
+      <prop type="x-ddtp-package">libopusenc0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>High-level API for encoding Opus audio streams (library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>högnivå-API för kodning av Opus-ljudströmmar (bibliotek)</seg>
+      </tuv>
+    </tu>
     <tu tuid="e13baa3a88826b3e209815136159a7f7c0fd8d66df4b397fe1386888afb4dd79">
       <prop type="x-ddtp-package">node-iferr</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -13263,6 +13670,26 @@ Se paketet libxcursor1 för mer information.</seg>
  arbeta med både URI:er och IRI:er.
  .
  Detta paket tillhandahåller modulen för Python 3.x.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="1afc07c3779947dd249f5f950986f80043df3c7b7d458386d2e838125c5b23fd">
+      <prop type="x-ddtp-package">libi2c0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>I2C devices are usually controlled by a kernel driver.  Using this
+ library it is also possible to access all devices on an adapter
+ from userspace and without the knowledge of Linux kernel internals.
+ .
+ This package contains what you need to run programs that use this
+ library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> I2C-enheter styrs vanligtvis av en kärndrivrutin. Med detta bibliotek går det
+ också att komma åt alla enheter på en adapter från användarrymden och utan
+ kunskap om Linux-kärnans interna funktioner.
+ .
+ Detta paket innehåller det som behövs för att köra program som använder
+ biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="087142f1f127e54b3c5fed350bdd32d8565c207f16e6262d652b3278fc9ebc4d">
@@ -17173,6 +17600,45 @@ kedjan.</seg>
  av språkpaketen.</seg>
       </tuv>
     </tu>
+    <tu tuid="2bcbd07b7882882265c4fcb396cadc895c2100d8d2fae14209512876aabab3ce">
+      <prop type="x-ddtp-package">libreoffice-l10n-pl</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>LibreOffice is a full-featured office productivity suite that provides
+ a near drop-in replacement for Microsoft(R) Office.
+ .
+ This package contains the localization of LibreOffice in
+ Polish.
+ It contains the user interface, the templates and the autotext features.
+ (please note that not all this is available for all possible languages).
+ You can switch user interface language using the locales system.
+ .
+ Spelling dictionaries, hyphenation patterns, thesauri and help are not
+ included in this package. There are some available in separate packages
+ (myspell-*, hyphen-*, mythes-*, libreoffice-help-*)
+ .
+ If you just want to be able to spellcheck etc. in other languages, you can
+ install extra dictionaries/hyphenation patterns/thesauri independently of
+ the language packs.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> LibreOffice är ett komplett kontorspaket som nästan direkt kan ersätta
+ Microsoft(R) Office.
+ .
+ Detta paket innehåller lokaliseringen av LibreOffice till polska.
+ Det innehåller användargränssnittet, mallarna och funktionerna för autotext.
+ Observera att inte allt detta är tillgängligt för alla språk.
+ Du kan byta språk i användargränssnittet med hjälp av systemet för lokaler.
+ .
+ Rättstavningsordlistor, avstavningsmönster, synonymordböcker och hjälp ingår
+ inte i detta paket. Vissa finns i separata paket (myspell-*, hyphen-*,
+ mythes-*, libreoffice-help-*).
+ .
+ Om du bara vill kunna kontrollera stavningen med mera på andra språk kan du
+ installera extra ordlistor, avstavningsmönster och synonymordböcker oberoende
+ av språkpaketen.</seg>
+      </tuv>
+    </tu>
     <tu tuid="bd723f5a09e7f8af407f0dd20f105860689a36a7363f630ae1f66198912809f3">
       <prop type="x-ddtp-package">libreoffice-l10n-es</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -20933,6 +21399,16 @@ kedjan.</seg>
  närvarande 8.6.</seg>
       </tuv>
     </tu>
+    <tu tuid="70b60c43b96fdf1b17b291b360a77fa34b94e68ec2c88a1e0f2047de262bb965">
+      <prop type="x-ddtp-package">php-net-smtp</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>PHP PEAR module implementing SMTP protocol</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>PHP PEAR-modul som implementerar SMTP-protokollet</seg>
+      </tuv>
+    </tu>
     <tu tuid="7817d68dd32fb01a3fb9f4be88c97fba9dd7cee41b943205be797216c98b1bb6">
       <prop type="x-ddtp-package">libpng-tools</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -22484,6 +22960,23 @@ kedjan.</seg>
  API:t i standardbibliotekets ast-modul.
  .
  Detta paket innehåller Python 3-versionen av biblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="7fd5f13d9aa26a4f3628668c5dfae1202bc49bcd0fbd1048609aafd906cc15af">
+      <prop type="x-ddtp-package">php-net-smtp</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Provides an implementation of the SMTP protocol using PEAR's Net_Socket class.
+ The php-net-smtp package supports the SMTP authentication standard (as defined
+ by RFC-2554) if you also install the php-auth-sasl package. Net_SMTP then
+ supports several authentication methods like DIGEST-MD5, CRAM-MD5, LOGIN and
+ PLAIN.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Tillhandahåller en implementation av SMTP-protokollet med PEAR:s klass
+ Net_Socket. Paketet php-net-smtp stöder standarden för SMTP-autentisering
+ enligt RFC-2554 om du också installerar paketet php-auth-sasl. Net_SMTP stöder
+ då flera autentiseringsmetoder som DIGEST-MD5, CRAM-MD5, LOGIN och PLAIN.</seg>
       </tuv>
     </tu>
     <tu tuid="c12eac73f18726e682d23a45dbd03142dea4685352ca51f8b5f1fa3e48ab7f56">
@@ -24078,6 +24571,16 @@ kedjan.</seg>
         <seg>Qt 5 QML-modul</seg>
       </tuv>
     </tu>
+    <tu tuid="6204b0d3b527c447e4736481bfdf07a2a8e0b63fe4e54375f63e57c94ed6efb2">
+      <prop type="x-ddtp-package">qml-module-qtquick-templates2</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt 5 Qt Quick Templates 2 QML module</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Qt 5 Qt Snabbmallar 2 QML modul</seg>
+      </tuv>
+    </tu>
     <tu tuid="c03fb2b6c30b9d9f6798f87dea3ed38d5a984eb24bd4bda286495e118c2bcff3">
       <prop type="x-ddtp-package">libqt5sql5-sqlite</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -25104,6 +25607,23 @@ Detta paket innehåller modulerna QtSvg och QtSvgWidgets i PyQt6.</seg>
  standardfunktioner för grafiska användargränssnitt (GUI).
  .
  Detta paket innehåller stödbiblioteket för Qt QML-modeller.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="581e9964a64d6089e126ab0f4f9011e23807deb85688a6c66b54ade12bb9d3cd">
+      <prop type="x-ddtp-package">qml-module-qtquick-templates2</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Templates 2 QML module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Qt är ett plattformsoberoende C++-programramverk. Qts primära funktion är dess
+ rika uppsättning widgetar som tillhandahåller standardfunktioner för grafiska
+ gränssnitt.
+ .
+ Detta paket innehåller Qt Snabbmallar 2 QML modulen.</seg>
       </tuv>
     </tu>
     <tu tuid="cfe5e90766bc407ea8888200b46d05fb900dc0e45e39a0f71f3723f479b590e7">
@@ -26628,6 +27148,16 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>lagringsbakände med SQLite för Akonadi</seg>
       </tuv>
     </tu>
+    <tu tuid="d97bc03f6693904fdba41861131e6aaee4a6fb0769eae9f394a8ccae515b6461">
+      <prop type="x-ddtp-package">libsqlite3-mod-ceph</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>SQLite3 VFS for Ceph</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>SQLite3 VFS för Ceph</seg>
+      </tuv>
+    </tu>
     <tu tuid="0e3978d64f37fea8fb2ac6caf2b2e1dd6f98b310b61d72cd9751f0d8f64f12a9">
       <prop type="x-ddtp-package">libsrt1.5-gnutls</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -27191,6 +27721,16 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg> Six är ett kompatibilitetsbibliotek för Python 2 och 3. Det tillhandahåller
  hjälpfunktioner som utjämnar skillnaderna mellan Python-versionerna så att man
  kan skriva Python-kod som fungerar med båda versionerna.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2ec972eba89d33e858213097d74482702cecd4638d7fb30614dba3c409da1c82">
+      <prop type="x-ddtp-package">node-slice-ansi</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Slice a string with ANSI escape codes</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Dela en sträng med ANSI-escapesekvenser</seg>
       </tuv>
     </tu>
     <tu tuid="b6632915cc3cb5cad2a20e359915f41fda0e0497585598ca4d7709cc7f6ffb45">
@@ -29046,6 +29586,30 @@ Detta paket innehåller det delade biblioteket.</seg>
  Det här paketet innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="bcbc2472845e94e23d6713286955f94e6b5686670d2d6aec3bcad2cda11dc376">
+      <prop type="x-ddtp-package">android-sdk-common</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>The Android SDK includes a variety of tools that help you develop mobile
+ applications for the Android platform. The tools are classified into 3 groups:
+ SDK Tools, Platform-tools and Build-tools.
+ .
+ SDK Tools are platform independent and are required no matter which Android
+ platform you are developing on. It is the base toolset of Android SDK.
+ .
+ This package provides common files of Android SDK Tools.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Android SDK innehåller en mängd verktyg som hjälper dig att utveckla
+ mobilprogram för Android-plattformen. Verktygen delas in i 3 grupper: SDK
+ Tools, Platform-tools och Build-tools.
+ .
+ SDK Tools är plattformsoberoende och behövs oavsett vilken Android-plattform
+ du utvecklar för. De utgör grundverktygen i Android SDK.
+ .
+ Detta paket innehåller gemensamma filer för Android SDK Tools.</seg>
+      </tuv>
+    </tu>
     <tu tuid="06a66c5d17978e4ce8a7428cd9a3809f526636004f813f78a4eaf9e3b1c49035">
       <prop type="x-ddtp-package">libcommons-cli-java</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -30501,6 +31065,28 @@ Detta paket innehåller det delade biblioteket.</seg>
  innehåller demonen för beräkningsnoder, slurmd.</seg>
       </tuv>
     </tu>
+    <tu tuid="8e7e8414a13c692eb7ed2854b8c33322b2801f7fa1c58215a88827559e559853">
+      <prop type="x-ddtp-package">libsqlite3-mod-spatialite</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>The SpatiaLite extension enables SQLite to support spatial (geometry) data
+ in a way conformant to OpenGis specifications, with both WKT and WKB formats.
+ .
+ Spatialite also includes Virtualshape and Virtualtext to enable accessing
+ shapefiles and csv/text files as virtual tables.
+ .
+ This package contains the loadable extension module for SQLite 3.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> SpatiaLite-tillägget gör att SQLite kan stödja spatiala data (geometri) på ett
+ sätt som följer OpenGIS-specifikationerna, med både WKT- och WKB-format.
+ .
+ Spatialite innehåller också Virtualshape och Virtualtext för åtkomst till
+ shapefiler och CSV-/textfiler som virtuella tabeller.
+ .
+ Detta paket innehåller den laddningsbara tilläggsmodulen för SQLite 3.</seg>
+      </tuv>
+    </tu>
     <tu tuid="4da99ff62296f16a515cc515cbf1c000364a5ff47bf1166c692103975b036e95">
       <prop type="x-ddtp-package">libstring-shellquote-perl</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -30987,6 +31573,20 @@ Detta paket innehåller det delade biblioteket.</seg>
  .
  Detta paket innehåller GObject-introspektionsbindningar för att skapa
  QR-koder.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="743659d6f64eb28b852d28cfc3f4ad8031fe1a213400669fd10973a743f61768">
+      <prop type="x-ddtp-package">hprof-conv</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>The hprof-conv tool converts the HPROF file that is generated by the Android
+ SDK tools to a standard format so you can view the file in a profiling tool of
+ your choice.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Verktyget hprof-conv konverterar HPROF-filen som genereras av Android
+ SDK-verktygen till ett standardformat så att du kan visa filen i ett
+ profileringsverktyg som du själv väljer.</seg>
       </tuv>
     </tu>
     <tu tuid="1aa36f105493c8ab5dfdd50f7b3a23837baf7ca96cb8808ee00ddc46080abcd8">
@@ -32974,6 +33574,27 @@ Detta paket innehåller det delade biblioteket.</seg>
  märkspråk.</seg>
       </tuv>
     </tu>
+    <tu tuid="7617730ab575783c6e9933083fbfc3046f9bb931b707b40bad76c8ee0edb227c">
+      <prop type="x-ddtp-package">python3-text-unidecode</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This library is an alternative of other Python ports of Text::Unidecode
+ (unidecode and isounidecode).
+ unidecode (in Debian available as python3-unidecode) is licensed under GPL;
+ isounidecode uses too much memory, and it also didn’t support Python 3 while
+ text-unidecode was created.
+ .
+ This package contains the Python 3 version of the library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta bibliotek är ett alternativ till andra Python-porteringar av
+ Text::Unidecode (unidecode och isounidecode). unidecode, som finns i Debian
+ som python3-unidecode, har GPL-licens. isounidecode använder för mycket minne
+ och saknade dessutom stöd för Python 3 när text-unidecode skapades.
+ .
+ Detta paket innehåller Python 3-versionen av biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="557c853c26167d0abac4aa01251dd1646ed96d296adea53f9ff3ccfa01f76d26">
       <prop type="x-ddtp-package">libmikmod3</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -34616,6 +35237,18 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg> Detta paket innehåller introspektionsdata för CinnamonDesktop.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b7b3323957eb3f5c5f7968519c1415434e929dcc0eb233a47369ec949a7926af">
+      <prop type="x-ddtp-package">qml6-module-org-kde-kirigamiaddons-labs-components</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This package contains the labs/components QML module.
+ A runtime QML module providing components utilities.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller QML-modulen labs/components. En QML-modul med
+ hjälpfunktioner för komponenter vid körning.</seg>
       </tuv>
     </tu>
     <tu tuid="56b97b8ee190896f8d68a89881f343e24498f40bf6b06804143f359776bdbef8">
@@ -37415,6 +38048,16 @@ fördelar jämfört med Xlib.
  för att skapa WIM-filer i Windows.</seg>
       </tuv>
     </tu>
+    <tu tuid="11079adb6803d0e0ffac800eb4f14c60d389b45e15b30c2f10b252556a920b8f">
+      <prop type="x-ddtp-package">w3m</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>WWW browsable pager with excellent tables/frames support</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Textbaserad WWW-webbläsare och filvisare med utmärkt stöd för tabeller och ramar</seg>
+      </tuv>
+    </tu>
     <tu tuid="ca501615c3af4e17bca8b8745cb02a7f76664c743bc4333028dcf24f94a8f978">
       <prop type="x-ddtp-package">variety</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -38031,6 +38674,16 @@ fördelar jämfört med Xlib.
         <seg> Skriv data till en fil och ersätt filen om den redan finns. Skapa eventuella
  mellanliggande kataloger om de saknas. Ett tunt omslag kring Nodes inbyggda
  fs-metoder.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5f7c607c4ab94f1d73c493b64438c8ec56845577e73c3742410e5120b63260e1">
+      <prop type="x-ddtp-package">libxcb-glx0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>X C Binding, glx extension</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X C Binding, glx-tillägg</seg>
       </tuv>
     </tu>
     <tu tuid="b7932996405191cb9348d84e9d1e4a0bce750ff645f668f57000efb100e646e9">
@@ -39629,6 +40282,16 @@ fördelar jämfört med Xlib.
  till ”batcat” på grund av en namnkonflikt med ett annat Debian-paket.</seg>
       </tuv>
     </tu>
+    <tu tuid="aa2d38d540e521cda3c50dad7c7b2ca3d4a20b56591e3f22f4aeb7ecb20cd069">
+      <prop type="x-ddtp-package">bcache-tools</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>bcache userspace tools</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>bcache-verktyg för användarrymden</seg>
+      </tuv>
+    </tu>
     <tu tuid="3f86f311cef90fbba17f3d8868986506dd6e15f036c01e3f09babcaad95a7205">
       <prop type="x-ddtp-package">vlc-bin</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -40805,6 +41468,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>digital ljudarbetsstation – videotidslinje</seg>
+      </tuv>
+    </tu>
+    <tu tuid="94366b381da862d131d6d50fa91bb62117b3a22cfcd6e8c8d16d596f6c276928">
+      <prop type="x-ddtp-package">digikam</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>digital photo management application for KDE</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>program för hantering av digitala foton för KDE</seg>
       </tuv>
     </tu>
     <tu tuid="e02c2913e64e926fef2afc8693209b8221436b92e7cfe7cd39a5b6110d81202e">
@@ -42481,6 +43154,16 @@ fördelar jämfört med Xlib.
         <seg>visare av tangentbordslayouter för GNOME-skrivbordet</seg>
       </tuv>
     </tu>
+    <tu tuid="674206890cdad7bd516141d4a9b2984685b0ea1fb96ff7320619e2177661b86e">
+      <prop type="x-ddtp-package">qml6-module-org-kde-kirigamiaddons-labs-components</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>labs/components module for QML</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>modulen labs/components för QML</seg>
+      </tuv>
+    </tu>
     <tu tuid="0b4368c4817d65541028f83b4b0295933a801745074066d8df786cdbc94c82e2">
       <prop type="x-ddtp-package">smokeping</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -42513,6 +43196,24 @@ fördelar jämfört med Xlib.
         <seg> ldb är en LDAP-liknande inbäddad databas byggd ovanpå TDB.
  .
  Detta paket innehåller Python 3-bindningarna för ldb.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="86ccc9607336ca2ebb9d7677e88323162f52e5b2e730cb030865af90ad9714d7">
+      <prop type="x-ddtp-package">ldmtool</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>ldmtool exposes libldm's functionality as a command-line tool.
+ .
+ libldm is a library for managing Microsoft Windows dynamic disks,
+ which use Microsoft's LDM metadata. It can inspect them, and also
+ create and remove device-mapper block devices which can be mounted.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> ldmtool tillhandahåller libldm:s funktioner som ett kommandoradsverktyg.
+ .
+ libldm är ett bibliotek för att hantera dynamiska Microsoft Windows-diskar som
+ använder Microsofts LDM-metadata. Det kan undersöka dem och även skapa och ta
+ bort enhetsmappade blockenheter som kan monteras.</seg>
       </tuv>
     </tu>
     <tu tuid="37452cdb7433e0b4e3b0ed9efa78ee19b829538bdda1e3f03d370f8ad7327286">
@@ -43232,6 +43933,30 @@ fördelar jämfört med Xlib.
  dav1d: https://www.videolan.org/projects/dav1d.html</seg>
       </tuv>
     </tu>
+    <tu tuid="30529f41567500fddae3810bb7e366b0ebb2f4168d6c43aa31caa93a2aadbaf8">
+      <prop type="x-ddtp-package">libhivex0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>libhivex is a self-contained library for reading and writing Windows
+ Registry "hive" binary files.
+ .
+ Unlike many other tools in this area, it doesn't use the textual .REG
+ format for output, because parsing that is as much trouble as parsing
+ the original binary format. Instead it makes the file available
+ through a C API, or there is a separate program to export the hive as
+ XML.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> libhivex är ett fristående bibliotek för att läsa och skriva binärfiler med
+ registerkupor i Windows.
+ .
+ Till skillnad från många andra verktyg på området använder det inte
+ textformatet .REG för utdata, eftersom det är lika besvärligt att tolka som
+ det ursprungliga binärformatet. I stället gör det filen tillgänglig via ett
+ C-API. Det finns också ett separat program för att exportera registerkupan som
+ XML.</seg>
+      </tuv>
+    </tu>
     <tu tuid="e06b968ebd05c0e49b9b332e4dffca94bfb0081cd8f1559d265c102b70de80f7">
       <prop type="x-ddtp-package">libhwloc15</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -43528,6 +44253,24 @@ fördelar jämfört med Xlib.
  Detta paket innehåller det delade kompatibilitetsbiblioteket för modplug. Det
  används av program som vill använda avkodaren i libopenmpt men som är skrivna
  med libmodplugs API.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5e3e7b83c2fb1ae38a701b207df861911ab45c8d81750f90e5aedddd87125452">
+      <prop type="x-ddtp-package">libopusenc0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>libopusenc provides a convenient high-level API for creating .opus files or
+ streaming Ogg Opus data.  It is implemented as a layer on top of Xiph.Org's
+ reference libopus library.
+ .
+ This package provides the libopusenc runtime library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> libopusenc tillhandahåller ett bekvämt högnivå-API för att skapa .opus-filer
+ eller strömma Ogg Opus-data. Det är implementerat som ett lager ovanpå
+ Xiph.Org:s referensbibliotek libopus.
+ .
+ Detta paket tillhandahåller körningsbiblioteket libopusenc.</seg>
       </tuv>
     </tu>
     <tu tuid="85c53a45672f84457b918bc67255c6f7f12519bf01c58664691ddd0ec7c28ddc">
@@ -43988,6 +44731,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>bibliotek för att läsa och skriva JSON i C++</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2e967e73b4113d6f00ff53d0485a2c7b9361bdc07581f778e2e8619a1413ec33">
+      <prop type="x-ddtp-package">libhivex0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>library for reading and writing Windows Registry hives</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>bibliotek för att läsa och skriva Windows-registerkupor</seg>
       </tuv>
     </tu>
     <tu tuid="27fffef1eed9c1e8935974779f46753a16753459ef2e4da29b665145b55ee6f6">
@@ -45803,6 +46556,16 @@ fördelar jämfört med Xlib.
         <seg>Monitorserver för lagringssystemet Ceph</seg>
       </tuv>
     </tu>
+    <tu tuid="b548611221c861dfbff16c245472ee015497f64cb2822b19733557e581540fd8">
+      <prop type="x-ddtp-package">python3-text-unidecode</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>most basic Python port of the Text::Unidecode Perl library (Python3 version)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Grundläggande Python-portering av Perl-biblioteket Text::Unidecode (Python 3)</seg>
+      </tuv>
+    </tu>
     <tu tuid="0281e544796614fc6c74f0366135a65474149afba7655c27e315c562dd269f6a">
       <prop type="x-ddtp-package">libmousepad0</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -46326,6 +47089,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>kontorssvit – tyskt språkpaket</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e2e4c6979fb3bb4383711ae9ba7ca107c0ccd698cacd97cda8ec67a7e6674269">
+      <prop type="x-ddtp-package">libreoffice-l10n-pl</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>office productivity suite -- Polish language package</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kontorspaket – polskt språkpaket för LibreOffice</seg>
       </tuv>
     </tu>
     <tu tuid="bd9ba4e4de27757d30e8bd3a4f6b00a1c4baa4a0cf4e7984ce8e77c8dd2e2740">
@@ -48432,6 +49205,16 @@ fördelar jämfört med Xlib.
         <seg>verktyg för att lägga till platser i användarens PATH – Python 3-bibliotek</seg>
       </tuv>
     </tu>
+    <tu tuid="b5960ce8291f9264d7ef5399e10a925a71c9fd1a33273f00924e751cbd075534">
+      <prop type="x-ddtp-package">ldmtool</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>tool for managing Microsoft Windows dynamic disks</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för att hantera dynamiska Microsoft Windows-diskar</seg>
+      </tuv>
+    </tu>
     <tu tuid="a2f50cbaf4e5d59848659d3c5d76fb71a7236e1bbd9053350f3a40c5f3232833">
       <prop type="x-ddtp-package">po-debconf</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -48723,6 +49506,16 @@ fördelar jämfört med Xlib.
  gör förhöjda behörigheter onödiga.
  .
  Detta paket tillhandahåller userpath-biblioteket för Python 3.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="843e671db6baf02ef61682291ca7f2360fa9941b415ca728f53771174f5a5428">
+      <prop type="x-ddtp-package">libi2c0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>userspace I2C programming library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för I2C-programmering i användarrymden</seg>
       </tuv>
     </tu>
     <tu tuid="1d723278f526f9512a0e3b6140b27caca7d5b5c5602fcacac85cf981dc4799a8">
