@@ -1065,6 +1065,59 @@
  https://github.com/cli/cli/blob/trunk/docs/gh-vs-hub.md för att få veta mer.</seg>
       </tuv>
     </tu>
+    <tu tuid="a0f83c77e28a1b64fec6ca4a3bf08fa97c73dea26177a2545cd5025bf9919ca9">
+      <prop type="x-ddtp-package">gnutls-bin</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> GnuTLS is a portable library which implements the Transport Layer
+ Security (TLS 1.0, 1.1, 1.2, 1.3) and Datagram
+ Transport Layer Security (DTLS 1.0, 1.2) protocols.
+ .
+ GnuTLS features support for:
+  - certificate path validation, as well as DANE and trust on first use.
+  - the Online Certificate Status Protocol (OCSP).
+  - public key methods, including RSA and Elliptic curves, as well as password
+    and key authentication methods such as SRP and PSK protocols.
+  - all the strong encryption algorithms, including AES and Camellia.
+  - CPU-assisted cryptography with VIA padlock and AES-NI instruction sets.
+  - HSMs and cryptographic tokens, via PKCS #11.
+ .
+ This package contains a commandline interface to the GNU TLS library, which
+ can be used to set up secure connections from e.g. shell scripts, debugging
+ connection issues or managing certificates.
+ .
+ Useful utilities include:
+  - TLS termination: gnutls-cli, gnutls-serv
+  - key and certificate management: certtool, ocsptool, p11tool
+  - credential management: srptool, psktool</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GnuTLS är ett portabelt bibliotek som implementerar protokollen Transport
+ Layer Security (TLS 1.0, 1.1, 1.2 och 1.3) och Datagram Transport Layer
+ Security (DTLS 1.0 och 1.2).
+ .
+ GnuTLS har stöd för:
+  - Validering av certifikatkedjor samt DANE och tillit vid första
+    användningen.
+  - Online Certificate Status Protocol (OCSP).
+  - Metoder med publika nycklar, däribland RSA och elliptiska kurvor, samt
+    metoder för lösenords- och nyckelautentisering såsom protokollen SRP och
+    PSK.
+  - Starka krypteringsalgoritmer, däribland AES och Camellia.
+  - CPU-stödd kryptografi med instruktionsuppsättningarna VIA PadLock och
+    AES-NI.
+  - HSM-enheter och kryptografiska token via PKCS #11.
+ .
+ Det här paketet innehåller ett kommandoradsgränssnitt till GNU
+ TLS-biblioteket. Det kan användas för att upprätta säkra anslutningar från
+ exempelvis skalskript, felsöka anslutningsproblem och hantera certifikat.
+ .
+ Användbara verktyg:
+  - TLS-terminering: gnutls-cli, gnutls-serv
+  - Hantering av nycklar och certifikat: certtool, ocsptool, p11tool
+  - Hantering av autentiseringsuppgifter: srptool, psktool</seg>
+      </tuv>
+    </tu>
     <tu tuid="7ac60ab09b747980ebc1e36c4406a7233658befdb78fc5bbac6c1b14fac8f34c">
       <prop type="x-ddtp-package">libgnutls28-dev</prop>
       <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
@@ -89458,6 +89511,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
  hjälper GNU Stow till att hålla installationerna åtskilda, exempelvis
  /usr/local/stow/emacs och /usr/local/stow/perl, samtidigt som de framstår som
  installerade under /usr/local.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="81bba8dceaa1462949213aa1a0f544e057e9596c0bb72828b8492e05140a9caf">
+      <prop type="x-ddtp-package">gnutls-bin</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU TLS library - commandline utilities</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU TLS-biblioteket – kommandoradsverktyg</seg>
       </tuv>
     </tu>
     <tu tuid="e16693ec5583fae00c8214471c5de0ea89bb8d1f25d48069d7c6621432d90b2f">
@@ -200084,6 +200147,16 @@ Detta paket innehåller utvecklingsfilerna.</seg>
         <seg>Qt 6 Quick Timeline QML-modul</seg>
       </tuv>
     </tu>
+    <tu tuid="5ce52597b928a1a3d9d1fdcbd34bf2e939a1ba42f9fb149f7425cb74d69d8465">
+      <prop type="x-ddtp-package">qml6-module-qtquick-tooling</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt 6 Quick Tooling QML module</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Qt 6 Quick Tooling QML-modul</seg>
+      </tuv>
+    </tu>
     <tu tuid="83cc2b036f7db8540cb9d5826aa91b2f3f45af5c6a28d27aab314cfbd60f63a4">
       <prop type="x-ddtp-package">libqt6quickvectorimagegenerator6</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -203114,6 +203187,23 @@ Detta paket innehåller utvecklingsfilerna.</seg>
  (GUI).
  .
  Detta paket innehåller Qt Quick Test-biblioteket för QtDeclarative-modulen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="cfe5e90766bc407ea8888200b46d05fb900dc0e45e39a0f71f3723f479b590e7">
+      <prop type="x-ddtp-package">qml6-module-qtquick-tooling</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Tooling QML module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Qt är ett plattformsoberoende C++-programramverk. Qts primära funktion är dess
+ rika uppsättning widgetar som tillhandahåller standardfunktioner för grafiska
+ gränssnitt.
+ .
+ Detta paket innehåller Qt Quick Tooling QML-modulen.</seg>
       </tuv>
     </tu>
     <tu tuid="7dd903775c9615973f6cea424cabcdea157db32029e637aa216d291aa1001c50">

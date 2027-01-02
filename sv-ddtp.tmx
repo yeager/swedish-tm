@@ -234,6 +234,19 @@
   annat för att kontrollera att de följer specifikationen.</seg>
       </tuv>
     </tu>
+    <tu tuid="a0818ac4cccfbdff6374fbe6753939fa62f9df31ec96a0157ce80f6fbbd93a7a">
+      <prop type="x-ddtp-package">libwebrtc-audio-processing-1-3</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> Audio processing library (echo-cancellation, gain control etc) around the
+ AudioProcessing module from the WebRTC project</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Ljudbearbetningsbibliotek (ekosläckning, förstärkningsreglering med mera)
+  kring modulen AudioProcessing från WebRTC-projektet.</seg>
+      </tuv>
+    </tu>
     <tu tuid="206a1c51685c3428cb053875d1ce20a4db7527c6938e0508e806d3843c1a38fa">
       <prop type="x-ddtp-package">libavahi-glib1</prop>
       <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
@@ -1366,6 +1379,27 @@
   .
   Det här paketet behövs för att körningsbiblioteken ska kunna visa meddelanden
   på andra språk än engelska.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4b1a10922cd91eb521bce44a470815a7f3a176e33370dbfd022bf62d5198b6bc">
+      <prop type="x-ddtp-package">libidn12</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> GNU Libidn is a fully documented implementation of the Stringprep,
+ Punycode and IDNA specifications.  Libidn's purpose is to encode and
+ decode internationalized domain names.  The Nameprep, XMPP, SASLprep,
+ and iSCSI profiles are supported.
+ .
+ This package contains the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  GNU Libidn är en fullständigt dokumenterad implementation av specifikationerna
+  Stringprep, Punycode och IDNA. Libidns syfte är att koda och avkoda
+  internationaliserade domännamn. Profilerna Nameprep, XMPP, SASLprep och iSCSI
+  stöds.
+  .
+  Det här paketet innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="46450fe9c375bb7bb7036af0fd524d6a54466af6438ad1c9e4220f184a753bb4">
@@ -2889,6 +2923,26 @@
   av processer som körs på systemet.
   .
   Paketet innehåller det klassiska kommandoradsverktyget lsof.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e7bcec14a023477034cfecdb1b5b2585700bf29d8bdd51dc91d5525e5d5f93b9">
+      <prop type="x-ddtp-package">liblsof0</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> Lsof is a Unix-specific diagnostic tool.  Its name stands
+ for LiSt Open Files, and it does just that.  It lists
+ information about any files that are open, by processes
+ currently running on the system.
+ .
+ This package contains the shared libraries used by the tool.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Lsof är ett Unix-specifikt diagnostikverktyg. Namnet står för LiSt Open Files,
+  och det är just vad verktyget gör. Det listar information om filer som är
+  öppna av processer som körs på systemet.
+  .
+  Det här paketet innehåller de delade bibliotek som verktyget använder.</seg>
       </tuv>
     </tu>
     <tu tuid="373461f5665411c0a6588f07838658d6f71da1ea75af316d620a2a00044ea8a8">
@@ -4469,6 +4523,35 @@
    Implementationer med flyttal och fastpunkt
   .
   Paketet innehåller körningsbiblioteket för Opus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="646944aa631ee3f933011f61e51edab909e7522a34c7bc3a332d1bc1a1dab3d1">
+      <prop type="x-ddtp-package">libsoxr0</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> The SoX Resampler library `libsoxr' performs one-dimensional sample-rate
+ conversion - it may be used, for example, to resample PCM-encoded audio.
+ .
+ It aims to give fast and high quality results for any constant (rational or
+ irrational) resampling ratio. Phase-response, preserved bandwidth, aliasing,
+ and rejection level parameters are all configurable; alternatively, simple
+ `preset' configurations may be selected.
+ .
+ A simple API is provided that allows interfacing using commonly-used sample
+ formats and buffering schemes.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  SoX Resampler-biblioteket libsoxr omvandlar samplingsfrekvensen i en
+  dimension. Det kan exempelvis användas för att omsampla PCM-kodat ljud.
+  .
+  Det ska ge snabba resultat av hög kvalitet för alla konstanta
+  omsamplingsförhållanden, rationella såväl som irrationella. Fasrespons,
+  bevarad bandbredd, vikning och dämpningsnivå kan alla konfigureras. Enkla
+  förinställningar kan också väljas.
+  .
+  Ett enkelt API gör det möjligt att använda vanliga sampelformat och
+  buffertscheman.</seg>
       </tuv>
     </tu>
     <tu tuid="fb0a5a6f2784cee61e3d790bea9b81d48836d4a8f13b6b6f9959cb125882dbec">
@@ -9585,6 +9668,23 @@
   OpenSSL tillhandahåller SSL-stödet.</seg>
       </tuv>
     </tu>
+    <tu tuid="c375fc58d76152e28d793685cf4037ba7f9eebdf2b8f1edf83a18110752122fd">
+      <prop type="x-ddtp-package">libdw1t64</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libdw1t64 provides a library that provides access to DWARF debug information
+ stored inside ELF files.
+ .
+ This library is part of elfutils.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libdw1t64 tillhandahåller ett bibliotek för åtkomst till
+  DWARF-felsökningsinformation som lagrats i ELF-filer.
+  .
+  Det här biblioteket ingår i elfutils.</seg>
+      </tuv>
+    </tu>
     <tu tuid="9b7f543ba058540249632a5ef8f9a67d9ac06dc5a501e0dbc4aa8e87a553ed9b">
       <prop type="x-ddtp-package">libevdev2</prop>
       <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
@@ -9826,6 +9926,22 @@
   .
   Det här paketet innehåller de delade bibliotek som behövs för att köra program
   som använder det minimalistiska Netlink-kommunikationsbiblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f9144c9ddf47fbffa1432e181838a8ec94575f894203b2bfd22d38c8f6506ca0">
+      <prop type="x-ddtp-package">libmtdev1t64</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> libmtdev is a library for translating evdev multitouch events using the legacy
+ protocol to the new multitouch slots protocol. This is necessary for kernel
+ drivers that have not been updated to use the newer protocol.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  libmtdev är ett bibliotek som översätter evdev-multitouchhändelser från det
+  äldre protokollet till det nya protokollet med multitouchplatser. Detta behövs
+  för kärndrivrutiner som inte har uppdaterats för att använda det nyare
+  protokollet.</seg>
       </tuv>
     </tu>
     <tu tuid="1659e038581b874259517b3e49dc35206051ad0b520775fca145f9c965f6e158">
@@ -11481,6 +11597,17 @@
         <seg>GNUs internationaliseringsverktyg för bassystemet</seg>
       </tuv>
     </tu>
+    <tu tuid="fe1061c0da06e2b69589278bbd6b843f221618ea614180640bae542106e68812">
+      <prop type="x-ddtp-package">libidn12</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>GNU Libidn library, implementation of IETF IDN specifications</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU Libidn, implementation av IETF:s IDN-specifikationer</seg>
+      </tuv>
+    </tu>
     <tu tuid="eb700047b938d6b700b8ec416827c2728a47c22b8836dbd7de71e23946d2ae20">
       <prop type="x-ddtp-package">gpg</prop>
       <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
@@ -11853,6 +11980,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>HTTP/3-mappning över QUIC och QPACK (bibliotek)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="1d924ad09b4fbd28f550b247d9db1ef34516fae198e659dbdb9869972ff7672b">
+      <prop type="x-ddtp-package">libsoxr0</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>High quality 1D sample-rate conversion library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för högkvalitativ endimensionell samplingsfrekvensomvandling</seg>
       </tuv>
     </tu>
     <tu tuid="3e8c4c77cc4e1a0dd7fb25a76fbed4bea0f9946deb371cda39a00cac5b427d0d">
@@ -12458,6 +12596,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek för aritmetik med godtycklig precision</seg>
+      </tuv>
+    </tu>
+    <tu tuid="52cd1fd6a14e03501e97b83822bfaf8ce473e03431a000d28c5599451b6fedec">
+      <prop type="x-ddtp-package">libmtdev1t64</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Multitouch Protocol Translation Library - shared library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för översättning av multitouchprotokoll - delat bibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="408ebace5d64151b6a1a659b3bc71db352ac614aca39a137c9fd58529870103c">
@@ -13470,6 +13619,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek för frågor om Wacom-modellers egenskaper (gemensamma filer)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="716a5246422e7127cf236f2fefacafcf75f422a00bbbef891400ff5c513a9658">
+      <prop type="x-ddtp-package">libwebrtc-audio-processing-1-3</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>WebRTC Audio Processing library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>WebRTC-bibliotek för ljudbearbetning</seg>
       </tuv>
     </tu>
     <tu tuid="c53ecb03f2b23b640a7f49014d5170fbfec98cb4f18b91d8c7e022e521575c53">
@@ -14770,6 +14930,17 @@
         <seg>Bibliotek med grafiska datatyper</seg>
       </tuv>
     </tu>
+    <tu tuid="1c998896f6affbcc4eefb7c33fd7802aec79a66cd91ddd37b395b9d50236e595">
+      <prop type="x-ddtp-package">libdw1t64</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>library to access DWARF debugging information (runtime)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för åtkomst till DWARF-felsökningsinformation (körning)</seg>
+      </tuv>
+    </tu>
     <tu tuid="8ec2c548e51035dc95aa363d8b5098b6e55708e613e37f3f233b3c5711e00949">
       <prop type="x-ddtp-package">libcolorhug2</prop>
       <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
@@ -15648,6 +15819,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>verktyg för att lista öppna filer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8405e6f52e471d3861f531b91984a1da1750f6685fc356143c7351a57b22d6cc">
+      <prop type="x-ddtp-package">liblsof0</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>utility to list open files (shared library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för att lista öppna filer (delat bibliotek)</seg>
       </tuv>
     </tu>
     <tu tuid="8058d20b84f276fd67099ea2ddc675aa9f17b61ad4f22ab122ae04ac967e0d0d">

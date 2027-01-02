@@ -207,6 +207,53 @@
  använder Debconf till att ställa frågor när de installeras.</seg>
       </tuv>
     </tu>
+    <tu tuid="ea4463cf527b56e7439fef40d240c2d8c50fba61f95a7c239ca75f163eb908e6">
+      <prop type="x-ddtp-package">docker.io</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Docker complements kernel namespacing with a high-level API which operates at
+ the process level. It runs unix processes with strong guarantees of isolation
+ and repeatability across servers.
+ .
+ Docker is a great building block for automating distributed systems:
+ large-scale web deployments, database clusters, continuous deployment systems,
+ private PaaS, service-oriented architectures, etc.
+ .
+ This package contains the daemon only. For the command-line utility
+ "/usr/bin/docker", please install the "docker-cli" package.
+ .
+ WARNING: Installation starts the daemon immediately and adds iptables rules
+ for container networking. These may disrupt existing firewall setups or VM
+ networking, potentially breaking connectivity. Test on non-critical systems
+ first. To disable: set DOCKER_OPTS="--iptables=false" in /etc/default/docker
+ before install. Also, the default configuration will create a "docker0" bridge
+ interface for container networking. To configure this behavior, please check
+ the documentation on the "--bip" and "-b" command-line arguments in
+ dockerd(8).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Docker kompletterar kärnans namnrymder med ett API på hög nivå som arbetar
+  på processnivå. Det kör Unix-processer med starka garantier för isolering
+  och repeterbarhet mellan servrar.
+  .
+  Docker är en bra byggsten för att automatisera distribuerade system:
+  storskaliga webbinstallationer, databaskluster, system för kontinuerlig
+  distribution, privata PaaS-tjänster och tjänsteorienterade arkitekturer.
+  .
+  Detta paket innehåller endast demonen. För kommandoradsverktyget
+  ”/usr/bin/docker” installerar du paketet ”docker-cli”.
+  .
+  VARNING: Installationen startar demonen omedelbart och lägger till
+  iptables-regler för containernätverk. Dessa kan störa befintliga
+  brandväggsinställningar eller nätverk för virtuella maskiner och göra att
+  anslutningen bryts. Testa först på icke-kritiska system. För att
+  inaktivera detta anger du DOCKER_OPTS="--iptables=false" i
+  /etc/default/docker före installationen. Standardkonfigurationen skapar
+  också nätverksgränssnittet för bryggan ”docker0” för containernätverk. Se
+  dokumentationen för kommandoradsargumenten ”--bip” och ”-b” i dockerd(8)
+  för att konfigurera detta beteende.</seg>
+      </tuv>
+    </tu>
     <tu tuid="2f7e17d379bd9859313b85820556492df7d3163d3024f2183dd4ae15910e0a69">
       <prop type="x-ddtp-package">libglib2.0-0t64</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -3546,6 +3593,44 @@
  Libteam kräver Linuxkärna 3.3 eller senare.</seg>
       </tuv>
     </tu>
+    <tu tuid="2e2c60e251a01c622d0257938238be67b150ead4a59b0fad4a3332c13c2aaeff">
+      <prop type="x-ddtp-package">libmbedtls21</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> mbed TLS (formerly known as PolarSSL) is a lean open source crypto library for
+ providing SSL and TLS support in your programs. It offers an intuitive API and
+ documented header files, so you can actually understand what the code does.
+ It features:
+  - Symmetric algorithms, like AES, Blowfish, Triple-DES, DES, ARC4, Camellia
+    and XTEA
+  - Hash algorithms, like SHA-1, SHA-2, RIPEMD-160 and MD5
+  - Entropy pool and random generators, like CTR-DRBG and HMAC-DRBG
+  - Public key algorithms, like RSA, Elliptic Curves, Diffie-Hellman, ECDSA
+    and ECDH
+  - TLS 1.0, 1.1 and 1.2
+  - Abstraction layers for ciphers, hashes, public key operations, platform
+    abstraction and threading
+ .
+ This package contains the shared library handling TLS.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  mbed TLS (tidigare PolarSSL) är ett kompakt kryptografibibliotek med öppen
+  källkod som ger dina program stöd för SSL och TLS. Det erbjuder ett lättanvänt
+  API och dokumenterade headerfiler som förklarar vad koden gör. Det har
+  följande funktioner:
+  - Symmetriska algoritmer som AES, Blowfish, Triple-DES, DES, ARC4, Camellia
+  och XTEA
+  - Hashalgoritmer som SHA-1, SHA-2, RIPEMD-160 och MD5
+  - Entropipool och slumptalsgeneratorer som CTR-DRBG och HMAC-DRBG
+  - Algoritmer för publika nycklar som RSA, elliptiska kurvor, Diffie-Hellman,
+  ECDSA och ECDH
+  - TLS 1.0, 1.1 och 1.2
+  - Abstraktionslager för chiffersystem, hashning, operationer med publika
+  nycklar, plattformsabstraktion och trådhantering
+  .
+  Detta paket innehåller det delade biblioteket för TLS-hantering.</seg>
+      </tuv>
+    </tu>
     <tu tuid="493e0e6cc27732a1d6d8e9ae0a8f4dbc503183894250e2b586d1c80830006c2f">
       <prop type="x-ddtp-package">python3-natsort</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -4355,6 +4440,36 @@
         <seg> Ett popper-överlägg är ett element på skärmen som ”poppar ut” ur programmets
  naturliga flöde. Vanliga exempel är verktygstips, popupöverlägg och
  rullgardinsmenyer.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="93c058569a6db1e2d2cd0a60e8c34b9f659a191d66a990264f95c49934106ead">
+      <prop type="x-ddtp-package">nix-bin</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>A powerful package manager for Linux and other Unix systems that
+ makes package management reliable and reproducible. Nix provides
+ atomic upgrades and rollbacks, side-by-side installation of multiple
+ versions of a package, multi-user package management and easy setup
+ of build environments.
+ .
+ NOTE: This package only provides the nix binaries. One still needs
+ to setup directories, environments variables and configuration files
+ to use nix as described in the nix manual.
+ The package nix-setup-systemd provides such a setup using systemd
+ mechanisms, also see /usr/share/doc/nix-bin/README.Debian.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En kraftfull pakethanterare för Linux och andra Unix-system som gör
+ pakethanteringen tillförlitlig och reproducerbar. Nix erbjuder atomära
+ uppgraderingar och återställningar, samtidig installation av flera versioner
+ av ett paket, pakethantering för flera användare och enkel konfigurering av
+ byggmiljöer.
+ .
+ OBS (NOTE): Detta paket endast tillhandahåller binärfilerna för nix. För att
+ använda nix måste du också konfigurera kataloger, miljövariabler och
+ konfigurationsfiler enligt nix-handboken. Paketet nix-setup-systemd utför
+ sådan konfigurering med hjälp av systemd. Se även
+ /usr/share/doc/nix-bin/README.Debian.</seg>
       </tuv>
     </tu>
     <tu tuid="dd9b17ebe238ab2e6ae06f4a1bdab61410e01e94a3eec86fdd86e71f52ecf821">
@@ -6301,6 +6416,16 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
         <seg>bibliotek för punktskriftsöversättning – data</seg>
       </tuv>
     </tu>
+    <tu tuid="5bef1c2759f2c23eeb998b1819a5657fa22c95962095ecfd8ac9a4510aa49d3c">
+      <prop type="x-ddtp-package">aspell-pt-br</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Brazilian Portuguese dictionary for GNU Aspell</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>brasiliansk portugisisk ordlista för GNU Aspell</seg>
+      </tuv>
+    </tu>
     <tu tuid="6b9c8cffb48a71cdd83984809045601e3da03b1410bca26c1ba98175b511ca57">
       <prop type="x-ddtp-package">libbrotli-dev</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -6671,6 +6796,26 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
  .
  Calibre har också en inbyggd e-boksläsare som kan visa alla större
  e-boksformat.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="169a4e98bb7e9aea64eaa8b5fde20b1b523e4a9d1e3cce7b6a63e028932d1be4">
+      <prop type="x-ddtp-package">node-get-caller-file</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Call this function in a another function to find out the file from which that
+ function was called from.
+ .
+ Inspired by http://stackoverflow.com/questions/13227489
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Anropa den här funktionen inifrån en annan funktion för att ta reda på från
+ vilken fil den anropades.
+ .
+ Inspirerat av http://stackoverflow.com/questions/13227489
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
     <tu tuid="ea5661f1f6881e15040711fa30d6a7e0368853bbf14dad263db7df14776cdaba">
@@ -7707,6 +7852,32 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>styrning av bakgrundsbelysningens ljusstyrka – udev-regler</seg>
+      </tuv>
+    </tu>
+    <tu tuid="555a67dd7bb0c0e4fd5bdefd8c6982fbbe908105ede7e2ad910f43eb2465d818">
+      <prop type="x-ddtp-package">node-camelcase</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Convert a dash, dot, underscore or space separated string to camelCase.
+ I.e. foo-bar -&gt; fooBar.
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Omvandlar en sträng med bindestreck, punkter, understreck eller blanksteg som
+ avgränsare till camelCase. Exempelvis foo-bar -&gt; fooBar.
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b36b5989e1a4263bb0de3e3879750f90f2c3a3513f9664ea93a1f04c0eeadbe7">
+      <prop type="x-ddtp-package">node-camelcase</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Convert a string to camelCase</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Konvertera en sträng till camelCase</seg>
       </tuv>
     </tu>
     <tu tuid="d2003445cc518afd597401a1b1f990f0c2a4d7e61c3c8a8fffc27e757585c687">
@@ -8774,52 +8945,6 @@ att skicka dem över nätverket som en byteström.</seg>
  adresser kan visas i DNS med namn som konfigurerats antingen på varje värd
  eller i en central konfigurationsfil. Dnsmasq stöder statiska och dynamiska
  DHCP-leasingavtal samt BOOTP/TFTP för nätverksstart av disklösa maskiner.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="b010ee2115e852c348ac74ac9ae15b4ee87634aa5de12689c1e886ed8bebffa7">
-      <prop type="x-ddtp-package">docker.io</prop>
-      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Docker complements kernel namespacing with a high-level API which operates at
- the process level. It runs unix processes with strong guarantees of isolation
- and repeatability across servers.
- .
- Docker is a great building block for automating distributed systems:
- large-scale web deployments, database clusters, continuous deployment systems,
- private PaaS, service-oriented architectures, etc.
- .
- This package contains the daemon only. For the command-line utility
- "/usr/bin/docker", please install the "docker-cli" package.
- .
- WARNING: Installation starts the daemon immediately and adds iptables rules
- for container networking. These may disrupt existing firewall setups or VM
- networking, potentially breaking connectivity. Test on non-critical systems
- first. To disable: set DOCKER_OPTS="--iptables=false" in /etc/default/docker
- before install. Also, the default configuration will create a "docker0" bridge
- interface for container networking. To configure this behavior, please check
- the documentation on the "--bip" and "-b" command-line arguments in
- dockerd(8).</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Docker kompletterar kärnans namnrymder med ett API på hög nivå som arbetar på
- processnivå. Det kör Unix-processer med starka garantier för isolering och
- repeterbarhet mellan servrar.
- .
- Docker är en bra byggsten för att automatisera distribuerade system, som
- storskaliga webbinstallationer, databaskluster, system för kontinuerlig
- distribution, privata PaaS-tjänster och tjänsteorienterade arkitekturer.
- .
- Detta paket innehåller endast demonen. För kommandoradsverktyget
- ”/usr/bin/docker” installerar du paketet ”docker-cli”.
- .
- VARNING: Installationen startar demonen omedelbart och lägger till
- iptables-regler för containernätverk. Dessa kan störa befintliga
- brandväggsinställningar eller nätverk för virtuella maskiner och göra att
- anslutningen bryts. Testa först på icke-kritiska system. För att inaktivera
- detta anger du DOCKER_OPTS="--iptables=false" i /etc/default/docker före
- installationen. Standardkonfigurationen skapar också ett brygggränssnitt
- ”docker0” för containernätverk. Se dokumentationen för kommandoradsargumenten
- ”--bip” och ”-b” i dockerd(8) för att konfigurera detta beteende.</seg>
       </tuv>
     </tu>
     <tu tuid="43fefd96b67032bc44241d2b41e809152bd15f3eebe37384d2f19d046c7589ce">
@@ -11449,6 +11574,16 @@ annan fil.</seg>
  introspektionsdata.</seg>
       </tuv>
     </tu>
+    <tu tuid="1e037a67b441004231a613a7838a0474886f9643c361ae04a0b098a0d56b25b4">
+      <prop type="x-ddtp-package">liboobs-1-5</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GObject based interface to system-tools-backends - shared library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GObject-baserat gränssnitt till system-tools-backends – delat bibliotek</seg>
+      </tuv>
+    </tu>
     <tu tuid="9e971f61374c35d03c960a6c1335402ececc200c340aa8a36f8e5472bc1573d2">
       <prop type="x-ddtp-package">gir1.2-babl-0.1</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -12715,6 +12850,26 @@ annan fil.</seg>
  bibliotek och en uppsättning verktyg som ger åtkomst till HFS+-volymer.
  .
  Detta paket innehåller en delad version av biblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3b1295c5bff91a0e388692ebcb5002cf2c390aa9ac77c1ed83392ad5aa882653">
+      <prop type="x-ddtp-package">python3-hid</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>HIDAPI is a multi-platform library which allows an application to interface
+ with USB and Bluetooth HID-Class devices.  HIDAPI can be either built as a
+ shared library or can be embedded directly into a target application by adding
+ a single source file (per platform) and a single header.
+ .
+ This package contains HIDAPI for Python 3.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> HIDAPI är ett plattformsoberoende bibliotek som låter program kommunicera med
+ HID-enheter via USB och Bluetooth. HIDAPI kan antingen byggas som ett delat
+ bibliotek eller bäddas in direkt i ett program genom att lägga till en
+ källkodsfil per plattform och en huvudfil.
+ .
+ Detta paket innehåller HIDAPI för Python 3.</seg>
       </tuv>
     </tu>
     <tu tuid="7cf17175c803488fdaf363052302d788c1e6dc8775a8b077fb3eb9e813d6918d">
@@ -14495,6 +14650,26 @@ kedjan.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Java-API för komprimerings- och arkivformat</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c6743dc65eb612be80bdbf8400712ce3eef26d0e3a8e0cf4be366a46ee62f7c0">
+      <prop type="x-ddtp-package">proguard-cli</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Java class file shrinker, optimizer, and obfuscator (CLI)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Java-klassfilsförminskare, optimerare och obfuskerare (CLI)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4e518a1696482e616b298859eba489f5900914a8d8a8b00a7f405693176fdbb4">
+      <prop type="x-ddtp-package">libproguard-java</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Java class file shrinker, optimizer, and obfuscator (Library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Java-klassfilsförminskare, optimerare och obfuskerare (bibliotek)</seg>
       </tuv>
     </tu>
     <tu tuid="693d6510604113a16cc2cdc5d3f43348a903c5d2e83af64ad42a8c87644774f7">
@@ -16390,6 +16565,26 @@ kedjan.</seg>
  libmenu-cache.</seg>
       </tuv>
     </tu>
+    <tu tuid="815f1e1fef501032df5cdaa94affab897be03bf5e7e2607ac2fac7caf0d6c93d">
+      <prop type="x-ddtp-package">liboobs-1-5</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Liboobs is a lightweight library that provides a GObject based
+ interface to system-tools-backends. It's completely abstracted of the
+ communication and authentication details, making it easy for
+ applications to integrate with the system details.
+ .
+ This package contains the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Liboobs är ett lättviktsbibliotek som tillhandahåller ett GObject-baserat
+ gränssnitt till system-tools-backends. Det döljer helt detaljerna kring
+ kommunikation och autentisering, vilket gör det enkelt för program att
+ integrera systemfunktionerna.
+ .
+ Detta paket innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="457e8360b0972df03d44415eac4924df8f0db9f077d9515d8ef46f4ed339a453">
       <prop type="x-ddtp-package">libp11-3t64</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -17283,14 +17478,14 @@ kedjan.</seg>
         <seg>användarutrymmesbibliotek för Linuxkärnans Device Mapper</seg>
       </tuv>
     </tu>
-    <tu tuid="52dcf278d81ab80acc4c609b8e537c6d865a98b889db6d380d703662b0286b0a">
+    <tu tuid="9a9535296988152e83474a1d13b141b13694229927c84d5a4d0756fef2299e9a">
       <prop type="x-ddtp-package">docker.io</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Linux container runtime</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>körmiljö för Linux-containrar</seg>
+        <seg>Körmiljö för Linux-containrar</seg>
       </tuv>
     </tu>
     <tu tuid="c5fcdddc4fd25444b912fbcfa7ac40585da04d62a13467ef826d92f5bed9cf25">
@@ -19212,6 +19407,16 @@ kedjan.</seg>
         <seg>Naturlig sortering för Python 3</seg>
       </tuv>
     </tu>
+    <tu tuid="c298b1309bd8be2da196f0bdb1c58fd7153005f6c67b0c3fcd5ea4ac6f1224c6">
+      <prop type="x-ddtp-package">sngrep</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Ncurses SIP Messages flow viewer</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ncurses-visare för flöden av SIP-meddelanden</seg>
+      </tuv>
+    </tu>
     <tu tuid="538c37012f0af1facfa38e526a9d98903de4e63691e43d704724fd8034f4cf3d">
       <prop type="x-ddtp-package">nemo-fileroller</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -19838,6 +20043,33 @@ kedjan.</seg>
  som paketet installerar.</seg>
       </tuv>
     </tu>
+    <tu tuid="7a430b7651b12767c071f04ba7afb7a2f2c0c0f53ef862c62554d71a342bdd2b">
+      <prop type="x-ddtp-package">python3-numba</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Numba compiles native machine code instructions from Python programs at
+ runtime using the LLVM compiler infrastructure. It could be easily employed
+ by decorating individual computation intensive functions in the Python code.
+ Numba could significantly speed up the performance of computations, and
+ optionally supports compilation to run on GPU processors through Nvidia's
+ CUDA platform.
+ It integrates well with the Python scientific software stack, and
+ especially recognizes Numpy arrays.
+ .
+ This package contains the modules for Python 3.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Numba kompilerar Python-program till inbyggda maskinkodsinstruktioner vid
+ körning med hjälp av LLVM:s kompilatorinfrastruktur. Det kan enkelt användas
+ genom att dekorera enskilda beräkningsintensiva funktioner i Python-koden.
+ Numba kan avsevärt påskynda beräkningar och stöder dessutom valfri kompilering
+ för körning på GPU-processorer via Nvidias CUDA-plattform. Det integreras väl
+ med Pythons programvarustack för vetenskapliga beräkningar och känner särskilt
+ igen NumPy-arrayer.
+ .
+ Detta paket innehåller modulerna för Python 3.</seg>
+      </tuv>
+    </tu>
     <tu tuid="e7ca20e313d30107a88d43e3da56d3e2da3b4d14d15bdc501340356ab16a6a7f">
       <prop type="x-ddtp-package">libnumbertext-1.0-0</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -19930,6 +20162,16 @@ kedjan.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>ODBC-drivrutinshanterarbibliotek för Unix</seg>
+      </tuv>
+    </tu>
+    <tu tuid="fc2cf65a9289d30c638699de5b8464640bae5ce5bd57c60662a6ae1ae5d2aa24">
+      <prop type="x-ddtp-package">unixodbc-dev</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>ODBC libraries for Unix (development files)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>ODBC-bibliotek för Unix (utvecklingsfiler)</seg>
       </tuv>
     </tu>
     <tu tuid="b2b6a3cd3911c260bc65bab360839d1e5f25aa2529a8686eeea4737af99bbcb1">
@@ -20639,6 +20881,16 @@ kedjan.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>PAM-modul för kontroll av lösenordsstyrka</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4a0fda323de1d8f108897dc43d8682745e753502bb2264a505cf8d468da9b7da">
+      <prop type="x-ddtp-package">libacsccid1</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>PC/SC driver for ACS USB CCID smart card readers</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>PC/SC-drivrutin för ACS USB CCID-smartkortsläsare</seg>
       </tuv>
     </tu>
     <tu tuid="dd5725a09f8a94d4548f7492632ecaf2e0db9c7d979d327c23b9e7527a97aa63">
@@ -21860,6 +22112,30 @@ kedjan.</seg>
  inte är uppfyllt.</seg>
       </tuv>
     </tu>
+    <tu tuid="b95bbaf6ac0a87efb9a406de79c95e9bd810c546561d3c44e99e4abb887acbc5">
+      <prop type="x-ddtp-package">pdns-server</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>PowerDNS is a versatile nameserver which supports a large number
+ of different backends ranging from simple zonefiles to relational
+ databases and load balancing/failover algorithms.
+ PowerDNS tries to emphasize speed and security.
+ .
+ This is the authoritative nameserver that answers questions about
+ domains that it knows about. You also need at least one backend installed to
+ serve data.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> PowerDNS är en mångsidig namnserver som stöder ett stort antal olika bakändar,
+ från enkla zonfiler till relationsdatabaser och algoritmer för lastbalansering
+ och redundansväxling. PowerDNS strävar efter att betona hastighet och
+ säkerhet.
+ .
+ Detta är den auktoritativa namnservern som besvarar frågor om domäner som den
+ känner till. Du behöver också installera minst en bakände för att kunna
+ tillhandahålla data.</seg>
+      </tuv>
+    </tu>
     <tu tuid="daefb44adbeca32fbc601821fbe6a567353ad3ee17192cf614b93c5edf62b395">
       <prop type="x-ddtp-package">libqalculate-data</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -22002,6 +22278,54 @@ kedjan.</seg>
  Detta paket innehåller demonen och alla huvudmoduler som används för vanliga
  konfigurationer. För databascentrerad autentisering bör du installera det
  lämpliga föreslagna proftpd-mod-paketet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9e28aa2573e6dc97157740719ca0d8495a742f049cd80f38de862d6f43962e9c">
+      <prop type="x-ddtp-package">libproguard-java</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>ProGuard is a free Java class file shrinker, optimizer, and
+ obfuscator.  It can detect and remove unused classes, fields,
+ methods, and attributes. It can then optimize bytecode and remove
+ unused instructions. Finally, it can rename the remaining classes,
+ fields, and methods using short meaningless names. The resulting jars
+ are smaller and harder to reverse-engineer.
+ .
+ This package contains the Proguard Java library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> ProGuard är en fri förminskare, optimerare och obfuskerare för
+ Java-klassfiler. Det kan upptäcka och ta bort oanvända klasser, fält, metoder
+ och attribut. Det kan sedan optimera bytekod och ta bort oanvända
+ instruktioner. Slutligen kan det döpa om återstående klasser, fält och metoder
+ med korta, meningslösa namn. De resulterande jar-filerna är mindre och svårare
+ att analysera genom baklängeskonstruktion.
+ .
+ Detta paket innehåller ProGuards Java-bibliotek.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="27b993abbfc57e7924695f320b7f52938f8e7fe923b356a556e6038fd4e93e8d">
+      <prop type="x-ddtp-package">proguard-cli</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>ProGuard is a free Java class file shrinker, optimizer, and
+ obfuscator.  It can detect and remove unused classes, fields,
+ methods, and attributes. It can then optimize bytecode and remove
+ unused instructions. Finally, it can rename the remaining classes,
+ fields, and methods using short meaningless names. The resulting jars
+ are smaller and harder to reverse-engineer.
+ .
+ This package contains the Proguard command line tool.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> ProGuard är en fri förminskare, optimerare och obfuskerare för
+ Java-klassfiler. Det kan upptäcka och ta bort oanvända klasser, fält, metoder
+ och attribut. Det kan sedan optimera bytekod och ta bort oanvända
+ instruktioner. Slutligen kan det döpa om återstående klasser, fält och metoder
+ med korta, meningslösa namn. De resulterande jar-filerna är mindre och svårare
+ att analysera genom baklängeskonstruktion.
+ .
+ Detta paket innehåller ProGuards kommandoradsverktyg.</seg>
       </tuv>
     </tu>
     <tu tuid="b584e4fe0357124162cfeeccaddb07b24b69703d9fba93539e42b4c537a8b565">
@@ -22454,6 +22778,16 @@ kedjan.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>HTTP/2-ramkod i ren Python 3</seg>
+      </tuv>
+    </tu>
+    <tu tuid="665dd712ae8022cb794d5613de571b0386db636b88e0ad97bc7a12a91487c3e6">
+      <prop type="x-ddtp-package">nix-bin</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Purely functional package manager (binaries)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rent funktionell pakethanterare – binärfiler</seg>
       </tuv>
     </tu>
     <tu tuid="3ff183e1ab143e867f73667bd35eb729ace26aca834aa00f1e1668b9eea6a026">
@@ -24054,6 +24388,16 @@ kedjan.</seg>
         <seg>Qt 6 QML-modul för Qt Quick Templates</seg>
       </tuv>
     </tu>
+    <tu tuid="5ce52597b928a1a3d9d1fdcbd34bf2e939a1ba42f9fb149f7425cb74d69d8465">
+      <prop type="x-ddtp-package">qml6-module-qtquick-tooling</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt 6 Quick Tooling QML module</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Qt 6 Quick Tooling QML-modul</seg>
+      </tuv>
+    </tu>
     <tu tuid="6aa12c350274f6d3c0d5e3841e7258b1bce0e63a16035e8aaed8053bb0c32eee">
       <prop type="x-ddtp-package">libqt6quickwidgets6</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -24192,6 +24536,16 @@ kedjan.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Qt 6 QML-modul för WebChannel</seg>
+      </tuv>
+    </tu>
+    <tu tuid="32f971fcf6c3badf4728050a36bd0c15611bc04a619f41e3c265beecfa29ef17">
+      <prop type="x-ddtp-package">libqt6webchannelquick6</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt 6 WebChannel Quick library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Qt 6 WebChannel Snabbbibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="770eb65d4e5a37c883717e163f7c8eae3f4b049b4e23904c645ca949b2e378de">
@@ -24392,6 +24746,33 @@ Detta paket innehåller modulerna QtSvg och QtSvgWidgets i PyQt6.</seg>
  .
  Qt Assistant är ett verktyg för att visa nätdokumentation i Qt:s
  hjälpfilformat.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="af0b7944abc345c948fd1d32990b55cc98aff826c77a86510e553e3de717bb29">
+      <prop type="x-ddtp-package">libqt6webchannelquick6</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt WebChannel enables peer-to-peer communication between the host (QML/C++
+ application) and the client (HTML/JavaScript application). The transport
+ mechanism is supported out of the box by the two popular web engines, Qt
+ WebKit 2 and Qt WebEngine.
+ .
+ This package contains the Qt 6 WebChannel Quick library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Qt är ett plattformsoberoende C++-programramverk. Qts primära funktion är dess
+ rika uppsättning widgetar som tillhandahåller standardfunktioner för grafiska
+ gränssnitt.
+ .
+ Qt WebChannel möjliggör peer-to-peer-kommunikation mellan värddatorn
+ (QML/C++-applikationen) och klienten (HTML/JavaScript-applikationen).
+ Transportmekanismen stöds ut ur rutan av de två populära webbmotorerna Qt
+ WebKit 2 och Qt WebEngine.
+ .
+ Detta paket innehåller Qt 6 WebChannel Quick-biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="11fa06ab455984149290d7dd5cb173f2225acf9d4d01d4e5ad2d6defa40580d0">
@@ -24723,6 +25104,23 @@ Detta paket innehåller modulerna QtSvg och QtSvgWidgets i PyQt6.</seg>
  standardfunktioner för grafiska användargränssnitt (GUI).
  .
  Detta paket innehåller stödbiblioteket för Qt QML-modeller.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="cfe5e90766bc407ea8888200b46d05fb900dc0e45e39a0f71f3723f479b590e7">
+      <prop type="x-ddtp-package">qml6-module-qtquick-tooling</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt Quick Tooling QML module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Qt är ett plattformsoberoende C++-programramverk. Qts primära funktion är dess
+ rika uppsättning widgetar som tillhandahåller standardfunktioner för grafiska
+ gränssnitt.
+ .
+ Detta paket innehåller Qt Quick Tooling QML-modulen.</seg>
       </tuv>
     </tu>
     <tu tuid="06e2b8a30453591c32231ee8d401256bb655da7cb3e1a4e69634d56f517fcfed">
@@ -25150,6 +25548,16 @@ Observera att RELP är ett allmänt, utbyggbart loggningsprotokoll. Även om det
 Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="cc0591760a693dcb71dd42f4589d235bb6c3d7b8fe97831d5eeda2dbdab9126c">
+      <prop type="x-ddtp-package">python3-rfc3986-validator</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>RFC 3986 validator (Python library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>RFC 3986-validerare (Python-bibliotek)</seg>
+      </tuv>
+    </tu>
     <tu tuid="3cd6066e53ec0c394aca5fa02d4c8218328d1d07dcc9387dff59866c1a0b6b4d">
       <prop type="x-ddtp-package">rpcsvc-proto</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -25313,6 +25721,22 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>skapa kataloger rekursivt – Node.js-modul</seg>
+      </tuv>
+    </tu>
+    <tu tuid="956b914675f658eb29302b62cb419d0a83900e0e0d3bfc427031a17b48f9fb1d">
+      <prop type="x-ddtp-package">node-require-directory</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Recursively iterates over specified directory, require()'ing each file, and
+ returning a nested hash structure containing those modules.
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Går rekursivt igenom angiven katalog, läser in filerna med require() och
+ returnerar en nästlad hashstruktur som innehåller dessa moduler.
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
     <tu tuid="f5dbe83c0e9fe9561ba3d17c03c1275f2d524b84488a57b8d19da24481eda2ff">
@@ -26162,6 +26586,36 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>SOAP-bibliotek för Ruby</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d43f2fc1e844cf73e995668fd3961e95394bdc7d7803c7626bbe39c63c821f74">
+      <prop type="x-ddtp-package">libsql-abstract-perl</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>SQL::Abstract is a Perl module that allows developers to generate SQL from
+ Perl data strutures, inspired by DBIx::Abstract. The intent of this module
+ is to provide abstract SQL generation methods, allowing one to generate SQL
+ while retaining complete control over the statement handles.
+ .
+ There are many important differences between this module and DBIx::Abstract,
+ especially when it comes to WHERE clauses. Chief among these changes is a
+ new design to make it easier to generate SQL from Perl data structures and
+ hopefully more intuitive. The underlying idea is that this module does what
+ you mean, based on the data structures you provide it; the biggest advantage
+ is that you don't have to modify your code every time your data changes.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> SQL::Abstract är en Perl-modul som låter utvecklare skapa SQL från
+ Perl-datastrukturer, inspirerad av DBIx::Abstract. Syftet med modulen är att
+ tillhandahålla abstrakta metoder för att skapa SQL med fullständig kontroll
+ över satshandtagen.
+ .
+ Det finns många viktiga skillnader mellan denna modul och DBIx::Abstract,
+ särskilt när det gäller WHERE-satser. Den främsta förändringen är en ny
+ utformning som gör det enklare och förhoppningsvis mer intuitivt att skapa SQL
+ från Perl-datastrukturer. Grundidén är att modulen gör det du avser utifrån de
+ datastrukturer du ger den. Den största fördelen är att du inte behöver ändra
+ koden varje gång dina data ändras.</seg>
       </tuv>
     </tu>
     <tu tuid="980ecd09357f8158e0973b8458edef849d20dd47bcb8dac228e4694ed93fe6bb">
@@ -27459,6 +27913,18 @@ Detta paket innehåller det delade biblioteket.</seg>
  och ta bort dubbla citattecken samt korta av strängar till önskad längd.</seg>
       </tuv>
     </tu>
+    <tu tuid="df2137e8c04b18a7019d6e2f1a0308f8371b7f95d3d8b5fdc23eef7a464fbe03">
+      <prop type="x-ddtp-package">libstring-license-perl</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>String::License identifies license statements in a string
+ and serializes them in a normalized format.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> String::License identifierar licensmeddelanden i en sträng och serialiserar
+ dem i normaliserat format.</seg>
+      </tuv>
+    </tu>
     <tu tuid="b8ae843055351c5fa5a3ed6b311f9561895e204ced9cdbc92d547e60d81147f4">
       <prop type="x-ddtp-package">dh-strip-nondeterminism</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -27878,6 +28344,57 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Synaptics-styrprogram för styrplattor till X.Org-servern</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5e0680f05b2141b834ed5c0cf63f0c7a523a22a33dd2e0f381aa791ac605bd7f">
+      <prop type="x-ddtp-package">syncthingtray</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Syncthing Tray is a user-friendly frontend for Syncthing.  The tray applet
+ contains a dashboard and remote controls for Syncthing.
+ .
+ This package makes Syncthing easier to use because it provides desktop
+ integration; The familiarity of a desktop interface makes it easier to
+ add shared folders and remote nodes, as well as to associate them with
+ each other.  It also provides quick access to the Device ID QR code so
+ that phones can be more easily added to the mesh network.
+ .
+ Syncthing Tray is also typically used to enable, monitor, and control the
+ Syncthing systemd service.  Finally, a program called "syncthingctl" is
+ provided as an additional remote control; it may be useful in scripts.
+ .
+ Syncthing is an application for decentralised file synchronisation and p2p
+ folder sharing.  It is an alternative solution to Dropbox, Google Drive,
+ and WebDav.  Syncthing also fulfills (or exceeds) the requirements for
+ file synchronisation that users of iCloud, ownCloud, or Nextcloud expect.
+ .
+ This package contains the tray applet, and syncthingctl.  Users of KDE
+ Plasma will benefit from superior integration as well as addition features
+ provided in the "syncthingtray-kde-plasma" package.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Syncthing Tray är ett användarvänligt gränssnitt för Syncthing.
+ Panelminiprogrammet innehåller en statusöversikt och fjärrreglage för
+ Syncthing.
+ .
+ Detta paket gör Syncthing enklare att använda genom skrivbordsintegrering. Ett
+ välbekant skrivbordsgränssnitt gör det enklare att lägga till delade mappar
+ och fjärrnoder och koppla samman dem. Det ger också snabb åtkomst till
+ enhetens ID som QR-kod så att telefoner enklare kan läggas till i nätverket.
+ .
+ Syncthing Tray används också vanligtvis för att aktivera, övervaka och styra
+ Syncthings systemd-tjänst. Dessutom tillhandahålls ett program som heter
+ ”syncthingctl” som ytterligare fjärrkontroll och som kan vara användbart i
+ skript.
+ .
+ Syncthing är ett program för decentraliserad filsynkronisering och fildelning
+ mellan jämbördiga noder. Det är ett alternativ till Dropbox, Google Drive och
+ WebDAV. Syncthing uppfyller också, eller överträffar, de krav på
+ filsynkronisering som användare av iCloud, ownCloud eller Nextcloud ställer.
+ .
+ Detta paket innehåller panelminiprogrammet och syncthingctl. Användare av KDE
+ Plasma får bättre integrering och ytterligare funktioner genom paketet
+ ”syncthingtray-kde-plasma”.</seg>
       </tuv>
     </tu>
     <tu tuid="b3e12bebcde8ff68aca7e634ac4e3cc36eba98ae4d5878fdd08e2fd44d54dd6d">
@@ -31447,6 +31964,24 @@ Detta paket innehåller det delade biblioteket.</seg>
  README.Debian för detaljer.</seg>
       </tuv>
     </tu>
+    <tu tuid="67f6626617257f8ce076503625d1cc591ef82c5ee3d7ff4888a06d86a98ee6ae">
+      <prop type="x-ddtp-package">node-isexe</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This Node.js module allows ones to check if a given file is executable,
+ using promise is available and checking PATHEXT environment
+ variable on windows.
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Denna Node.js-modul låter dig kontrollera om en angiven fil är körbar. Den
+ använder Promise om det är tillgängligt och kontrollerar miljövariabeln
+ PATHEXT i Windows.
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
+      </tuv>
+    </tu>
     <tu tuid="2d682163d69c6d298a372d8cfe367d14697f494d0e73461361ba26fa9b2db428">
       <prop type="x-ddtp-package">python3-kerberos</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -32051,6 +32586,24 @@ Detta paket innehåller det delade biblioteket.</seg>
  tillägg.</seg>
       </tuv>
     </tu>
+    <tu tuid="cb03bef90a0f790164a8ae0da150f3fa8a96a1a08ef001929d078f33bdc8e339">
+      <prop type="x-ddtp-package">python3-sklearn-lib</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This is an add-on package for python-sklearn. It provides
+ low-level implementations and custom Python bindings for the LIBSVM
+ library.
+ .
+ This package contains the Python 3 version.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta är ett tilläggspaket för python-sklearn. Det tillhandahåller
+ lågnivåimplementationer och anpassade Python-bindningar för
+ LIBSVM-biblioteket.
+ .
+ Detta paket innehåller Python 3-versionen.</seg>
+      </tuv>
+    </tu>
     <tu tuid="06ce550c3be7309432b4bd2fe9882807e269db02344f56d697a0a4250eaf11f1">
       <prop type="x-ddtp-package">gnome-sudoku</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -32602,6 +33155,28 @@ Detta paket innehåller det delade biblioteket.</seg>
  Detta paket ingår i modulen för PIM-bibliotek i KDE:s utvecklingsplattform.</seg>
       </tuv>
     </tu>
+    <tu tuid="f5bec403fe2158138d52eacd10856968d61fcb2267ff555c14d55b379f4b416c">
+      <prop type="x-ddtp-package">libacsccid1</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This library provides a PC/SC IFD handler implementation for the ACS USB smart
+ card readers compliant to the CCID protocol.
+ .
+ This package is needed to communicate with the ACS CCID smartcard readers
+ through the PC/SC Lite resource manager (pcscd).
+ .
+ See README for a list of supported readers.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta bibliotek tillhandahåller en implementation av en PC/SC IFD-hanterare
+ för ACS USB-smartkortsläsare som följer CCID-protokollet.
+ .
+ Detta paket behövs för att kommunicera med ACS CCID-smartkortsläsarna via
+ resurshanteraren PC/SC Lite (pcscd).
+ .
+ Se README för en lista över läsare som stöds.</seg>
+      </tuv>
+    </tu>
     <tu tuid="344b92928d3225f3417c61d07c4c5eb3c2c3e8b705d42d9c43174f47e6ffc093">
       <prop type="x-ddtp-package">libdbusmenu-qt5-2</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -32885,6 +33460,22 @@ Detta paket innehåller det delade biblioteket.</seg>
  till HTTP/2-ramar.
  .
  Detta är Python 3-versionen av paketet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="6855dcae196810cc00374525b4fc6d019e0a4bc8aa7c2afbb82ed57c767e5b94">
+      <prop type="x-ddtp-package">node-decamelize</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This module converts a camelized string into a lowercased one with a
+ custom separator. For example: unicornRainbow → unicorn_rainbow
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Denna modul konverterar en camelCase-sträng till gemener med en egen
+ avgränsare. Till exempel unicornRainbow → unicorn_rainbow
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
     <tu tuid="677c0167e468bf08468fa9a7eea9ddba584eaf45e2e4f5227591bcfed7ce83d4">
@@ -33294,6 +33885,18 @@ Detta paket innehåller det delade biblioteket.</seg>
  /usr/share/icons/hicolor. Ikonernas namn följer i stora drag namnen i Adwaita.</seg>
       </tuv>
     </tu>
+    <tu tuid="51efb447a23c6919d82780cd22542b3e5c2816a7d59df467b515e0b35d4201b6">
+      <prop type="x-ddtp-package">aspell-pt-br</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This package contains all the required files to add support for the
+ Brazilian Portuguese language to the GNU Aspell spell checker.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller alla filer som krävs för att lägga till stöd för
+ brasiliansk portugisiska i stavningskontrollen GNU Aspell.</seg>
+      </tuv>
+    </tu>
     <tu tuid="c6fe0563645d757da1f46218b5556f0ea89bfcf9ee0bb4792c02d8f4c2673d11">
       <prop type="x-ddtp-package">python3-smbc</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -33572,6 +34175,20 @@ Detta paket innehåller det delade biblioteket.</seg>
  .
  bzip2:s arkivformat (.bz2) är inte kompatibelt med formatet för föregångaren
  bzip (.bz).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9386ce81f213d81beaf1629cac30240ca765f63385c2c2125adde9656f142274">
+      <prop type="x-ddtp-package">amule-common</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This package contains localization files, webserver templates and GUI skins
+ for aMule. You probably don't want to install this package alone, but amule,
+ amule-daemon or amule-utils-gui instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller översättningsfiler, webbservermallar och grafiska teman
+ (GUI) för aMule. Du vill förmodligen inte installera enbart detta paket utan i
+ stället amule, amule-daemon eller amule-utils-gui.</seg>
       </tuv>
     </tu>
     <tu tuid="beff3efee843425124f73eac9f5ab31f8c7fee56bb5e37e4a1879332ff24f213">
@@ -34781,6 +35398,19 @@ fördelar jämfört med Xlib.
  .
  Programmen xbiff, xcalc, xconsole, xedit och xman använder bitmappsbilder som
  tillhandahålls av paketet xbitmaps.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9f8fbe8c6146b6729db1f308408132951b5f4b781c2c4a3e28e36ecc29346e2f">
+      <prop type="x-ddtp-package">python3-rfc3986-validator</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>This package provides a validator for URIs to determine whether they
+ conform to the Internet Engineering Task Force (IETF) specification
+ (RFC 3986).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket tillhandahåller en validerare för URI:er som avgör om de följer
+ specifikationen från Internet Engineering Task Force (IETF), RFC 3986.</seg>
       </tuv>
     </tu>
     <tu tuid="e571e63c21fc568ee019411332ada4e203ede5486fbb936ca44ef1cc70c78438">
@@ -36083,6 +36713,28 @@ fördelar jämfört med Xlib.
  Perls XSUB. Implementationen försöker efterlikna systemets inbyggda
  libc-funktioner så att den som känner till syslog.h genast kan använda
  modulen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a05c8b69bd976daf7c9181fc87833da1dd4283d8dfcc6dc70120df3c480e0718">
+      <prop type="x-ddtp-package">unixodbc-dev</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>UnixODBC is an implementation of the Open Database Connectivity standard,
+ a database abstraction layer that allows applications to be used with
+ many different relational databases by way of a single library.
+ .
+ This package contains the development files (headers and libraries) for
+ unixODBC, which can be used to develop and/or compile C-language applications
+ using ODBC.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> UnixODBC är en implementation av standarden Open Database Connectivity, ett
+ abstraktionslager för databaser som låter program använda många olika
+ relationsdatabaser via ett enda bibliotek.
+ .
+ Detta paket innehåller utvecklingsfilerna (huvudfiler och bibliotek) för
+ unixODBC, som kan användas för att utveckla och/eller kompilera C-program som
+ använder ODBC.</seg>
       </tuv>
     </tu>
     <tu tuid="77a2d017611ce59f1ade3fd294ce3adbd63d8a57b716e752a945ed4863a4e5cd">
@@ -38240,6 +38892,54 @@ fördelar jämfört med Xlib.
  och Load är kompatibla med Perl-modulen YAML (se libyaml-perl).</seg>
       </tuv>
     </tu>
+    <tu tuid="1eb650e04841412cac9bab555366777196bb92fc8a95e057ed0326365b7fbfd8">
+      <prop type="x-ddtp-package">node-yargs-parser</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Yargs helps you build interactive command line tools by parsing arguments
+ and generating an elegant user interface.
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Yargs hjälper dig att bygga interaktiva kommandoradsverktyg genom att tolka
+ argument och skapa ett elegant användargränssnitt.
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="21bea57d2bb7a0eb32dd3772ae02c5eb86c8a9148a07e29b07fa7db0fe92d1ba">
+      <prop type="x-ddtp-package">node-yargs</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Yargs helps you build interactive command line tools by parsing arguments and
+ generating an elegant user interface.
+ .
+ Yargs gives you:
+  * commands and (grouped) options (like module run -n --force),
+  * a dynamically generated help menu based on your arguments,
+  * bash-completion shortcuts for commands and options.
+ .
+ With yargs, ye be havin' a map that leads straight to yer treasure! Treasure
+ of course, being a simple option hash.
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Yargs hjälper dig att bygga interaktiva kommandoradsverktyg genom att tolka
+ argument och skapa ett elegant användargränssnitt.
+ .
+ Med Yargs får du
+ * kommandon och grupperade alternativ (som module run -n --force),
+ * en dynamiskt skapad hjälpmeny baserad på dina argument,
+ * genvägar för automatisk komplettering av kommandon och alternativ i Bash.
+ .
+ Med yargs har du en karta som leder raka vägen till din skatt! Skatten är
+ förstås en enkel alternativhash.
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
+      </tuv>
+    </tu>
     <tu tuid="61e7273348160ff19ae9a5cfaad474e10b0991b4b38abeb355a22a1982b0ffef">
       <prop type="x-ddtp-package">libyajl2</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -39392,6 +40092,16 @@ fördelar jämfört med Xlib.
         <seg>XML-verktyg för kommandoraden</seg>
       </tuv>
     </tu>
+    <tu tuid="6bff4344a57ce228e799d9a76da7bcc7e1617784de0596d77b45dea0a61e7889">
+      <prop type="x-ddtp-package">node-yargs</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>command line parser for nodejs</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kommandoradstolk för Node.js</seg>
+      </tuv>
+    </tu>
     <tu tuid="412fc1de5434df776700013077cec580fd6437010f72ad67efbe75fcc73b303b">
       <prop type="x-ddtp-package">smbclient</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -39470,6 +40180,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>gemensamma filer för officiella GNOME Shell-tillägg</seg>
+      </tuv>
+    </tu>
+    <tu tuid="406ace3ac010a71b42b8ec4b239e0ce801a7326e7bc783845f086bab6ee5d3b1">
+      <prop type="x-ddtp-package">amule-common</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>common files for the rest of aMule packages</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>gemensamma filer för övriga aMule-paket</seg>
       </tuv>
     </tu>
     <tu tuid="f49ce218e2baa26edf3e3bcd772cc03daeda0931c7cf411c00d2bd87afc818fb">
@@ -39663,6 +40383,16 @@ fördelar jämfört med Xlib.
         <seg>konvention och ramverk för moduler med samlingar av reguljära uttryck</seg>
       </tuv>
     </tu>
+    <tu tuid="70c58f7984d0fcd543ca5503f194b730967d3f3ff8285bde7223d49eeb9edf8f">
+      <prop type="x-ddtp-package">node-decamelize</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>convert a camelized string into a lowercased one with a custom separator</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Konvertera en camelCase-sträng till gemener med egen avgränsare</seg>
+      </tuv>
+    </tu>
     <tu tuid="7d79ca052364de28562113dad17a4c219093955ae1a2698d0290756225f349a8">
       <prop type="x-ddtp-package">liblqr-1-0</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -39781,6 +40511,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>kryptografibibliotek för EAC version 2 (delat bibliotek)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="85973377dde815415c3d9554b5c063161f8d71c9a4127e4c446091b64fe85f8a">
+      <prop type="x-ddtp-package">python3-hid</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>cython3 interface to hidapi</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Cython 3-gränssnitt till hidapi</seg>
       </tuv>
     </tu>
     <tu tuid="79cabd8d3b6d7ca4a357f1c4697f0e8c8648d6fc8866122a8b4e9bb334753fa1">
@@ -39913,6 +40653,16 @@ fördelar jämfört med Xlib.
         <seg>tar bort onödiga filer från systemet</seg>
       </tuv>
     </tu>
+    <tu tuid="2c8b99c9ca8da8709ec4dc28c0b0231603b4bf267bbd1f0bd4256954ed557a76">
+      <prop type="x-ddtp-package">syncthingtray</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>desktop integration for Syncthing</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skrivbordsintegrering för Syncthing</seg>
+      </tuv>
+    </tu>
     <tu tuid="ad42522dba2e295de89ada8120dead18dbbef423199cf9002d7a8bcff924af92">
       <prop type="x-ddtp-package">python3-notify2</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -39921,6 +40671,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>API för skrivbordsaviseringar i Python 3</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c296d6d8ce4dde62d742d57c6b25f98e5ca668f35b0feec624d88356cc7f8249">
+      <prop type="x-ddtp-package">libstring-license-perl</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>detect source code license statements in a text string</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>identifiera licensmeddelanden i källkod i en textsträng</seg>
       </tuv>
     </tu>
     <tu tuid="2f1ab1f5ae4eef80607c1bfb2056addd6a4a59ace4fdfa4d185b16feaa4b9acc">
@@ -40346,6 +41106,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>Utbyggbart öppet standardformat för ljud- och videobehållare (delat bibliotek)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="754c41b2e1a5b3354b693a370031c768ddef50c5aaf7278b447073f937421fbc">
+      <prop type="x-ddtp-package">pdns-server</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>extremely powerful and versatile nameserver</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kraftfull och mångsidig namnserver</seg>
       </tuv>
     </tu>
     <tu tuid="e21d4f1f044a7f1c616996001910b7759b2461ff0115c9744dfc02b47c351fb9">
@@ -41389,6 +42159,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek för hantering av inmatningsenheter och händelser – udev-undantag</seg>
+      </tuv>
+    </tu>
+    <tu tuid="44acb29d0596a0c31c8fac29f4fed8fc8cfa6a0e58b6806e0b068103634d7ff4">
+      <prop type="x-ddtp-package">node-get-caller-file</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>inspects the v8 stack trace</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Undersöker v8:s anropsstack</seg>
       </tuv>
     </tu>
     <tu tuid="56d56984317bca5660d6dadb75a55f96bf51e26492137b25b1d32969d7b6da32">
@@ -44137,6 +44917,16 @@ fördelar jämfört med Xlib.
         <seg>lättviktigt kryptografi- och SSL/TLS-bibliotek – kryptografibibliotek</seg>
       </tuv>
     </tu>
+    <tu tuid="5c47ccbfd38e6294cfc5b90dff580637bf27942bb099e0abef9f9a439be90de9">
+      <prop type="x-ddtp-package">libmbedtls21</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>lightweight crypto and SSL/TLS library - tls library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>SSL/TLS-delbibliotek i ett lättviktigt kryptografibibliotek</seg>
+      </tuv>
+    </tu>
     <tu tuid="ba37a3c891f7d179ca620e8e1139c661754dd19be183bbbeba002f530c2249ef">
       <prop type="x-ddtp-package">node-chownr</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -44248,6 +45038,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>lågnivåkomponenter för Python distutils2/packaging</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b0856aa2dcee79c396a2c34365115224855adaf2b667e08fe5ec0b67349a2959">
+      <prop type="x-ddtp-package">python3-sklearn-lib</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>low-level implementations and bindings for scikit-learn - Python 3</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lågnivåimplementationer och bindningar för scikit-learn – Python 3</seg>
       </tuv>
     </tu>
     <tu tuid="291d1ed474a2aae7ebc3256183a3f7477951ddb4ec15820789fc4aa531d69ca3">
@@ -44430,6 +45230,26 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>metadatabas och indexerare (övergångspaket)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ab45ffd7c8247ab4dacaeabef83109d34dabfc63c237a5d958c5bbbda1021a60">
+      <prop type="x-ddtp-package">node-yargs-parser</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>mighty option parser used by yargs</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kraftfull alternativtolk som används av yargs</seg>
+      </tuv>
+    </tu>
+    <tu tuid="509852a2b4ef219e50572bd16946c25e9d650edff79ff69d3ec628db05df8f2e">
+      <prop type="x-ddtp-package">node-isexe</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>minimal module to check if a file is executable</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Minimal modul för att kontrollera om en fil är körbar</seg>
       </tuv>
     </tu>
     <tu tuid="024ac13625e2c480db7e36fd79cd368d74d8ffa6e89e4fb28a8b613e10aaf6b8">
@@ -44873,6 +45693,16 @@ fördelar jämfört med Xlib.
         <seg>Modul för att skapa DateTime-parsrar</seg>
       </tuv>
     </tu>
+    <tu tuid="653a5cbe1e684b4eae964ce2bb6078d5bdc10334e530695e710851f01949b220">
+      <prop type="x-ddtp-package">libsql-abstract-perl</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>module to generate SQL from Perl data structures</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>modul för att skapa SQL från Perl-datastrukturer</seg>
+      </tuv>
+    </tu>
     <tu tuid="9c2dafa8e30fcef94d54a4f50df093c27527ead63364ddf6ea5fbab6f784519a">
       <prop type="x-ddtp-package">libdevel-overloadinfo-perl</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -45095,6 +45925,16 @@ fördelar jämfört med Xlib.
  kompileringscykel. Det innebär att funktioner som anropas i själva paketet
  fortfarande kan nås via sina namn, men de visas inte som metoder i din klass
  eller dess instanser.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="eeb92a842765f45050b6eb7dd5d539dad238d0bec8f6f3cc7a003cd7690c51ce">
+      <prop type="x-ddtp-package">python3-numba</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>native machine code compiler for Python 3</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kompilator för inbyggd maskinkod för Python 3</seg>
       </tuv>
     </tu>
     <tu tuid="148f17ccc43190f7b271c576c2833df69cd52a670ae13e76cec9034f56ae3f93">
@@ -46388,6 +47228,16 @@ fördelar jämfört med Xlib.
         <seg>representation av textbaserade upphovsrättsmeddelanden</seg>
       </tuv>
     </tu>
+    <tu tuid="f5a7ef85440883d8ae7e7142736fd6969a6b38373469efbda46b898e491eb59f">
+      <prop type="x-ddtp-package">node-require-directory</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>require all files in a directory</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Läs in alla filer i en katalog med require</seg>
+      </tuv>
+    </tu>
     <tu tuid="c73b02a62752dbe65ccbdf194183a07900c3b36c03868b57421a912fc661e3ba">
       <prop type="x-ddtp-package">kio</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -47065,6 +47915,25 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>litet bibliotek för uppspelning av systemljud (gir-bindningar)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="916c4264472b862e5837b5342b8d58192cdc3df7cc532c9b5871cce06d0a3524">
+      <prop type="x-ddtp-package">sngrep</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>sngrep displays SIP Messages grouped by Call-Id into flow
+ diagrams. It can be used as an offline pcap viewer or online
+ capture using libpcap functions.
+ .
+ It supports SIP UDP and TCP transports (when each message is
+ delivered in one packet).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> sngrep visar SIP-meddelanden grupperade efter Call-Id i flödesdiagram. Det kan
+ användas för att visa pcap-filer i efterhand eller för direkt infångning med
+ libpcap-funktioner.
+ .
+ Det stöder SIP över UDP och TCP när varje meddelande levereras i ett paket.</seg>
       </tuv>
     </tu>
     <tu tuid="56c3ce9e5f9e65480ad639bba82f08a2deee19440a661c70c46f6e3e99e61b12">
