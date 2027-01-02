@@ -52,6 +52,32 @@
   och rektanglar.</seg>
       </tuv>
     </tu>
+    <tu tuid="47bbef1019c4c5928a2de2e67fa293c534d334ed94f32448826fbf854a94290b">
+      <prop type="x-ddtp-package">libnotify4</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> A library that sends desktop notifications to a notification daemon, as
+ defined in the Desktop Notifications spec. These notifications can be
+ used to inform the user about an event or display some form of
+ information without getting in the user's way.
+ .
+ This package contains the shared library. To actually display the
+ notifications, you need to install the package notification-daemon or
+ any other desktop environment implementing the FreeDesktop notification
+ daemon specification.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>   Ett bibliotek som skickar skrivbordsaviseringar till en aviseringsdemon
+   enligt specifikationen Desktop Notifications. Aviseringarna kan användas för att
+   informera användaren om en händelse eller visa information utan att vara i vägen.
+   .
+   Det här paketet innehåller det delade biblioteket. För att faktiskt visa
+   aviseringarna behöver du installera paketet notification-daemon eller någon
+   annan skrivbordsmiljö som implementerar freedesktop.orgs specifikation för
+   aviseringsdemonen.</seg>
+      </tuv>
+    </tu>
     <tu tuid="83585b636e0ec776804ddaa80e4dc1127f59704c33f3cd29cd4a02b89d2912b3">
       <prop type="x-ddtp-package">libatasmart4</prop>
       <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
@@ -3014,6 +3040,27 @@
   förbereda och konfigurera modemen och upprätta anslutningar med dem.</seg>
       </tuv>
     </tu>
+    <tu tuid="92c86b5def7f945d88335287355022ed36b2cf44634f5a7c7ca555e861908f69">
+      <prop type="x-ddtp-package">libnvme1t64</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> NVM Express (NVMe) is a interface specification for accessing non-volatile
+ storage media, typically modern solid state drives (SSDs) through PCI Express
+ (PCIe). libnvme provides library functions for accessing and managing NVMe
+ devices.
+ .
+ This package contains the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>   NVM Express (NVMe) är en gränssnittsspecifikation för åtkomst till
+   icke-flyktiga lagringsmedier, vanligen moderna halvledarbaserade diskar (SSD:er)
+   via PCI Express (PCIe). libnvme tillhandahåller biblioteksfunktioner för
+   åtkomst till och hantering av NVMe-enheter.
+   .
+   Det här paketet innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="ab9ef8172c25fdf28b146f477d97862ef0c5714baf2da193d2722f64fbed9531">
       <prop type="x-ddtp-package">libhogweed6t64</prop>
       <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
@@ -3743,6 +3790,41 @@
   i domäner av Active Directory- eller NT4-typ.
   .
   Det här paketet innehåller de delade biblioteken.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e26038d36401e79e1bb34e143e36bb760e5a0ef04bb5ecce83e331a6301d9913">
+      <prop type="x-ddtp-package">usb-modeswitch-data</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> Several new USB devices have their proprietary Windows drivers onboard,
+ especially WAN dongles. When plugged in for the first time, they act
+ like a flash storage and start installing the driver from there. If
+ the driver is already installed, the storage device vanishes and
+ a new device, such as an USB modem, shows up. This is called the
+ "ZeroCD" feature.
+ .
+ On Debian, this is not needed, since the driver is included as a
+ Linux kernel module, such as "usbserial". However, the device still
+ shows up as "usb-storage" by default. usb-modeswitch solves that
+ issue by sending the command which actually performs the switching
+ of the device from "usb-storage" to "usbserial".
+ .
+ This package contains the commands data needed for usb-modeswitch.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>   Flera nya USB-enheter, särskilt WAN-donglar, har proprietära Windows-drivrutiner
+   inbyggda. När de ansluts första gången fungerar de som flashminnen och startar
+   installationen av drivrutinen därifrån. Om drivrutinen redan är installerad
+   försvinner lagringsenheten och en ny enhet, till exempel ett USB-modem, visas.
+   Det kallas funktionen "ZeroCD".
+   .
+   I Debian behövs detta inte eftersom drivrutinen ingår som en Linux-kärnmodul,
+   till exempel "usbserial". Enheten visas dock som standard fortfarande som
+   "usb-storage". usb-modeswitch löser problemet genom att skicka kommandot som
+   växlar enheten från "usb-storage" till "usbserial".
+   .
+   Det här paketet innehåller de kommandodata som usb-modeswitch behöver.</seg>
       </tuv>
     </tu>
     <tu tuid="4df820e404a96f76b58fd50daca7623929637c35dbaccf5216603cdaaf6fa12c">
@@ -6790,6 +6872,18 @@
   Pixbuf-biblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="f63f67180f323b6d9f61074d724d20c2ba6aa3b23a75b70bc864bdb4fb16e9f6">
+      <prop type="x-ddtp-package">at-spi2-common</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the common resource files of GNOME Accessibility.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>   Det här paketet innehåller de gemensamma resursfilerna för GNOME:s
+   tillgänglighetsstöd.</seg>
+      </tuv>
+    </tu>
     <tu tuid="73c1c44dea28b86eba51559bfde5bd11024088714ef4243c3988f4ee959453f7">
       <prop type="x-ddtp-package">at-spi2-core</prop>
       <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
@@ -8476,6 +8570,23 @@
   .
   Det här paketet innehåller biblioteket som implementerar serversidan av
   Wayland-protokollet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5e3bc232b820d807886635dc1d33e476fc5afe482238795b97cab9af0a3f3db9">
+      <prop type="x-ddtp-package">whiptail</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> Whiptail is a "dialog" replacement using newt instead of ncurses. It
+ provides a method of displaying several different types of dialog boxes
+ from shell scripts. This allows a developer of a script to interact with
+ the user in a much friendlier manner.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>   Whiptail är ett ersättningsprogram för "dialog" och använder newt
+   i stället för ncurses. Programmet kan visa flera olika typer av
+   dialogrutor från skalskript. Detta gör att den som utvecklar ett
+   skalskript kan interagera med användaren på ett mycket vänligare sätt.</seg>
       </tuv>
     </tu>
     <tu tuid="bfb2a461d87ec5416a07cc867503cf51bd49a805203bbcff8482a7457069633d">
@@ -10655,6 +10766,17 @@
         <seg>gränssnitt för hjälpmedelsteknik (D-Bus-kärna)</seg>
       </tuv>
     </tu>
+    <tu tuid="d97128661964ff1733da523dae36d88386e8330604c7d352118aa24baa845667">
+      <prop type="x-ddtp-package">at-spi2-common</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Assistive Technology Service Provider Interface (common files)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gränssnitt för tjänsteleverantörer inom hjälpmedelsteknik (gemensamma filer)</seg>
+      </tuv>
+    </tu>
     <tu tuid="593c27fbb1a1c0a4268d689da23b9a702c31087af1584bab423382ec401004f7">
       <prop type="x-ddtp-package">libatspi2.0-0t64</prop>
       <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
@@ -11060,6 +11182,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Debians mailcap-system och stödprogram</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8765b3268e8de73224016558d64798ca2614b9bc5bc432a22821ecaca1ddbcb4">
+      <prop type="x-ddtp-package">whiptail</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Displays user-friendly dialog boxes from shell scripts</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Visar användarvänliga dialogrutor från skalskript</seg>
       </tuv>
     </tu>
     <tu tuid="6f66e494668446efe18f1098fa4bc641ffa8ef1b5d285cf81b32379c1a70166f">
@@ -12336,6 +12469,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>NSS-modul för namnupplösning med Multicast DNS</seg>
+      </tuv>
+    </tu>
+    <tu tuid="fc316a2367b732de0f9a3e2efba85d8f5dbbaabd8325e1ab97a35c6fbabf39f6">
+      <prop type="x-ddtp-package">libnvme1t64</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>NVMe management library (library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för NVMe-hantering (delat bibliotek)</seg>
       </tuv>
     </tu>
     <tu tuid="00af842daad1f7d6637ecac7c06a664fd25d6e25788fc1edf1dfe0d986e44f47">
@@ -14780,6 +14924,17 @@
         <seg>diverse systemverktyg</seg>
       </tuv>
     </tu>
+    <tu tuid="7077119eac28eb07d83a59e7a8b7257fc4021f31381e8d420873e7980bb1fcbf">
+      <prop type="x-ddtp-package">usb-modeswitch-data</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>mode switching data for usb-modeswitch</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>lägesväxlingsdata för usb-modeswitch</seg>
+      </tuv>
+    </tu>
     <tu tuid="dcf3d0e1df4440aec09fc6f5dd32dc4c524ca5d277b4bc2bdfcf19cbdd8a49d9">
       <prop type="x-ddtp-package">wireplumber</prop>
       <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
@@ -15009,6 +15164,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Säker skalserver (SSH) för säker åtkomst från fjärrdatorer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5f006608581459ede8fd11619aa1a1a032fdc9a3ba498b2426b7ace075e67cfa">
+      <prop type="x-ddtp-package">libnotify4</prop>
+      <prop type="x-ddtp-release-sha256">aa30677b74fcabf37802a6be16bacf22febfac56755198cbb15d48648d5f2c7a</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>sends desktop notifications to a notification daemon</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>skickar skrivbordsaviseringar till en aviseringsdemon</seg>
       </tuv>
     </tu>
     <tu tuid="ff6ad63088b02e09fc4fea8d00547b7e67c9b062fa85e51f8cbd87793c5fa8ed">
