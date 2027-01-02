@@ -1391,6 +1391,27 @@
   det på egen risk.</seg>
       </tuv>
     </tu>
+    <tu tuid="5726fdb4f432f0517db155fe72ffd74cde34d0b7db148e4afbbc16b21e131818">
+      <prop type="x-ddtp-package">libparted2t64</prop>
+      <prop type="x-ddtp-release-sha256">81bfd58631635491e37cfd203e465d91924be54576c0d5702283aed5a2ff9f31</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> GNU Parted is a program that allows you to create, destroy, resize,
+ move, and copy disk partitions. This is useful for creating space
+ for new operating systems, reorganizing disk usage, and copying data
+ to new hard disks.
+ .
+ This package contains the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  GNU Parted är ett program som låter dig skapa, förstöra, ändra storlek på,
+  flytta och kopiera diskpartitioner. Det är användbart för att frigöra utrymme
+  för nya operativsystem, organisera om diskanvändningen och kopiera data till
+  nya hårddiskar.
+  .
+  Det här paketet innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="3a92d464eef7e128af5fc8ac616fe9f1701bb5dd04c541f633a16e2386a74beb">
       <prop type="x-ddtp-package">bc</prop>
       <prop type="x-ddtp-release-sha256">81bfd58631635491e37cfd203e465d91924be54576c0d5702283aed5a2ff9f31</prop>
@@ -7040,6 +7061,33 @@
     maskinläsbara protokollbeskrivningar</seg>
       </tuv>
     </tu>
+    <tu tuid="d2feecab95afb2726322466642ccccd808810e40bdc4f508352e50d306308a0f">
+      <prop type="x-ddtp-package">libxcb-util1</prop>
+      <prop type="x-ddtp-release-sha256">81bfd58631635491e37cfd203e465d91924be54576c0d5702283aed5a2ff9f31</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the library files needed to run software using
+ libxcb-util.
+ .
+ The xcb-util module provides a number of libraries which sit on top of
+ libxcb, the core X protocol library, and some of the extension
+ libraries. These experimental libraries provide convenience functions
+ and interfaces which make the raw X protocol more usable. Some of the
+ libraries also provide client-side code which is not strictly part of
+ the X protocol but which have traditionally been provided by Xlib.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Det här paketet innehåller biblioteksfilerna som behövs för att köra program
+  som använder libxcb-util.
+  .
+  Modulen xcb-util tillhandahåller ett antal bibliotek som bygger på libxcb,
+  kärnbiblioteket för X-protokollet, och några av tilläggsbiblioteken. Dessa
+  experimentella bibliotek ger hjälpfunktioner och gränssnitt som gör det
+  grundläggande X-protokollet lättare att använda. Vissa av biblioteken
+  innehåller också klientkod som formellt ligger utanför X-protokollet men som
+  traditionellt har tillhandahållits av Xlib.</seg>
+      </tuv>
+    </tu>
     <tu tuid="7f13ba08334aa8f252509941d4838ca4631d8f4f184dcfde39acad1723f931bb">
       <prop type="x-ddtp-package">libxcb-xfixes0</prop>
       <prop type="x-ddtp-release-sha256">81bfd58631635491e37cfd203e465d91924be54576c0d5702283aed5a2ff9f31</prop>
@@ -7062,6 +7110,43 @@
       <tuv xml:lang="sv">
         <seg>  Det här paketet innehåller biblioteksfilerna som behövs för att köra program
   som använder libxcb-xfixes, tillägget xfixes till X C Binding.
+  .
+  XCB-biblioteket tillhandahåller ett gränssnitt till protokollet för X Window
+  System och är avsett att ersätta Xlib-gränssnittet. XCB har flera fördelar
+  jämfört med Xlib:
+  .
+  * Storlek: litet bibliotek med mindre minnesavtryck
+  * Döljer latens: flera begäranden kan skickas i omgångar och svaren inväntas
+    senare
+  * Direkt protokollåtkomst: en entydig koppling mellan gränssnittet och
+    protokollet
+  * Trådstöd: åtkomst till XCB från flera trådar utan uttrycklig låsning
+  * Enkel hantering av nya tillägg: gränssnitt genereras automatiskt från
+    maskinläsbara protokollbeskrivningar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8b4aa0fea40e9575ac626bc100d9d4b1f667b389974ba08d868ed721e4e8fee6">
+      <prop type="x-ddtp-package">libxcb-xkb1</prop>
+      <prop type="x-ddtp-release-sha256">81bfd58631635491e37cfd203e465d91924be54576c0d5702283aed5a2ff9f31</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the library files needed to run software using
+ libxcb-xkb, the XKEYBOARD extension for the X C Binding.
+ .
+ The XCB library provides an interface to the X Window System protocol,
+ designed to replace the Xlib interface.  XCB provides several advantages over
+ Xlib:
+ .
+  * Size: small library and lower memory footprint
+  * Latency hiding: batch several requests and wait for the replies later
+  * Direct protocol access: one-to-one mapping between interface and protocol
+  * Thread support: access XCB from multiple threads, with no explicit locking
+  * Easy creation of new extensions: automatically generates interface from
+    machine-parsable protocol descriptions</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Det här paketet innehåller biblioteksfilerna som behövs för att köra program
+  som använder libxcb-xkb, XKEYBOARD-tillägget för X C Binding.
   .
   XCB-biblioteket tillhandahåller ett gränssnitt till protokollet för X Window
   System och är avsett att ersätta Xlib-gränssnittet. XCB har flera fördelar
@@ -13048,6 +13133,17 @@
         <seg>X C Binding</seg>
       </tuv>
     </tu>
+    <tu tuid="188d0e2596565c045ae08a54909c76ea6cd3db0d6ae039ad705851680a4b3089">
+      <prop type="x-ddtp-package">libxcb-xkb1</prop>
+      <prop type="x-ddtp-release-sha256">81bfd58631635491e37cfd203e465d91924be54576c0d5702283aed5a2ff9f31</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>X C Binding, XKEYBOARD extension</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X C Binding, XKEYBOARD-tillägg</seg>
+      </tuv>
+    </tu>
     <tu tuid="02c7f9e9a395db7029a319e1206f13d5ffcb2bf08c464ad67015c873d93bc7e9">
       <prop type="x-ddtp-package">libxcb-dri3-0</prop>
       <prop type="x-ddtp-release-sha256">81bfd58631635491e37cfd203e465d91924be54576c0d5702283aed5a2ff9f31</prop>
@@ -13750,6 +13846,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Verktyg för hantering av diskpartitioner</seg>
+      </tuv>
+    </tu>
+    <tu tuid="43f022de19e65e4124222887e178be979022e7c7ce61151cb30c720fd8456f87">
+      <prop type="x-ddtp-package">libparted2t64</prop>
+      <prop type="x-ddtp-release-sha256">81bfd58631635491e37cfd203e465d91924be54576c0d5702283aed5a2ff9f31</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>disk partition manipulator - shared library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Hanterare för diskpartitioner – delat bibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="3dd2e55ed667445bb84e461ad3226f7b207a7b1f07f69037f3c4efd49c52a4bf">
@@ -15092,6 +15199,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>delat bibliotek med verktygsfunktioner från BSD-system</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8a695460174402a866c2c80b114540204e788ddc7f4a3e428375550b681ab40e">
+      <prop type="x-ddtp-package">libxcb-util1</prop>
+      <prop type="x-ddtp-release-sha256">81bfd58631635491e37cfd203e465d91924be54576c0d5702283aed5a2ff9f31</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>utility libraries for X C Binding -- atom, aux and event</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>verktygsbibliotek för X C Binding – atom, aux och event</seg>
       </tuv>
     </tu>
     <tu tuid="b2e701511ce8601e3c01f4dc5a3ce86b4b4347424f6b39499ac35cda85d680d9">
