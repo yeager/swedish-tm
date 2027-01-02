@@ -772,7 +772,7 @@
  paketen rstan och rstanarm.</seg>
       </tuv>
     </tu>
-    <tu tuid="a4162224c6d7c3f23addc574fd5b9f09078962b22ab70edd0dec6a8d3821147f">
+    <tu tuid="90b5f364380a6ca3b91c17419b0ffcb808bf8f05bccadca469c013ab76fecac7">
       <prop type="x-ddtp-package">libsedlex-ocaml</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -781,9 +781,9 @@
  OCaml source files.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> En lexer generator för OCaml, liknar ocamllex, men stöder Unicode. Tvärtemot
- ocamllex, Lexer specifikationer för sedlex är inbäddade i vanliga OCaml
- källfiler.</seg>
+        <seg> En lexergenerator för OCaml som liknar ocamllex men stöder Unicode.
+ Till skillnad från i ocamllex bäddas lexerspecifikationerna för sedlex in i
+ vanliga OCaml-källfiler.</seg>
       </tuv>
     </tu>
     <tu tuid="02b77028ae0ec547fa25820c030fdde3ad07cab5506223d2ddfaff5d960c7514">
@@ -1558,7 +1558,7 @@
  till. Alla vanliga filattribut kan också kontrolleras för inkonsekvenser.</seg>
       </tuv>
     </tu>
-    <tu tuid="c4c07adf3c8dc529615bcce9293d44f4752972d2d85fba06cae0249dccad4f6d">
+    <tu tuid="3769ab8b2d9f999afb0627c471fb614eb0dc21fcac4a7b4c18d8340aa8c04667">
       <prop type="x-ddtp-package">libghc-ansi-terminal-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -1570,12 +1570,12 @@
  This package contains the normal library files.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> ANSI terminalstöd för Haskell: tillåter markörrörelse, skärmrensning,
- färgutmatning som visar eller döljer markören, och ändrar titeln. Kompatibel
- med Windows och de Unixes med ANSI-terminaler, men endast GHC stöds som
- kompilator.
+        <seg> ANSI-terminalstöd för Haskell: det möjliggör förflyttning av markören, rensning
+ av skärmen, färgutskrift, visning och döljning av markören samt ändring av
+ titeln. Det är kompatibelt med Windows och de Unix-system som har
+ ANSI-terminaler, men endast GHC stöds som kompilator.
  .
- Paketet innehåller de vanliga biblioteksfilerna.</seg>
+ Detta paket innehåller de vanliga biblioteksfilerna.</seg>
       </tuv>
     </tu>
     <tu tuid="abf3bd4fece8ac30847a26b51639582ed9902385ba4eb88980fe617e555abf0e">
@@ -2716,6 +2716,19 @@
  heapen, på stacken och i globala data i C/C++-program.</seg>
       </tuv>
     </tu>
+    <tu tuid="cc685a309e3fdb10fc45523e61259df9f4a3e5206e6999af1791ee3e1b9c5171">
+      <prop type="x-ddtp-package">libhwasan0-arm64-cross</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> AddressSanitizer (HWASan) is a fast memory error detector.  It finds
+ use-after-free and {heap,stack,global}-buffer overflow bugs in C/C++ programs.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> AddressSanitizer (HWASan) är en snabb minnesfelfinnare. Den hittar
+ use-after-free- och {heap,stack,global}-buffertöverskridningsfel i
+ C/C++-program.</seg>
+      </tuv>
+    </tu>
     <tu tuid="53e5de399ad6e162458596fff97ea11f950ed1c5350f6489496b11fda46972ef">
       <prop type="x-ddtp-package">libairspyhf1</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -2954,7 +2967,7 @@
  (&lt;https://github.com/ActiveState/appdirs&gt;) till R.</seg>
       </tuv>
     </tu>
-    <tu tuid="38c035108d22da0fc081196ff64485974a35a65e83599d8e97ba37383cd5a4ab">
+    <tu tuid="0a442d028958dcd39dc521d021e016539eaa3fc92c2b37dbdd685e25ad12be4c">
       <prop type="x-ddtp-package">texworks</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -2969,15 +2982,16 @@
  environment for users on other platforms, especially GNU/Linux and Windows.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> En miljö för att författa Tex (LaTeX, ConTeXt, etc) dokument, med en
- Unicode-baserad, TeX-medveten editor, integrerad PDF-visning, och ett rent,
- enkelt gränssnitt tillgängligt för tillfälliga och icke-tekniska användare.
+        <seg> En miljö för att skriva TeX-dokument (LaTeX, ConTeXt med flera), med en
+ Unicode-baserad, TeX-medveten redigerare, en integrerad PDF-visare och ett
+ enkelt, tydligt gränssnitt för användare som använder programmet ibland eller
+ saknar tekniska förkunskaper.
  .
- TeXworks är inspirerad av Dick Kochs prisbelönta TeXShop-program för Mac OS X,
- som har gjort kvalitetssättning genom TeX tillgänglig för en bredare gemenskap
- av användare, utan ett tekniskt eller skrämmande ansikte. Målet med TeXworks
- är att leverera en liknande integrerad, lättanvänd miljö för användare på
- andra plattformar, särskilt GNU/Linux och Windows.</seg>
+ TeXworks är inspirerat av Dick Kochs prisbelönta TeXShop för Mac OS X,
+ som har gjort högkvalitativ typsättning med TeX tillgänglig för en bredare
+ grupp användare utan ett tekniskt eller avskräckande gränssnitt. Målet med
+ TeXworks är att ge användare på andra plattformar, särskilt GNU/Linux och
+ Windows, en liknande integrerad och lättanvänd miljö.</seg>
       </tuv>
     </tu>
     <tu tuid="2b8e9dff3cdc439fa98b11afb414420fe47ff795cecca235576ca0ba214a6cc8">
@@ -5563,6 +5577,33 @@
  huvudpaketet `calc` behöver.</seg>
       </tuv>
     </tu>
+    <tu tuid="61c59ae040c19ad9b00ace8482a3a5314ba20f7bde512606a1dc3708ce4dadf0">
+      <prop type="x-ddtp-package">displaycal</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Calibrates and characterizes display devices using a hardware sensor,
+ driven by the open source color management system Argyll CMS.
+ Supports multi-display setups and a variety of available settings like
+ customizable whitepoint, luminance, black level, tone response curve
+ as well as the creation of matrix and look-up-table ICC profiles with
+ optional gamut mapping. Calibrations and profiles can be verified
+ through measurements, and profiles can be installed to make them
+ available to color management aware applications.
+ Profile installation can utilize Argyll CMS, Oyranos and/or GNOME
+ Color Manager if available, for flexible integration.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Kalibrerar och karakteriserar bildskärmar med hjälp av en hårdvarusensor som
+ drivs av det öppna källkodsbaserade färghanteringssystemet Argyll CMS. Stöder
+ installationer med flera bildskärmar och en rad olika inställningar, såsom
+ anpassningsbar vitpunkt, luminans, svartnivå, tonresponskurva samt skapande av
+ matris- och uppslagstabell-ICC-profiler med valfri färgskalekartläggning.
+ Kalibreringar och profiler kan verifieras genom mätningar, och profiler kan
+ installeras för att göra dem tillgängliga för färghanteringsmedvetna
+ applikationer. Profilinstallation kan använda Argyll CMS, Oyranos och/eller
+ GNOME Color Manager om tillgängligt, för flexibel integration.</seg>
+      </tuv>
+    </tu>
     <tu tuid="74f93688be8444713bfded90a7f97b224e6c856a747dc09c6aee5a824e5eb832">
       <prop type="x-ddtp-package">calibre</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -6858,7 +6899,7 @@
  grafiskt gränssnitt för att administrera de olika alternativen för Compiz.</seg>
       </tuv>
     </tu>
-    <tu tuid="2b36092301f25c0f1103259855e64f47d15f6dedd7cae9fd3ce44711243520dd">
+    <tu tuid="b2358597380896996310ccbe8d43c4bec919d64832eb64176db6c8bd1b9b1a1d">
       <prop type="x-ddtp-package">python3-compizconfig</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -6871,12 +6912,12 @@
  This package provides python3 bindings for the compizconfig system.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Compiz Reloaded är resultatet av återenandet av Beryl-projektet och
- gemenskapen runt Compiz Window Manager. Det syftar till att ge en enkel och
- rolig fönstermiljö, vilket gör det möjligt att använda grafik hårdvara för att
- ge imponerande effekter, fantastisk hastighet och oöverträffad användbarhet.
+        <seg> Compiz Reloaded är resultatet av att Beryl-projektet och gemenskapen kring
+ fönsterhanteraren Compiz återförenats. Det strävar efter att ge en enkel
+ och rolig fönstermiljö där grafikhårdvaran kan användas för imponerande
+ effekter, hög hastighet och oslagbar användbarhet.
  .
- Paketet tillhandahåller python3-bindningar för compizconfig-systemet.</seg>
+ Detta paket tillhandahåller Python 3-bindningar till Compizconfig-systemet.</seg>
       </tuv>
     </tu>
     <tu tuid="b5eadc76b38dd1383f1c8ee0aff8d59eeb58ff5ca42bda762e86f0c611fe9639">
@@ -8493,7 +8534,7 @@
  utan risk.</seg>
       </tuv>
     </tu>
-    <tu tuid="3698dfb81705135d517ad2bef89320003448067c67cbf136229aecd3421a8790">
+    <tu tuid="8e462a68db2985a61b0acacbe50e75ee5dace2938d08f6cb7146d42e4bcbe95d">
       <prop type="x-ddtp-package">libghc-dlist-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -8506,9 +8547,10 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Skillnadslistor: en listliknande typ som stöder O(1)-tillägget. Detta är
- särskilt användbart för effektiv loggning och snygg utskrift (t.ex. med Writer
- monad), där listtillägget snabbt blir för dyrt.
+        <seg> Differenslistor: en listliknande typ som stöder konkatenering i O(1).
+ Det är särskilt användbart för effektiv loggning och snygg formatering,
+ exempelvis med Writer-monaden, där sammanfogning av listor snabbt blir
+ för kostsam.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -10012,7 +10054,7 @@
  Node.js är en händelsebaserad JavaScript-motor för serversidan.</seg>
       </tuv>
     </tu>
-    <tu tuid="aee96b7a10ed0e31b2672b633689645659723b6671c6a4f367b66bc54820ed35">
+    <tu tuid="cb2cbce1ce5211d460e2b3ca11a688687db7395b62b85b2395f2869424f3a888">
       <prop type="x-ddtp-package">node-eventemitter3</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -10028,16 +10070,16 @@
  Node.js is an event-based server-side JavaScript engine.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> EventEmitter3 har mikrooptimerats för olika kodsökvägar vilket gör detta, en
- av, om inte den snabbaste EventEmitter tillgängliga för Node.js och
- webbläsare. Modulen är API-kompatibel med EventEmitter som normalt levereras
- med Node.js, men det finns vissa små skillnader.
+        <seg> EventEmitter3 har mikrooptimerats för olika kodvägar och är en av, om
+ inte den snabbaste, EventEmitter-implementationerna för Node.js och
+ webbläsare. Modulen är API-kompatibel med den EventEmitter som följer med
+ Node.js, men det finns några mindre skillnader.
  .
- Det är en droppe i ersättning för befintliga EventEmitters, men bara snabbare.
- EventEmitter är skriven i EcmaScript 3 så det kommer att fungera i de äldsta
- webbläsarna och nod versioner som man kan behöva stödja.
+ Den kan ersätta befintliga EventEmitter-implementationer direkt och är
+ snabbare. EventEmitter är skriven i ECMAScript 3 och fungerar därför i de
+ äldsta webbläsare och Node.js-versioner som man kan behöva stödja.
  .
- Node.js är en händelsebaserad server-side JavaScript-motor.</seg>
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
     <tu tuid="ce5ed2cc57d098d8707bbb5de158a16164f0f92885513f4fb72a86a3ca2de81c">
@@ -11292,7 +11334,7 @@
  nyare Perl-versionen.</seg>
       </tuv>
     </tu>
-    <tu tuid="c34ec3a1efc2ff3d67bec552fe921589d5c59149196e2f5415ba96115494877b">
+    <tu tuid="7afb353dbf840f019fc3451b1706e3e585d10ee610187f76445a00d40033b105">
       <prop type="x-ddtp-package">bzip3</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -11304,11 +11346,11 @@
  This package contains tools that use libbzip3.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Funktioner högre kompressionsförhållanden och bättre prestanda tack vare en
- ordning-0 sammanhang blandning entropy kodare, en snabb Burrows-Wheeler
- transform kod som använder suffix matriser och en RLE med Lempel Ziv +
- Prediction pass baserat på LZ77-stil strängmatchning och PPM-stil
- kontextmodellering.
+        <seg> Ger högre kompressionsgrad och bättre prestanda tack vare en
+ entropikodare med kontextblandning av ordning 0, snabb kod för
+ Burrows-Wheeler-transformen som använder suffixarrayer och ett RLE-steg
+ med Lempel Ziv+Prediction baserat på strängmatchning av LZ77-typ och
+ kontextmodellering av PPM-typ.
  .
  Detta paket innehåller verktyg som använder libbzip3.</seg>
       </tuv>
@@ -11949,7 +11991,7 @@
   sfddiff   - jämför två teckensnittsfiler</seg>
       </tuv>
     </tu>
-    <tu tuid="fd167e4312e116b2be663990fc1caf9e0536dd64a0f88a8d0e52e7ea3215a6db">
+    <tu tuid="95dea932840f19023c7ab53b99b99c96adebeca32f28d0e0105ff5ca5ea44654">
       <prop type="x-ddtp-package">fonttools</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -11962,13 +12004,13 @@
  This provides the executables of fontTools package.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> FontTools/TTX är ett bibliotek för att hantera typsnittsfiler från Python. Det
- stöder läsning och skrivning av TrueType/OpenType-typsnitt och AFM-filer samt
- läsning och delvis skrivning av PS Type 1-typsnitt. Det innehåller också ett
- verktyg som heter TTX som konverterar TrueType/OpenType-typsnitt till och från
- ett XML-baserat format.
+        <seg> FontTools/TTX är ett bibliotek för att hantera typsnittsfiler från Python.
+ Det stöder läsning och skrivning av TrueType/OpenType-typsnitt och AFM-filer
+ samt läsning och delvis skrivning av PS Type 1-typsnitt. Det innehåller också
+ ett verktyg som heter ”TTX” och konverterar TrueType/OpenType-typsnitt till
+ och från ett XML-baserat format.
  .
- Det här tillhandahåller körbara program för paketet fontTools.</seg>
+ Detta paket tillhandahåller de körbara programmen i paketet fontTools.</seg>
       </tuv>
     </tu>
     <tu tuid="16e4d4c2e1f1a9bb242279c1e17ad78c7464edc5e3d1a97d1f0fa32d7a8552de">
@@ -12959,7 +13001,7 @@
  Paketet innehåller utvecklingsfilerna.</seg>
       </tuv>
     </tu>
-    <tu tuid="b7bf82a4e7a4bdd1905083ae1881c3dd0d7f4255cd36fa181308389ef3109f4e">
+    <tu tuid="cc4efca47ad69aa1114b73c0b8c339387489fc601aa39827677dd60e3813cd9b">
       <prop type="x-ddtp-package">libgl2ps-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -12982,23 +13024,24 @@
  use the libgl2ps API.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> GL2PS är ett C-bibliotek som tillhandahåller vektorutmatning av hög kvalitet
- för alla OpenGL-program. Den största skillnaden mellan GL2PS och andra
- liknande bibliotek är användningen av sorteringsalgoritmer som kan hantera
- skärande och sträckta polygoner, liksom icke-multiple objekt. GL2PS ger
- avancerad jämn skuggning och textåtergivning, gallring av osynliga primitiva,
- blandad vektor/bitmap utgång, och mycket mer...
+        <seg> GL2PS är ett C-bibliotek som tillhandahåller vektorutmatning av hög
+ kvalitet för alla OpenGL-program. Den främsta skillnaden mellan GL2PS och
+ andra liknande bibliotek är användningen av sorteringsalgoritmer som kan
+ hantera skärande och utdragna polygoner samt objekt som inte är mångfalder.
+ GL2PS
+ erbjuder avancerad jämn skuggning och textåtergivning, bortsortering av
+ osynliga primitiver, blandad vektor- och bitmappsutmatning och mycket mer...
  .
- GL2PS kan för närvarande skapa PostScript (PS), Encapsulated PostScript (EPS),
- Portable Document Format (PDF) och Skalbara Vector Graphics (SVG) filer,
- liksom LATEX-filer för textfragment. GL2PS ger också begränsat, experimentellt
- stöd för Portable LaTeX Graphics (PGF). Lägga till nya vektorutdataformat bör
- vara relativt enkelt; du kan också använda den utmärkta pstoedit-programmet
- för att omvandla PostScript-filer som genereras av GL2PS till många andra
- vektorformat som xfig, cgm, wmf, etc.
+ GL2PS kan för närvarande skapa filer i PostScript (PS), Encapsulated
+ PostScript (EPS), Portable Document Format (PDF) och Scalable Vector
+ Graphics (SVG), liksom LATEX-filer för textfragment. GL2PS ger också
+ begränsat, experimentellt stöd för Portable LaTeX Graphics (PGF).
+ Att lägga till nya vektorformat för utmatning bör vara relativt enkelt.
+ Du kan också använda programmet pstoedit för att omvandla PostScript-filer
+ från GL2PS till många andra vektorformat som xfig, cgm och wmf.
  .
- Detta paket innehåller de utvecklingsfiler som behövs för att kompilera
- programvara för att använda libgl2ps API.</seg>
+ Detta paket innehåller utvecklingsfilerna som behövs för att kompilera
+ programvara som använder libgl2ps-API:t.</seg>
       </tuv>
     </tu>
     <tu tuid="734b05b7f04c851415c1bdaa29b7255d7ca8bff33269516066e5449d0fdf56d7">
@@ -13621,7 +13664,7 @@
  i GNU Compiler Collection.</seg>
       </tuv>
     </tu>
-    <tu tuid="c86e048af6a89173840602ccaca867174c43baa7bc6a956e3fc6697f13052cb0">
+    <tu tuid="41ec95d84f086db2b128ca22838810c259cafaa1ec917ab162a3d2a7fe93ee18">
       <prop type="x-ddtp-package">libgirepository-1.0-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -13639,14 +13682,14 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> GObject Introspection är ett projekt för att tillhandahålla maskinläsbara
- introspektionsdata för API på C-bibliotek. Introspektionsdata kan användas i
- flera olika användningsfall, till exempel automatisk kodgenerering för
- bindningar, API-verifiering och dokumentationsgenerering.
+ introspektionsdata för C-bibliotekens API:er. Dessa data kan användas för
+ bland annat automatisk kodgenerering för bindningar, API-verifiering och
+ dokumentationsgenerering.
  .
  GObject Introspection innehåller verktyg för att generera och hantera
  introspektionsdata.
  .
- Paketet innehåller rubrikerna för C-biblioteket för hantering av
+ Detta paket innehåller headerfiler för C-biblioteket som hanterar
  introspektionsdata.</seg>
       </tuv>
     </tu>
@@ -15020,7 +15063,7 @@
  Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
-    <tu tuid="e18e33c84ea22df24b80ff41a5b4d7db9cff8df170c143ec8e130c581afe8f82">
+    <tu tuid="68074469820e8106193c527533fd387dae45cdb7cdaa5534f09dfea423947b74">
       <prop type="x-ddtp-package">libgranite-7-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -15031,11 +15074,11 @@
  This package contains common files needed by library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Granite-7 är en förlängning av GTK4. Bland annat ger det komplexa widgets och
- bekvämlighetsfunktioner som är utformade för användning i appar som är byggda
- för grundläggande OS.
+        <seg> Granite-7 är ett tillägg till GTK4. Bland annat tillhandahåller det
+ komplexa komponenter och hjälpfunktioner avsedda för program som byggs
+ för elementary OS.
  .
- Detta paket innehåller vanliga filer som behövs av biblioteket.</seg>
+ Detta paket innehåller gemensamma filer som biblioteket behöver.</seg>
       </tuv>
     </tu>
     <tu tuid="6d73d7d2a4fe40b1a87e176c3587f683c34b696c8cdd219d011371822d041c53">
@@ -15697,7 +15740,7 @@
         <seg> HTML5 är en standardenlig HTML5-tolk och skrivare.</seg>
       </tuv>
     </tu>
-    <tu tuid="42826ab248428bd3f0fd9baac7f44e4f8e6dd20a944612afb04630ae93c911a9">
+    <tu tuid="0d8722ad93c2b7213db6acb8932030a4056a3b8afe8ce6e3aab9e26c533edc5c">
       <prop type="x-ddtp-package">htmldoc</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -15707,10 +15750,10 @@
  JPEG, and PNG images.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> HTMLDOC är ett program för att skriva dokumentation i HTML och producera
- indexerad HTML, PostScript, eller PDF-utmatning (med tabeller av innehåll).
- Det stöder de flesta HTML 3.2 och vissa HTML 4.0 syntax, liksom GIF, JPEG och
- PNG bilder.</seg>
+        <seg> HTMLDOC är ett program för att skriva dokumentation i HTML och skapa
+ indexerad HTML-, PostScript- eller PDF-utmatning med innehållsförteckningar.
+ Det stöder det mesta av syntaxen i HTML 3.2 och delar av HTML 4.0 samt
+ bilder i GIF-, JPEG- och PNG-format.</seg>
       </tuv>
     </tu>
     <tu tuid="a8e445d44d9237b6fec460c425ae6c7069119257c8d00aa85a4cf6222124c041">
@@ -16159,7 +16202,7 @@
  för detaljer.</seg>
       </tuv>
     </tu>
-    <tu tuid="e552a0508001e1796297957ca128a783e2096948301ec6789748f15337c84337">
+    <tu tuid="0323827f35833519691c17952bfc2beea5009afdd41e123dd4bc4c43bfd3c423">
       <prop type="x-ddtp-package">libghc-comonad-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -16169,7 +16212,7 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Haskell 98-kommonader
+        <seg> Komonader för Haskell 98
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -18111,7 +18154,7 @@
  för att implementera funktioner i CHM-visaren.</seg>
       </tuv>
     </tu>
-    <tu tuid="bdb48150875f02a3d2b9cad0902dfd33d288d4bae2fc90a220d8fe6fc7ea1b55">
+    <tu tuid="224cea66bf7b70c775f8d0037b5106394c75a2c80ee4d1a96539c43327d4f656">
       <prop type="x-ddtp-package">libghc-data-default-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -18121,7 +18164,7 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Det ger en klass för typer med ett standardvärde.
+        <seg> Det tillhandahåller en klass för typer med ett standardvärde.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -18202,7 +18245,7 @@
  iteratorobjekt, se dokumentationen om iteratorer.</seg>
       </tuv>
     </tu>
-    <tu tuid="5fcc6a8caf25a08a0dfd6a60420ab003e140f9010799b8dded3948e04847bc70">
+    <tu tuid="c7d5adfc5833cdc9cee14fe5a73a11c357457c33467fb12c182d5e7dcf7632be">
       <prop type="x-ddtp-package">libgen-ocaml</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -18211,8 +18254,8 @@
  and performance.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Iteratorer för OCaml, både omstartbara och förbrukningsbara. Implementeringen
- håller en bra balans mellan enkelhet och prestanda.</seg>
+        <seg> Iteratorer för OCaml, både omstartbara och förbrukningsbara.
+ Implementationens enkelhet och prestanda är väl avvägda.</seg>
       </tuv>
     </tu>
     <tu tuid="3b86ba4a536d72bd54342add812ad76b369683ec8e7d4d81dac8dd73a76886dd">
@@ -18595,7 +18638,7 @@
  OS-biblioteken.</seg>
       </tuv>
     </tu>
-    <tu tuid="f4f3c514fde90348950dad5995e3e9b0788c12f32ac0bd7a9c63d0b6209495cc">
+    <tu tuid="396f67c167be373408d519e67ddbbb681b901fd2b4acd50f234a9fa8a303b90c">
       <prop type="x-ddtp-package">libsnappy-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -18608,15 +18651,16 @@
  dataset).</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Java-port av Snappy, en snabbkompressor/dekompressor skriven i C++,
- ursprungligen utvecklad av Google.
+        <seg> Java-portning av Snappy, en snabb komprimerare och dekomprimerare skriven
+ i C++ och ursprungligen utvecklad av Google.
  .
- Snappys huvudmål är mycket hög hastighet komprimering/dekompression med rimlig
- kompressionsstorlek. Så kompressionsförhållandet för snappy-java är blygsam
- och ungefär samma som LZF (som varierar 20%-100% enligt datasetet).</seg>
+ Snappys främsta mål är mycket hög hastighet vid komprimering och
+ dekomprimering med rimlig komprimerad storlek. Kompressionsgraden för
+ snappy-java är därför måttlig och ungefär densamma som för LZF, från
+ 20% till 100% beroende på datamängden.</seg>
       </tuv>
     </tu>
-    <tu tuid="606b9a92502b48830de17ac8a78cf8ac8308d9f8ada0fc0b9f39823b9ad16552">
+    <tu tuid="f7d4f2476e1e9dca5beb543e1a397809f0002f09c9eaf6ddc275516cd2db127f">
       <prop type="x-ddtp-package">libopenjfx-jni</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -18627,11 +18671,12 @@
  This package contains the native libraries for libopenjfx-java.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> JavaFX/OpenJFX är en uppsättning grafik- och medieaPI:er som gör det möjligt
- för Javautvecklare att designa, skapa, testa, felsöka och distribuera
- omfattande klientprogram som fungerar konsekvent på olika plattformar.
+        <seg> JavaFX/OpenJFX är en uppsättning grafik- och medie-API:er som gör det
+ möjligt för Java-utvecklare att utforma, skapa, testa, felsöka och distribuera
+ klientprogram med rika användargränssnitt som fungerar konsekvent på olika
+ plattformar.
  .
- Detta paket innehåller de infödda biblioteken för libopenjfx-java.</seg>
+ Detta paket innehåller de inbyggda biblioteken för libopenjfx-java.</seg>
       </tuv>
     </tu>
     <tu tuid="00f1feb907d733e6ab45cfb0e3cc0ec26688e396d7b3e8981477086e8ac4ba90">
@@ -25747,7 +25792,7 @@
  speciell kärnmodul laddas.</seg>
       </tuv>
     </tu>
-    <tu tuid="d92c784c419c6d02d04109d33eb4b0777dc9002aa68d32105a47c73dfe2e2adc">
+    <tu tuid="e43decd8ed847ed8754dc5716cf83e2264e04d5cf400dc8cc6691755adcfef52">
       <prop type="x-ddtp-package">netsurf-gtk</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -25758,8 +25803,8 @@
  This version uses the GTK+ toolkit.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> NetSurf är en plattformsoberoende, lättviktig webbläsare. Den syftar till att
- tillhandahålla omfattande rendering av HTML 5 med CSS 2 med liten
+        <seg> NetSurf är en resurssnål webbläsare för flera plattformar. Den strävar
+ efter att ge heltäckande återgivning av HTML 5 med CSS 2 med liten
  resursförbrukning utan att kompromissa med prestandan.
  .
  Denna version använder GTK+-verktygssatsen.</seg>
@@ -26573,7 +26618,7 @@
  tilldela fält värden och anropa andra kodblock som klassen tillhandahåller.</seg>
       </tuv>
     </tu>
-    <tu tuid="97201e94ba67b4f722ce89188e7e2e63431d2d5431244c4d1a12f0b2838d1c29">
+    <tu tuid="b0083a28297a72d4bcd20085697094d59cb49112e91a8a256208531c749f712f">
       <prop type="x-ddtp-package">camlp5</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -26598,14 +26643,14 @@
  dialekten Caml Light, utökad med ett komplett klassbaserat objektsystem och
  ett kraftfullt modulsystem i stil med Standard ML.
  .
- CamlP4 är en pre-Processor-Pretty-Printer för mål Caml. Den erbjuder verktyg
- för syntax (Stream Parsers och Grammars) och förmågan att ändra den konkreta
- syntaxen av språket (Quotations, Syntax Extensions).
+ CamlP4 är en förprocessor och formatterare för Objective Caml. Det erbjuder
+ verktyg för syntax (strömparsrar och grammatiker) och möjlighet att ändra
+ språkets konkreta syntax (citat och syntaxutökningar).
  .
- Detta paket innehåller den "klassiska" versionen av körbara CamlP4 och
- bibliotek för förbearbetning och snygg-printing OCaml källor både interaktivt
- och på ett batch-sätt. Den "klassiska" versionen är genomförandet av CamlP4
- som brukade distribueras med OCaml innan version 3.10.</seg>
+ Detta paket innehåller den ”klassiska” versionen av de körbara CamlP4-filerna
+ och biblioteken för förbehandling och formatering av OCaml-källkod både
+ interaktivt och satsvis. Den ”klassiska” versionen är den implementation av
+ CamlP4 som distribuerades med OCaml före version 3.10.</seg>
       </tuv>
     </tu>
     <tu tuid="113f0a897e57ca20f87e7c134a2b26c5c5152315a8381b7839d25278047e08a0">
@@ -28806,7 +28851,7 @@
  delningsanalyser.</seg>
       </tuv>
     </tu>
-    <tu tuid="64efb9e2bb646e7181d602fa323e4c895e7a7916d8b055cd22873d7a1b07b19c">
+    <tu tuid="14a7832c0254902380e89ad7fb52529cf8d692cf3fc017a9b5785066ab42b8ca">
       <prop type="x-ddtp-package">libencode-hanextra-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -28822,15 +28867,15 @@
  already.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Perl 5.7.3 och senare levereras med en adekvat uppsättning kinesiska
- kodningar, inklusive de vanligt förekommande CP950, CP936 (även känd som GBK),
+        <seg> Perl 5.7.3 och senare levereras med en tillräcklig uppsättning kinesiska
+ kodningar, inklusive de vanligt använda CP950, CP936 (även känd som GBK),
  Big5 (alias för Big5-Eten), Big5-HKSCS, EUC-CN, HZ och ISO-IR-165. Antalet
- kinesiska kodningar är dock enormt, och en fullständig täckning skulle lätt
- öka storleken på perl-distributionen med flera megabyte. Därför försöker den
- här modul tillhandahålla resten av dem. Om du använder Perl 5.8 eller senare
- kommer Encode::CN och Encode::TW automatiskt att ladda de extra kodningarna åt
- dig, så du behöver inte skriva "use Encode::HanExtra" om du redan använder
- någon av dem.</seg>
+ kinesiska kodningar är dock mycket stort, och fullständig täckning skulle
+ lätt öka storleken på Perl-distributionen med flera megabyte. Den här
+ modulen försöker därför tillhandahålla resten.
+ Om du använder Perl 5.8 eller senare laddar Encode::CN och Encode::TW
+ automatiskt de extra kodningarna åt dig. Du behöver därför inte uttryckligen
+ skriva ”use Encode::HanExtra” om du redan använder någon av dem.</seg>
       </tuv>
     </tu>
     <tu tuid="df7ddf6be7d395a397e5be54d32db14eea4ac0305a90a20dd1cc4e9a9dfcf02e">
@@ -30109,7 +30154,7 @@
  även funktioner på högre nivå som saknas i C-API:et.</seg>
       </tuv>
     </tu>
-    <tu tuid="33f899ce1d91fe2de05c8e8800570b012984175367952427b6ad78e970b046b6">
+    <tu tuid="d7785d06198553bf3ab4e58bce693dd2fc769240f2995ce4281f663be6dab39f">
       <prop type="x-ddtp-package">python3-pyocr</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -30124,12 +30169,13 @@
  This is the Python 3 version of the package.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> PyOCR är ett optiskt teckenigenkänningsverktyg (OCR) omslag för Python. Det
- vill säga, det hjälper till att använda OCR-verktyg från ett Python-program.
+        <seg> PyOCR är en omslagsmodul för verktyg för optisk teckenigenkänning (OCR) i
+ Python. Den hjälper alltså till att använda OCR-verktyg från ett
+ Python-program.
  .
- PyOCR kan användas som ett omslag för Googles Tesseract- OCR eller Cuneiform.
- Det kan läsa alla bildtyper som stöds av Pillow, inklusive jpeg, png, gif,
- bmp, tiff, och andra. Det stöder också avgränsande fältdata.
+ PyOCR kan användas som ett omslag för Googles Tesseract-OCR eller
+ Cuneiform. Det kan läsa alla bildtyper som Pillow stöder, däribland jpeg,
+ png, gif, bmp och tiff. Det stöder också data om avgränsningsrutor.
  .
  Detta är Python 3-versionen av paketet.</seg>
       </tuv>
@@ -34676,7 +34722,7 @@
  skapande av konfigurationsfiler.</seg>
       </tuv>
     </tu>
-    <tu tuid="cf8888e84b6296e8d124e56d80a93bfc5c516c661dc6d414c4d9088f417a480d">
+    <tu tuid="fb91aec05a7d7c2e3e6c70974a26b0c766ab45689c789377ad9258447f6fd500">
       <prop type="x-ddtp-package">python3-pypillowfight</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -34686,9 +34732,9 @@
  This package installs the library for Python 3.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Verkligen enkelt C-bibliotek som innehåller olika algoritmer för
- bildbehandling. Det innehåller Python 3-bindningar utformade för att fungera
- på Pillow-bilder.
+        <seg> Ett mycket enkelt C-bibliotek som innehåller olika algoritmer för
+ bildbehandling. Det innehåller Python 3-bindningar som är avsedda att
+ arbeta med Pillow-bilder.
  .
  Detta paket installerar biblioteket för Python 3.</seg>
       </tuv>
@@ -34779,7 +34825,7 @@
  Det ger fyra inbyggda gränssnitt: Ozon, GLUI, RGUI och XMB.</seg>
       </tuv>
     </tu>
-    <tu tuid="96be8c07eab2543187bd9566e8e82c0c53b6fefccf50d574d0b7008a8bf8692b">
+    <tu tuid="7facf51dccd51e06956e8bea2713244664d4839184d7847289abb9b27537cbd5">
       <prop type="x-ddtp-package">libio-dirent-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -34790,11 +34836,11 @@
  This module can be used by backuppc to speed up back-ups.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Returnerar en lista med hashrefs. Varje hashref innehåller namnet på
- katalogposten, dess inode för det filsystem den finns på och dess typ (om
- tillgänglig).
+        <seg> Returnerar en lista med hashreferenser. Varje hashreferens innehåller
+ namnet på katalogposten, dess inode i filsystemet där den finns och dess
+ typ om den är tillgänglig.
  .
- Denna modul kan användas av backuppc för att påskynda säkerhetskopieringar.</seg>
+ Modulen kan användas av backuppc för att påskynda säkerhetskopieringar.</seg>
       </tuv>
     </tu>
     <tu tuid="6aba75fd34fad490e5dc8ce43d10383aa522c0e1f06a766f52241742515e3378">
@@ -35263,7 +35309,7 @@
  SANE.</seg>
       </tuv>
     </tu>
-    <tu tuid="595cacb2b3efb0ec40cf23115fe3866eed3306ea4cedc5ed733ebbeb968a9cc1">
+    <tu tuid="f84c7cb56c66adc4ae2697185bde52bec0566608ebb55287f605566445bf5701">
       <prop type="x-ddtp-package">sdcc</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -35273,10 +35319,10 @@
  This package includes the compiler, assemblers and linkers.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> SDCC är en C-kompilator för familjen Intel MCS51, HC08, PIC, GameBoy Z80,
- DS80S390, Z80, Z180 och STM8 mikrokontroller.
+        <seg> SDCC är en C-kompilator för mikrokontroller i familjerna Intel MCS51,
+ HC08, PIC, GameBoy Z80, DS80S390, Z80, Z180 och STM8.
  .
- Detta paket innehåller kompilatorn, monteringsföretagen och länkarna.</seg>
+ Detta paket innehåller kompilatorn, assemblatorer och länkare.</seg>
       </tuv>
     </tu>
     <tu tuid="a5fa1dad1815c99969b344fdf7305351916626664fb0c8b74f17cfcc7ec4f2c5">
@@ -35378,7 +35424,7 @@
  Detta paket tillhandahåller biblioteket som enbart består av headerfiler.</seg>
       </tuv>
     </tu>
-    <tu tuid="28bff1c8ce8f08e7e42039af42153f5595f770895e1e94a216937fb4b4442de7">
+    <tu tuid="0922f4433411b773d9c807377a89a00c1ac9d0bbea93987c7b21558a59e06b67">
       <prop type="x-ddtp-package">python3-sipbuild</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -35389,11 +35435,11 @@
  project-specific project.py scripts or extended by other build systems.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> SIP är en samling verktyg som gör det mycket enkelt att skapa
- Python-bindningar för C- och C++-bibliotek.
+        <seg> SIP är en samling verktyg som gör det enkelt att skapa Python-bindningar
+ för C- och C++-bibliotek.
  .
- Sipbuild-modulen implementerar SIP- byggsystemet. Modulen kan användas av
- projektspecifika projekt.py- skript eller utökas av andra byggsystem.</seg>
+ Modulen sipbuild implementerar SIP:s byggsystem. Den kan användas av
+ projektspecifika project.py-skript eller utökas av andra byggsystem.</seg>
       </tuv>
     </tu>
     <tu tuid="4b30c5c81dfe41388cac6a18b63be03a3d9d941a6a39e72d02f4aa0ac40bf910">
@@ -36676,7 +36722,7 @@
  Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
-    <tu tuid="cd032317156192579cb5bf61d6395b9ec748b9842462ecd7786443af17a953c2">
+    <tu tuid="06e8d097d263e45bf2605621a1b4ba14949321afb394bdd2e0b684f91e5d1be2">
       <prop type="x-ddtp-package">libghc-vector-stream-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -36687,8 +36733,8 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Enkla men kraftfulla monadiska strömmar som används som ryggrad för
- vektorpaket fusion funktionalitet.
+        <seg> Enkla men kraftfulla monadiska strömmar som utgör ryggraden i
+ funktionaliteten för fusion i paketet vector.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -36751,7 +36797,7 @@
  aktuell information om varje nätverksanslutnings tillstånd.</seg>
       </tuv>
     </tu>
-    <tu tuid="a4ec75a0256aeadf5757b153471e7fc6ac6cf2b5dbdb0c681415f09a7e28e29f">
+    <tu tuid="04e6b3ae299b40a6b1a0fc2cd338bb619c1cebbc309c5fb62c7da0194814f6b3">
       <prop type="x-ddtp-package">libsnack-oss</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -36764,10 +36810,11 @@
  This package includes libraries which use OSS as a sound engine.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Snack är en förlängning till Tcl / Tk skriptspråk som lägger till
- ljudfunktionalitet. Det finns kommandon att spela, spela in, redigera och även
- visualisera ljud. Snack stöder i-minne ljudobjekt, filbaserad ljud och
- strömmande ljud. Det hanterar filformat som WAV, AU, AIFF, MP3 och OGG Vorbis.
+        <seg> Snack är ett tillägg till skriptspråket Tcl/Tk som ger stöd för ljud.
+ Det finns kommandon för att spela upp, spela in, redigera och även
+ visualisera ljud. Snack stöder ljudobjekt i minnet samt filbaserat och
+ strömmande ljud. Det hanterar filformat som WAV, AU, AIFF, MP3 och OGG
+ Vorbis.
  .
  Detta paket innehåller bibliotek som använder OSS som ljudmotor.</seg>
       </tuv>
@@ -39678,7 +39725,7 @@
  Detta paket innehåller ow-biblioteket som kan prata direkt med 1-trådsbussar.</seg>
       </tuv>
     </tu>
-    <tu tuid="bdfd56ac8edc96790cc3fb40f7c226f80071d2d5ce388b128f88c8a99e88c474">
+    <tu tuid="606e0470933fefda7efd9c38f63a2dc9e55d8fd6f812971d1f171b44dd5ad87a">
       <prop type="x-ddtp-package">libghc-ansi-terminal-types-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -39693,11 +39740,11 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> ANSI-standarderna hänvisar till den visuella stilen för att visa tecken som
- deras "grafiska översättning". ANSI-koderna för att fastställa den grafiska
- översättningen för efterföljande text kallas SELECT GRAPHIC RENDITION (SGR).
- Detta paket exponerar moduler som exporterar typer och funktioner som används
- för att representera SGR-aspekter.
+        <seg> ANSI-standarderna kallar den visuella stilen för teckenvisning för
+ ”grafisk återgivning”. ANSI-koderna som anger den grafiska återgivningen
+ för efterföljande text kallas SELECT GRAPHIC RENDITION (SGR). Detta
+ paket exponerar moduler som exporterar typer och funktioner för att
+ representera SGR-egenskaper.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -40493,7 +40540,7 @@
  Detta paket innehåller org.eclipse.osgi bunten.</seg>
       </tuv>
     </tu>
-    <tu tuid="01f4cfb2dffd23f55212a4f0d8e0b0da1fa13c92910acbef01198f83127c8fa9">
+    <tu tuid="9d61a0043d47d441759cf5c6725df96da756b298166ba270edbd685c3ba20357">
       <prop type="x-ddtp-package">libexcel-writer-xlsx-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -40506,13 +40553,13 @@
  module (which creates binary XLS Excel files).</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Modulen Excel::Writer::XLSX används för att skapa en Excel-fil i formatet
- 2007+ XLSX. Formatet XLSX är Office Open XML-formatet (OOXML) som används av
- Excel 2007 och senare versioner.
+        <seg> Modulen Excel::Writer::XLSX används för att skapa en Excel-fil i
+ XLSX-formatet från 2007 och senare. XLSX är Office Open XML-formatet (OOXML)
+ som används av Excel 2007 och senare.
  .
- Den här modul kan ännu inte skriva till en befintlig Excel XLSX-fil. Modulen
- använder samma gränssnitt som modulen Spreadsheet::WriteExcel (som skapar
- binära XLS Excel-filer).</seg>
+ Modulen kan ännu inte skriva till en befintlig Excel-fil i XLSX-format. Den
+ använder samma gränssnitt som modulen Spreadsheet::WriteExcel, som skapar
+ binära Excel-filer i XLS-format.</seg>
       </tuv>
     </tu>
     <tu tuid="4de9905d5bce85aa3daeb7f1e930ac36e1c18da902f61ca806543b4dfc87e454">
@@ -44476,7 +44523,7 @@
  referensklockdata.</seg>
       </tuv>
     </tu>
-    <tu tuid="aba30a05bcee5a03d6b0435cda09053326ce69d7d087e6bb1a75a4bdb16e9f21">
+    <tu tuid="f661360e79a81b4b95180425da806e41e7638ab7b4de63d60fba4cbbd9ef4160">
       <prop type="x-ddtp-package">libgraphics-ocaml</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -44487,10 +44534,11 @@
  This package contains runtime files.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Grafiska biblioteket tillhandahåller en uppsättning bärbara ritning primitiva.
- Ritning sker i ett separat fönster som skapas när Graphics.open_graph kallas.
+        <seg> Grafikbiblioteket tillhandahåller en uppsättning portabla ritprimitiver.
+ Ritningen sker i ett separat fönster som skapas när Graphics.open_graph
+ anropas.
  .
- Paketet innehåller runtime-filer.</seg>
+ Detta paket innehåller körningsfiler.</seg>
       </tuv>
     </tu>
     <tu tuid="94f813a753e1ce40db30215a5306ab5ead8ed56712c0b24df7db6fa2eb6dfe0c">
@@ -44806,7 +44854,7 @@
  Detta paket innehåller utvecklingsfilerna för biblioteket libmaxminddb.</seg>
       </tuv>
     </tu>
-    <tu tuid="e6a70db4de582cbf49e4d06bbcbb17fe96e5b19e570e881014eb96ab100db2fb">
+    <tu tuid="a6b499cb448c508e626c53b7dacd4897125d65a35710b51a62c496ddec7c6fbf">
       <prop type="x-ddtp-package">libmodulemd2</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -44817,11 +44865,11 @@
  This package contains the shared library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Libmodulemd API tillhandahåller ett gränssnitt för hantering av metadatafiler
- som beskriver de modulära arkiv som införts i Fedora-projektet och RedHat
- Enterprise Linux.
+        <seg> API:t libmodulemd tillhandahåller ett gränssnitt för att hantera
+ metadatafiler som beskriver de modulära arkiv som införts i Fedora-projektet
+ och Red Hat Enterprise Linux.
  .
- Paketet innehåller det delade biblioteket.</seg>
+ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="64725069f4d103bf3c6526e3234e83bd1c0c0be8e7bbd575d9125de3efd0e878">
@@ -45002,7 +45050,7 @@
  Fortran.</seg>
       </tuv>
     </tu>
-    <tu tuid="09d56383f01905d17a8a0743e562d9f9fa1a565df12247908b29f288cbcf3de4">
+    <tu tuid="278dea69bf33e01685b90d59bd73fdb67efb3c060661e1e0135bc48dcf367522">
       <prop type="x-ddtp-package">libghc-case-insensitive-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -45015,10 +45063,10 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Modulen Data.CaseInsensitive tillhandahåller CI-typen konstruktören som kan
- parameteriseras av en strängliknande typ som: String, ByteString, Text, etc..
- Jämförelser av värden för den resulterande typen kommer att vara okänsliga för
- fall.
+        <seg> Modulen Data.CaseInsensitive tillhandahåller typkonstruktorn CI, som kan
+ parametriseras med en strängliknande typ: String, ByteString eller
+ Text. Jämförelser mellan värden av den resulterande typen är
+ skiftlägesokänsliga.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -46353,7 +46401,7 @@
  normalfördelningen.</seg>
       </tuv>
     </tu>
-    <tu tuid="a9235cffd559ef8d61572ba0912d4d41b9d55d1457cef629f28f75f04ccdfc9c">
+    <tu tuid="10941b1f0a50818dc678051cf4ebec2a2e49ad25f81fee7e38d70fe26bc0eb5c">
       <prop type="x-ddtp-package">libghc-split-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -46368,18 +46416,18 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta Haskell-bibliotek tillhandahåller ett brett spektrum av strategier och
- ett enhetligt ramverk för kombinator för att dela upp listor med avseende på
- någon form av avgränsning.
+        <seg> Detta Haskell-bibliotek tillhandahåller många strategier och ett enhetligt
+ ramverk av kombinatorer för att dela upp listor utifrån någon form av
+ avgränsare.
  .
- Till exempel kan det dela en lista varje N element, eller på element som
- uppfyller vissa villkor.
+ Det kan exempelvis dela en lista efter vart N:e element eller vid element
+ som uppfyller ett visst villkor.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
       </tuv>
     </tu>
-    <tu tuid="c8b8f69ff2040d0ffc91f12bf28be86144407f16c5c9b339b5d09b69b72e9807">
+    <tu tuid="c9c2c8fda441fc85ca2271724a596214824977efd1b40f64c1564b533438ed01">
       <prop type="x-ddtp-package">libghc-text-short-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -46398,15 +46446,15 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta Haskell-bibliotek tillhandahåller typen "ShortText" som är lämplig för
- att hålla många korta strängar i minnet. Detta är en likhet med förhållandet
- mellan "ShortByteString" och "ByteString".
+        <seg> Detta Haskell-bibliotek tillhandahåller typen 'ShortText', som lämpar sig
+ för att hålla många korta strängar i minnet. Förhållandet liknar det mellan
+ 'ShortByteString' och 'ByteString'.
  .
- De viktigaste skillnaderna mellan "Text" och "ShortText" är att "ShortText"
- använder UTF-8 istället för UTF-16 internt och "ShortText" inte stöder
- nollkopieringsskärning (därigenom sparar 2 ord). Följaktligen är
- minnesavtrycket av ett (i fält) "ShortText" värde 4 ord (2 ord när det inte är
- inmatat) plus längden på UTF-8 kodad nyttolast.
+ De viktigaste skillnaderna mellan 'Text' och 'ShortText' är att
+ 'ShortText' internt använder UTF-8 i stället för UTF-16 och inte stöder
+ delsträngar utan kopiering, vilket sparar 2 ord. Minnesåtgången för ett
+ boxat 'ShortText'-värde är därför 4 ord, eller 2 ord när värdet är
+ oboxat, plus längden på de UTF-8-kodade data som lagras.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -47044,7 +47092,7 @@
  Detta är ett tomt paket som beror på standardversionen av PHP.</seg>
       </tuv>
     </tu>
-    <tu tuid="f9d06586360e19a1f18bcc8a8375596fedc215aa62624d5a4a71e0bbf8f38860">
+    <tu tuid="fc46b5655cf347c8fa17eb711e06152d549b39365d654b2e28a1af180fc64a8c">
       <prop type="x-ddtp-package">gnome-shell-extension-autohidetopbar</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -47056,12 +47104,12 @@
  gnome-extensions-app, which is part of the gnome-shell-extension-prefs package.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Den här gnome-shell förlängningen döljer automatiskt toppraden, utom i
- översikt. Det finns också ett alternativ för att visa toppraden när muspekaren
- närmar sig skärmens kant.
+        <seg> Detta GNOME Shell-tillägg döljer automatiskt toppraden utom i
+ översiktsläget. Det finns också ett alternativ för att visa toppraden när
+ muspekaren närmar sig skärmens kant.
  .
- Observera att du måste aktivera förlängningen manuellt, till exempel med
- gnome-extensions-app, som ingår i paketet gnome-shell-extension-prefs.</seg>
+ Observera att du måste aktivera tillägget manuellt, exempelvis med
+ gnome-extensions-app som ingår i paketet gnome-shell-extension-prefs.</seg>
       </tuv>
     </tu>
     <tu tuid="c14a34d043c40b8df2cf873dd653074b4d6e721469bab61d397836baa16a6284">
@@ -48352,7 +48400,7 @@
  Detta paket innehåller utvecklingsfilerna för lablgtk.</seg>
       </tuv>
     </tu>
-    <tu tuid="1ac4ab07c4fbc5f30596d42510572d103ed896b7c04f1423e65bb7a30dd833e2">
+    <tu tuid="486b8abc6172c5775f093b97affb496f045304c861b347dfa48130b0dd41da4b">
       <prop type="x-ddtp-package">liblablgtk3-ocaml</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -48363,11 +48411,12 @@
  bytecode executables.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta är OCaml-bindningen för GTK+ version 3. GTK står för GIMP Toolkit, ett
- verktygskit med flera plattformar för att skapa grafiska användargränssnitt.
+        <seg> Detta är OCaml-bindningen för GTK+ version 3. GTK står för GIMP Toolkit,
+ en verktygssats för flera plattformar för att skapa grafiska
+ användargränssnitt.
  .
- Detta paket innehåller bara dynamiska bibliotek som behövs för att köra
- dynamiska bytekods körbara program.</seg>
+ Detta paket innehåller endast de dynamiska bibliotek som behövs för att
+ köra dynamiska bytekodsexekverbara program.</seg>
       </tuv>
     </tu>
     <tu tuid="1df4cffb5c5d130704f08443ab4a33c04d744216db398c092041055ef7c1eb08">
@@ -48740,7 +48789,7 @@
  utifrån filens namntillägg.</seg>
       </tuv>
     </tu>
-    <tu tuid="30b7e7424ddadc686e72deea061deba9dfc982c90e467ffb98424002bd87f93e">
+    <tu tuid="97cf4860532ca4355e0b67e6c10cd55b603bd173ca6a97f962bf6d578b0f1b13">
       <prop type="x-ddtp-package">libudfread-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -48755,11 +48804,11 @@
         <seg> Biblioteket kan läsa UDF-filsystem från bland annat råa enheter och
  avbildningsfiler.
  .
- Biblioteket skapas och underhålls av VideoLAN Project och används av projekt
- som VLC och Kodi.
+ Biblioteket skapas och underhålls av VideoLAN Project och används av
+ projekt som VLC och Kodi.
  .
- Detta paket installerar endast filer som behövs för utveckling: header,
- bibliotek.</seg>
+ Detta paket installerar endast filer som behövs för utveckling: headerfiler
+ och bibliotek.</seg>
       </tuv>
     </tu>
     <tu tuid="49b9fb5264603c5183acfdd62020c5c8c1ce74ef4e1f9a0f86aa1904e807dc00">
@@ -48938,7 +48987,7 @@
  Detta är Python 3-versionen av biblioteket.</seg>
       </tuv>
     </tu>
-    <tu tuid="55c91c070661c8b39b46f518b9a06438d26ee29637dce566d061a135e379ede1">
+    <tu tuid="cc9b71b61c71340a4c3c1e8b98ae6c721ce149985e587d25ce43c00ff4ab8e42">
       <prop type="x-ddtp-package">libghc-uuid-types-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -48950,15 +48999,15 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta bibliotek innehåller typdefinitioner för universella unika
- identitetsbeteckningar och grundläggande konverteringsfunktioner. Se
- &lt;http://en.wikipedia.org/wiki/UUID&gt; för den allmänna idén.
+        <seg> Detta bibliotek innehåller typdefinitioner för universellt unika
+ identifierare och grundläggande konverteringsfunktioner.
+ Se &lt;http://en.wikipedia.org/wiki/UUID&gt; för en allmän beskrivning.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
       </tuv>
     </tu>
-    <tu tuid="178c58701afc05fd9216c02bb88470150eb4d10a1ccd8ea7dd8a02a10b8c7631">
+    <tu tuid="223deeed9d9085d1131044c1dbb0be3a35816de5ae7419975162b1f04652e833">
       <prop type="x-ddtp-package">libftdi1-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -48971,11 +49020,11 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> Detta bibliotek kan kommunicera med FTDI:s USB-kretsar av typerna FT232BM,
- FT245BM, FT2232C, FT2232D, FT245R, FT232H och FT230X från användarrymden. Det
- använder libusb 1.0 för att kommunicera med kretsarna.
+ FT245BM, FT2232C, FT2232D, FT245R, FT232H och FT230X från användarrymden.
+ Det använder libusb 1.0 för att kommunicera med kretsarna.
  .
- Detta paket innehåller sidhuvudfiler och statiska bibliotek som behövs för att
- kompilera program som använder libftdi1.</seg>
+ Detta paket innehåller de headerfiler och det statiska bibliotek som behövs
+ för att kompilera program som använder libftdi1.</seg>
       </tuv>
     </tu>
     <tu tuid="c9ca618273728c70c07f1e835e37b5a78edd40deef3619879041528312a0bc6e">
@@ -49497,7 +49546,7 @@
  prctl()-systemanrop.</seg>
       </tuv>
     </tu>
-    <tu tuid="f677d73d26ed466c9af19c85d81481e484feb42a90ab520769a9c4234a8a6c02">
+    <tu tuid="536ccab66caf8e549b4afb30a873e0be5f0063a52da4beb8053760b597149de5">
       <prop type="x-ddtp-package">libspiro1</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -49507,8 +49556,8 @@
  This package provides the runtime library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta bibliotek ger en mekanism för att rita släta konturer med konstant
- krökning vid splinefogarna.
+        <seg> Detta bibliotek tillhandahåller en mekanism för att rita mjuka konturer
+ med konstant krökning vid splinekurvornas fogar.
  .
  Detta paket tillhandahåller körningsbiblioteket.</seg>
       </tuv>
@@ -52305,14 +52354,15 @@
  Detta paket innehåller Python 3-versionen av biblioteket.</seg>
       </tuv>
     </tu>
-    <tu tuid="4f276a79430deebd27b75339b025115a3504b9e51de36e518a36dc6168edb9b1">
+    <tu tuid="3b631ca6e5b2d351f804928cff1ad1ea3557a387a46d7a3e59fcf9039a761e90">
       <prop type="x-ddtp-package">libalsaplayer0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg> This package contains the interface library for alsaplayer plugins.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Det här paket innehåller gränssnittsbiblioteket för alsaplayer-plugins.</seg>
+        <seg> Detta paket innehåller gränssnittsbiblioteket för alsaplayers
+ insticksmoduler.</seg>
       </tuv>
     </tu>
     <tu tuid="0a1ec3d5ddbece1d0a8e11232ecb6e0c63e17ebca53fa532e36a6a11be8148bb">
@@ -52748,7 +52798,7 @@
  tillhandahåller inställningsverktyg.</seg>
       </tuv>
     </tu>
-    <tu tuid="b15f43c5eb9cde6ca983f3548f7f0125ed962ab640ed00b92843c7e5b0089626">
+    <tu tuid="5987e51cd338d58e9c21be760517e72de82701f094ccae0e8cafa838a904576c">
       <prop type="x-ddtp-package">node-parse-ms</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -52758,13 +52808,13 @@
  Node.js is an event-based server-side JavaScript engine.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta paket konverterar indata millisekunder till
- dagar:timmar:minuter:sekunder:millisekunder format.
+        <seg> Detta paket konverterar millisekunder som indata till formatet
+ dagar:timmar:minuter:sekunder:millisekunder.
  .
- Node.js är en händelsebaserad server-side JavaScript-motor.</seg>
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
-    <tu tuid="59eaa5d2538b450e841dbbfd7743303350cfb03fe590f2d1359eacad9561d3c9">
+    <tu tuid="30dbc4a1dba45a257fe51459fcd16e24844906f1950c33d2d356642542f45e2b">
       <prop type="x-ddtp-package">libghc-data-default-class-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -52774,7 +52824,7 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta paket definierar en typklass Standard för typer med ett standardvärde.
+        <seg> Detta paket definierar typklassen Default för typer med ett standardvärde.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -53370,7 +53420,7 @@
  webbplatskopierare och speglingsverktyg</seg>
       </tuv>
     </tu>
-    <tu tuid="9cd3ad353a596812ddb7fdfa327c7362b492ad5a032f5f70117c1b8d1e63fcab">
+    <tu tuid="96089c8c47865bbcd78177ccf2188d1455268af03cc66cdfe4f8ccfa5046b73b">
       <prop type="x-ddtp-package">libghc-th-abstraction-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -53384,10 +53434,10 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta paket normaliserar variationer i gränssnittet för granskning av
- datatypinformation via mall Haskell så att paket och stöd för en enda, enklare
- att använda informationsdatatyp samtidigt som den stöder många versioner av
- mall Haskell.
+        <seg> Detta paket normaliserar variationer i gränssnittet för att undersöka
+ information om datatyper via Template Haskell. Därmed kan paket stödja en
+ enda, mer lättanvänd datatyp för information och samtidigt stödja många
+ versioner av Template Haskell.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -53833,7 +53883,7 @@
  närvarande 8,6).</seg>
       </tuv>
     </tu>
-    <tu tuid="26c51ad21bdc08bfa6de74dfec806d54f34ae43e400b4669d15fa6d5c4d4833f">
+    <tu tuid="80e07f4120c9c9a7798cf5b90b0b20a0b7f97debe773363b31f9cec369e043f7">
       <prop type="x-ddtp-package">libghc-colour-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -53845,9 +53895,9 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Paketet tillhandahåller en datatyp för färger och transparens. Färger kan
- blandas och komponeras. Olika färgrymder stöds. En modul med färgnamn
- (Data.Colour.Names) tillhandahålls.
+        <seg> Detta paket tillhandahåller en datatyp för färger och transparens. Färger kan
+ blandas och sättas samman. Flera färgrymder stöds. En modul med färgnamn
+ (Data.Colour.Names) ingår.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -53890,7 +53940,7 @@
  standarddomännamn.</seg>
       </tuv>
     </tu>
-    <tu tuid="20d9fdd7605566828c19248991cd62354141c2be4bc9b1c6d9d4cadfeaa02dbc">
+    <tu tuid="2c69614fee0ac90bad11f13bddbb4b57fa52c7d90b055622eb6be6efd642fd43">
       <prop type="x-ddtp-package">libghc-async-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -53904,15 +53954,15 @@
  This package contains the normal library files.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Paketet tillhandahåller ett gränssnitt på högre nivå över trådar, där en
- (Async a) är en samtidig tråd som så småningom kommer att leverera ett värde
- av typ a. Paketet ger sätt att skapa Async-beräkningar, vänta på sina resultat
- och avbryta dem.
+        <seg> Paketet tillhandahåller ett gränssnitt på högre nivå för trådar, där en
+ (Async a) är en samtidig tråd som så småningom levererar ett värde av typ a.
+ Paketet ger sätt att skapa Async-beräkningar, invänta deras resultat och
+ avbryta dem.
  .
- Paketet innehåller de vanliga biblioteksfilerna.</seg>
+ Detta paket innehåller de vanliga biblioteksfilerna.</seg>
       </tuv>
     </tu>
-    <tu tuid="eef06c0a2251466d91d121fbf453e577f4cf9d1127fbbcdab07836cafb8d63fd">
+    <tu tuid="9d3e3cdc897768b5352063c8105c2fe11468af458912cb9dc1d739aada57e714">
       <prop type="x-ddtp-package">libghc-quickcheck2-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -53928,16 +53978,15 @@
  the distribution of test data, and define test data generators.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Paketet tillhandahåller ett bibliotek för Haskells programmeringsspråk.
+        <seg> Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  .
- QuickCheck är ett bibliotek för att testa Haskell- program automatiskt.
- Programmeraren tillhandahåller en specifikation av programmet, i form av
- egenskaper som funktioner ska uppfylla, och QuickCheck testar sedan att
- egenskaperna håller i ett stort antal slumpmässigt genererade fall.
- Specifikationer uttrycks i Haskell, med hjälp av kombinatorer definierade i
- QuickCheck- biblioteket. QuickCheck tillhandahåller kombinatorer för att
- definiera egenskaper, observera fördelningen av testdata, och definiera
- testdatageneratorer.</seg>
+ QuickCheck är ett bibliotek för automatisk testning av Haskell-program.
+ Programmeraren ger en specifikation av programmet i form av egenskaper som
+ funktionerna ska uppfylla. QuickCheck testar sedan att egenskaperna gäller i
+ ett stort antal slumpmässigt genererade fall. Specifikationerna uttrycks i
+ Haskell med kombinatorer som definieras i QuickCheck-biblioteket.
+ QuickCheck tillhandahåller kombinatorer för att definiera egenskaper,
+ observera fördelningen av testdata och definiera testdatageneratorer.</seg>
       </tuv>
     </tu>
     <tu tuid="ce0928bae3e8d5de6a93a27fdb29339621a13f3066909de30cc2904b6d121f55">
@@ -54086,7 +54135,7 @@
  automatiserade processen att ladda ner och installera firmware.</seg>
       </tuv>
     </tu>
-    <tu tuid="624346c5ac32da7a086a612defdaea08822d3d6c81d18f3a8516a9e89ff9a10e">
+    <tu tuid="2dae595e2614ba681d6569588d22f3a123ba4d1318d8b9a4874d30e2d95ccaa3">
       <prop type="x-ddtp-package">libghc-distributive-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -54097,8 +54146,8 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta paket ger en typklass för distributiva functors. Dessa är dubbla till
- traverserbara functors.
+        <seg> Detta paket tillhandahåller en typklass för distributiva funktorer. Dessa är
+ duala till traverserbara funktorer.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -54250,7 +54299,7 @@
  Det säkrar dina nätverksanslutningar och skyddar därmed din integritet.</seg>
       </tuv>
     </tu>
-    <tu tuid="71aadd6a5a3e2c38c5a55d2a0d363ff4a2906c5cdd5123b8ace7271e8959052d">
+    <tu tuid="ab78bcd405e4b89f39e92e48eacef8ea604f3876feb356f720441185b7fa175f">
       <prop type="x-ddtp-package">python3-matrix-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -54260,7 +54309,7 @@
  This package is for Python 3 only.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta paket tillhandahåller vanliga Python-verktyg för delar av
+        <seg> Detta paket tillhandahåller gemensamma Python-verktyg för delar av
  Matrix-infrastrukturen, såsom Synapse, Sydent och Sygnal.
  .
  Detta paket är endast för Python 3.</seg>
@@ -54395,7 +54444,7 @@
  upphovsmannens typsnittsföretag tyPoland under villkoren i Open Font License.</seg>
       </tuv>
     </tu>
-    <tu tuid="dae97a9b6a7af638ffff310c6a23e1a57e1871bc2cbda90502b28f3566147c65">
+    <tu tuid="5d986d77661bd343edc0bbaffbc28795b82be294f832d177c572c52ae7e01426">
       <prop type="x-ddtp-package">libghc-strict-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -54406,8 +54455,9 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta paket tillhandahåller strikta versioner av vissa standarddatatyper av
- Haskell (par, kanske och antingen). Det innehåller också strikta IO-åtgärder.
+        <seg> Detta paket tillhandahåller strikta versioner av vissa av Haskells
+ standarddatatyper (par, Maybe och Either). Det innehåller också strikta
+ IO-operationer.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -56234,7 +56284,7 @@
  distans.</seg>
       </tuv>
     </tu>
-    <tu tuid="0786cb33d2e7b7bba860577d273be0848e45824d820f2889f775d6b9a9f97b1c">
+    <tu tuid="1c42a4afc45ee157139494334486707aba3438ad27b88853672bde9b7235a3f2">
       <prop type="x-ddtp-package">libtree-simple-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -56261,25 +56311,24 @@
  otherwise an exception is thrown.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Tree::Simple är en helt objektorienterad implementering av ett enkelt n-ärt
- träd. Det bygger på konceptet om förälder-barn-relationer, så varje
- Tree::Simple-objekt har både en förälder och en uppsättning barn (som i sin
- tur kan ha barn, och så vidare). Varje Tree::Simple-objekt har också syskon,
- eftersom de bara är barn till sin närmaste förälder.
+        <seg> Tree::Simple är en helt objektorienterad implementation av ett enkelt
+ n-ärt träd. Det bygger på relationer mellan föräldrar och barn, så varje
+ Tree::Simple-objekt har en förälder och en uppsättning barn som i sin tur
+ kan ha barn, och så vidare. Ett Tree::Simple-objekts syskon är barnen till
+ dess närmaste förälder.
  .
- Den kan användas för att modellera hierarkisk information såsom ett filsystem,
- ett företags organisationsstruktur, en objektsarvsstruktur, versionerade filer
- från ett versionshanteringssystem eller till och med ett abstrakt syntax träd
- för användning i en parser. Den gör inga antaganden om din avsedda användning,
- utan tillhandahåller istället helt enkelt strukturen och medlen för att komma
- åt och traversera nämnda struktur.
+ Det kan användas för att modellera hierarkisk information som ett
+ filsystem, ett företags organisationsstruktur, en objektsarvshierarki,
+ versionshanterade filer eller ett abstrakt syntaxträd för en parser. Det
+ gör inga antaganden om användningen utan tillhandahåller strukturen och
+ sätt att komma åt och traversera den.
  .
- Den här modul använder undantag och en minimal Design By Contract-stil. Alla
- metodargument är obligatoriska om inte annat anges i dokumentationen. Om ett
- obligatoriskt argument inte definieras kommer vanligtvis ett undantag att
- genereras. Många argument måste också vara av en specifik typ, till exempel
- måste argumentet $parent till konstruktorn vara ett Tree::Simple-objekt eller
- ett objekt som härrör från Tree::Simple, annars genereras ett undantag.</seg>
+ Modulen använder undantag och en enkel form av Design by Contract. Alla
+ metodargument är obligatoriska om inget annat anges i dokumentationen. Om
+ ett obligatoriskt argument saknas kastas vanligtvis ett undantag. Många
+ argument måste också ha en viss typ. Exempelvis måste konstruktorns
+ $parent-argument vara ett Tree::Simple-objekt eller ett objekt som härletts
+ från Tree::Simple, annars kastas ett undantag.</seg>
       </tuv>
     </tu>
     <tu tuid="0da2ee16ac558b22d5e238fcea04fb7902befed1ae64f6d4542ae6c223cffe56">
@@ -57344,7 +57393,7 @@
  att bygga verktyg kring Vala.</seg>
       </tuv>
     </tu>
-    <tu tuid="918186b08de80d77ded6acab43b006f01fa1c24ed51ef658fd88dc2c4d8a3f7b">
+    <tu tuid="13cb94eeb61bffd163512a9d885fcf4ee388ce6e0ed41d5d5ca20d13e8e95ad9">
       <prop type="x-ddtp-package">valac</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -57360,16 +57409,16 @@
  vapigen binaries that will automatically generate Vala bindings.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Vala är ett nytt programmeringsspråk som syftar till att ge moderna
- programmeringsspråkfunktioner till GNOME-utvecklare utan att ställa några
- ytterligare krav på körtid och utan att använda ett annat ABI jämfört med
- program och bibliotek skrivna i C.
+        <seg> Vala är ett nytt programmeringsspråk som syftar till att ge utvecklare av
+ GNOME moderna språkfunktioner utan ytterligare krav på körningsmiljön och utan
+ att
+ använda ett annat ABI än program och bibliotek skrivna i C.
  .
- valac, Vala kompilatorn, är en självvärdande kompilator som översätter Valas
- källkod till C- käll- och huvudfiler. Den använder GObject- typsystemet för
- att skapa klasser och gränssnitt som anges i Valas källkod. Paketet innehåller
- också vala- gen- introspekt och vapigenbinarie som automatiskt genererar Vala-
- bindningar.</seg>
+ valac, Valas kompilator, är en självvärdande kompilator som översätter
+ Vala-källkod till C-källkod och headerfiler. Det använder GObjects typsystem
+ för att skapa klasser och gränssnitt som deklareras i Vala-källkoden.
+ Paketet innehåller också de körbara programmen vala-gen-introspect och
+ vapigen, som automatiskt genererar Vala-bindningar.</seg>
       </tuv>
     </tu>
     <tu tuid="5f6131e03f414de934d44b242fcf0835afa408ab276a8d867d44d499b9530217">
@@ -58255,7 +58304,7 @@
  Detta paket installerar biblioteket för Python 3.</seg>
       </tuv>
     </tu>
-    <tu tuid="00c5977e587ba73d39ff3381486c7b7de1ee76e886748e843ac2d267d9d0b2fd">
+    <tu tuid="d5b02b16f53837023fc98866491c222d5ab4f9e65c8e9b0bdeeb6728b1575a21">
       <prop type="x-ddtp-package">winff-data</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -58268,13 +58317,14 @@
  This package contains the shared files for the different WinFF flavors.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> WinFF är ett grafiskt användargränssnitt för FFmpeg eller avconv. Det kommer
- att konvertera nästan alla videofiler som FFmpeg eller avconv kommer att
- konvertera. WinFF gör flera filer i flera format på en gång. Du kan till
- exempel konvertera MPEG, flv, och mov är till avi (eller DVD/VCD-format eller
- MPEG eller 3gp etc.) alla på en gång.
+        <seg> WinFF är ett grafiskt användargränssnitt för FFmpeg eller avconv. Det kan
+ konvertera nästan alla videofiler som FFmpeg eller avconv kan konvertera.
+ WinFF kan konvertera flera filer till flera format på en gång. Du kan
+ exempelvis konvertera MPEG-, FLV- och MOV-filer till AVI (eller till
+ DVD/VCD-format, MPEG eller 3gp med mera) samtidigt.
  .
- Detta paket innehåller de delade filerna för de olika WinFF smaker.</seg>
+ Detta paket innehåller de gemensamma filerna för de olika varianterna av
+ WinFF.</seg>
       </tuv>
     </tu>
     <tu tuid="f6c91838d0d413d2bc00f625c3f160831cd360530aa76664922f005d511bd528">
@@ -58427,7 +58477,7 @@
  Wireshark kan avkoda för många protokoll för att de ska kunna räknas upp här.</seg>
       </tuv>
     </tu>
-    <tu tuid="58bff9fd7af942a8a59f32ea4fdec4000038af3c0ad3fc6a4c72fe5281446671">
+    <tu tuid="c863cfcec399150cb6cd40f368206e33f12e0edf606a7a71390a5b362905afc5">
       <prop type="x-ddtp-package">libghc-blaze-html-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -58440,10 +58490,10 @@
  See http://www.haskell.org/ for more information on Haskell.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Med detta Haskell-bibliotek kan du enkelt producera HTML-kod utan att
- uttryckligen behöva skriva taggar och attribut, men bara kombinera de
- operatörer som exponeras av detta bibliotek. Det kan utdata HTML 4 strikt,
- övergångs- och Frameset, samt HTML 5-kod.
+        <seg> Med detta Haskell-bibliotek kan du enkelt skapa HTML-kod utan att
+ uttryckligen skriva taggar och attribut genom att kombinera de operatorer
+ som biblioteket tillhandahåller. Det kan skapa HTML 4 i varianterna Strict,
+ Transitional och Frameset samt HTML 5-kod.
  .
  Detta paket tillhandahåller ett bibliotek för programmeringsspråket Haskell.
  Se http://www.haskell.org/ för mer information om Haskell.</seg>
@@ -58524,7 +58574,7 @@
  BLAS och parallella användarmallar.</seg>
       </tuv>
     </tu>
-    <tu tuid="868bb90691c74e2fe97da72c5bd6b10adb862b20a2d0a5243be45b210bb16881">
+    <tu tuid="88f79be4590f6c912db883d7610a4d20b07335a3376c8822335119b6d42827aa">
       <prop type="x-ddtp-package">wordnet-base</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -58541,17 +58591,17 @@
  Dictionary data and manuals which describe them.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> WordNet(C) är ett onlinelexiskt referenssystem vars design är inspirerad av
- aktuella psykolinguistiska teorier om mänskligt lexiskt minne. Engelska
- substantiv, verb, adjektiv och adverber är organiserade i
- synonymuppsättningar, var och en representerar ett underliggande lexiskt
- begrepp. Olika relationer länkar samman synonymuppsättningarna.
+        <seg> WordNet(C) är ett lexikalt referenssystem på nätet vars utformning
+ inspirerats av aktuella psykolingvistiska teorier om människans lexikala
+ minne. Engelska substantiv, verb, adjektiv och adverb är organiserade i
+ synonymmängder som var och en representerar ett underliggande lexikalt
+ begrepp. Olika relationer länkar samman synonymmängderna.
  .
  WordNet utvecklades av det kognitiva vetenskapslaboratoriet vid Princeton
- University under ledning av professor George A. Miller (Principal
- Investigator).
+ University under ledning av professor George A. Miller (huvudansvarig
+ forskare).
  .
- Dictionary data och manualer som beskriver dem.</seg>
+ Ordboksdata och manualer som beskriver dem.</seg>
       </tuv>
     </tu>
     <tu tuid="72b7adb2f306f467fdc11fe8fd2c4a471dabe3b51242b173b464f266c3462d27">
@@ -59085,7 +59135,7 @@
  program.</seg>
       </tuv>
     </tu>
-    <tu tuid="e34a823c81cb671a176dc6087ac6604a234b8583c6e48946e9c1e8ec76a707ec">
+    <tu tuid="6a7f0fc533074b7e67289f3dace6acc6d3b9afaefcc1d5f7cb6cab6da70068ec">
       <prop type="x-ddtp-package">libxaw3dxft6t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -59098,16 +59148,16 @@
  font routines should be replaced by their freetype equivalents.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Xaw3dxft är en utökad version av Xaw3d, utvecklad som en del av xpaint med
- stöd för UTF8-inmatning och UTF8-kodning av text, och rendering text med
- Freetype-biblioteket och Truetype teckensnitt.
+        <seg> Xaw3dxft är en utökad version av Xaw3d som utvecklats inom xpaint med
+ stöd för UTF8-inmatning och UTF8-kodning av text samt återgivning av text
+ med biblioteket FreeType och TrueType-typsnitt.
  .
  Det bör i huvudsak vara kompatibelt med det ursprungliga Xaw3d-biblioteket,
- utom för teckensnittshantering: allt som använder de gamla X11-kärnan
- teckensnittsrutinerna bör ersättas med deras fritypsekvivalenter.</seg>
+ utom för teckensnittshanteringen. Allt som använder de gamla rutinerna
+ för X11-kärnans teckensnitt bör ersättas med motsvarande FreeType-rutiner.</seg>
       </tuv>
     </tu>
-    <tu tuid="65c58fdd81659e3e19c534ec25d8e6100e124bc36a3e328de9a8c3c906f2c7ff">
+    <tu tuid="be2a96a7e19a69bdc268313ee70cc7600060b36cedf6b430c32d8133f6351201">
       <prop type="x-ddtp-package">xnest</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -59124,16 +59174,17 @@
  This package is built from the X.org xserver module.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Xnest är en inbäddad X- server som helt enkelt vidarebefordrar alla sina
- önskemål till en annan X- server, där den körs som en klient. Det betyder att
- den visas som ett annat fönster i din nuvarande X- session. Xnest förlitar sig
- på sin överliggande X- server för teckensnittstjänster.
+        <seg> Xnest är en nästlad X-server som vidarebefordrar alla sina förfrågningar
+ till en annan X-server, där den körs som klient. Det innebär att den visas
+ som ett annat fönster i din aktuella X-session. Xnest förlitar sig på sin
+ överordnade X-server för teckensnittstjänster.
  .
- Användning av Xephyr X- servern istället för Xnest rekommenderas.
+ Xephyr rekommenderas i stället för Xnest.
  .
- Mer information om X.Org finns på: &lt;URL:https://www.x.org&gt;
+ Mer information om X.Org finns på:
+ &lt;URL:https://www.x.org&gt;
  .
- Detta paket är byggt från X.org xserver modulen.</seg>
+ Detta paket är byggt från X.org-modulen xserver.</seg>
       </tuv>
     </tu>
     <tu tuid="84678d142089a78af873acfe313c313dab20b0c8e3768f6b4fc7833767e94a70">
@@ -60920,7 +60971,7 @@
  exakt 1 åtkomst till datastrukturen.</seg>
       </tuv>
     </tu>
-    <tu tuid="91341ff12c5ce4327c4ba270f8ab5b0e129bdfdf517d3374a2a6a45bb112295a">
+    <tu tuid="ff9a17633d49d9d471840a43ef778a0fa23381647b0f9725733eb149e721fb4d">
       <prop type="x-ddtp-package">gsettings-desktop-schemas-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -60930,8 +60981,8 @@
  This package contains the development files.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> gsettings-desktop-schemas innehåller en samling GSettings scheman för
- inställningar som delas av olika komponenter i ett skrivbord.
+        <seg> gsettings-desktop-schemas innehåller en samling GSettings-scheman för
+ inställningar som delas av olika komponenter på ett skrivbord.
  .
  Detta paket innehåller utvecklingsfilerna.</seg>
       </tuv>
@@ -61008,7 +61059,7 @@
  Standardvärdet i hd-idle är 10 minuter.</seg>
       </tuv>
     </tu>
-    <tu tuid="732d2da637106e2f013b740b0401de8e7ecf961b0a34ef21a0bb2d77becec6ed">
+    <tu tuid="27336a81081c9e54db33f5f1b985349ef2bc9d25c10f9c52ec0cfb9b1018ca50">
       <prop type="x-ddtp-package">libheadius-options-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -61024,16 +61075,16 @@
  valid, modifiable .properties file.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> headius-alternativ ger en enkel mekanism för att definiera
- JVM-fastighetsbaserad konfiguration för ett program eller bibliotek.
+        <seg> headius-options tillhandahåller en enkel mekanism för att definiera
+ JVM-konfiguration baserad på egenskaper för ett program eller bibliotek.
  .
- Alternativ definieras via en liten DSL- liknande inställning, som stöder
- sträng, Integer, Booleska och Enum- baserade konfigurationer. Icke- booleska
- alternativ stöder en uppsättning värden som stöds, och alla alternativ
- tillåter att ange ett standardvärde. Dessutom skapas alternativ med en Enum-
- baserad kategori (tillhandahålls av användaren) och en dokumentationssträng,
- som tillåter gruppering egenskaper och skriva ut en hel uppsättning alternativ
- som en giltig, modifiable.properties- fil.</seg>
+ Alternativ definieras via ett litet DSL-liknande gränssnitt som stöder
+ konfigurationer baserade på String, Integer, Boolean och Enum. Alternativ
+ som inte är booleska stöder en uppsättning tillåtna värden, och alla
+ alternativ kan ges ett standardvärde. Dessutom skapas alternativen med en
+ Enum-baserad kategori som användaren tillhandahåller och en
+ dokumentationssträng. Det gör det möjligt att gruppera egenskaper och
+ skriva ut alla alternativ som en giltig, redigerbar .properties-fil.</seg>
       </tuv>
     </tu>
     <tu tuid="b6ce91275a96c7855dd55799ad3d2fa8c06c754767dcd11d8d6223b0878dfcbc">
@@ -62033,7 +62084,7 @@
  Detta paket tillhandahåller verktyg för cam, libcamera "Swiss Army kniv".</seg>
       </tuv>
     </tu>
-    <tu tuid="a46c05d6a65a56b20d5c0764a5e1f2c330eb74e9004d36fe0cd9fff51035bcdc">
+    <tu tuid="9fd37eff4416fc42821375117eb59e5a4d0fc2d44a7683085747a7ed68405458">
       <prop type="x-ddtp-package">libcanberra-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -62047,8 +62098,8 @@
         <seg> libcanberra definierar ett enkelt abstrakt gränssnitt för att spela upp
  händelseljud.
  .
- Detta paket innehåller rubriker och bibliotek för att utveckla program som
- spelar händelseljud med libcanberra.</seg>
+ Detta paket innehåller headerfiler och bibliotek för att utveckla program
+ som spelar upp händelseljud med libcanberra.</seg>
       </tuv>
     </tu>
     <tu tuid="8bbfc0bc47dbb983f95f1b989d0f6e013be931264ead1844ef600eb974dee3bd">
@@ -62168,7 +62219,7 @@
  Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
-    <tu tuid="bbbfa005b58a3d2b8462658cd54f47ba4398d42832c68789197aa5d0dd0f98be">
+    <tu tuid="c078e507dbf871a1ccf3fe18de424cdb718e734340bc8dcc06efdc3d90262b0d">
       <prop type="x-ddtp-package">libde265-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -62180,12 +62231,12 @@
  are provided by this package.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> libde265 är en implementation av H.265-videokodeken med öppen källkod. Det är
- skrivet från grunden i ren C för enkelhet och effektivitet. Dess enkla API gör
- det lätt att integrera i annan programvara.
+        <seg> libde265 är en implementation av H.265-videokodeken med öppen källkod.
+ Det är skrivet från grunden i ren C för enkelhet och effektivitet. Dess
+ enkla API gör det lätt att integrera i annan programvara.
  .
- Utvecklingshuvuden för kompilering av program som använder libde265
- tillhandahålls av detta paket.</seg>
+ Detta paket tillhandahåller de headerfiler som behövs för att kompilera
+ program som använder libde265.</seg>
       </tuv>
     </tu>
     <tu tuid="8b1fda9c312390ee5233477f335dd4afcd6b0f771dcf36220971efda5ff61270">
@@ -62276,7 +62327,7 @@
  Detta paket innehåller körningsbiblioteket libdvbpsi.</seg>
       </tuv>
     </tu>
-    <tu tuid="2dd7e0bba583c145756b4523f047467f82e6dfda2063ed7b9e68d46672363f0f">
+    <tu tuid="4047096fcdbb7001ddadb5e6d0f148b5221d6b2f3d7d5112c793d4046fe2e7e1">
       <prop type="x-ddtp-package">libdvdnav-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -62289,10 +62340,10 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> libdvdnav är ett bibliotek för DVD-navigering som tillhandahåller ett
- gränssnitt till avancerade DVD-funktioner, som menyer och navigering. Det
- innehåller den virtuella maskinen och andra delar som är användbara för
- DVD-spelare. Det bygger på Ogle men modifierades för att användas av xine och
- mplayer.
+ gränssnitt till avancerade DVD-funktioner, som menyer och navigering.
+ Det innehåller den virtuella maskinen och andra delar som är användbara
+ för att skriva DVD-spelare. Det bygger på Ogle men modifierades för att
+ användas av xine och mplayer.
  .
  Detta paket innehåller utvecklingsfilerna.</seg>
       </tuv>
@@ -63424,7 +63475,7 @@
  Detta paket innehåller en delad version av biblioteket.</seg>
       </tuv>
     </tu>
-    <tu tuid="dc47292ba4c2a4e668cb0a25fb48c136e06ac910f2c80627d3d619fd9b36f593">
+    <tu tuid="f7f3746f1c7dc956966e3c02472a869c213fd69f0746abf7e432694785b1e660">
       <prop type="x-ddtp-package">libunibreak-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -63434,10 +63485,10 @@
  This package contains development header files.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> libunibreak är en implementering av algoritmen för att bryta Unicode-linjen
+        <seg> libunibreak är en implementation av Unicodes algoritm för radbrytning
  som beskrivs på http://www.unicode.org/reports/tr29/tr29-21.html
  .
- Paketet innehåller utvecklingshuvudfiler.</seg>
+ Detta paket innehåller headerfiler för utveckling.</seg>
       </tuv>
     </tu>
     <tu tuid="4d5fdf4c58c6623c0c2c1244f3fc139cabad9772b1881b08466fb2352c9c0331">
@@ -66600,14 +66651,14 @@
  plattformar.</seg>
       </tuv>
     </tu>
-    <tu tuid="7643e39f3f5926923b7b1cd1639318e6efe5e9a0c4c8709eaa687bf21c638550">
+    <tu tuid="e34b446453f2cb9ba07e56e5fe474318946dcc9febf9dc0653eec17151da93fb">
       <prop type="x-ddtp-package">libghc-colour-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>A model for human colour/color perception</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>En modell för mänsklig färg/färguppfattning</seg>
+        <seg>Modell för mänsklig färguppfattning</seg>
       </tuv>
     </tu>
     <tu tuid="de1923605023addf73a83c686de058755cf73260d17463be1b8d174205a84c1a">
@@ -67450,6 +67501,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Ytterligare funktioner för att automatisera Cisco-hantering</seg>
+      </tuv>
+    </tu>
+    <tu tuid="391a6d402ee7c05f29af1e34e6933d2a6688cd517a2a0377dd9458c5838e1824">
+      <prop type="x-ddtp-package">libhwasan0-arm64-cross</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>AddressSanitizer -- a fast memory error detector</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>AddressSanitizer – en snabb detektor för minnesfel</seg>
       </tuv>
     </tu>
     <tu tuid="9f78edad0264f99b981a3569b5cb769904ab89de96978c49344842829cd81ef8">
@@ -68418,14 +68479,14 @@
         <seg>Webbläsarbibliotek som tillhandahåller inherits-funktionen från Node.js</seg>
       </tuv>
     </tu>
-    <tu tuid="64d3e35c5c50fd7dfd5e5b865146b1d0590c106aef121ea7238ac677e6d41057">
+    <tu tuid="ccfaced1be666f1ec40ce722c4b8f20c8b7ccf906a8cf51d2a1bccab2ce94170">
       <prop type="x-ddtp-package">libmodulemd2</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>C Library for handling module metadata files</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>C-bibliotek för hantering av metadatafiler i modulen</seg>
+        <seg>C-bibliotek för hantering av modulmetadatafiler</seg>
       </tuv>
     </tu>
     <tu tuid="a59c781a20a5c9c1177b4eef5e58654d021ea3f98b7bcdb28d6b67abedf27a1e">
@@ -68488,14 +68549,14 @@
         <seg>C-parser i Python 3</seg>
       </tuv>
     </tu>
-    <tu tuid="eba932e94d091184ab9a0e2c26b2d38a79730f5f11dcb327e10c60934d081dad">
+    <tu tuid="839953d49c433c104b8b4abddaee8c40b065811b7ce364a898a60d027c4b281c">
       <prop type="x-ddtp-package">valac</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>C# like language for the GObject system</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>C# som språk för GObject systemet</seg>
+        <seg>Språk liknande C# för GObject-systemet</seg>
       </tuv>
     </tu>
     <tu tuid="eec0752100c6b4cce4591aa61206bd9189b06a9c78f42a90ff51cd286244ed6a">
@@ -69627,14 +69688,14 @@
         <seg>Insticksprogram för Compiz Reloaded – huvudsamling</seg>
       </tuv>
     </tu>
-    <tu tuid="dab72940b5f055dad2c885717bf582174bee837a233fbabb6861160437bf2423">
+    <tu tuid="c0268e3eab313382134f733a135c3033ad670275ed7cfc7d2abd9bb88928b076">
       <prop type="x-ddtp-package">python3-compizconfig</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Compizconfig bindings for python3</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Compizconfig-bindningar för python3</seg>
+        <seg>Bindningar till Compizconfig för Python 3</seg>
       </tuv>
     </tu>
     <tu tuid="d1b508b945b424cd033c06bbea04c38721f9ff7c030715ebb2080adf89ff7dbe">
@@ -69801,14 +69862,14 @@
         <seg>Omvandla en sträng till camelCase</seg>
       </tuv>
     </tu>
-    <tu tuid="17c30eea6655798c697f6d78d76973f2939cfa807cce64d5305d0e36ab7f11b7">
+    <tu tuid="fba55c6f1cdecff210014bb5c2ce212c14e29d62ae7d52af53cfe466ddbd3095">
       <prop type="x-ddtp-package">fonttools</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Converts OpenType and TrueType fonts to and from XML (Executables)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Konverterar OpenType och TrueType teckensnitt till och från XML (körbara)</seg>
+        <seg>Konverterar OpenType- och TrueType-typsnitt till och från XML – körbara filer</seg>
       </tuv>
     </tu>
     <tu tuid="b95a4e50d2b68d9d87d60e51b74763fe5dd931c7c2d14572466171cadf4d69b5">
@@ -70172,14 +70233,14 @@
         <seg>Gemensamma DTK-filer</seg>
       </tuv>
     </tu>
-    <tu tuid="6f5fd2bdebf5d7959c185d5c377ba77994dc152fdb373a13f2cd9549a3c6cbaf">
+    <tu tuid="dbf3fededfa49cdc9d140e3fc9b6d0c62ff84546aa4fd1210c04512419349c5a">
       <prop type="x-ddtp-package">libdvdnav-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>DVD navigation library (development)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>DVD-navigeringsbibliotek (utveckling)</seg>
+        <seg>Bibliotek för DVD-navigering (utvecklingsfiler)</seg>
       </tuv>
     </tu>
     <tu tuid="e0cde498cddfd3f3637b0967cecace0f50fefc9fcac3c334e1c231f64f6d3420">
@@ -70411,14 +70472,14 @@
         <seg>Utvecklingsfiler för FreeBidi-biblioteket</seg>
       </tuv>
     </tu>
-    <tu tuid="3f670f1b78938a118f1e07bf9a2fd171e6015ddf68ec72870e39d25b54e58868">
+    <tu tuid="420b8e144ca7442cdd5928cc5ef935d05e0b5eb117a4d6387360087c5e52574b">
       <prop type="x-ddtp-package">gsettings-desktop-schemas-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Development files for GSettings desktop-wide schemas</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Utvecklingsfiler för GSettings skrivbordsomfattande scheman</seg>
+        <seg>Utvecklingsfiler för skrivbordsövergripande GSettings-scheman</seg>
       </tuv>
     </tu>
     <tu tuid="33000fab90b6fb0b70a6baa2cd6045a5493ad3732e4d67d940ccce1f924bd6ea">
@@ -71211,14 +71272,14 @@
         <seg>Utökat interaktivt Python-skal (Python 3)</seg>
       </tuv>
     </tu>
-    <tu tuid="77406d7c8822ab54b33cfb0ba52677a2779330609e2b95acd4423bc794e542c8">
+    <tu tuid="43cee263d4c293b2a6d4d47c1d49dc6016a413d36ad8ba50b54fa3244f53d34d">
       <prop type="x-ddtp-package">texworks</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Environment for authoring TeX (LaTeX, ConTeXt, etc) documents</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Miljö för att författa Tex-dokument (LaTeX, ConTeXt, etc.)</seg>
+        <seg>Miljö för att skriva TeX-dokument (LaTeX, ConTeXt med flera)</seg>
       </tuv>
     </tu>
     <tu tuid="14c4aff8cb8cf570ffa9e35f5bf3f4f3d486b9106e567c4c950cace643e2a94e">
@@ -72598,14 +72659,14 @@
         <seg>GNOME-implementation av freedesktop-menyspecifikationen</seg>
       </tuv>
     </tu>
-    <tu tuid="b8c0d852252a5ce262d0ebeb1042d4cfff83241c21d7e632e8b67b6f28da4b38">
+    <tu tuid="456f3e701e800ee7c6ec8d45ea893f237a76099d9ad587d7e012ed7bcb5fc3a4">
       <prop type="x-ddtp-package">gnome-shell-extension-autohidetopbar</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>GNOME shell automatic topbar hider</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>GNOME skal automatisk toppradshud</seg>
+        <seg>GNOME Shell-tillägg som automatiskt döljer toppraden</seg>
       </tuv>
     </tu>
     <tu tuid="27d38c05737c4497f1806b04b400a3247fe165a13133397cde4a881a6d292c8b">
@@ -74636,6 +74697,16 @@
         <seg>grafiskt GTK+-gränssnitt till tesseract-ocr</seg>
       </tuv>
     </tu>
+    <tu tuid="d36d6963f77524d62cf4a3887f70d8b1aa246f01fc1496c6f482b3d15c268e73">
+      <prop type="x-ddtp-package">displaycal</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Graphical user interface for the Argyll CMS.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Grafiskt användargränssnitt för Argyll CMS.</seg>
+      </tuv>
+    </tu>
     <tu tuid="94ebc6bbbb6d07af5c25a594cdfd846374bd9872a768149a2a0e784e3992529e">
       <prop type="x-ddtp-package">libgvplugin-neato-layout8</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -74858,24 +74929,24 @@
         <seg>Bibliotek för komprimering och dekomprimering av HTJ2K-bilder (körtidsfiler)</seg>
       </tuv>
     </tu>
-    <tu tuid="9445e4abb40b6da84e1bc0e416649ea019ffab784e31f8d99d446a6ed3057e36">
+    <tu tuid="7cc11ce3d991af7f90b1195011702db9c0f4f871283d312a93811dc313addfb3">
       <prop type="x-ddtp-package">libghc-blaze-html-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>HTML combinator library for Haskell</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>HTML- kombinatorbibliotek för Haskell</seg>
+        <seg>Bibliotek med HTML-kombinatorer för Haskell</seg>
       </tuv>
     </tu>
-    <tu tuid="2d467560bb149f2f87df882098bf39c82a618ee92c444d7a25739edd213ff85c">
+    <tu tuid="6038efd68fe76e800e6c109555732b47c555367538f200c33579469196a0e8ce">
       <prop type="x-ddtp-package">htmldoc</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>HTML processor that generates indexed HTML, PS, and PDF</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>HTML-processor som genererar indexerad HTML, PS och PDF</seg>
+        <seg>HTML-bearbetare som skapar indexerad HTML, PS och PDF</seg>
       </tuv>
     </tu>
     <tu tuid="e587059e9bdc9e27cbac3a8b75ddb7ee48f4734bb78a39b14af75f5622303b0c">
@@ -75073,34 +75144,34 @@
  nätverkssäkerhet.</seg>
       </tuv>
     </tu>
-    <tu tuid="27bb9395fdbb49d64ac4342e0cd3cce3c8c50cc4e23114f454dfe980f24bfce9">
+    <tu tuid="452df21ed06933870c120765fdd1468ce26c386ce804a15b21709946973e0800">
       <prop type="x-ddtp-package">libghc-comonad-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Haskell 98 comonads</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Haskell 98-kommonader</seg>
+        <seg>Komonader för Haskell 98</seg>
       </tuv>
     </tu>
-    <tu tuid="4cd260ca2e3039bbf9d42d931ce62f0ee3f4b7d6e866b25af2bc36a7f35cedff">
+    <tu tuid="94e880f9e52aed1a6790a66b720b43a6e68c0074d2c7b2f47849765f831f6cf8">
       <prop type="x-ddtp-package">libghc-quickcheck2-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Haskell automatic testing library for GHC</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Haskell automatiskt testbibliotek för GHC</seg>
+        <seg>Bibliotek för automatisk testning med Haskell för GHC</seg>
       </tuv>
     </tu>
-    <tu tuid="975b35ed152c89f6a66ae093bdfabfa2c950e8ae092deffac26a3b3f8cdfcb05">
+    <tu tuid="206352abf5dad7efca736066a1d1a021619b1bfa858d72f6fb47cf32a5e88064">
       <prop type="x-ddtp-package">libghc-dlist-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Haskell library for Differences lists</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Haskell bibliotek för skillnadslistor</seg>
+        <seg>Haskell-bibliotek för differenslistor</seg>
       </tuv>
     </tu>
     <tu tuid="e0d09e9193cf4b3ece344d19aacf492b8a06a8e3683645547f2abc63d0e3d47a">
@@ -75113,24 +75184,24 @@
         <seg>Haskell bibliotek för en taggad DFA regex motor</seg>
       </tuv>
     </tu>
-    <tu tuid="bd44a38b322f28ed07ecb94ed9be51b623c6e225bedff72c3c5434a7056416b4">
+    <tu tuid="7740ec9ef1181c9885ce135a87a6437461e39e9505ba214e31b5de015b0a390c">
       <prop type="x-ddtp-package">libghc-split-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Haskell library for splitting lists</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Haskell bibliotek för att dela listor</seg>
+        <seg>Haskell-bibliotek för att dela listor</seg>
       </tuv>
     </tu>
-    <tu tuid="4e105d0a91d1838525bd1ecb22afeefc531db148aca549a0aac418c09cd26de5">
+    <tu tuid="d9553f857913989641a07b690f5d47e44b7fd452a3b5259ef9d2be2f7b42d4b0">
       <prop type="x-ddtp-package">libghc-parallel-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Haskell parallel programming library for GHC</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Haskell parallellprogrammeringsbibliotek för GHC</seg>
+        <seg>Haskell-bibliotek för parallell programmering med GHC</seg>
       </tuv>
     </tu>
     <tu tuid="9aca02948922bebb439080e650d51142fe40ba9945b225fa09aad96e577b76f8">
@@ -76414,14 +76485,14 @@
         <seg>Java-bibliotek för ImageJ</seg>
       </tuv>
     </tu>
-    <tu tuid="53862148e131b6fe3d0b6a18056a0423bc5354dd160e1daab381aec3d069e1d3">
+    <tu tuid="c40128ce281be619a2cc0230fce246a9d41605fcb1b784883dc3ab52f61e99af">
       <prop type="x-ddtp-package">libheadius-options-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Java library for JVM property-driven configuration</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Java-bibliotek för JVM- fastighetsdriven konfiguration</seg>
+        <seg>Java-bibliotek för JVM-konfiguration med egenskaper</seg>
       </tuv>
     </tu>
     <tu tuid="092ca810d4dcaf54d25f0584d72b4f2e50bc195e05ee708e09898e5e830f465a">
@@ -76474,16 +76545,6 @@
         <seg>Aktiveringsramverk för JavaBeans</seg>
       </tuv>
     </tu>
-    <tu tuid="1a24120d4bc3d37f09b51f465837cfdcd8b3b74109a46eef8e63d88cb657b19a">
-      <prop type="x-ddtp-package">libopenjfx-jni</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>JavaFX/OpenJFX - Rich client application platform for Java (native libraries)</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>JavaFX/OpenJFX - rik klientapplikationsplattform för Java (infödda bibliotek)</seg>
-      </tuv>
-    </tu>
     <tu tuid="d0e948c9ea2d3822ca0155936fe9e9cf3cf671fc6d8d03b0a26026b33d7edab3">
       <prop type="x-ddtp-package">libopenjfx-jni</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -76492,6 +76553,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>JavaFX/OpenJFX – inbyggda bibliotek för Java</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8c36bbc1df3b2196c490973ad993dda46ce087450d917bf9398c7d59b678a937">
+      <prop type="x-ddtp-package">libopenjfx-jni</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>JavaFX/OpenJFX - Rich client application platform for Java (native libraries)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>JavaFX/OpenJFX – rik klientplattform för Java (inbyggda bibliotek)</seg>
       </tuv>
     </tu>
     <tu tuid="e6323ecbc4422345a5fb3dec8cd60ad21c99b9d2efc30711448b512762f24505">
@@ -77061,14 +77132,14 @@
         <seg>Språkpaket för qterminal</seg>
       </tuv>
     </tu>
-    <tu tuid="0ad0de715a82dff385b08b33fdbd8c5c110e7e5d53ae696cebb988c6b49f1a65">
+    <tu tuid="4c0be087a602282a14ccee11999fcd06583922725498878e6e7ac0f300e9b09f">
       <prop type="x-ddtp-package">libgl2ps-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Lib providing high quality vector output for OpenGL application, dev files</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Lib ger hög kvalitet vektorutmatning för OpenGL-program, dev-filer</seg>
+        <seg>GL2PS-bibliotek för vektorutmatning i OpenGL – utvecklingsfiler</seg>
       </tuv>
     </tu>
     <tu tuid="f650516ee2e86a14f17eaed0405e08a9c8940f8ed5796c80dd4c37c9551fbd53">
@@ -77251,14 +77322,14 @@
         <seg>Bibliotek för Apples binära egenskapslistor och XML-egenskapslistor</seg>
       </tuv>
     </tu>
-    <tu tuid="657d0bfc0f2cddaef0325da6cf45158bc322098c9cf127b4dc14a77bec433352">
+    <tu tuid="2429e656c2df80822f1d25df35f88c691ed80794b42d0961b047dc2dd9108d14">
       <prop type="x-ddtp-package">libgirepository-1.0-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Library for handling GObject introspection data (development files)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Bibliotek för hantering av GObjects introspektionsdata (utvecklingsfiler)</seg>
+        <seg>Bibliotek för hantering av GObject-introspektionsdata – utvecklingsfiler</seg>
       </tuv>
     </tu>
     <tu tuid="d4f002d29826e8f512e000d5dbb12d0acf1fee9a868de8275370f9c2b6adc31c">
@@ -78823,14 +78894,14 @@
         <seg>NFC-bibliotek (Near Field Communication)</seg>
       </tuv>
     </tu>
-    <tu tuid="8b3e79fb2260228ef2ab4a879cef780366d4acec1df8e081dedd7a769e01ade4">
+    <tu tuid="8b6f2b82547a3c6c0f87fee43c88d8b7d597dcedd439bd7b9f60778c896655f7">
       <prop type="x-ddtp-package">xnest</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Nested X server</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Inbäddad X- server</seg>
+        <seg>Nästlad X-server</seg>
       </tuv>
     </tu>
     <tu tuid="5a3acc707c59e6c686ea45cb4818278550b86759b359cb7e4537830307b2fa0d">
@@ -79262,14 +79333,14 @@
         <seg>OCaml-bindningar till Gtk+ version 3 (utvecklingsfiler)</seg>
       </tuv>
     </tu>
-    <tu tuid="543a40279ea95a348cd40c491ab9c883c9df51d4a3ae2e0c4fe96c4d9e2f27cf">
+    <tu tuid="9d93a328d8418b5b8330a7b2884ffcdfc9554c55a184a51696ad805ca776e0bc">
       <prop type="x-ddtp-package">liblablgtk3-ocaml</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>OCaml bindings to Gtk+ version 3 (runtime)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>OCaml-bindningar till Gtk+ version 3 (körtid)</seg>
+        <seg>OCaml-bindningar för GTK+ version 3 (körning)</seg>
       </tuv>
     </tu>
     <tu tuid="aebe93f5a93ac94f09063a35e5037b46ff6139dd323e3b649bdb011d95719f9a">
@@ -79282,14 +79353,14 @@
         <seg>OCaml-kompilatorbibliotek – utvecklingsfiler</seg>
       </tuv>
     </tu>
-    <tu tuid="37a57f6a2f74f211b28d55125d00d01c849b74cf288e3cd0a50f3f633a7f5bc4">
+    <tu tuid="4d8aefb36539865e89de131ea4151806d54c41b97f44c4dd654e3c182764910f">
       <prop type="x-ddtp-package">libgraphics-ocaml</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>OCaml graphics library (runtime)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>OCaml grafikbibliotek (runtime)</seg>
+        <seg>Grafikbibliotek för OCaml – körningsfiler</seg>
       </tuv>
     </tu>
     <tu tuid="6e558b57354845fa78062058e8bf18dab355b8628272374d99e487b0443e10ad">
@@ -79554,14 +79625,14 @@
         <seg>Öppna CASCADE-teknik grafisk datavisualiseringsmodul</seg>
       </tuv>
     </tu>
-    <tu tuid="1602d2706d2ccd5114390c6a741661fed1fd9b68bbb4a85296fcf324996abb0b">
+    <tu tuid="fd3b6a6339a5e16f8c58f721e62cbc217b570a6636f71555dabfd14fbb8bae84">
       <prop type="x-ddtp-package">libde265-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Open H.265 video codec implementation - development files</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Öppna H.265 video codec implementation - utvecklingsfiler</seg>
+        <seg>Öppen implementation av H.265-videokodeken – utvecklingsfiler</seg>
       </tuv>
     </tu>
     <tu tuid="7a7400000ea9efdc3e67bf807fbe2d4f8a146c44fd71ff2c9f259c4c4977aaf5">
@@ -81236,14 +81307,14 @@
         <seg>ritprogram för små barn</seg>
       </tuv>
     </tu>
-    <tu tuid="49b4ec86cb40df34592d450fc376e35194778352b378a9d76744f45a71a5ace0">
+    <tu tuid="a1c1d1e93ccb86769c24afc32e06c01847fe57bada4166253e8aaadc45765ef0">
       <prop type="x-ddtp-package">node-parse-ms</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Parse milliseconds into an object</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Parsera millisekunder till ett objekt</seg>
+        <seg>Tolka millisekunder till ett objekt</seg>
       </tuv>
     </tu>
     <tu tuid="9f0486bbaa455266e6970f6e205c8a5ee08d2200cd49af3e9751e3fb931164e9">
@@ -81662,14 +81733,14 @@
         <seg>Perl-modul för att tolka och skapa adresser enligt RFC 2822</seg>
       </tuv>
     </tu>
-    <tu tuid="6f43f383d8fa0506c5152c9180ee74bc06c0996f11964212c77ecc02b52ffc47">
+    <tu tuid="30acab8ca4b5cd1166fd5520767eb67a746804c605eb77485c73e2ae0f87242f">
       <prop type="x-ddtp-package">libio-dirent-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Perl module for accessing dirent structs returned by readdir</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Perl-modul för åtkomst till dirent-strukturer som returneras av readdir</seg>
+        <seg>Perl-modul för åtkomst till dirent-strukturer från readdir</seg>
       </tuv>
     </tu>
     <tu tuid="4c33682e5046b57ef0e5574ee8739cce893bfc1e76ccd33d5f880edcba5e3876">
@@ -82392,14 +82463,14 @@
  användaren att ange utökade reguljära uttryck som matchar SIP-rubriker.</seg>
       </tuv>
     </tu>
-    <tu tuid="1b951967bab53e0b6c8978addf59ec721802e6eed48e2c7629fe84beaf1fa042">
+    <tu tuid="882b3513d99b5594468a624fbd0705540f4c2a20d2982c0534cbdbb6ad5e1ee0">
       <prop type="x-ddtp-package">camlp5</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Pre Processor Pretty Printer for OCaml - classical version</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Pre Processor Pretty Printer för OCaml - klassisk version</seg>
+        <seg>Förprocessor och formatterare för OCaml – klassisk version</seg>
       </tuv>
     </tu>
     <tu tuid="7869a3d4723b411cd741393ab3672c08b51d23856a8411aef44cc28e2f09a287">
@@ -82733,14 +82804,14 @@
         <seg>Python 3-bindningar för gobject-introspection-bibliotek</seg>
       </tuv>
     </tu>
-    <tu tuid="69a5aa41a1dfbe35a260ec46223d5b82a4fa5737e24364d441d0b99a32d809aa">
+    <tu tuid="fd1266647d83be769ba9e09ccb8816f075ba21df260ca8699ed274d2f0edbeb5">
       <prop type="x-ddtp-package">python3-pypillowfight</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Python 3 bindings for libpillowfight</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Python 3 bindningar för libpillowfight</seg>
+        <seg>Python 3-bindningar till libpypillowfight</seg>
       </tuv>
     </tu>
     <tu tuid="84ce9f8ad5753e0e2907e814a4bf969da77db7e93fa4655d860236be3c5898fb">
@@ -82993,14 +83064,14 @@
         <seg>Pythonbindningar för libpwquality</seg>
       </tuv>
     </tu>
-    <tu tuid="ba3c10ff2d5a10190026742e2b8a1b2ec7e0abcfbaabb9a4435f9a1c8e186b7e">
+    <tu tuid="7e29ff4f482c4fb7511a20e5cf6ec7f482c1a77e858ecc0734049fdfb3e55742">
       <prop type="x-ddtp-package">python3-sipbuild</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Python bindings generator for C/C++ libraries — the build system</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Python binder generator för C/C++ bibliotek – byggsystemet</seg>
+        <seg>Generator för Python-bindningar till C/C++-bibliotek – byggsystemet</seg>
       </tuv>
     </tu>
     <tu tuid="274ccee88776cd7235cf2dabb1202743ab33461821c01b64bc1e6cf46f2dcf0f">
@@ -83173,14 +83244,14 @@
         <seg>Python-ramverk för webbutveckling – Python 3-modul</seg>
       </tuv>
     </tu>
-    <tu tuid="93d11b8688f745adc89aedb4589804dc570c168d5f6d4f71949cb5bcb4430076">
+    <tu tuid="8b9167737f2f85db518eb4aa1a22b15c689c0c88a7b494cc448ff3ce77f69675">
       <prop type="x-ddtp-package">python3-pyocr</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Python wrapper for OCR engines (Python 3)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Pythonpapper för OCR-motorer (Python 3)</seg>
+        <seg>Python-omslagsmodul för OCR-motorer (Python 3)</seg>
       </tuv>
     </tu>
     <tu tuid="0aad05fe0a71fe253d1a86a7d1a7fc4cb252233225479847b3686602df4c793d">
@@ -83859,6 +83930,16 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Qt 6-program för D-Bus</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b44001ba66b9e6224b175dfbd2f73b6e7dd87e0e221d5c2cc8514c2840cf41db">
+      <prop type="x-ddtp-package">libqt6dbus6</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt 6 D-Bus module</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Modulen Qt 6 D-Bus</seg>
       </tuv>
     </tu>
     <tu tuid="997e427d72adfa206a20e620ba4f34f53a8536b08032f5c21fbb1fd1f58bb844">
@@ -85307,6 +85388,34 @@
  .
  QtConcurrent-modulen innehåller funktionalitet för att stödja samtidig körning
  av programkoden.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="634ad12029db0bb31b322fa65576298dd982b12b448f8bfcadd91d970038e07c">
+      <prop type="x-ddtp-package">libqt6dbus6</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtDBus module is a Unix-only library that you can use to make Inter-Process
+ Communication using the D-Bus protocol.
+ .
+ Applications using the QtDBus module can provide services to other, remote
+ applications by exporting objects, as well as use services exported by those
+ applications by placing calls and accessing properties.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Qt är ett plattformsoberoende C++-ramverk för programutveckling. Qt:s främsta
+ egenskap är dess rika uppsättning grafiska komponenter som tillhandahåller
+ standardfunktioner för grafiska gränssnitt.
+ .
+ QtDBus-modulen är ett bibliotek som endast är tillgängligt för Unix och som du
+ kan använda för kommunikation mellan processer via D-Bus.
+ .
+ Program som använder QtDBus-modulen kan tillhandahålla tjänster för andra,
+ fjärranslutna program genom att exportera objekt. De kan också använda
+ tjänster som dessa program exporterar genom att göra anrop och komma åt
+ egenskaper.</seg>
       </tuv>
     </tu>
     <tu tuid="c6a95a6eb846317ff966352d101ce186ed76fa9b9c608b3d154a26c3d4c470ec">
@@ -87174,14 +87283,14 @@
         <seg>Signeringstjänst för UEFI-binärfiler</seg>
       </tuv>
     </tu>
-    <tu tuid="95710cad593b2bc44e437a179b3efd88665d84104e9f5fc7a5d1a7b5ddd57847">
+    <tu tuid="a1e611b1f3279f898d8ff72808dca6ed2f69f6d774c19353342de11ef86d2e70">
       <prop type="x-ddtp-package">libghc-ansi-terminal-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Simple ANSI terminal support, with Windows compatibility</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Enkelt stöd för ANSI-terminaler, med Windows-kompatibilitet</seg>
+        <seg>Enkelt ANSI-terminalstöd med Windows-kompatibilitet</seg>
       </tuv>
     </tu>
     <tu tuid="59cc412f236748e48c9a528a297e6a645fce3440d0912626a948ff17e4470d33">
@@ -87387,14 +87496,14 @@
         <seg>Demon för beräkningsnoder i Slurm</seg>
       </tuv>
     </tu>
-    <tu tuid="e7af04a0f50f59e2f60fa126e22124d7b74194df443fbfe90765a45577d03388">
+    <tu tuid="93b819f9d41ac1b635ff8c1e1ac2a4fd22079cc5dd6b54776ce3f0432f1e175c">
       <prop type="x-ddtp-package">sdcc</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Small Device C Compiler</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Kompilator för liten enhet C</seg>
+        <seg>C-kompilator för små enheter</seg>
       </tuv>
     </tu>
     <tu tuid="d8b6c7811be004cee4d4611f917e01b31bfd146f2bfa08d014c2b550b2c2e8f6">
@@ -87447,14 +87556,14 @@
         <seg>Smoothness-tema för jQuery UI</seg>
       </tuv>
     </tu>
-    <tu tuid="0436835655098aae4dd4c6f0812d24743588f7cc42e8379fc648add5b2d297cc">
+    <tu tuid="bcefa634150d5b41cdc6445d2188c931042ee53a7e8617a1ae0c458229887776">
       <prop type="x-ddtp-package">libsnappy-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Snappy for Java, a fast compressor/decompresser</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Snappy för Java, en snabb kompressor/dekompressor</seg>
+        <seg>Snappy för Java, snabb komprimerare och dekomprimerare</seg>
       </tuv>
     </tu>
     <tu tuid="61b866eb05faa222cfe10551a3bc699453ab0d4e9bf6a9bdaebc3fe87e1bb6cd">
@@ -87517,14 +87626,14 @@
         <seg>verktygslåda för ljudsyntes</seg>
       </tuv>
     </tu>
-    <tu tuid="3483e8838f0bed0a818b8d8271a80a8ae14525c86407ef9090789f380d5f846a">
+    <tu tuid="f876c4ec27c42cfdb198bab953a0da912037b978128a5e20889f7b23baa84d55">
       <prop type="x-ddtp-package">libsnack-oss</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Sound extension to Tcl/Tk and Python/Tkinter - OSS files</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Ljudtillägg till Tcl/Tk och Python/Tkinter - OSS-filer</seg>
+        <seg>Ljudtillägg till Tcl/Tk och Python/Tkinter – OSS-filer</seg>
       </tuv>
     </tu>
     <tu tuid="184ec8c12e5a21e53c14c1c375b3d254101dff88f3784c72dabd2c5e9b5a6217">
@@ -87978,14 +88087,14 @@
         <seg>Strikt PSR-7-implementering som används av Slim Framework</seg>
       </tuv>
     </tu>
-    <tu tuid="0b7c1b65364e4c352881cb584866fda4e90853e552bd701ed97d158f04128384">
+    <tu tuid="d21937605493ca196e26e1dd25c47026a214414635d9729f23bc2a57a312556b">
       <prop type="x-ddtp-package">libghc-strict-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Strict variants of standard Haskell datatypes</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Strikta varianter av standarddatatyper av Haskell</seg>
+        <seg>Strikta varianter av Haskells standarddatatyper</seg>
       </tuv>
     </tu>
     <tu tuid="2cf30f12ffe6da7dec0aac772ca61d915ac8a223b1ad61b99c2cbb51b3907938">
@@ -89953,14 +90062,14 @@
         <seg>TrueType-typsnittsbibliotek för Simple DirectMedia Layer 3</seg>
       </tuv>
     </tu>
-    <tu tuid="d1a1ff41f96ae6a903762255bc018ed3b7f98e05e276dc62ebad1f8c09353127">
+    <tu tuid="295b15f15c86a39647c07cf3c7a9b8e7752e13eabe51ca69efdd68bb070836a0">
       <prop type="x-ddtp-package">libghc-uuid-types-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Type definitions for Universally Unique Identifiers</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Typdefinitioner för universellt unika identifieringskoder</seg>
+        <seg>Typdefinitioner för universellt unika identifierare</seg>
       </tuv>
     </tu>
     <tu tuid="96db9c8575f0495c1b6dadefbd8e5c189d720558bb57b987a5fb5505883bea29">
@@ -90158,14 +90267,14 @@
         <seg>Generator av reguljära uttryck med Unicode-stöd (JavaScript-bibliotek)</seg>
       </tuv>
     </tu>
-    <tu tuid="759a117dbaf46ea3b11d742c509346af4eb893e01b8a429891d41fda9b2b3231">
+    <tu tuid="e3c4eb73b38ae56dfa8bfbd8ae65adbcd793e1e2ce826bd6ec18e31d5e87de1e">
       <prop type="x-ddtp-package">libsedlex-ocaml</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Unicode-friendly lexer generator for OCaml (Runtime library)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Unicode-vänlig lexer generator för OCaml (Runtime bibliotek)</seg>
+        <seg>Unicode-anpassad lexergenerator för OCaml (körningsbibliotek)</seg>
       </tuv>
     </tu>
     <tu tuid="faafe83508684559283604432f4359f104573d89c29720481aba06d7fca6e468">
@@ -92035,14 +92144,14 @@
         <seg>kalkylator för algebraisk grafering</seg>
       </tuv>
     </tu>
-    <tu tuid="a7ba09eda9b778e68f3c4d5ebb3d2bcbe0e785f5f9c9ef2b82bd843066b74a13">
+    <tu tuid="3fb1ebd360ba1ee022ca4713555bb1f54d12f7bc7f3972b677affa73eafa9507">
       <prop type="x-ddtp-package">libalsaplayer0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>alsaplayer plugin library</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>alsaplayer plugin-bibliotek</seg>
+        <seg>Insticksmodulbibliotek för alsaplayer</seg>
       </tuv>
     </tu>
     <tu tuid="ebf40a95737a4f9a2b810a75f75ae174cbb255a9c35cd4da772e71431a441bdf">
@@ -92345,14 +92454,14 @@
         <seg>Användarverktyg för bcache</seg>
       </tuv>
     </tu>
-    <tu tuid="267cea6e5411ebdcd7f8d120aaf92e20e1ea996839590d0a3b998f588d0ef9aa">
+    <tu tuid="ac6f04d4fd2e4a440dc8f7ec27ea22470dc475edeaa3f9531483155bfc03d068">
       <prop type="x-ddtp-package">bzip3</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>better, faster and stronger spiritual successor to bzip2 - utilities</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>bättre, snabbare och starkare andlig efterträdare till bzip2 - verktyg</seg>
+        <seg>Efterföljare till bzip2 – verktyg</seg>
       </tuv>
     </tu>
     <tu tuid="30b891c51e69773081a13223e3563b0993d57e68cba375275b9c132367a36f21">
@@ -92610,14 +92719,14 @@
         <seg>Kortlekar för KDE-spel</seg>
       </tuv>
     </tu>
-    <tu tuid="914bd2a63d1280664ffcd59fdbc5c121aeb9728308fc20915b781222e1a03274">
+    <tu tuid="69a3d8431257bbd3f4a28b1c74653e377bfdceb96b1aa79b6dbc1b339accbc91">
       <prop type="x-ddtp-package">libghc-case-insensitive-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>case-insensitive string comparison</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>jämförelse av skiftlägesokänslig sträng</seg>
+        <seg>Skiftlägesokänslig strängjämförelse</seg>
       </tuv>
     </tu>
     <tu tuid="7ce1e0d5b5823ab5e30a7abd70562fce24ac096cc521f44fd241b546c118771b">
@@ -92690,14 +92799,14 @@
         <seg>Clang-baserade verktyg för C/C++-utveckling</seg>
       </tuv>
     </tu>
-    <tu tuid="98ba6f1b8ff27e6e6c4679082307399e4645f8bbac8fb5b83e4f316ef35debd2">
+    <tu tuid="7a72ba2e566c4a6b2b95e35ce4d4cc01e5a3200586c3a2945f1c78773f938389">
       <prop type="x-ddtp-package">libghc-data-default-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>class for types with a default value</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>klass för typer med standardvärde</seg>
+        <seg>Klass för typer med ett standardvärde</seg>
       </tuv>
     </tu>
     <tu tuid="7bfb13c4387671954939a274bd8a0f8a32edbb8bceac6a58a16fcade4885c8b5">
@@ -93100,14 +93209,14 @@
         <seg>Kommandoradsgränssnitt för GitLab-instanser</seg>
       </tuv>
     </tu>
-    <tu tuid="11ae8524e4d32ca1090a0b9a9bdb65b4661295a65bef4b0fdc5410233565207d">
+    <tu tuid="f1ff6ef1bb74c74f2bbf002a43b1171d2ed0c6ff9b4f3cc0dca876189adc3903">
       <prop type="x-ddtp-package">python3-matrix-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>common Python utilities for Matrix infrastructure</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>vanliga Python verktyg för Matrix infrastruktur</seg>
+        <seg>Gemensamma Python-verktyg för Matrix-infrastrukturen</seg>
       </tuv>
     </tu>
     <tu tuid="0020da5268446a30c676deabf865a804e8eb1be25d6134eeeaed639c2fcd86cd">
@@ -94300,14 +94409,14 @@
         <seg>distributionsoberoende installationsramverk</seg>
       </tuv>
     </tu>
-    <tu tuid="c5472b7d11dec8d9225f80819d6b03cd9df70b02e209218497d930108fd37abd">
+    <tu tuid="2361a076370cd01803040a23d493aa3425354dc434cd8241c683a09f8b80dc1f">
       <prop type="x-ddtp-package">libghc-distributive-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>distributive functors</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Distributiva funktorer</seg>
+        <seg>Distributiva funktorer för Haskell</seg>
       </tuv>
     </tu>
     <tu tuid="5ada7d26d4a1455b371c50cfc92f050a61537d53396034e21795b4f2a3912368">
@@ -94444,14 +94553,14 @@
         <seg>Effektivt bibliotek för digitala signaturer med Ed25519</seg>
       </tuv>
     </tu>
-    <tu tuid="07e302f90016fe47ec122ce9a23a6af5bff5fa9c8545b4393cd808cd238930a7">
+    <tu tuid="4d4554a0ca7471e244af5786a6c5e524032bc8028ddea2d2639cd19f4a2bea22">
       <prop type="x-ddtp-package">libghc-vector-stream-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>efficient streams</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Effektiva flöden</seg>
+        <seg>Effektiva strömmar</seg>
       </tuv>
     </tu>
     <tu tuid="2da4c51d22463085133d053a1569e1af59a2073272c2f757484d699af0e9a975">
@@ -94494,14 +94603,14 @@
         <seg>datatyp för endera eller båda värdena</seg>
       </tuv>
     </tu>
-    <tu tuid="9362fd32ce2d221ed3c15b7e1ba73f12ef4c70ce8f8dd6e65843facd815d1d0f">
+    <tu tuid="04cffbffeb13173776cbc17963611eea5bdde21e3403750e8e3f8adfddf9acf4">
       <prop type="x-ddtp-package">wordnet-base</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>electronic lexical database of English language (base data)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Elektronisk lexisk databas över engelska språket (basdata)</seg>
+        <seg>Elektronisk lexikal databas för engelska (grunddata)</seg>
       </tuv>
     </tu>
     <tu tuid="27cafd6a5e20b15b0a71964e669125b45c465470ac72da915ffe8a24f4d3669e">
@@ -94694,14 +94803,14 @@
         <seg>Utökad smart typsnittsfamilj för latin, grekiska och kyrilliska</seg>
       </tuv>
     </tu>
-    <tu tuid="c2fe9e1609c10c1849c9bc5588e0328e8dbf08abd1a39a206a48fb75aae0728f">
+    <tu tuid="f324deda6ea5b85180b409d20925dd13d30618bd3a556aa2f6bf9e2d1b88e3e5">
       <prop type="x-ddtp-package">libxaw3dxft6t64</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>extended version of Xaw3d with support for UTF8</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>utökad version av Xaw3d med stöd för UTF8</seg>
+        <seg>Utökad version av Xaw3d med stöd för UTF8</seg>
       </tuv>
     </tu>
     <tu tuid="5f1888650273a99108105c37d47dc3da8dd12767c8c807062f31c4db1d8f3b88">
@@ -94754,14 +94863,14 @@
         <seg>Utökning av GTK+ (gemensamma filer)</seg>
       </tuv>
     </tu>
-    <tu tuid="1cdd0a770898fc17d194ba4c0d2f8a85408091df68ab024eb796431b3d33848d">
+    <tu tuid="0bf83640d8815fd9ca7e1523235bb061c0c1c22dc35f02a85d9619cb8a7613c4">
       <prop type="x-ddtp-package">libgranite-7-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>extension of GTK4 libraries (common files)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>förlängning av GTK4-bibliotek (gemensamma filer)</seg>
+        <seg>Tillägg till GTK4-biblioteken (gemensamma filer)</seg>
       </tuv>
     </tu>
     <tu tuid="bec57450c9e7dede78c792670f7cdfbe0c5df4cc243fbcfd567a686c22156173">
@@ -95689,14 +95798,14 @@
         <seg>Högnivågränssnitt till Linux seccomp-filter</seg>
       </tuv>
     </tu>
-    <tu tuid="76964e9757030eb3e87c5fdde725e7ad931e22ed563f53089d629815f02035f3">
+    <tu tuid="a91460bb393fb60e350b9f3486e45e018a0edaf37e01f361bfdf61a4dc785a17">
       <prop type="x-ddtp-package">node-eventemitter3</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>high performance eventemitter for Node.js</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Högpresterande eventemitter för Node.js</seg>
+        <seg>Högpresterande händelsehanterare för Node.js</seg>
       </tuv>
     </tu>
     <tu tuid="d92bdbb9bd087935dc57163b4789e431198b4e28425ae76d34651d38ba765b77">
@@ -95949,14 +96058,14 @@
         <seg>Implementering av JSON Schema</seg>
       </tuv>
     </tu>
-    <tu tuid="b654c94234554490b4476425d73ba88b2efe1214ea7db3ef6913dea93bd43880">
+    <tu tuid="8698da346259edd9740d96b5a822cc6dbb4d831b64f14678bbaa2f0a65e5c220">
       <prop type="x-ddtp-package">libtree-simple-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>implementation of a simple tree object</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>implementering av ett enkelt trädobjekt</seg>
+        <seg>Perl-modul med en enkel trädstruktur</seg>
       </tuv>
     </tu>
     <tu tuid="2fa23c872592d3fc9c6ca6feac69d17f37bc6930750def65a273ea7db20df72b">
@@ -96749,14 +96858,14 @@
         <seg>bibliotek för att skapa och uppdatera Microsoft Word-filer (Python 3)</seg>
       </tuv>
     </tu>
-    <tu tuid="84ff8036870244c92217d01d80f2a4c1312ff33f5d9cd91ba90347f99ecea552">
+    <tu tuid="0407fb4da4bf3781f7ed63219d87a481d4675c1ff15902aade21e10278083dd6">
       <prop type="x-ddtp-package">libspiro1</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>library for curve design</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>bibliotek för kurvdesign</seg>
+        <seg>Bibliotek för utformning av kurvor</seg>
       </tuv>
     </tu>
     <tu tuid="1cc730a03e4c535108af791b66de562b340937a998c6555d4f9b21104a01c49e">
@@ -97445,6 +97554,16 @@
         <seg>Lättviktig och effektiv FTP-server med säkerhet i fokus</seg>
       </tuv>
     </tu>
+    <tu tuid="9d36b4a1e5691e85bf5fd82c8bff15f964606e1adeba014eb70f7fda6b391a14">
+      <prop type="x-ddtp-package">libunibreak-dev</prop>
+      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>line breaking library for Unicode (development files)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för radbrytning i Unicode (utvecklingsfiler)</seg>
+      </tuv>
+    </tu>
     <tu tuid="77538f7e02fc168694b4beb97abedb4b1387d0f72b8aec118bcd12ca31003430">
       <prop type="x-ddtp-package">libunibreak-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -97453,16 +97572,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>bibliotek för radbrytning i Unicode (utvecklingsfiler)</seg>
-      </tuv>
-    </tu>
-    <tu tuid="b586dced62835fe1bdf93271a3b759f65b3b8c9d44e7a012ee1dc1e29f72bd49">
-      <prop type="x-ddtp-package">libunibreak-dev</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>line breaking library for Unicode (development files)</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>radbrytningsbibliotek för Unicode (utvecklingsfiler)</seg>
       </tuv>
     </tu>
     <tu tuid="79c9bc09cbc6f4c93692f52580ed2ef194af6cdddaa9819ecf6554eda2a6e3e8">
@@ -97894,14 +98003,14 @@
         <seg>Verktyg för minnesrapportering</seg>
       </tuv>
     </tu>
-    <tu tuid="663414d19ba7c9dc43bc49d954043c2e3b95ba5300bad1a6817414b32e2c7293">
+    <tu tuid="b8f33c7c7164b8c64a364154621f865deaeda113ae2fc73dc3c281f5eca35735">
       <prop type="x-ddtp-package">libghc-text-short-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>memory-efficient representation of Unicode text strings</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>minneseffektiv representation av Unicode textsträngar</seg>
+        <seg>Minneseffektiv representation av Unicode-textsträngar</seg>
       </tuv>
     </tu>
     <tu tuid="cca907b495a00174517b8720cd6c29e6a2df77913af91ad32bf96fd328a1faa6">
@@ -98394,14 +98503,14 @@
         <seg>modul som stöder appar som körs som en omvänd proxy-backend</seg>
       </tuv>
     </tu>
-    <tu tuid="98fcd8b7c91e826c0ab5bb597481153099779781062dfe98d38e0aec10cf66b1">
+    <tu tuid="240e2c968f968b72c1bb83413e4cb8293925962a7ad5dc0cdb258c8cf7ee1eeb">
       <prop type="x-ddtp-package">libexcel-writer-xlsx-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>module to create Excel spreadsheets in xlsx format</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>modul för att skapa Excel-kalkylblad i xlsx-format</seg>
+        <seg>Modul för att skapa Excel-kalkylblad i XLSX-format</seg>
       </tuv>
     </tu>
     <tu tuid="f33c5799c0c01ff895b7a93be263f0606424f6b1846328be94169f9a3cec27d0">
@@ -98964,14 +99073,14 @@
         <seg>nästa generations Debianpaketuppladdningsverktyg</seg>
       </tuv>
     </tu>
-    <tu tuid="e49c146ce530e07f35cb8dd2cc24a4c3b95acbceb76d26d184e356d628e67e68">
+    <tu tuid="7ea1c284dc16b8679c37a34f7bd484381cebb8802d8652f35d247e885ec73a85">
       <prop type="x-ddtp-package">libghc-th-abstraction-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>nicer interface for reified information about data types</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>trevligare gränssnitt för reifierad information om datatyper</seg>
+        <seg>Enklare gränssnitt för information om datatyper i Template Haskell</seg>
       </tuv>
     </tu>
     <tu tuid="1e4ae609213d8b1450b7fd7b951b56384413d0c52ba4b5aa559372c72de00124">
@@ -99340,14 +99449,14 @@
         <seg>Perl-modul för att läsa taggar i MP3-ljudfiler</seg>
       </tuv>
     </tu>
-    <tu tuid="a28daf34048ab033de88426140ec5f7b900fb811642600b0ba4c023884d06742">
+    <tu tuid="3eaa78c9f9ff3143ee84de11839e00b2d90849b6c6a8705cb2e5f04cf4e128ed">
       <prop type="x-ddtp-package">libencode-hanextra-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>perl module providing extra sets of Chinese character encodings</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>perl-modul som tillhandahåller extra uppsättningar av kinesiska teckenkodningar</seg>
+        <seg>Perl-modul med ytterligare kinesiska teckenkodningar</seg>
       </tuv>
     </tu>
     <tu tuid="4a4646d8b25b9a7e3cd62a6032f62f44e4aa3cdbfb9b02cbb2c778c00092f953">
@@ -100216,14 +100325,14 @@
         <seg>rsync-baserat säkerhetskopieringsverktyg</seg>
       </tuv>
     </tu>
-    <tu tuid="8124c7f3a652f2deb4fac8e4b5d6a62cdbb6aa1c40467d39104949e62f472f72">
+    <tu tuid="755851c4a7ad8839d5aaaf25a1bb471e7db5dee360e6dd1ff01e3022d69c9aa1">
       <prop type="x-ddtp-package">libghc-async-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>run IO operations asynchronously and wait for their results</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>köra IO-operationer asynkront och vänta på deras resultat</seg>
+        <seg>Kör IO-operationer asynkront och invänta resultaten</seg>
       </tuv>
     </tu>
     <tu tuid="9a5533416cacdf48309323778f742d83ec4f4be1f5fdbdfb0b30bd211c5b0f0e">
@@ -100816,14 +100925,14 @@
         <seg>Enkel HTTP-serverklass</seg>
       </tuv>
     </tu>
-    <tu tuid="73209e912f06c7cd7a81a8acdd0873292175a9dab1533443b5369d7d26a8987b">
+    <tu tuid="efd2dc9ec544212439a3b2f6e159f3a146b3ad61bd90c582674859f1b453702a">
       <prop type="x-ddtp-package">libcanberra-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>simple interface for playing event sounds (development files)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>enkelt gränssnitt för att spela upp händelseljud (utvecklingsfiler)</seg>
+        <seg>Enkelt gränssnitt för uppspelning av händelseljud – utvecklingsfiler</seg>
       </tuv>
     </tu>
     <tu tuid="901e60d99ea70b205e670040b96352ca0bc64314d0a77847f5a79b0cc00ccc77">
@@ -100916,14 +101025,14 @@
         <seg>enkelt, enkelt inbäddat, plattformsoberoende C-bibliotek</seg>
       </tuv>
     </tu>
-    <tu tuid="a271e5425826edfd616b77bc54b7748d73f663edf9a84311cbd5d267adc03459">
+    <tu tuid="92f66a3fca70ce648cda9c2fdfcd0bb38900b6d71df64c0d47ce2dc8e08d8809">
       <prop type="x-ddtp-package">libgen-ocaml</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>simple, efficient iterators for OCaml (Runtime library)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>enkla, effektiva iteratorer för OCaml (Runtime library)</seg>
+        <seg>Enkla, effektiva iteratorer för OCaml (körningsbibliotek)</seg>
       </tuv>
     </tu>
     <tu tuid="3e558cfcb11c821499297cad492b8b4bd19cc60cf9b1127cda0e725b7ee3e169">
@@ -101016,14 +101125,14 @@
         <seg>Litet och snabbt bibliotek för S-uttryck</seg>
       </tuv>
     </tu>
-    <tu tuid="a58274add59cd52bdcfc49fa5ef8527ebda665bedd05997383912132933f2f96">
+    <tu tuid="7703c79484c6c777c8184326de082d778925b886c33490a82c0782cf81f90376">
       <prop type="x-ddtp-package">netsurf-gtk</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>small web browser with CSS support for GTK</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>liten webbläsare med CSS-stöd för GTK</seg>
+        <seg>Liten webbläsare med CSS-stöd för GTK</seg>
       </tuv>
     </tu>
     <tu tuid="ea285f0b650eaedbbfc788c6667a02d48071c9f1517a57671e9c652973452303">
@@ -101955,14 +102064,14 @@
         <seg>Filhanterare med två paneler (kommandohanterarstil)</seg>
       </tuv>
     </tu>
-    <tu tuid="3151f3be36f1082ef4958ce8641cd973ef0659060846298682c07eafa1bd64cf">
+    <tu tuid="5836749ed85baa4dfac3e2ec4a5c5dbead005457960d5e44878c8d398b1f05cd">
       <prop type="x-ddtp-package">libghc-data-default-class-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>type class for default values</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>typklass för standardvärden</seg>
+        <seg>Typklass för standardvärden</seg>
       </tuv>
     </tu>
     <tu tuid="9bceb57eb6b6e0a04ce24d079d3d9776a1ec0bb9e63e8157bce31c41e2d5331e">
@@ -101985,14 +102094,14 @@
         <seg>Typelib-gränssnitt för libtimezonemap</seg>
       </tuv>
     </tu>
-    <tu tuid="0295462e9b60deb453656a5b49e4617e5e080797f2e7527b0f6a478f3399fb6b">
+    <tu tuid="77ad29d296b280993721e36add45a8ce37ff166877362d96ed19e4f14aa451b2">
       <prop type="x-ddtp-package">libghc-ansi-terminal-types-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>types and functions used to represent SGR aspects</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>typer och funktioner som används för att representera SGR-aspekter</seg>
+        <seg>Typer och funktioner för att representera SGR-egenskaper</seg>
       </tuv>
     </tu>
     <tu tuid="c7d4e7c11d3b427409323f2ad0ba96ba82f9cf279470b0145618272d058577a0">
@@ -102705,14 +102814,14 @@
         <seg>Wayland-kompositor som staplar fönster</seg>
       </tuv>
     </tu>
-    <tu tuid="89a3a961965a31b82caf2dea34136bcf8107342c4ccec6a76836fd39b2862e43">
+    <tu tuid="4d790b1726afb865c1ac599e83215742f76db6e3d88fc9e8b107861d7d7c390d">
       <prop type="x-ddtp-package">winff-data</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>winff data files</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>winff datafiler</seg>
+        <seg>Datafiler för WinFF</seg>
       </tuv>
     </tu>
     <tu tuid="5e358d888e7d8487192cc21805890b2a64521c8031c698780071aaca2bc156f7">
