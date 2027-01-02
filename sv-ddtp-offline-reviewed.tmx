@@ -2,24 +2,6 @@
 <tmx version="1.4">
   <header creationtool="ddtp_sync_translation_memory" creationtoolversion="1" segtype="block" adminlang="en" srclang="en" datatype="PlainText" />
   <body>
-    <tu tuid="caa5975566e21c4eaa0670d1ebd8496db95f48525e435638ae4c875713d309df">
-      <prop type="x-ddtp-package">libemail-abstract-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> "Email::Abstract" provides module writers with the ability to write
- representation-independent mail handling code. Where previously one
- would either have to specify the mail class required, or to build a new
- object from scratch, "Email::Abstract" can be used to perform certain
- simple operations on an object regardless of its underlying representation.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Email::Abstract ger modulutvecklare möjlighet att skriva kod för
- e-posthantering som är oberoende av representationen. Tidigare behövde man
- antingen ange vilken e-postklass som krävdes eller skapa ett nytt objekt från
- grunden. Med Email::Abstract kan man utföra vissa enkla operationer på ett
- objekt oavsett dess underliggande representation.</seg>
-      </tuv>
-    </tu>
     <tu tuid="be701aaf3070e68c12c2a1a8461683fcd18a4dc876f0aeb11a7df339ee6cf6cc">
       <prop type="x-ddtp-package">r-cran-triebeard</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -3203,27 +3185,6 @@
  Detta paket ger stöd för uppspelning av MP3-kodade filer i Asterisk.
  .
  Mer information om telefonväxeln Asterisk finns i paketet asterisk.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="4761a6d24e2e8d7106493ec4e9be92134363bd45a98b3ad57243ec26301ed5c8">
-      <prop type="x-ddtp-package">asterisk-moh-opsound-wav</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> Asterisk is an Open Source PBX and telephony toolkit.  It is, in a
- sense, middleware between Internet and telephony channels on the bottom,
- and Internet and telephony applications at the top.
- .
- Asterisk includes a set of standard sound files in various formats. This
- package contains several "on-hold" music files WAV format (8Khz, mono).</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Asterisk är en verktygslåda med öppen källkod för telefonväxlar och telefoni.
- Det fungerar på sätt och vis som mellanvara mellan internet- och
- telefonikanaler på den underliggande nivån och internet- och
- telefoniapplikationer på den överliggande nivån.
- .
- Asterisk innehåller en uppsättning standardljudfiler i olika format. Detta
- paket innehåller flera musikfiler för telefonköer i WAV-format (8 kHz, mono).</seg>
       </tuv>
     </tu>
     <tu tuid="32960a7244a256d3ca6a149cc26961bf1db13403fc618d373f45797819840525">
@@ -9117,28 +9078,6 @@
  libemail-address-perl är installerat.</seg>
       </tuv>
     </tu>
-    <tu tuid="ea87d71bfdf0f34897e6c39247276d4a42ee90052df0b76c950194683d642ca5">
-      <prop type="x-ddtp-package">libemail-sender-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> Email::Sender is a Perl module provides an interface to send email via many
- backends, including sendmail, SMTP, delivering directly to mbox file, etc.
- .
- Email::Sender replaces the old and sometimes problematic Email::Send library
- (see libemail-send-perl), which did a decent job at handling very simple mail
- sending tasks, but was not suitable for serious use for a variety of reasons.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Email::Sender är en Perl-modul som tillhandahåller ett gränssnitt för att
- skicka e-post via många bakändar, däribland sendmail och SMTP, eller genom att
- leverera direkt till en mbox-fil.
- .
- Email::Sender ersätter det gamla och ibland problematiska biblioteket
- Email::Send (se libemail-send-perl), som fungerade bra för mycket enkla
- e-postuppgifter men av flera skäl inte lämpade sig för mer krävande
- användning.</seg>
-      </tuv>
-    </tu>
     <tu tuid="84100ee1880d162a436f20ec9a687037ffa02a7ab140590ef0b3d978f58cfae9">
       <prop type="x-ddtp-package">libemail-valid-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -9645,44 +9584,6 @@
  Detta paket innehåller också jackspeak, en mycket strikt argumenttolk.
  .
  Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="b1972bd41a59f80a940778f2f7eb4a9b2fac80b004937248bef2709ddfd7e911">
-      <prop type="x-ddtp-package">extrepo</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> External repositories are additional software package repositories that
- are not maintained by Debian. Before extrepo, maintainers of such
- repositories would suggest that you download and execute an (unsigned)
- shell script as root, or that you download and install their (unsigned)
- package, which is not ideal for security.
- .
- The extrepo package tries to remedy this, by providing a curated list
- of external repositories that can be enabled by a simple command,
- allowing unsigned scripts to be replaced by a simple "extrepo enable
- example.com_repo".
- .
- Note, however, that while the repositories are curated, and that any
- repositories with malicious content will be removed and/or disabled
- when detected, no warranty is made by the Debian project as to the
- security or quality of the software in these third-party repositories.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Externa paketförråd är ytterligare förråd för programvarupaket som inte
- underhålls av Debian. Före extrepo brukade de som underhöll sådana förråd
- föreslå att man hämtade och körde ett osignerat skalskript som root eller
- hämtade och installerade deras osignerade paket, vilket är olämpligt ur
- säkerhetssynpunkt.
- .
- Paketet extrepo försöker åtgärda detta genom att tillhandahålla en kurerad
- lista över externa paketförråd som kan aktiveras med ett enkelt kommando.
- Osignerade skript kan därmed ersättas med ett enkelt ”extrepo enable
- example.com_repo”.
- .
- Observera dock att även om förråden är kurerade och förråd med skadligt
- innehåll tas bort och/eller inaktiveras när de upptäcks, lämnar
- Debianprojektet ingen garanti för säkerheten eller kvaliteten hos programvaran
- i dessa tredjepartsförråd.</seg>
       </tuv>
     </tu>
     <tu tuid="864538e3faf73c8590dd4d4b9cf646d2678bdc58c0e6f3a9fe8ed7546d56888d">
@@ -16349,24 +16250,6 @@
  OpenTelemetry.</seg>
       </tuv>
     </tu>
-    <tu tuid="ddf20e3fec2e10249b95c181131f76b4ac885b62345b8a64fa1ce90740228b77">
-      <prop type="x-ddtp-package">hitori</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> Hitori puzzles give you a grid filled with numbers. The goal is to
- remove numbers such that no row or column contains duplicates.
- .
- This implementation has undo/redo support, can give hints, and
- generates puzzles up to 10x10 cells large.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Hitori-pussel ger dig ett rutnät fyllt med tal. Målet är att ta bort tal så
- att ingen rad eller kolumn innehåller dubbletter.
- .
- Denna implementation stöder ångra och gör om, kan ge ledtrådar och skapar
- pussel med upp till 10 × 10 rutor.</seg>
-      </tuv>
-    </tu>
     <tu tuid="8c84a250c8a7eba21c6ea576c5976b80ec7a055347abbb6a626ee35193519f96">
       <prop type="x-ddtp-package">libuhd4.9.0</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -18382,19 +18265,6 @@
  att städa upp missbildad och felaktig HTML. Dessutom JTidy tillhandahåller ett
  DOM-gränssnitt till dokumentet som bearbetas, vilket effektivt gör att du kan
  använda JTidy som en DOM-tolk för verkliga HTML.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="8b370790b73bc8d2becab06616fabc2a23e6bba7768f397bf61624ff7ff3a82c">
-      <prop type="x-ddtp-package">junit</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> JUnit is a simple framework for writing and running automated tests.
- As a political gesture, it celebrates programmers testing their own
- software.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> JUnit är ett enkelt ramverk för att skriva och köra automatiserade tester. Som
- politisk gest hyllar det programmerare som testar sin egen programvara.</seg>
       </tuv>
     </tu>
     <tu tuid="482179f36e561a8de5872a1707aab78366a8b2deb6219ff5c544ee2fcbbe4be9">
@@ -23219,38 +23089,6 @@
  .
  Detta paket använder biblioteket libmatemixer som stöder ALSA och PulseAudio
  som ljudbakändar.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="9743ef1ffb2ca8f92e77fe7d28b2e39ca5d8dd219cfdd3d5be67ed57768656ce">
-      <prop type="x-ddtp-package">mate-user-share</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> MATE user share is a small tool that binds together various free
- software projects to bring easy to use user-level file sharing to the
- masses.
- .
- The program is meant to run in the background when the user is logged
- in, and when file sharing is enabled a webdav server is started that
- shares the $HOME/Public folder. The share is then published to all
- computers on the local network using mDNS/rendezvous, so that it shows
- up in the Network location in GNOME.
- .
- The dav server used is Apache, so you need that installed. Avahi or
- Howl is used for mDNS support, so you need to have that installed and
- mDNSResolver running.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> MATE user share är ett litet verktyg som sammanför olika projekt med fri
- programvara för att göra fildelning på användarnivå lätt att använda.
- .
- Programmet är avsett att köras i bakgrunden när användaren är inloggad. När
- fildelning aktiveras startas en WebDAV-server som delar mappen $HOME/Public.
- Delningen annonseras sedan till alla datorer i det lokala nätverket med
- mDNS/rendezvous så att den visas under nätverksplatsen i GNOME.
- .
- Dav-servern som används är Apache, så den behöver vara installerad. Avahi
- eller Howl används för mDNS-stöd, så något av dem måste vara installerat och
- mDNSResolver måste köras.</seg>
       </tuv>
     </tu>
     <tu tuid="2e7d70fdad4c575ce8bc7d04711815fca92715aca75921ba64cc8fd556283992">
@@ -35726,42 +35564,6 @@
  Detta paket innehåller utvecklingsfiler för Rust:s standardbibliotek, som
  behövs för att kompilera Rust-program. Det kan också installeras på ett system
  med en annan värdarkitektur för korskompilering till denna arkitektur.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="04b0f8d3322d1c57a146827d4887190af14242aae183fbf4c27f477360edc080">
-      <prop type="x-ddtp-package">rust-llvm</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> Rust is a curly-brace, block-structured expression language.  It
- visually resembles the C language family, but differs significantly
- in syntactic and semantic details.  Its design is oriented toward
- concerns of "programming in the large", that is, of creating and
- maintaining boundaries - both abstract and operational - that
- preserve large-system integrity, availability and concurrency.
- .
- It supports a mixture of imperative procedural, concurrent actor,
- object-oriented and pure functional styles.  Rust also supports
- generic programming and meta-programming, in both static and dynamic
- styles.
- .
- This package contains symlinks for integration with LLVM tools such as lld and
- grcov, and the wasm-component-ld helper binary for the wasm-wasip2 target.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Rust är ett uttrycksbaserat språk med klammerparenteser och blockstruktur. Det
- liknar visuellt C-språkfamiljen men skiljer sig avsevärt i syntaktiska och
- semantiska detaljer. Det är utformat med ”programmering i stor skala” i
- åtanke, alltså att skapa och upprätthålla både abstrakta och operationella
- gränser som bevarar stora systems integritet, tillgänglighet och samtidighet.
- .
- Det stöder en blandning av imperativ procedurprogrammering, samtidiga aktörer,
- objektorienterad programmering och rent funktionella stilar. Rust stöder också
- generisk programmering och metaprogrammering i både statiska och dynamiska
- former.
- .
- Detta paket innehåller symboliska länkar för integrering med LLVM-verktyg
- såsom lld och grcov samt hjälpprogrammet wasm-component-ld för målet
- wasm-wasip2.</seg>
       </tuv>
     </tu>
     <tu tuid="48c9fcaa8a769cc66182c25c4ff025082bbedfeab0723ebacc6a594c7077350b">
@@ -54317,24 +54119,6 @@
  luasocket-biblioteket.</seg>
       </tuv>
     </tu>
-    <tu tuid="3b91ebd2eea3f2d0635c7bbc24a0aee0c4f2c8a5b0a098c00e4419fc30c59448">
-      <prop type="x-ddtp-package">libtotem0</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> This package contains the main library used by the Totem media player. It is
- used both by the media player itself and by the plugins.
- .
- This library is only useful within Totem. You should not have to
- manually install this package.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Detta paket innehåller huvudbiblioteket som används av mediespelaren Totem.
- Det används både av själva mediespelaren och av insticksprogrammen.
- .
- Detta bibliotek är bara användbart inom Totem. Du ska inte behöva installera
- detta paket manuellt.</seg>
-      </tuv>
-    </tu>
     <tu tuid="878efcf875ba93c68933a61057926667c99a67167a7d7111280bfb54e9b5b605">
       <prop type="x-ddtp-package">libapache-logging-parent-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -60623,20 +60407,6 @@
  .
  XSLT är ett XML-baserat språk för XML-transformationer. Mer information
  finns på http://www.w3.org/TR/xslt.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="9fdf8f1617091d8896e1fd4d6bcd94dbd60c20b23f151a7fd111fe5ef5871d8f">
-      <prop type="x-ddtp-package">libxml-namespacesupport-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg> XML::NamespaceSupport offers a simple way to process namespace-based XML
- names. It also helps maintain a prefix-to-namespace URI map and provides a
- number of basic checks.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> XML::NamespaceSupport erbjuder ett enkelt sätt att bearbeta namnrymdsbaserade
- XML-namn. Det hjälper också till att underhålla en koppling mellan prefix och
- namnrymds-URI samt tillhandahåller ett antal grundläggande kontroller.</seg>
       </tuv>
     </tu>
     <tu tuid="ccb634f7d729b9a27273aa934faf082de807ad126030b79bccef7d46556f056d">
@@ -70206,16 +69976,6 @@
         <seg>Automatisk tabbradskomplettering i skalet för Python-kommandoradsprogram</seg>
       </tuv>
     </tu>
-    <tu tuid="7eafe510952bb98ceee5b1b440ad2574d29ab2b97a67924a9c31b4c5268a4ca2">
-      <prop type="x-ddtp-package">junit</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Automated testing framework for Java</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Ramverk för automatiserad testning i Java</seg>
-      </tuv>
-    </tu>
     <tu tuid="4599797603768e0a87fdbf7a2ee5628da60320c2943ff0144a47ec421bd87471">
       <prop type="x-ddtp-package">autopostgresqlbackup</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -73690,16 +73450,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Python-tillägg till click för standardunderkommandon (Python 3)</seg>
-      </tuv>
-    </tu>
-    <tu tuid="48caf424415aec3b16d90242fcf4342886dbde3972399192a091083f49023bd3">
-      <prop type="x-ddtp-package">extrepo</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>External repository manager</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Hanterare för externa paketförråd</seg>
       </tuv>
     </tu>
     <tu tuid="b37c0d067b9426417deab77821f84f12ecbdd39b5885c4316226ad8b0843278c">
@@ -80443,16 +80193,6 @@
         <seg>hanteringssystem för sändlistor</seg>
       </tuv>
     </tu>
-    <tu tuid="88ef9b710d4859c8931b5db74767893fa44dc37fc164625c38afee4a1b1e3111">
-      <prop type="x-ddtp-package">libtotem0</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Main library for the Totem media player</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Huvudbibliotek för mediespelaren Totem</seg>
-      </tuv>
-    </tu>
     <tu tuid="4af9203964a8c9efae6b0f734b39e0edc52bb1dba1c021d876daee45f73c1ce4">
       <prop type="x-ddtp-package">gnome-calls</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -84198,26 +83938,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Perl-modul med reguljära uttryck för XML-token</seg>
-      </tuv>
-    </tu>
-    <tu tuid="7f672d08697bd74f52e3f3cac027887bbba9bfe20150ee0bc8964c1e7a8494d3">
-      <prop type="x-ddtp-package">libemail-sender-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Perl module for sending email</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Perl-modul för att skicka e-post</seg>
-      </tuv>
-    </tu>
-    <tu tuid="4b2006f4f546e5f5d7875147370058542d9c75769472bb0128c686a8a9af60e0">
-      <prop type="x-ddtp-package">libxml-namespacesupport-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Perl module for supporting simple generic namespaces</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Perl-modul med stöd för enkla generella namnrymder</seg>
       </tuv>
     </tu>
     <tu tuid="be95da7c988a31fbcd1345318917df54d2945504b67eff971d3a10ce59c99443">
@@ -88114,16 +87834,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Rysk ordbok för Ispell</seg>
-      </tuv>
-    </tu>
-    <tu tuid="0c38c2192188bc43d9851479df0adf06a47537fb70d78a1856904462330411a9">
-      <prop type="x-ddtp-package">rust-llvm</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Rust LLVM integration</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>LLVM-integrering för Rust</seg>
       </tuv>
     </tu>
     <tu tuid="e1c853157c36c5f20278534a4eafe7f67c09772ce2446e842869afc50b9c7acb">
@@ -92410,16 +92120,6 @@
         <seg>Användargränssnitt för telefoner baserat på Plasma</seg>
       </tuv>
     </tu>
-    <tu tuid="ae80afc5dbeeeddce594d38fb4764bc05bfade2e3450ea80148ca5298b138835">
-      <prop type="x-ddtp-package">mate-user-share</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>User level public file sharing via WebDAV</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Publik fildelning på användarnivå via WebDAV</seg>
-      </tuv>
-    </tu>
     <tu tuid="de606547229d11222d365e461830792525690af4f5476c00d541c7be18a84b0e">
       <prop type="x-ddtp-package">mate-user-share-common</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -94155,16 +93855,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Extra ljudfiler för Asterisk – engelska/gsm</seg>
-      </tuv>
-    </tu>
-    <tu tuid="bf99ea5dfe2c38bcb339bd45ee3d3bc4885df8234851e415fcb6233259dfeaa5">
-      <prop type="x-ddtp-package">asterisk-moh-opsound-wav</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>asterisk extra sound files - English/wav</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Extra ljudfiler för Asterisk – engelska/WAV</seg>
       </tuv>
     </tu>
     <tu tuid="8945c1d96eb1068d24ec2b8a29362849fc1131334aff36ae5a64b8e7b05c0b51">
@@ -99828,16 +99518,6 @@
         <seg>loggningsinfrastruktur för OCaml (körtid)</seg>
       </tuv>
     </tu>
-    <tu tuid="c997cd323a906088e04b10a589b9a1b6b2de7daa0003407ba05ea7b887b9ae32">
-      <prop type="x-ddtp-package">hitori</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>logic puzzle game similar to sudoku</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Logikpusselspel som liknar sudoku</seg>
-      </tuv>
-    </tu>
     <tu tuid="84c337700943a785615d8e91fe2f96fc54318895e9f5fe974759dbb7b585c1bd">
       <prop type="x-ddtp-package">gp-saml-gui</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -104336,16 +104016,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>konsekvent kodformaterare för Python (Python 3)</seg>
-      </tuv>
-    </tu>
-    <tu tuid="08d80020b5d13a39155364a810a7b0a78cd3e62124f09b1e4618e48bcd4c0ac7">
-      <prop type="x-ddtp-package">libemail-abstract-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>unified interface to mail representations</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Enhetligt gränssnitt till e-postrepresentationer</seg>
       </tuv>
     </tu>
     <tu tuid="1a77ad7ca289ee5bd3267bd9009e41eabb6693f568214186847a793b97086e61">
