@@ -20989,7 +20989,7 @@
  standardprogram.</seg>
       </tuv>
     </tu>
-    <tu tuid="f165321e41239a9f9154a44da36af1f6924d3687b686c2d0b851f282ae451ab1">
+    <tu tuid="e44ab9ffaf772946f3fb40ecbe167250ce6a620f26186559cb6888b6a2baaf89">
       <prop type="x-ddtp-package">liblatex-tounicode-perl</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -21006,16 +21006,17 @@
  at another level, if need be.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> LaTeX::ToUnicode tillhandahåller en metod för att konvertera LaTeX-markeringar
- för accenter etc. till motsvarande Unicode-tecken. Den översätter kommandon
- för specialtecken eller accenter till motsvarande Unicode-tecken och tar bort
- formateringskommandon. Den är inte helt säker eller komplett.
+        <seg> LaTeX::ToUnicode erbjuder en metod för att konvertera LaTeX-markeringar
+ för accenter med mera till motsvarande Unicode-tecken. Det översätter
+ kommandon för specialtecken eller accenter och tar bort
+ formateringskommandon. Det är långt ifrån felfritt eller fullständigt.
  .
- Den här modul konverterar värden från BibTeX-filer till ren text.
+ Modulen konverterar värden från BibTeX-filer till ren text.
  .
- Till skillnad från TeX::Encode skapar den här modul inte HTML av något slag,
- inklusive för HTML/XML-metatecken som &lt;, &gt;, &amp;, som kan visas bokstavligt i
- utdata. Entiteter hanteras på en annan nivå, om det behövs.</seg>
+ Till skillnad från TeX::Encode skapar modulen ingen HTML, inte heller för
+ HTML/XML-metatecken som &lt;, &gt; och &amp;, vilka kan förekomma bokstavligt i
+ utdata. Hantering av entiteter och andra sådana tecken måste vid behov
+ ske på en annan nivå.</seg>
       </tuv>
     </tu>
     <tu tuid="2036d781c36fdcc61cc0333a8534f4a813eda71b687a1d2ef59f8745864524e8">
@@ -27145,7 +27146,7 @@
  Detta paket tillhandahåller det delade biblioteket.</seg>
       </tuv>
     </tu>
-    <tu tuid="7d7e20d4c6fc913b9cbf280a33f4974bda48043d4b1bb8ed1767bec95820613b">
+    <tu tuid="b61d23fcd27c2f83f4ed79bb658713ce69b486ff8962e4bc95e303e2723604da">
       <prop type="x-ddtp-package">libopenjp2-7-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -27158,14 +27159,14 @@
  This package contains the development files for openjpeg 2.x</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> OpenJPEG är ett bibliotek för bildkomprimeringsformatet JPEG 2000. JPEG 2000
- är en waveletbaserad komprimeringsstandard som medger stegvis överföring med
- ökande precision i bildpunkter och upplösning, vilket möjliggör stegvis
- hämtning av en kodad bild. Det stöder både förlustfri och förlustgivande
- komprimering, högre komprimering än JPEG 1991 och motståndskraft mot fel i
- bilden.
+        <seg> OpenJPEG är ett bibliotek för bildkomprimeringsformatet JPEG 2000.
+ JPEG 2000 är en waveletbaserad standard för bildkomprimering och medger
+ progressiv överföring efter bildpunkt och upplösning, vilket möjliggör
+ stegvis hämtning av en kodad bild. Det stöder både förlustfri och
+ förlustgivande komprimering, högre komprimering än JPEG 1991 och har
+ motståndskraft mot fel i bilden.
  .
- Detta paket innehåller utvecklingsfilerna för openjpeg 2.x</seg>
+ Detta paket innehåller utvecklingsfilerna för OpenJPEG 2.x.</seg>
       </tuv>
     </tu>
     <tu tuid="77ba3e7ba105495330611f9d0b38d86792a151c8e263c3b21905564371c14ba7">
@@ -29577,7 +29578,7 @@
  snabbt utveckla nya funktioner eller prototyper till nya protokoll.</seg>
       </tuv>
     </tu>
-    <tu tuid="e50f91f6f6c91a3efef98ced071308cbd2bca2537dd89af9e1d73ebb67f1ac50">
+    <tu tuid="ab175fe1dc9235e3508355c6ba8fbb3ecbb336f522e9207619f5ea994263a51b">
       <prop type="x-ddtp-package">pkg-php-tools</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -29587,8 +29588,8 @@
  Detailed instructions can be found in included READMEs.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Ge ett enkelt sätt att paketera PHP PEAR-, PECL- och Composer-paket: Kör
- dh_make, redigera debian/rules och debian/control, och det är klart!
+        <seg> Gör det enkelt att paketera PHP-paket för PEAR, PECL och Composer:
+ kör dh_make, redigera debian/rules och debian/control, så är det klart!
  .
  Detaljerade instruktioner finns i medföljande README-filer.</seg>
       </tuv>
@@ -39478,7 +39479,7 @@
  Tcl-skript. Denna version har trådstöd.</seg>
       </tuv>
     </tu>
-    <tu tuid="38e25e283ab96e822540bf57c0009e354e5ee0303d98d9f92d912691172e27a3">
+    <tu tuid="097b1c5804967de36a06500217dbc67dc6676b3a873954efd86f96227b31ada5">
       <prop type="x-ddtp-package">tcl-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -39489,11 +39490,11 @@
  Tcl version (currently 8.6).</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Tcl är ett kraftfullt, lätt att använda, inbäddat, plattformsoberoende tolkat
- skriptspråk.
+        <seg> Tcl är ett kraftfullt, lättanvänt, inbäddningsbart och
+ plattformsoberoende tolkat skriptspråk.
  .
- Det här paketet är ett beroendepaket som beror på Debians standardversion av
- Tcl (för närvarande 8.6).</seg>
+ Detta beroendepaket beror på Debians standardversion av Tcl, för
+ närvarande 8.6.</seg>
       </tuv>
     </tu>
     <tu tuid="dbb295260903782a514a1f699557c7fa9d7b253fc4cd1ea1446c31c7e6df934c">
@@ -43372,7 +43373,7 @@
  Detta paket innehåller en GraphicsIO-insticksmodul för export till SVG-format.</seg>
       </tuv>
     </tu>
-    <tu tuid="3538b8e22b2b09af24d5133b7bdfee5eea6b541d31301eba74762741087a0b9c">
+    <tu tuid="cd52765456b11aca5f1942ebee4497bd3c20873fbb7b8aa86afdee867639b1fb">
       <prop type="x-ddtp-package">libfreehep-graphics2d-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -43386,12 +43387,11 @@
  This package contains the FreeHEP 2D Graphics Library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Vector Graphics-paketet för FreeHEP Java-biblioteket gör det möjligt för alla
- Java-program att exportera till en mängd olika format för vektorgrafik samt
- format för bitmap-bilder. Bland vektorformaten finns Inkapslat PostScript
- (EPS), Portable Document Format (PDF), Enhanced Meta Format (EMF), Skalbar
- Vector Graphics (SVG) och Flash (SWF), medan bildformaten inkluderar GIF, PNG,
- JPG och PPM.
+        <seg> Vector Graphics-paketet i FreeHEP Java Library låter Java-program
+ exportera till olika vektorgrafikformat och bitmapformat. Vektorformaten
+ omfattar Encapsulated PostScript (EPS), Portable Document Format (PDF),
+ Enhanced Meta Format (EMF), Scalable Vector Graphics (SVG) och Flash
+ (SWF). Bildformaten omfattar GIF, PNG, JPG och PPM.
  .
  Detta paket innehåller FreeHEP 2D Graphics Library.</seg>
       </tuv>
@@ -49342,7 +49342,7 @@
  Detta paket innehåller det delade bibliotek som behövs vid körning.</seg>
       </tuv>
     </tu>
-    <tu tuid="3984a317df2cea603b65d59d4a5fd8dcbd76d1ebd0e05cd2f6638362e93aac22">
+    <tu tuid="f64bbc48257b7a52ef4f5e936bd5990d28907605e5036b0cce86e6d83b03cecf">
       <prop type="x-ddtp-package">libopenthreads21</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -49353,10 +49353,10 @@
  This package contains the shared libraries.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Det här biblioteket är avsett att tillhandahålla ett minimalt och komplett
- gränssnitt för tråd för C++-programmerare, som främst används i
- OpenSceneGraph. Det är löst modellerat på Java-trådens API, och
- POSIX-trådarnas standarder.
+        <seg> Biblioteket är avsett att ge C++-programmerare ett minimalt men
+ fullständigt objektorienterat (OO) trådgränssnitt, främst använt i
+ OpenSceneGraph. Det är löst utformat efter Java:s tråd-API och
+ standarderna för POSIX Threads.
  .
  Detta paket innehåller de delade biblioteken.</seg>
       </tuv>
@@ -49411,7 +49411,7 @@
  Node.js är en händelsebaserad server-side JavaScript-motor.</seg>
       </tuv>
     </tu>
-    <tu tuid="8c7218a083186e200d55d071be9eb80fb54bde045c3c4d6d2972c005bf4b855f">
+    <tu tuid="f5c35db57c31e9af281c1063d8a9d8fe082e43b73381d9828b44a50cec8a3c28">
       <prop type="x-ddtp-package">libfreehep-io-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -49424,13 +49424,14 @@
  FreeHEP is a collection of Java libraries used in High Energy Physics.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Detta bibliotek erbjuder en samling verktygsunderklasser av standard IO Java
- klasser (såsom InputStrem, OutputStream, Reader och Writer), som hjälper till
- att hantera kodningar, byte ordning, taggade strömmar eller andra vanliga
- IO-relaterade frågor. Det används främst av andra bibliotek inom
+        <seg> Biblioteket erbjuder en samling användbara underklasser till vanliga
+ Java-klasser för I/O, till exempel InputStream, OutputStream, Reader och
+ Writer. De hjälper till med kodningar, byteordning, taggade strömmar och
+ andra vanliga I/O-frågor. Det används främst av andra bibliotek inom
  FreeHEP-projektet.
  .
- FreeHEP är en samling av Javabibliotek som används i högenergifysik.</seg>
+ FreeHEP är en samling Java-bibliotek som används inom
+ högenergifysik.</seg>
       </tuv>
     </tu>
     <tu tuid="7d8d51ef7f7305887acc7e7a289c4575230dde8891dad07af92cac039fd77afd">
@@ -50305,7 +50306,7 @@
  customize, i olika filer utifrån variablernas namn.</seg>
       </tuv>
     </tu>
-    <tu tuid="3a7d3cfa8cd61ac351da227e6809609b8f97a254fd3eb33f7903a68271166c7d">
+    <tu tuid="02811d18f674073c19b9bc8a89352c7e3378de70fc4645c2d88a62acccc6f646">
       <prop type="x-ddtp-package">lightdm-settings</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -50315,9 +50316,10 @@
  This tool currently lets users configure slick-greeter.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Det här paket hjälper till med inställningarna för LightDM-skärmhanteraren.
+        <seg> Paketet hjälper till att konfigurera inställningar för
+ skärmhanteraren LightDM.
  .
- Det här verktyg låter för närvarande användare konfigurera slick-greeter.</seg>
+ Verktyget låter för närvarande användare konfigurera slick-greeter.</seg>
       </tuv>
     </tu>
     <tu tuid="333fd15024dc8d18277c4893db937d458f1b385ca4b9949185b9c6ef66445b22">
@@ -72506,14 +72508,14 @@
         <seg>FreeBSD-implementationer av ”tar” och ”cpio” samt andra arkivverktyg</seg>
       </tuv>
     </tu>
-    <tu tuid="404a41602285436e10801e57bfaf9b7b04d6e2eb91052ef58710d0cc197674f3">
+    <tu tuid="c99846e25841adba198a48f4fc8fb81a80a58a61787217629e785942944d4c30">
       <prop type="x-ddtp-package">libfreehep-graphics2d-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>FreeHEP 2D Graphics Library</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>FreeHEP 2D-grafikbiblioteket</seg>
+        <seg>FreeHEP 2D-grafikbibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="a2debcecc180e4e4b21cef86eec520689e8cdfb63658102449a5a79fdd07bd4e">
@@ -72526,14 +72528,14 @@
         <seg>FreeHEP GraphicsIO-bibliotekets grunddel</seg>
       </tuv>
     </tu>
-    <tu tuid="168f5db5471a6a7a9ccba31583b0f9577687b2a840407aacdc5a7643da93ffab">
+    <tu tuid="4423d2c188308c175a53dc7dbc3c438ad6cc9701e25944392c4ed5ac740b97f3">
       <prop type="x-ddtp-package">libfreehep-io-java</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>FreeHEP I/O library</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>FreeHEP I/O bibliotek</seg>
+        <seg>FreeHEP I/O-bibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="d4c68ca1c3f466bf7cdbf6396dc5f674daa8c69cd9ce6973d3fbac20a9c0e161">
@@ -77779,14 +77781,14 @@
         <seg>LibreOffice-komponent för att bygga databasrapporter – bibliotek</seg>
       </tuv>
     </tu>
-    <tu tuid="9f88490c47117ae5f804ab343c00f4bd30c45407f35fb38625d6da4d56ec077a">
+    <tu tuid="56a893ec3d8da02cb2f84a8346a6c8342f537edd9f55f794e68e7217873b2868">
       <prop type="x-ddtp-package">lightdm-settings</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>LightDM Settings Configuration Tool</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Konfigurationsverktyg för LightDM-inställningar</seg>
+        <seg>Verktyg för att konfigurera LightDM-inställningar</seg>
       </tuv>
     </tu>
     <tu tuid="1e8556b991751eb1f62155306db88d5a194339245f3cadc0946f1e0b5da48960">
@@ -79752,14 +79754,14 @@
         <seg>OSSP uuid för ISO-C och C++ – delat bibliotek</seg>
       </tuv>
     </tu>
-    <tu tuid="64c0824c89d70c7352e4f753cf773d30087f7849d34b51294a834b76ef53ae60">
+    <tu tuid="4cbba0b513aa16cd0fe0c79687a986b69ab3d0c077fc758d41dbb1936d98fb85">
       <prop type="x-ddtp-package">libopenthreads21</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Object-Oriented (OO) thread interface for C++, shared libs</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Objektorienterat (OO) trådgränssnitt för C++, delade libs</seg>
+        <seg>Objektorienterat trådgränssnitt för C++ – delade bibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="c15767e0fc53d7bf6526a982601615f336cd3072fa25030bc5ab5049f027f065">
@@ -90029,14 +90031,14 @@
         <seg>Tokyo Cabinet-databasbibliotek (körningsfiler)</seg>
       </tuv>
     </tu>
-    <tu tuid="1816e132ddb1e8b29554637a5c92da0919e6164841d00b7ea78271ee8a88d137">
+    <tu tuid="1d6787957881c88e3292277249dda80e80e7cc92382538773b41acded401e2a4">
       <prop type="x-ddtp-package">tcl-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Tool Command Language (default version) - development files</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Verktygskommandospråk (standardversion) - utvecklingsfiler</seg>
+        <seg>Tool Command Language (standardversion) – utvecklingsfiler</seg>
       </tuv>
     </tu>
     <tu tuid="e6bdf27132e8af5dce51c83e3f741bab8a4b2edc30fd322b81d0e353df8440f0">
@@ -94402,14 +94404,14 @@
         <seg>identifierar flera virtualiseringstekniker</seg>
       </tuv>
     </tu>
-    <tu tuid="22f997000847c437706653bde925b5fdca1abe1929b24f9ff867469f46e6d7cd">
+    <tu tuid="37db80dcb7f76b3f8c3707f1658388b244d886a4d4a76e09ea0626a02e5425da">
       <prop type="x-ddtp-package">libopenjp2-7-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>development files for OpenJPEG, a JPEG 2000 image library</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>utvecklingsfiler för OpenJPEG, ett JPEG 2000 bildbibliotek</seg>
+        <seg>Utvecklingsfiler för OpenJPEG, ett bildbibliotek för JPEG 2000</seg>
       </tuv>
     </tu>
     <tu tuid="3e37f87a838ef0d50c47847e01418d088a9fc993db2b0a6aeda4c38261d857cb">
@@ -102827,14 +102829,14 @@
         <seg>validering av JSON-dokument enligt JSON Schema-utkasten 04/06/07</seg>
       </tuv>
     </tu>
-    <tu tuid="27b25914766775cde8e15426ad032a1fba24cb067dffa08d0fdd523d7fabb84c">
+    <tu tuid="16562230f00fed1f1f1e94cb6a58cded3be9ee8ff88b21b568f6ff71eaf074d3">
       <prop type="x-ddtp-package">pkg-php-tools</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>various packaging tools and scripts for PHP packages</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>olika förpackningsverktyg och skript för PHP-paket</seg>
+        <seg>Verktyg och skript för paketering av PHP-paket</seg>
       </tuv>
     </tu>
     <tu tuid="5313ff1c31ede6c21058f1e5b7076d6415097c35f712d49dfa001f7e506577e2">

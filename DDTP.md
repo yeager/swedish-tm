@@ -50,3 +50,7 @@ python3 scripts/import_ddtp_recorded_sv.py --workspace "$workspace"
 ## Assistant-checked signed descriptions
 
 `sv-ddtp-assistant-checked.tmx` contains signed source and target pairs with recorded assistant source comparisons and five-tool QA. These entries do not assert independent account approval. The automated sync validates the batch and comparison hashes before export.
+
+## Local advisory comparisons
+
+`sv-ddtp-advisory.tmx` contains source-compared drafts with hash-bound five-tool QA. These units do not establish independent approval or publication.
