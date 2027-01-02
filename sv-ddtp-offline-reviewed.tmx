@@ -15633,7 +15633,7 @@
  och ger testdatafiler.</seg>
       </tuv>
     </tu>
-    <tu tuid="17963ebb9158cf0db81c34e78905b93a0917456739a5b2b22608e964bb233630">
+    <tu tuid="5ddc887a015ca2c2034ed8a8cd42feb759ae291d0a5d98e5056b9cc4d0ea17ee">
       <prop type="x-ddtp-package">python3-h5py-serial</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -15660,25 +15660,25 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> HDF5 för Python (h5py) är ett allmänt Python-gränssnitt till biblioteket
- Hierarchical Data Format, version 5. HDF5 är ett mångsidigt, välutvecklat
- vetenskapligt programbibliotek som är utformat för snabb och flexibel lagring
- av enorma datamängder.
+ Hierarchical Data Format, version 5. HDF5 är ett mångsidigt och
+ välbeprövat vetenskapligt programbibliotek för snabb och flexibel
+ lagring av mycket stora datamängder.
  .
- Ur en Python-programmerares perspektiv erbjuder HDF5 ett robust sätt att lagra
- data, organiserade efter namn i en trädliknande struktur. Du kan skapa
- datamängder (matriser på disk) på hundratals gigabyte och utföra slumpmässig
- åtkomst (random-access) till önskade sektioner. Datamängderna är organiserade
- i en filsystemliknande hierarki med hjälp av behållare som kallas "grupper"
- och nås med hjälp av den traditionella POSIX-syntaxen /path/to/resource.
+ För en Pythonutvecklare erbjuder HDF5 ett robust sätt att lagra data
+ namnordnade i en trädliknande struktur. Du kan skapa datamängder
+ (arrayer på disk) på hundratals gigabyte och utföra slumpmässig I/O på
+ önskade avsnitt. Datamängder ordnas i en filsystemsliknande hierarki
+ med behållare som kallas ”groups” och nås med den vanliga
+ POSIX-syntaxen /path/to/resource.
  .
- H5py tillhandahåller ett enkelt och robust gränssnitt för läsning/skrivning av
- HDF5-data från Python. Befintliga Python- och Numpy-koncept används för
- gränssnittet. Till exempel representeras datamängder på disken av en
- proxyklass som stöder slicing och har attributen dtype och shape. HDF5-grupper
- presenteras med hjälp av en ordboksmetafor, indexerade efter namn.
+ H5py ger ett enkelt och robust gränssnitt för läsning och skrivning av
+ HDF5-data från Python. Gränssnittet använder befintliga Python- och
+ NumPy-begrepp. Datamängder på disk representeras till exempel av en
+ proxyklass som stöder skivning och har attributen dtype och shape.
+ HDF5-grupper presenteras som en ordbok där posterna indexeras efter namn.
  .
- Detta paket innehåller moduler för Python 3, byggda för seriella (enprocessor)
- jobb.</seg>
+ Detta paket innehåller Python 3-modulerna, byggda för seriella jobb
+ (en enda processor).</seg>
       </tuv>
     </tu>
     <tu tuid="a1d064843ce7f639f708bb298510119cb42fa1e791374d3fbf084dcf344fb7b7">
@@ -36196,7 +36196,7 @@
  som adresseras av build-id via HTTP.</seg>
       </tuv>
     </tu>
-    <tu tuid="264614be4c07679f254c1670429f9545b9a69ae6e4e3b434dbb222136e5736eb">
+    <tu tuid="dd48460cd811a2574790d60d7249b5056b61874c06ae833a8272976041444c7f">
       <prop type="x-ddtp-package">r-cran-pkgconfig</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -36204,8 +36204,8 @@
  package only apply to that package, other packages are unaffected.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Ställ in konfigurationsalternativ per paket. Alternativ som ställs in för ett
- visst paket gäller endast det paketet, andra paket påverkas inte.</seg>
+        <seg> Ange konfigurationsalternativ per paket. Alternativ som anges av ett
+ paket gäller bara det paketet och påverkar inte andra paket.</seg>
       </tuv>
     </tu>
     <tu tuid="c87b46d93d8dd1f0db17a9e0af3d19fff7a1e54e17d7e86bc035589278b65032">
@@ -36985,7 +36985,7 @@
  Detta paket tillhandahåller Python 3.x modulen.</seg>
       </tuv>
     </tu>
-    <tu tuid="d40d3df7b9a8823a8a0eb59e92acd402531494130d03969989d8c7be6633e545">
+    <tu tuid="e2443961ebe838653faefe82313c5a863bb092ce9fd8b0ebfe5b413adaabedd2">
       <prop type="x-ddtp-package">libsndio-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -37000,16 +37000,16 @@
  userspace libraries.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Sndio är ett litet, enkelt ljud- och MIDI-ramverk, utvecklat av
- OpenBSD-projektet. Det ger en lätt ljud- och MIDI-server och ett
- väldokumenterat användarutrymme API för att få tillgång till servern eller
- ljudhårdvaran på ett enhetligt sätt. Sndio är utformad för att fungera bra för
- både stationära och professionella musikprogram, och stöder funktioner som
- finns i mer komplexa ljudsystem såsom volymkontroll per applikation,
- programvarublandning och nätverkstransparens.
+        <seg> Sndio är ett litet och enkelt ramverk för ljud och MIDI som utvecklats
+ av OpenBSD-projektet. Det ger en lättviktig ljud- och MIDI-server samt
+ ett väldokumenterat API i användarutrymmet för enhetlig åtkomst till
+ servern eller ljudmaskinvaran. Sndio är utformat för att fungera väl
+ för både skrivbordsprogram och professionella musikprogram och stöder
+ funktioner från mer komplexa ljudsystem, såsom volymkontroll per program,
+ programvarumixning och nätverkstransparens.
  .
- Detta paket innehåller utvecklingsfiler och dokumentation för Sndio
- userspace-biblioteken.</seg>
+ Paketet innehåller utvecklingsfiler och dokumentation för
+ sndio-biblioteken i användarutrymmet.</seg>
       </tuv>
     </tu>
     <tu tuid="107a2c0ae8df57c6d3a7a2e1a2be77af2633c3765391e2e7bc99085fb8cfb572">
@@ -37327,7 +37327,7 @@
  Detta paket innehåller det vanliga JS-biblioteket samt en minifierad version.</seg>
       </tuv>
     </tu>
-    <tu tuid="5e2d005fe80dc4ce6d9c7aa0192eea5c97f16bba78cc0c036cc4c5fb4e7ca5da">
+    <tu tuid="ef648224bf7aa11543907918517129a1926844313cc6cbf6d52c5de686457568">
       <prop type="x-ddtp-package">libspatialindex-c8</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -37339,12 +37339,12 @@
  This package contains the SpatialIndex shared library for C.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Spatialindex är ett C++-bibliotek som ger en ram för att utveckla rumsliga
- index. För närvarande definierar det generiska gränssnitt, ger enkla
- huvudminnes- och diskbaserade lagringshanterare och en robust implementering
- av ett R*-träd, ett MVR-träd och ett TPR-träd.
+        <seg> Spatialindex är ett C++-bibliotek som tillhandahåller ett ramverk för
+ att utveckla rumsliga index. Det definierar generiska gränssnitt,
+ erbjuder enkla lagringshanterare för primärminne och disk samt en
+ robust implementation av R*-träd, MVR-träd och TPR-träd.
  .
- Detta paket innehåller det delade biblioteket SpatialIndex för C.</seg>
+ Detta paket innehåller det delade SpatialIndex-biblioteket för C.</seg>
       </tuv>
     </tu>
     <tu tuid="d8fcaf22d3dcc8f3029a2da9025c51227a74d6add60a5a673948b30deb6d45f9">
@@ -41976,7 +41976,7 @@
  Detta paket tillhandahåller utvecklingsfilerna för norm.</seg>
       </tuv>
     </tu>
-    <tu tuid="5c0a1fdae257bb0f9b756ff0e523aaa83c967cba3284f5edc78b3191e118b3e3">
+    <tu tuid="995ad0f8372e0529996bb78decfb3988a59ccfcb386b9afb09cf013c6aea5be2">
       <prop type="x-ddtp-package">libaudio2</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -41990,13 +41990,12 @@
  and local output.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Network Audio System (NAS, nätverksljudsystem) utvecklades av NCD för att
- spela upp, spela in och manipulera ljuddata över ett nätverk. Loksom X
- Window-systemet använder det en klient/server-modell för att separera
- programmet från de specifika drivrutiner som styr ljudindata- och
- utdataenheter.
+        <seg> Network Audio System (NAS) utvecklades av NCD för att spela upp, spela in
+ och bearbeta ljuddata över ett nätverk. Liksom X Window System använder
+ det en klient/server-modell för att skilja programmen från de specifika
+ drivrutiner som styr ljudets in- och utenheter.
  .
- Detta paket innehåller NAS-biblioteket (libaudio), som behövs för både
+ Paketet innehåller NAS-biblioteket (libaudio), som behövs för både
  fjärrutmatning och lokal utmatning.</seg>
       </tuv>
     </tu>
@@ -43276,7 +43275,7 @@
  av sammansatta gränssnittselement och har även ett fullständigt C-gränssnitt.</seg>
       </tuv>
     </tu>
-    <tu tuid="39e869bc55e18b47bca5ecd0d10e92f1ac01cf46a1d659bfa76771915543b33d">
+    <tu tuid="e64c4a6c4ab7e5526c29db23f54bbe9761020d244a9e74eb59715c0c3e2720ee">
       <prop type="x-ddtp-package">python3-translate</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -43298,20 +43297,21 @@
  This package includes the Translate Toolkit modules for Python 3.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Translate Toolkit är ett Python-bibliotek och en samling program som utformats
- för att göra lokaliseringsarbetet mer produktivt och mindre frustrerande.
+        <seg> Translate Toolkit är ett Python-bibliotek och en samling program som gör
+ lokaliseringsarbete mer produktivt och mindre frustrerande.
  .
- Programvaran innehåller verktyg för att konvertera lokaliseringsformat till
- det gemensamma PO-formatet, kontrollera och hantera PO-filer samt räkna ord,
- slå samman översättningar och utföra olika kontroller av PO-filer.
+ Programvaran innehåller verktyg för att konvertera
+ lokaliseringsformat till det gemensamma PO-formatet, kontrollera och
+ hantera PO-filer, räkna ord, slå samman översättningar och utföra
+ olika kontroller av PO-filer.
  .
- Format som stöds för lagring av lokaliseringar är DTD, properties,
- OpenOffice.org GSI/SDF, CSV, MO, Qt .ts samt PO och XLIFF.
+ Lokaliseringsformat som stöds är DTD, properties, OpenOffice.org GSI/SDF,
+ CSV, MO, Qt .ts samt PO och XLIFF.
  .
- Stöd för specifika funktioner och format kräver att olika ytterligare paket
- installeras. Dessa listas i rekommendationerna.
+ Stöd för vissa funktioner och format kräver att ytterligare paket
+ installeras. De anges i Recommends.
  .
- Detta paket innehåller Translate Toolkit moduler för Python 3.</seg>
+ Detta paket innehåller Translate Toolkit-modulerna för Python 3.</seg>
       </tuv>
     </tu>
     <tu tuid="0a6cbed51ac1c450679c6e65efa3f6fbe900f94afdb0c7e1477cdff8005306ea">
@@ -46240,7 +46240,7 @@
  ATA-hårddiskar.</seg>
       </tuv>
     </tu>
-    <tu tuid="88255dd8f4fbaae253691248223f18557c4f902a69ac0041c1c0368eee888d43">
+    <tu tuid="ee9655a901b5493377020129375b637a5604109487e309cfd891d905f8ef1337">
       <prop type="x-ddtp-package">fonts-gfs-artemisia</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -46252,12 +46252,11 @@
  digitised by George D. Matthiopoulos.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> Typsnittsfamiljen GFS Artemisia har designats av målaren och gravören Takis
- Katsoulidis och speglar hans stil och typografiska kunnande. Det är till stor
- del hans förtjänst att vi nu, ur ett annat perspektiv, kan erbjuda ett
- typsnitt som, precis som Times Greek, kan användas i ett brett spektrum av
- sammanhang och som är både tilltalande och lättläst. Typsnittet har
- digitaliserats av George D. Matthiopoulos.</seg>
+        <seg> Typsnittsfamiljen GFS Artemisia formgavs av målaren och gravören Takis
+ Katsoulidis och återspeglar hans stil och typografiska kunnande. Han
+ ville ur ett annat perspektiv erbjuda ett typsnitt som, liksom Times
+ Greek, passar för många användningsområden och är lika tilltalande och
+ lättläst. Typsnittet har digitaliserats av George D. Matthiopoulos.</seg>
       </tuv>
     </tu>
     <tu tuid="962aef39e3eab17a33a289e14d33a7fc9f39e2ee46f6edc6ff87d036eb370a6f">
@@ -64483,7 +64482,7 @@
  att verifiera dem.</seg>
       </tuv>
     </tu>
-    <tu tuid="4909cd27b892f14823609c2dbf3d9fe9784aeadac3b6bfa0a507bbe0104a9800">
+    <tu tuid="744cfcc8c0d8ea8a4c816ddcf282478463645156d672631ac184befcb8ea9007">
       <prop type="x-ddtp-package">libmpg123-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
@@ -64494,11 +64493,11 @@
  to compile programs using the mpg123 library.</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg> mpg123 är en realtid MPEG 1.0/2.0/2.5 ljudspelare / dekoder för lager 1, 2 och
- 3 (MPEG 1.0 lager 3 även känd som MP3).
+        <seg> mpg123 är en ljudspelare och avkodare i realtid för MPEG 1.0/2.0/2.5,
+ lager 1, 2 och 3. MPEG 1.0 lager 3 kallas också MP3.
  .
- Detta paket innehåller C utvecklingshuvuden och biblioteksfiler som behövs för
- att kompilera program med hjälp av mpg123 biblioteket.</seg>
+ Detta paket innehåller de C-headerfiler och biblioteksfiler som behövs
+ för att kompilera program som använder biblioteket mpg123.</seg>
       </tuv>
     </tu>
     <tu tuid="4057347e3c89a8b7213383dd78d377b660d573c22d04b745db0e7a0f57b31a81">
@@ -74555,14 +74554,14 @@
         <seg>Allmänt ramverk för att utveckla rumsliga index</seg>
       </tuv>
     </tu>
-    <tu tuid="b3a87964d96cbba794c4982792a4a761686821a50684410844c823f260f66a25">
+    <tu tuid="22b11589239cd8a6e08874ea734204ff2e5acd7e53ba7a25e625c67862daba18">
       <prop type="x-ddtp-package">libspatialindex-c8</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>General framework for developing spatial indices - C library</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Allmän ram för utveckling av rumsliga index - C-biblioteket</seg>
+        <seg>Allmänt ramverk för rumsliga index – C-bibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="40d1a9ec7316951f277e6540ca55d499dccda0f303d96f4df4d5c94a75cbcd33">
@@ -75111,14 +75110,14 @@
         <seg>Grassroots DICOM utvecklingsbibliotek och headers</seg>
       </tuv>
     </tu>
-    <tu tuid="b3bc857b8a57f8b3b96dd8d98517723f7905df8d332328ba084ed25b2682d9bb">
+    <tu tuid="6bbc98ad175ece060088ec674bbcd9c327221ebefc34305aed57eeab5f459f46">
       <prop type="x-ddtp-package">fonts-gfs-artemisia</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Greek font (Times Greek-like)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Grekiskt typsnitt (Times Greek-liknande)</seg>
+        <seg>Grekiskt typsnitt (liknar Times Greek)</seg>
       </tuv>
     </tu>
     <tu tuid="1475f6287603f6ef8a4fa38dadbe027a6c13a2576dbba8523bf88c5e94ec907d">
@@ -76241,20 +76240,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Stöd för infraröd fjärrkontroll – körtidsbibliotek</seg>
-      </tuv>
-    </tu>
-    <tu tuid="542b40c15a30cfe54e272bc20088a406b4c90895bce8d8e567cf59b4613d0793">
-      <prop type="x-ddtp-package">libinline-files-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Inline::Files generalizes the notion of the __DATA__ marker and the
- associated &lt;DATA&gt; filehandle, to an arbitrary number of markers and
- associated filehandles.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Inline::Files generaliserar begreppet __DATA__-markören och den tillhörande
- filhandtaget &lt;DATA&gt; till ett godtyckligt antal markörer och tillhörande
- filhandtag.</seg>
       </tuv>
     </tu>
     <tu tuid="c500987cad92c3bfadc4d6a72162343f717b26e9165ae090e018eff85d85bc69">
@@ -78268,16 +78253,6 @@
         <seg>Qt 5-bibliotek för Lomiri-gester</seg>
       </tuv>
     </tu>
-    <tu tuid="31806e9323b9b5b4dcaed6940e509b532bf500972f87a5b3fcaf899040abcf31">
-      <prop type="x-ddtp-package">libnet-whois-ip-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Lookup whois entries of IP addresses with Perl</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Sök efter whois-poster för IP-adresser med Perl</seg>
-      </tuv>
-    </tu>
     <tu tuid="f36fd5652b5752c11f7602dc7cf3e6f853b14de7959987dfebcd9fa7b8947d6c">
       <prop type="x-ddtp-package">img2pdf</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
@@ -78558,14 +78533,14 @@
         <seg>bibliotek för sändning av strömmat MP3/Ogg Vorbis-ljud</seg>
       </tuv>
     </tu>
-    <tu tuid="6f78492dd797346776b8fab4ce624946c0e95aac1817d1c9c711b330fc8d41a3">
+    <tu tuid="512fdf2445ec8132c925e93f37043a48ea1b91faf2f41ffb5379029f9a414a8c">
       <prop type="x-ddtp-package">libmpg123-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>MPEG layer 1/2/3 audio decoder (development files)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>MPEG lager 1/2/3 ljudavkodare (utvecklingsfiler)</seg>
+        <seg>Ljudavkodare för MPEG-lager 1/2/3 (utvecklingsfiler)</seg>
       </tuv>
     </tu>
     <tu tuid="da4fc7033bcb76f772d86ef4ad0a71c076580ce5a7176ef867628f2f1aaf4d87">
@@ -79387,30 +79362,14 @@
  använda den här.</seg>
       </tuv>
     </tu>
-    <tu tuid="fa2facc655b0b83550cabc7fa20e0900e5b1bb006a1af43ea3b8442702fbad7a">
-      <prop type="x-ddtp-package">libnet-whois-ip-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Net::Whois::IP is a module to do whois lookup of IP addresses. It
- should recursively query the various whois providers until it gets
- the more detailed information including either TechPhone or
- OrgTechPhone by default; however, this is overrideable.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> Net::Whois::IP är ett modul för att göra whois-sökningar av IP-adresser. Den
- ska rekursivt fråga olika whois-leverantörer tills den får mer detaljerad
- information, inklusive antingen TechPhone eller OrgTechPhone som standard; det
- här kan dock åsidosättas.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="f0e5e8cca9a3476d98a765ec11444fc26a5a19b8fd298d65328fa218088fd680">
+    <tu tuid="e587266ddeb1476a9ae163c774cd4f87d2b8cba361d9c39a667574042d09c66b">
       <prop type="x-ddtp-package">libaudio2</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Network Audio System - shared libraries</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Nätverksljudsystem - delade bibliotek</seg>
+        <seg>Nätverksljudsystem – delade bibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="6da6b35dc9ee3178970c4339929fe7447dd2ff89ec8c44a454bb91ed40264dab">
@@ -82961,14 +82920,14 @@
         <seg>HTTP-proxy för ökad integritet</seg>
       </tuv>
     </tu>
-    <tu tuid="d63ed01ade692729a25d58ede2f48e43f4c63429ba44f13c66965f2bda180e3c">
+    <tu tuid="bd3583474e699263b4119c8d18a6f2a8f6b8629a652093b84b399d4507e89680">
       <prop type="x-ddtp-package">r-cran-pkgconfig</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Private Configuration for 'R' Packages</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Privat konfiguration för 'R'-paket</seg>
+        <seg>Privat konfiguration för R-paket</seg>
       </tuv>
     </tu>
     <tu tuid="55eb19c9029af10a3500c11cb62b3fe3ce8d4203b040e0f026e0dbe128c0b65b">
@@ -88050,14 +88009,14 @@
         <seg>Kompilator för liten enhet C</seg>
       </tuv>
     </tu>
-    <tu tuid="636a12770f5291ded43494d6cdaa0c904750f730617f0003f9967718a70aa4fc">
+    <tu tuid="d8b6c7811be004cee4d4611f917e01b31bfd146f2bfa08d014c2b550b2c2e8f6">
       <prop type="x-ddtp-package">libsndio-dev</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Small audio and MIDI framework from OpenBSD, development files</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Liten ljud- och MIDI-ramverk från OpenBSD, utvecklingsfiler</seg>
+        <seg>Litet ljud- och MIDI-ramverk från OpenBSD – utvecklingsfiler</seg>
       </tuv>
     </tu>
     <tu tuid="a181058cfb948be332e75494f92a607646c4de3c49be67f0372cee5dae20749b">
@@ -88619,16 +88578,6 @@
  ursprungliga inmatningsordlistan som användes för att generera .hcstat. De
  resulterande orden kan sedan, till exempel, efterbehandlas och matas in i
  Hashcat eller andra verktyg för återställning av lösenord.</seg>
-      </tuv>
-    </tu>
-    <tu tuid="4d16e788bdedd5d9d898ccf43086e98b3884f89804134974884e03166dea6717">
-      <prop type="x-ddtp-package">gifshuffle</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>Steganography program to gif images</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Steganografi-program för gif-bilder</seg>
       </tuv>
     </tu>
     <tu tuid="d0da2c2333b82bbc508a40c609e367befa8807717fcf8ec839fc6656f18c6619">
@@ -90364,14 +90313,14 @@
         <seg>Verktyg för att arbeta med fjärrbildregister</seg>
       </tuv>
     </tu>
-    <tu tuid="bc8bc90d8543d0c91ee18677c64074bd39c800ba1c46cf17b1e1c775ed632ea2">
+    <tu tuid="97ac261ca7895b0111d14d421814019fe566a15e8945b119a2eecbeab1eea77b">
       <prop type="x-ddtp-package">python3-translate</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>Toolkit assisting in the localization of software (Python 3)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>Verktygslåda som hjälper till med lokaliseringen av programvara (Python 3)</seg>
+        <seg>Verktygslåda för lokalisering av programvara (Python 3)</seg>
       </tuv>
     </tu>
     <tu tuid="ae2dee36968f295280eedec4c0597fcfdcab701d7a2881f66554b742840582ee">
@@ -95981,14 +95930,14 @@
         <seg>Allmänt Python-gränssnitt till hdf5</seg>
       </tuv>
     </tu>
-    <tu tuid="bfcfaeb56c8cb84cc28565a1f51445cec7eb3ca93cb71aa9b6865ad6d3d4eefe">
+    <tu tuid="81c342390d165844dba11d96221113449c7fa29fcf76755909ec15cfb625a347">
       <prop type="x-ddtp-package">python3-h5py-serial</prop>
       <prop type="x-review-status">local comparison; publication-not-asserted</prop>
       <tuv xml:lang="en">
         <seg>general-purpose Python interface to hdf5 (Python 3 serial)</seg>
       </tuv>
       <tuv xml:lang="sv">
-        <seg>allmänt Python-gränssnitt till hdf5 (Python 3 serial)</seg>
+        <seg>Allmänt Python-gränssnitt till HDF5 (Python 3, seriellt)</seg>
       </tuv>
     </tu>
     <tu tuid="4dfac95ec967e16e96e847be551018cf182cc7f6e5f126d305912746cccc2cce">
@@ -96039,32 +95988,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Korutinsbaserat nätverksbibliotek för Python</seg>
-      </tuv>
-    </tu>
-    <tu tuid="75764697043e6c5ffa1a76f372eb9ea0fb2c7d80721002d3cf83016c8c6a90c5">
-      <prop type="x-ddtp-package">gifshuffle</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>gifshuffle is a program that allows one to hide encrypted messages within
- images in GIF format. Its use in security can be considered in the forensics
- field. Cryptography students can also benefit from this program is considering
- its applicability in steganography.
- .
- Used to conceal messages in GIF images by shuffling the colourmap, which
- leaves the image visibly unchanged. gifshuffle works with all GIF images,
- including those with transparency and animation, and in addition provides
- compression and encryption of the concealed message.</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg> gifshuffle är ett program som gör det möjligt att dölja krypterade meddelanden
- i bilder i GIF-format. Dess användning inom säkerhetsområdet kan övervägas
- inom kriminalteknik. Studenter inom kryptografi kan också dra nytta av det här
- program med tanke på dess tillämpbarhet inom steganografi.
- .
- Används för att dölja meddelanden i GIF-bilder genom att blanda om färgkartan,
- vilket gör att bilden ser oförändrad ut. gifshuffle fungerar med alla
- GIF-bilder, inklusive sådana med transparens och animation, och erbjuder
- dessutom komprimering och kryptering av det dolda meddelandet.</seg>
       </tuv>
     </tu>
     <tu tuid="64305ea4a5590523f85ebb1b63cca656adb0cf4ce6137450803e16d9123c25ff">
@@ -99221,16 +99144,6 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Modul för att avgöra medietyp för en fil eller URL</seg>
-      </tuv>
-    </tu>
-    <tu tuid="6695ba433eb31eb283f3f15a05098e5b9d67237a40a4cf137f4a6023dde7d8c3">
-      <prop type="x-ddtp-package">libinline-files-perl</prop>
-      <prop type="x-review-status">local comparison; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>module to handle multiple virtual files at the end of your code</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>modul för att hantera flera virtuella filer i slutet av din kod</seg>
       </tuv>
     </tu>
     <tu tuid="4f27aaa333709c6dfdd54e6c2dfbf035cef4b5a6a349580c3ad7e627d3467bfc">
