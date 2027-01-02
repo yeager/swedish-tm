@@ -1258,6 +1258,35 @@
  att använda XML-databasen.</seg>
       </tuv>
     </tu>
+    <tu tuid="7ff23e7d285beb6bb608597be7ea02603ac9a2da584c384dd91ce3ac55688783">
+      <prop type="x-ddtp-package">libraft0</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-409-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Fully asynchronous C implementation of the Raft consensus protocol.
+ .
+ The library has modular design: its core part implements only the core Raft
+ algorithm logic, in a fully platform independent way. On top of that, a
+ pluggable interface defines the I/O implementation for networking
+ (send/receive RPC messages) and disk persistence (store log entries and
+ snapshots).
+ .
+ This package contains the C library needed to run executables that use Raft
+ Consensus protocol.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En helt asynkron C-implementation av Raft-konsensusprotokollet.
+ .
+ Biblioteket har en modulär utformning: kärndelen implementerar enbart Rafts
+ grundläggande algoritmlogik på ett helt plattformsoberoende sätt. Ovanpå detta
+ definierar ett utbytbart gränssnitt implementationen av in- och utmatning för
+ nätverk (sändning och mottagning av RPC-meddelanden) och beständig lagring på
+ disk (lagring av loggposter och ögonblicksbilder).
+ .
+ Detta paket innehåller C-biblioteket som behövs för att köra körbara filer som
+ använder Raft-konsensusprotokollet.</seg>
+      </tuv>
+    </tu>
     <tu tuid="02271d77684a9be154e0d991c91fb4c4a5fc0b91b98a8658e0594ec5addb98e7">
       <prop type="x-ddtp-package">libraft0</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -1429,6 +1458,21 @@
         <seg> GNOME Shell kan utökas med tillägg. Detta paket innehåller gemensamma
  datafiler, till exempel översättningar, för de officiella GNOME
  Shell-tilläggen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2d1c1563976a4cb633f45ccf7338078d557768c63c751b006cfcee2c4ea987c7">
+      <prop type="x-ddtp-package">tali</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-409-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> GNOME Tali is a sort of poker played using dice. You roll five dice
+ three times and try to create the best “hand”. Your two rerolls may
+ include any or all of your dice.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GNOME Tali är en sorts poker som spelas med tärningar. Du kastar fem tärningar
+ 3 gånger och försöker skapa den bästa ”handen”. Vid dina två omkast får du
+ kasta valfritt antal av tärningarna, upp till alla.</seg>
       </tuv>
     </tu>
     <tu tuid="8b896f7c5947f7359bba13d0a892c8d912ceeafe977b4c9cb0f59cebc4284443">
@@ -2410,6 +2454,39 @@
  Detta paket innehåller Python 3-versionen av kiwisolver.</seg>
       </tuv>
     </tu>
+    <tu tuid="b691f3808f5088a686bed507691f0f4f97006269aea8dd93c3467da52bcaa285">
+      <prop type="x-ddtp-package">libknet1t64</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-413-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Kronosnet, often referred to as knet, is a network
+ abstraction layer designed for High Availability use cases, where redundancy,
+ security, fault tolerance and fast fail-over are the core requirements of
+ your application.
+ .
+ Kronosnet is the new underlying network protocol for Linux HA components
+ (Corosync), that features ability to use multiple links between nodes,
+ active/active and active/passive link failover policies, automatic link
+ recovery, FIPS compliant encryption (nss and/or openssl), automatic PMTUd and
+ in general better performances compared to the old network protocol.
+ .
+ This package contains libraries that are used by libknet clients.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Kronosnet, ofta kallat knet, är ett nätverksabstraktionslager för miljöer med
+ hög tillgänglighet där redundans, säkerhet, feltolerans och snabb övergång
+ till reservlänkar är centrala krav för programmet.
+ .
+ Kronosnet är det nya underliggande nätverksprotokollet för Linux
+ HA-komponenter (Corosync). Det kan använda flera länkar mellan noder, policyer
+ för övergång mellan aktiva länkar eller mellan aktiv och passiv länk,
+ automatisk återställning av länkar, FIPS-kompatibel kryptering (nss och/eller openssl),
+ automatisk PMTUd och ger generellt bättre prestanda än det gamla
+ nätverksprotokollet.
+ .
+ Detta paket innehåller bibliotek som används av libknet-klienter.</seg>
+      </tuv>
+    </tu>
     <tu tuid="c3014848a194514f025eec439d28bed686de3a59d23a14a5c7384433e69f214a">
       <prop type="x-ddtp-package">libkvazaar7</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -2906,6 +2983,175 @@
  Detta är ett bibliotek baserat på koden för rendering av MOD-musik från
  ModPlug, en populär MOD-spelare för Windows skriven av Olivier Lapicque, som
  finns på http://www.modplug.com.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e1eb0411fd86ab7c9ebde0813d8a5187ff6995f9bda631a48bb58219d48c9050">
+      <prop type="x-ddtp-package">sg3-utils-udev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-413-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Most OSes have SCSI pass-through interfaces that enable user space programs
+ to send SCSI commands to a device and fetch the response. With SCSI to ATA
+ Translation (SAT) many ATA disks now can process SCSI commands. Typically
+ each utility in this package implements one SCSI command. See the draft
+ standards at www.t10.org for SCSI command definitions plus SAT. ATA
+ commands are defined in the draft standards at www.t13.org . For a mapping
+ between supported SCSI and ATA commands and utility names in this package
+ see the COVERAGE file.
+ .
+ udev rules which are associated with the utilities in the sg3-utils package.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> De flesta operativsystem har SCSI-genomgångsgränssnitt som låter program i
+ användarutrymmet skicka SCSI-kommandon till en enhet och hämta svaret. Med
+ SCSI to ATA Translation (SAT) kan många ATA-diskar numera behandla
+ SCSI-kommandon. Vanligen implementerar varje verktyg i detta paket ett
+ SCSI-kommando. Se utkasten till standarder på www.t10.org för definitioner av
+ SCSI-kommandon och SAT. ATA-kommandon definieras i standardutkasten på
+ www.t13.org . För en koppling mellan de SCSI- och ATA-kommandon som stöds och
+ verktygens namn i detta paket, se filen COVERAGE.
+ .
+ udev-regler som hör till verktygen i paketet sg3-utils.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="89e38decdc327cb483d8997a5e5c7c1f491c8d22349937b10f4ca297599c766c">
+      <prop type="x-ddtp-package">libsimdutf39</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-412-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Most modern software relies on the Unicode standard. In memory, Unicode
+ strings are represented using either UTF-8 or UTF-16. The UTF-8 format is the
+ de facto standard on the web (JSON, HTML, etc.) and it has been adopted as the
+ default in many popular programming languages (Go, Zig, Rust, Swift, etc.).
+ The UTF-16 format is standard in Java, C# and in many Windows technologies.
+ .
+ Not all sequences of bytes are valid Unicode strings. It is unsafe to use
+ Unicode strings in UTF-8 and UTF-16LE without first validating them.
+ Furthermore, we often need to convert strings from one encoding to another, by
+ a process called transcoding. For security purposes, such transcoding should
+ be validating: it should refuse to transcode incorrect strings.
+ .
+ This library provide fast Unicode functions such as
+ .
+  * ASCII, UTF-8, UTF-16LE/BE and UTF-32 validation, with and without error
+    identification,
+  * Latin1 to UTF-8 transcoding,
+  * Latin1 to UTF-16LE/BE transcoding
+  * Latin1 to UTF-32 transcoding
+  * UTF-8 to Latin1 transcoding, with or without validation, with and without
+    error identification,
+  * UTF-8 to UTF-16LE/BE transcoding, with or without validation, with and
+    without error identification,
+  * UTF-8 to UTF-32 transcoding, with or without validation, with and without
+    error identification,
+  * UTF-16LE/BE to Latin1 transcoding, with or without validation, with and
+    without error identification,
+  * UTF-16LE/BE to UTF-8 transcoding, with or without validation, with and
+    without error identification,
+  * UTF-32 to Latin1 transcoding, with or without validation, with and without
+    error identification,
+  * UTF-32 to UTF-8 transcoding, with or without validation, with and without
+    error identification,
+  * UTF-32 to UTF-16LE/BE transcoding, with or without validation, with and
+    without error identification,
+  * UTF-16LE/BE to UTF-32 transcoding, with or without validation, with and
+    without error identification,
+  * From an UTF-8 string, compute the size of the Latin1 equivalent string,
+  * From an UTF-8 string, compute the size of the UTF-16 equivalent string,
+  * From an UTF-8 string, compute the size of the UTF-32 equivalent string
+    (equivalent to UTF-8 character counting),
+  * From an UTF-16LE/BE string, compute the size of the Latin1 equivalent
+    string,
+  * From an UTF-16LE/BE string, compute the size of the UTF-8 equivalent
+    string,
+  * From an UTF-32 string, compute the size of the UTF-8 or UTF-16LE equivalent
+    string,
+  * From an UTF-16LE/BE string, compute the size of the UTF-32 equivalent
+    string (equivalent to UTF-16 character counting),
+  * UTF-8 and UTF-16LE/BE character counting,
+  * UTF-16 endianness change (UTF16-LE/BE to UTF-16-BE/LE),
+  * WHATWG forgiving-base64 (with or without URL encoding) to binary,
+  * Binary to base64 (with or without URL encoding).
+ .
+ The functions are accelerated using SIMD instructions (e.g., ARM NEON, SSE,
+ AVX, AVX-512, RISC-V Vector Extension, LoongSon, POWER, etc.). When your
+ strings contain hundreds of characters, we can often transcode them at speeds
+ exceeding a billion characters per second. You should expect high speeds not
+ only with English strings (ASCII) but also Chinese, Japanese, Arabic, and so
+ forth. We handle the full character range (including, for example, emojis).
+ .
+ The library compiles down to a small library of a few hundred kilobytes. Our
+ functions are exception-free and non allocating. We have extensive tests and
+ extensive benchmarks.
+ .
+ This package ships the shared object.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Den mesta moderna programvaran bygger på Unicode-standarden. I minnet
+ representeras Unicode-strängar med antingen UTF-8 eller UTF-16. Formatet UTF-8
+ är de facto-standard på webben (JSON, HTML med mera) och har antagits som
+ standard i många populära programspråk (Go, Zig, Rust, Swift med flera).
+ Formatet UTF-16 är standard i Java, C# och många Windows-tekniker.
+ .
+ Alla bytesekvenser är inte giltiga Unicode-strängar. Det är osäkert att
+ använda Unicode-strängar i UTF-8 och UTF-16LE utan att först validera dem. Vi
+ behöver dessutom ofta konvertera strängar från en kodning till en annan genom
+ en process som kallas transkodning. Av säkerhetsskäl bör sådan transkodning
+ validera strängarna: den bör vägra transkoda felaktiga strängar.
+ .
+ Detta bibliotek tillhandahåller snabba Unicode-funktioner såsom
+ .
+  - Validering av ASCII, UTF-8, UTF-16LE/BE och UTF-32, med och utan
+    felidentifiering
+  - Transkodning från Latin1 till UTF-8
+  - Transkodning från Latin1 till UTF-16LE/BE
+  - Transkodning från Latin1 till UTF-32
+  - Transkodning från UTF-8 till Latin1, med eller utan validering, med och
+    utan felidentifiering
+  - Transkodning från UTF-8 till UTF-16LE/BE, med eller utan validering, med
+    och utan felidentifiering
+  - Transkodning från UTF-8 till UTF-32, med eller utan validering, med och
+    utan felidentifiering
+  - Transkodning från UTF-16LE/BE till Latin1, med eller utan validering, med
+    och utan felidentifiering
+  - Transkodning från UTF-16LE/BE till UTF-8, med eller utan validering, med
+    och utan felidentifiering
+  - Transkodning från UTF-32 till Latin1, med eller utan validering, med och
+    utan felidentifiering
+  - Transkodning från UTF-32 till UTF-8, med eller utan validering, med och
+    utan felidentifiering
+  - Transkodning från UTF-32 till UTF-16LE/BE, med eller utan validering, med
+    och utan felidentifiering
+  - Transkodning från UTF-16LE/BE till UTF-32, med eller utan validering, med
+    och utan felidentifiering
+  - Beräkna storleken på motsvarande Latin1-sträng från en UTF-8-sträng
+  - Beräkna storleken på motsvarande UTF-16-sträng från en UTF-8-sträng
+  - Beräkna storleken på motsvarande UTF-32-sträng från en UTF-8-sträng
+    (motsvarar att räkna UTF-8-tecken)
+  - Beräkna storleken på motsvarande Latin1-sträng från en UTF-16LE/BE-sträng
+  - Beräkna storleken på motsvarande UTF-8-sträng från en UTF-16LE/BE-sträng
+  - Beräkna storleken på motsvarande UTF-8- eller UTF-16LE-sträng från en
+    UTF-32-sträng
+  - Beräkna storleken på motsvarande UTF-32-sträng från en UTF-16LE/BE-sträng
+    (motsvarar att räkna UTF-16-tecken)
+  - Räkning av UTF-8- och UTF-16LE/BE-tecken
+  - Byte av byteordning för UTF-16 (UTF16-LE/BE till UTF-16-BE/LE)
+  - WHATWG forgiving-base64 (med eller utan URL-kodning) till binärdata
+  - Binärdata till base64 (med eller utan URL-kodning).
+ .
+ Funktionerna accelereras med SIMD-instruktioner (till exempel ARM NEON, SSE,
+ AVX, AVX-512, RISC-V Vector Extension, LoongSon, POWER med flera). När
+ strängarna innehåller hundratals tecken kan vi ofta transkoda dem med
+ hastigheter som överstiger en miljard tecken per sekund. Du kan förvänta dig
+ höga hastigheter inte bara för engelska strängar (ASCII) utan även för
+ kinesiska, japanska, arabiska och så vidare. Vi hanterar hela teckenområdet
+ (däribland exempelvis emojier).
+ .
+ Biblioteket kompileras till ett litet bibliotek på några hundra kilobyte. Våra
+ funktioner är undantagsfria och allokerar inget minne. Vi har omfattande
+ tester och prestandamätningar.
+ .
+ Detta paket innehåller den delade objektfilen.</seg>
       </tuv>
     </tu>
     <tu tuid="7fffc5423b32e8e33750a41b819faa6c119359b68334dcd32223a126e0764765">
@@ -4007,6 +4253,50 @@
  sendmail-paketen.</seg>
       </tuv>
     </tu>
+    <tu tuid="acbede5f9e8510357771b84ab18534472878f82b7b8467968cbade64fabc91a1">
+      <prop type="x-ddtp-package">libjs-jquery-metadata</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-410-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Sets the type of metadata to use. Metadata is encoded in JSON, and each
+ property in the JSON will become a property of the element itself.
+ .
+ There are three supported types of metadata storage:
+ .
+   attr:  Inside an attribute. The name parameter indicates *which* attribute.
+ .
+   class: Inside the class attribute, wrapped in curly braces: { }
+ .
+   elem:  Inside a child element (e.g. a script tag). The name parameter
+          indicates *which* element.
+ .
+ The metadata for an element is loaded the first time the element is accessed
+ via jQuery.
+ .
+ As a result, you can define the metadata type, use $(expr) to load the metadata
+ into the elements matched by expr, then redefine the metadata type and run
+ another $(expr) for other elements.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Anger vilken typ av metadata som ska användas. Metadata kodas i JSON, och
+ varje egenskap i JSON blir en egenskap hos själva elementet.
+ .
+ Tre typer av lagring av metadata stöds:
+ .
+   attr:  Inuti ett attribut. Namnparametern anger *vilket* attribut.
+ .
+   class: Inuti class-attributet, omgivet av klammerparenteser: { }
+ .
+   elem:  Inuti ett underordnat element, till exempel en skripttagg.
+          Namnparametern anger *vilket* element.
+ .
+ Metadata för ett element läses in första gången elementet nås via jQuery.
+ .
+ Som ett resultat kan du ange typen av metadata, använda $(expr) för att läsa
+ in metadata i de element som expr matchar och sedan ange en ny metadatatyp och
+ köra ytterligare en $(expr) för andra element.</seg>
+      </tuv>
+    </tu>
     <tu tuid="17a7b673a2b921067249ea179fade434d4d65e900f058373bb5bff2918dfc2a3">
       <prop type="x-ddtp-package">7kaa</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -4048,6 +4338,36 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> Shellingham identifierar skalet som den aktuella Python-processen körs i.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="47c3b92d5720405e391cf961cca66c029f77e4705030790a751fa768f06a7d7e">
+      <prop type="x-ddtp-package">joystick</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-411-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Some useful tools for using joysticks:
+  evdev-joystick(1) - joystick calibration tool
+  ffcfstress(1)     - force-feedback stress test
+  ffmvforce(1)      - force-feedback orientation test
+  ffset(1)          - force-feedback configuration tool
+  fftest(1)         - general force-feedback test
+  jstest(1)         - joystick test
+  jscal(1)          - joystick calibration tool
+ .
+ evtest and inputattach, which used to be part of this package, are now
+ available separately.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Några användbara verktyg för styrspakar:
+  evdev-joystick(1) – kalibreringsverktyg för styrspakar
+  ffcfstress(1) – stresstest av kraftåterkoppling
+  ffmvforce(1) – orienteringstest av kraftåterkoppling
+  ffset(1) – konfigurationsverktyg för kraftåterkoppling
+  fftest(1) – allmänt test av kraftåterkoppling
+  jstest(1) – test av styrspakar
+  jscal(1) – kalibreringsverktyg för styrspakar
+ .
+ evtest och inputattach, som tidigare ingick i detta paket, finns nu separat.</seg>
       </tuv>
     </tu>
     <tu tuid="0116d8a7bd864d68fcc9b034196eadba1a06f653bc2fdf8233c665fa1555eebc">
@@ -4988,6 +5308,33 @@
  övre vänstra hörnet för att öppna en ny anteckning.</seg>
       </tuv>
     </tu>
+    <tu tuid="34401f5c1e5bad63a64c7f8803a9d7c2228d532c72fc56bc90d9adf23a5c1b0f">
+      <prop type="x-ddtp-package">molly-guard</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-414-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> The package installs a shell script that overrides the existing
+ shutdown/reboot/halt/poweroff/coldreboot/pm-hibernate/pm-suspend* commands
+ and first runs a set of scripts, which all have to exit successfully,
+ before molly-guard invokes the real command.
+ .
+ One of the scripts checks for existing SSH sessions. If any of the four
+ commands are called interactively over an SSH session, the shell script
+ prompts you to enter the name of the host you wish to shut down. This should
+ adequately prevent you from accidental shutdowns and reboots.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Paketet installerar ett skalskript som åsidosätter de befintliga kommandona
+ shutdown/reboot/halt/poweroff/coldreboot/pm-hibernate/pm-suspend* och först
+ kör en uppsättning skript. Alla måste avslutas med lyckad status innan
+ molly-guard anropar det riktiga kommandot.
+ .
+ Ett av skripten kontrollerar om det finns aktiva SSH-sessioner. Om något av de
+ fyra kommandona anropas interaktivt via en SSH-session ber skalskriptet dig
+ ange namnet på värden som du vill stänga av. Detta bör ge ett tillräckligt
+ skydd mot oavsiktliga avstängningar och omstarter.</seg>
+      </tuv>
+    </tu>
     <tu tuid="e348fa0cfdcf834525bef79286febb3ce544aa90c4c9dc3132ddcaacc56eaeea">
       <prop type="x-ddtp-package">libsysfs2</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -5903,6 +6250,17 @@
  Observera att nya projekt bör föredra asyncio.</seg>
       </tuv>
     </tu>
+    <tu tuid="96b82c87bf75a5c6032c02520bda5a3397c37bb0b4f059799869262ff08d17fb">
+      <prop type="x-ddtp-package">lua-expat</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-409-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the bindings for the expat library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket innehåller bindningarna till biblioteket expat.</seg>
+      </tuv>
+    </tu>
     <tu tuid="f2e913b2433b8618aed8b960ec93892acdb620710ce5a24263da0f53f0b277d3">
       <prop type="x-ddtp-package">libopencv-photo-dev</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -6212,6 +6570,31 @@
  för webbutveckling och kan bäddas in i HTML.
  .
  Detta är ett beroendepaket som är beroende av standardversionen av PHP (för
+ närvarande 8.6).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="56b756098c9426df65700ad8b4461de0493f13ef738b546fbfe6c0fa30b0d687">
+      <prop type="x-ddtp-package">php-pgsql</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-409-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> This package provides a PostgreSQL module for PHP.
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This package is a dependency package, which depends on the default PHP
+ version (currently 8.6).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket tillhandahåller en PostgreSQL-modul för PHP.
+ .
+ PHP (rekursiv akronym för PHP: Hypertext Preprocessor) är ett mycket använt
+ skriptspråk för allmänna ändamål med öppen källkod som är särskilt lämpat för
+ webbutveckling och kan bäddas in i HTML.
+ .
+ Detta är ett beroendepaket som beror på standardversionen av PHP (för
  närvarande 8.6).</seg>
       </tuv>
     </tu>
@@ -7473,6 +7856,40 @@
  fönstersystem.</seg>
       </tuv>
     </tu>
+    <tu tuid="4451ae4b2514df6c2723c43162f038be7d40ad66ccded4bda5fb12491c6d2f96">
+      <prop type="x-ddtp-package">elpa-boxquote</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-410-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> boxquote provides a set of functions for using a text quoting style
+ that partially boxes in the left hand side of an area of text, such a
+ marking style might be used to show externally included text or
+ example code.
+ .
+  ,----
+  | The default style looks like this.
+  `----
+ .
+ A number of functions are provided for quoting a region, a buffer, a
+ paragraph and a defun. There are also functions for quoting text
+ while pulling it in, either by inserting the contents of another file
+ or by yanking text into the current buffer.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> boxquote tillhandahåller en uppsättning funktioner för en citatstil som delvis
+ ramar in ett textområdes vänstra sida. Markeringen kan användas för att visa
+ text som hämtats utifrån eller exempelkod.
+ .
+  ,----
+  | Standardstilen ser ut så här.
+  `----
+ .
+ Det finns funktioner för att citera ett område, en buffert, ett stycke och en
+ funktionsdefinition (defun). Det finns också funktioner för att citera text när den
+ hämtas in, antingen genom att infoga innehållet i en annan fil eller genom att
+ klistra in text i den aktuella bufferten.</seg>
+      </tuv>
+    </tu>
     <tu tuid="c5773451b5764578f824a30869471dbc99f8d3acb86a659c42bd5f46f2542d81">
       <prop type="x-ddtp-package">bup</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -7503,6 +7920,69 @@
  kantutjämning för flera underliggande mål.
  .
  Detta paket innehåller de delade biblioteken.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b8cc5aa64a922db101b9c9e20595b169436c3f4f84797ed6b390186c76b08bc5">
+      <prop type="x-ddtp-package">waydroid</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-413-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> container-based approach to boot a full Android system on regular
+ GNU/Linux systems running Wayland based desktop environments.
+ .
+ Waydroid uses Linux namespaces (user, pid, uts, net, mount, ipc) to run a full
+ Android system in a container and provide Android applications on any
+ GNU/Linux-based platform (arm, arm64, x86, x86_64).
+ .
+ The Android system inside the container has direct access to needed
+ hardware through LXC and the binder interface.
+ .
+ Note: Waydroid only works under a Wayland session.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Ett containerbaserat sätt att starta ett fullständigt Android-system på
+ vanliga GNU/Linux-system med Wayland-baserade skrivbordsmiljöer.
+ .
+ Waydroid använder Linux-namnrymder (user, pid, uts, net, mount, ipc) för att
+ köra ett fullständigt Android-system i en container och tillhandahålla
+ Android-program på valfri GNU/Linux-baserad plattform (arm, arm64, x86,
+ x86_64).
+ .
+ Android-systemet i containern har direkt åtkomst till nödvändig maskinvara via
+ LXC och binder-gränssnittet.
+ .
+ Observera: Waydroid fungerar bara under en Wayland-session.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b2764c183c7feca781baa4e3f437dbe2c953c6204ee02d7c1501c88cb223d424">
+      <prop type="x-ddtp-package">python3-pycriu</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-414-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> criu contains the utilities to checkpoint and restore processes in
+ userspace.
+ .
+ It can freeze a running container (or an individual application) and checkpoint
+ its state to disk. The data saved can be used to restore the application and
+ run it exactly as it was during the time of the freeze. Using this
+ functionality, application or container live migration, snapshots, remote
+ debugging, and many other things are now possible.
+ .
+ This package provides the criu Python bindings, and the 'criu-ns' and 'crit'
+ scripts.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> criu innehåller verktygen för att skapa kontrollpunkter och återställa
+ processer i användarutrymmet.
+ .
+ Det kan frysa en körande container eller ett enskilt program och spara dess
+ tillstånd på disk. Sparade data kan användas för att återställa programmet och
+ köra det exakt som det var vid frysningen. Med denna funktion är det nu
+ möjligt att bland annat migrera program och containrar under körning, skapa
+ ögonblicksbilder och felsöka på distans.
+ .
+ Detta paket tillhandahåller Python-bindningarna till criu och skripten
+ ”criu-ns” och ”crit”.</seg>
       </tuv>
     </tu>
     <tu tuid="74a7e4c5b8c7a655568091ca44d7752e1cfe488b803f843856a03a7ba55f5bce">
@@ -7634,6 +8114,21 @@
       <tuv xml:lang="sv">
         <seg> firebird-utils innehåller ett omslagsskript som gör det möjligt att köra en
  viss version av Firebirds verktyg som gbak eller isql-fb. Om ingen version
+ anges används den senaste tillgängliga.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0a0065684d434a17cf4d9a2eaef57c8b3f4a1666907faa4955eeadaaa574009c">
+      <prop type="x-ddtp-package">firebird-utils</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-409-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> firebird-utils contains a wrapper script which allows running specific
+ version of firebird utilities like gbak or isql-fb. If no version is
+ specified, the latest available is used.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> firebird-utils innehåller ett omslagsskript som gör det möjligt att köra en
+ viss version av Firebirds verktyg, såsom gbak eller isql-fb. Om ingen version
  anges används den senaste tillgängliga.</seg>
       </tuv>
     </tu>
@@ -8000,6 +8495,25 @@
  Detta paket innehåller det delade biblioteket för dynamisk länkning.</seg>
       </tuv>
     </tu>
+    <tu tuid="655975a462bd6abb381449619e2ec18a447f6f193f9a95d2ec4d8a458015635f">
+      <prop type="x-ddtp-package">libunity-protocol-private0</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-414-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> libunity is a shared library to be able to interact with the launcher
+ and add places in Unity environment.
+ .
+ This package contains a library containing the private protocol to be
+ used between libunity and unity itself.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> libunity är ett delat bibliotek för att samverka med startpanelen och lägga
+ till platser i Unity-miljön.
+ .
+ Detta paket innehåller ett bibliotek med det privata protokoll som används
+ mellan libunity och själva Unity.</seg>
+      </tuv>
+    </tu>
     <tu tuid="65e6090ca7e52ec6216173f64655377419d59d8d1b3177c650b989461335243e">
       <prop type="x-ddtp-package">libvirt-daemon-driver-qemu</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -8229,6 +8743,30 @@
  Linux. Om du väljer att paketera programmet som en fristående körbar fil
  följer inget tungt grafiskt verktygspaket eller någon webbrenderare med,
  vilket håller filstorleken nere.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="149589d645766c3f06a17e3fabea1d06466264cb57a1b9a0a3da65a8c0b96643">
+      <prop type="x-ddtp-package">rasdaemon</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-413-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> rasdaemon is a RAS (Reliability, Availability and Serviceability) logging
+ tool.  It currently records memory errors, using the EDAC tracing events.
+ EDAC are drivers in the Linux kernel that handle detection of ECC errors
+ from memory controllers for most chipsets on x86 and ARM architectures.
+ This userspace component consists of an init script which makes sure EDAC
+ drivers and DIMM labels are loaded at system startup, as well as a utility
+ for reporting current error counts from the EDAC sysfs files.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> rasdaemon är ett loggverktyg för RAS (Reliability, Availability and
+ Serviceability). Det registrerar för närvarande minnesfel med hjälp av
+ EDAC-spårningshändelser. EDAC är drivrutiner i Linux-kärnan som hanterar
+ upptäckt av ECC-fel från minnesstyrenheter för de flesta kretsuppsättningar på
+ x86- och ARM-arkitekturer. Denna komponent i användarutrymmet består av ett
+ init-skript som ser till att EDAC-drivrutiner och DIMM-etiketter läses in vid
+ systemstart, samt ett verktyg för att rapportera aktuella felantal från EDAC:s
+ sysfs-filer.</seg>
       </tuv>
     </tu>
     <tu tuid="2c4e52cd40adaf6804ebc98336fbec688447dcc5a7e503468365e33b9f821e4b">
@@ -9007,6 +9545,17 @@
         <seg>Grafikvisaren Eye of MATE (gemensamma filer)</seg>
       </tuv>
     </tu>
+    <tu tuid="1ffce4f6faad5d5da5a29274ed5b8960cd84efaf5db6c6192af0117b3f528b76">
+      <prop type="x-ddtp-package">libsimdutf39</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-412-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Fast Unicode validation and transcoding</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Snabb Unicode-validering och transkodning</seg>
+      </tuv>
+    </tu>
     <tu tuid="70b03b8c96e5ad7071418b09c19eaaf41b3ebe44b4512dea6e8e37113365e35a">
       <prop type="x-ddtp-package">python3-numexpr</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -9032,7 +9581,7 @@
     <tu tuid="32d09288caba47587d7c62ce13a2648f538ba308f15b31129ffaf82a2ef88e43">
       <prop type="x-ddtp-package">firebird-utils</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
-      <prop type="x-review-evidence">DDTP-parent-reviewed-393-comparison.json</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-393-comparison.json, DDTP-parent-reviewed-409-comparison.json</prop>
       <tuv xml:lang="en">
         <seg>Firebird command line utilities wrapper</seg>
       </tuv>
@@ -10096,6 +10645,17 @@
         <seg>Språkpaket för portugisiska (Brasilien) för Firefox ESR</seg>
       </tuv>
     </tu>
+    <tu tuid="99adfc1f6289a612df6afbb66c7894562000e0ce92b0df18e313f4dc12f18e48">
+      <prop type="x-ddtp-package">php-pgsql</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-409-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>PostgreSQL module for PHP [default]</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>PostgreSQL-modul för PHP [standard]</seg>
+      </tuv>
+    </tu>
     <tu tuid="a4acc05a6a55295076946d61cab172bf51892db48772c497fb50f9b5bc241151">
       <prop type="x-ddtp-package">libkf6pty-data</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -10316,6 +10876,17 @@
         <seg>Qt 6-bibliotek för sensorer</seg>
       </tuv>
     </tu>
+    <tu tuid="f13d9199238f5cb7b731c55b802bb061764c48f8886f724929ad95baca79bb9d">
+      <prop type="x-ddtp-package">elpa-boxquote</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-410-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Quote text in Emacs with a semi-box</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Citera text i Emacs med en halv inramning</seg>
+      </tuv>
+    </tu>
     <tu tuid="049c76935e6eb6d77a495f5709999c18ce432f123c2cbd581139781bfe89d23a">
       <prop type="x-ddtp-package">r-cran-cairo</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -10336,6 +10907,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>ROCm-program för att visa systeminformation</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a70e2359ba51664c8816a7a8508fd8dff37aa155863d3deb7aab8bd33bb83a8f">
+      <prop type="x-ddtp-package">libraft0</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-409-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Raft Consensus protocol implementation - shared library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Implementation av Raft-konsensusprotokollet – delat bibliotek</seg>
       </tuv>
     </tu>
     <tu tuid="abcc301a976c351bf89f700a102b6e59a8a01d8aaf8d83d4e6ca1d532e455ea8">
@@ -11009,6 +11591,28 @@
         <seg>Binärfiler från VLC</seg>
       </tuv>
     </tu>
+    <tu tuid="467e423333acc124205e798214f97589c1be8cd988d294328b5c1419b63f89d4">
+      <prop type="x-ddtp-package">libunity-protocol-private0</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-414-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>binding to get places into the launcher - private library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bindning för att lägga platser i startpanelen – privat bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="11b42c3b01b510fcfa8263e0a304eae992fb90e258b3078a2621882608d5d78f">
+      <prop type="x-ddtp-package">python3-pycriu</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-414-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>checkpoint and restore in userspace (Python bindings)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kontrollpunkter och återställning i användarutrymmet (Python-bindningar)</seg>
+      </tuv>
+    </tu>
     <tu tuid="54d90360f558b875ec6e63c81caa142978c393cd2c6d97a105aa82da97d9df40">
       <prop type="x-ddtp-package">python3-lazr.restfulclient</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -11161,6 +11765,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Kombinerbar iterator för nyckelordsargument (Python 3)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9a2442316b574a6d1765e0356a93ee87307ed8efefa20e5208940ec2044956ae">
+      <prop type="x-ddtp-package">waydroid</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-413-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>container-based approach to boot a full Android system on GNU/Linux</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Containerbaserat sätt att starta ett fullständigt Android-system på GNU/Linux</seg>
       </tuv>
     </tu>
     <tu tuid="a57377795af0ce2e81028ba717ce2ff2d32c03f4e283cbf1b1f12e9ac55d94ec">
@@ -11502,6 +12117,39 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Introspektionsdata för geocode-glib-biblioteket</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8474e94ddf46e0c9c7160da42c2a2ac61ca1b07bb7e471df6628594037c0090f">
+      <prop type="x-ddtp-package">libjs-jquery-metadata</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-410-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>jQuery plugin for parsing metadata from elements</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>jQuery-insticksprogram för att tolka metadata från element</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5009a064d3d1c75cd19acac8926b1816a08270f6a018fb9c84a7f356d0f3b97a">
+      <prop type="x-ddtp-package">libknet1t64</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-413-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>kronosnet core switching implementation</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kronosnets centrala växlingsimplementation</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f290818e17b2c0647c6f378d728ef178421f5fd7fb6ed80f62b1ce942bea2392">
+      <prop type="x-ddtp-package">lua-expat</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-409-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>libexpat bindings for the Lua language</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bindningar till libexpat för språket Lua</seg>
       </tuv>
     </tu>
     <tu tuid="0dffabc7465da0002947ad9ba158279bd7820186c4e2edc3a7addd8a0da8848d">
@@ -11988,6 +12636,17 @@
         <seg>Verktyg för kommandoprompt och statusrad (Python 3.x-modul)</seg>
       </tuv>
     </tu>
+    <tu tuid="794b2e8abe28e5385f7bbf69421429767acc4c099009517af04af1468234fe57">
+      <prop type="x-ddtp-package">molly-guard</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-414-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>protects machines from accidental shutdowns/reboots</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skyddar datorer mot oavsiktliga avstängningar och omstarter</seg>
+      </tuv>
+    </tu>
     <tu tuid="f1d178c5c82427ee8145db74c277df48ce39578bba4d966b16969999e1926f0f">
       <prop type="x-ddtp-package">libclass-isa-perl</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -12041,6 +12700,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Skriptspråk på serversidan som kan bäddas in i HTML (standard)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3557ec3a2b9729a2f37f34b238718434e2b835ceb50511cbb69fadfda33463cd">
+      <prop type="x-ddtp-package">joystick</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-411-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>set of testing and calibration tools for joysticks</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Test- och kalibreringsverktyg för styrspakar</seg>
       </tuv>
     </tu>
     <tu tuid="3b530a068495055887def8477295f1143714a533a37c6f4443edd1feead8664b">
@@ -12186,6 +12856,17 @@
         <seg>Bibliotek för MIDI-uppspelning i programvara</seg>
       </tuv>
     </tu>
+    <tu tuid="fbb71c73e8a00229ea02a29719d008e341b02d5f493c36f3b7a0a5ed18570ee4">
+      <prop type="x-ddtp-package">tali</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-409-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>sort of poker with dice and less money</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>En sorts poker med tärningar och mindre pengar</seg>
+      </tuv>
+    </tu>
     <tu tuid="b4d9b40513fbbf06d2203f76af13eb7cfd359ca5361a0cfd863d74f05093c6c0">
       <prop type="x-ddtp-package">ruby-ruby2-keywords</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -12307,6 +12988,17 @@
         <seg>Enhetstestningsprotokoll – Python 3-bindningar för att skapa och läsa strömmar</seg>
       </tuv>
     </tu>
+    <tu tuid="dbad796e72ab965275ba6a69caa90e1eeb6548195fbc05e6b363a42e0e9603e6">
+      <prop type="x-ddtp-package">sg3-utils-udev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-413-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>utilities for devices using the SCSI command set (udev rules)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för enheter med SCSI-kommandouppsättningen (udev-regler)</seg>
+      </tuv>
+    </tu>
     <tu tuid="eacac6d7b480d0dde1c00b042fd0d3c42da3f9886275a7c5e48fb213e1e5bf2a">
       <prop type="x-ddtp-package">python3-pathspec</prop>
       <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
@@ -12338,6 +13030,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Verktyg för att fastställa lokalens teckenkodning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="fbd834e76b454cd0332d80873b2e3dae952bce11551d4ac56a8dbbbb302280d0">
+      <prop type="x-ddtp-package">rasdaemon</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-parent-reviewed-413-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>utility to receive RAS error tracings</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Verktyg för att ta emot RAS-felspårningar</seg>
       </tuv>
     </tu>
     <tu tuid="04b7018f7659d7d61e760375bc4301863547dae83ed5ab6c4c7389df6849b968">
