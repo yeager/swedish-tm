@@ -58,3 +58,7 @@ python3 scripts/import_ddtp_recorded_sv.py --workspace "$workspace"
 ## Local semantic comparisons
 
 `sv-ddtp-local-comparisons.tmx` contains exact signed-source drafts with recorded local semantic comparisons and five-tool QA. Publication and account approval are not asserted.
+
+## Signed ordered reviews
+
+`sv-ddtp-signed-ordered.tmx` contains exact signed Forky text with the documented ordered account chain. It does not assert human attestation or post-publication review.
