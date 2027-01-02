@@ -606,6 +606,34 @@
  SARTrack och många fler.</seg>
       </tuv>
     </tu>
+    <tu tuid="5e45055a1b102cafab27506cb54a13ceaf395c1c8b317e18963ba6aa625b9b0e">
+      <prop type="x-ddtp-package">bio-eagle</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Eagle estimates haplotype phase either within a genotyped cohort or using a
+ phased reference panel. The basic idea of the Eagle1 algorithm is to harness
+ identity-by-descent among distant relatives—which is pervasive at very large
+ sample sizes but rare among smaller numbers of samples—to rapidly call phase
+ using a fast scoring approach. In contrast, the Eagle2 algorithm analyzes a
+ full probabilistic model similar to the diploid Li-Stephens model used by
+ previous HMM-based methods.
+ .
+ Please note: The executable was renamed to bio-eagle because of a name clash.
+ Please read more about this in /usr/share/doc/bio-eagle/README.Debian.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Eagle uppskattar haplotypfas antingen inom en genotypad kohort eller med hjälp
+ av en fasbestämd referenspanel. Grundidén i Eagle1-algoritmen är att utnyttja
+ identitet genom härstamning bland avlägsna släktingar, vilket är vanligt vid
+ mycket stora stickprov men sällsynt vid mindre stickprov, för att snabbt
+ bestämma fas med hjälp av en snabb poängsättningsmetod. Eagle2-algoritmen
+ analyserar däremot en fullständig probabilistisk modell som liknar den
+ diploida Li-Stephens-modell som tidigare HMM-baserade metoder använde.
+ .
+ Observera att det körbara programmet bytte namn till bio-eagle på grund av en
+ namnkollision. Läs mer om detta i /usr/share/doc/bio-eagle/README.Debian.</seg>
+      </tuv>
+    </tu>
     <tu tuid="b642b4e3873484904719a58ceb6b968e29365c7cf10d494cdadc91db82c566e4">
       <prop type="x-ddtp-package">evolution</prop>
       <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
@@ -1938,6 +1966,27 @@
  lade till en ny uppsättning epigrafiska symboler.</seg>
       </tuv>
     </tu>
+    <tu tuid="5dfb1a7bf16f7d99dbb45e62301e23197b4bd975720c600374cb43ef86090833">
+      <prop type="x-ddtp-package">libnet-ident-perl</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Net::Ident is a Perl module implementing the RFC1413 Identification Protocol,
+ also known as "ident".
+ .
+ It provides both a simple interface for doing one ident lookup at a time, and
+ an asynchronous interface to perform (possibly) many simultaneous lookups, or
+ simply continue serving other things while the lookup is proceeding.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Net::Ident är en Perl-modul som implementerar identifieringsprotokollet
+ RFC1413, även kallat ”ident”.
+ .
+ Den tillhandahåller både ett enkelt gränssnitt för att göra en ident-sökning
+ åt gången och ett asynkront gränssnitt för att utföra eventuellt många
+ samtidiga sökningar eller helt enkelt fortsätta med annat medan sökningen
+ pågår.</seg>
+      </tuv>
+    </tu>
     <tu tuid="335289408588b59a3e7f21003ff6bfbfc46b6a865eeafdb9dc810a4cf2432ece">
       <prop type="x-ddtp-package">libnet-jabber-loudmouth-perl</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -2544,6 +2593,73 @@
  Paketet innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="c11abf62fb09dccd3a76f9c41ccdbd573f1489c5126e19b6ec29b038d27efafa">
+      <prop type="x-ddtp-package">podman</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Podman (the POD MANager) is a tool for managing containers and images, volumes
+ mounted into those containers, and pods made from groups of containers.
+ .
+ At a high level, the scope of Podman and libpod is the following:
+  * Support for multiple container image formats, including OCI and Docker
+    images.
+  * Full management of those images, including pulling from various sources
+    (including trust and verification), creating (built via Containerfile or
+    Dockerfile or committed from a container), and pushing to registries and
+    other storage backends.
+  * Full management of container lifecycle, including creation (both from an
+    image and from an exploded root filesystem), running, checkpointing and
+    restoring (via CRIU), and removal.
+  * Full management of container networking, using Netavark.
+  * Support for pods, groups of containers that share resources and are managed
+    together.
+  * Support for running containers and pods without root or other elevated
+    privileges.
+  * Resource isolation of containers and pods.
+  * Support for a Docker-compatible CLI interface, which can both run
+    containers locally and on remote systems.
+  * No manager daemon, for improved security and lower resource utilization at
+    idle.
+  * Support for a REST API providing both a Docker-compatible interface and an
+    improved interface exposing advanced Podman functionality.
+  * Support for running on Windows and Mac via virtual machines run by podman
+    machine.
+ .
+ Podman is a daemon-less alternative to Docker.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Podman (POD MANager) är ett verktyg för att hantera containrar, avbildningar,
+ volymer monterade i containrarna samt poddar bestående av grupper av
+ containrar.
+ .
+ Podman och libpod erbjuder i stora drag följande:
+  * Stöd för flera format för containeravbildningar, däribland OCI- och
+    Dockeravbildningar.
+  * Fullständig hantering av avbildningar: hämta dem från olika källor (med
+    tillit och verifiering), skapa dem (med Containerfile eller Dockerfile
+    eller genom att spara en container) och skicka dem till register och andra
+    lagringssystem.
+  * Fullständig hantering av containrars livscykel: skapa dem från en
+    avbildning eller ett uppackat rotfilsystem, köra dem, skapa
+    kontrollpunkter, återställa dem med CRIU och ta bort dem.
+  * Fullständig hantering av containrars nätverk med Netavark.
+  * Stöd för poddar, alltså grupper av containrar som delar resurser och
+    hanteras tillsammans.
+  * Stöd för att köra containrar och poddar utan rootbehörighet eller andra
+    förhöjda rättigheter.
+  * Resursisolering för containrar och poddar.
+  * Stöd för ett Dockerkompatibelt kommandoradsgränssnitt (CLI) som kan köra
+    containrar både lokalt och på fjärrsystem.
+  * Ingen hanteringsdemon, vilket ger bättre säkerhet och lägre
+    resursförbrukning vid inaktivitet.
+  * Stöd för ett REST-API med både ett Dockerkompatibelt gränssnitt och ett
+    förbättrat gränssnitt för avancerade Podmanfunktioner.
+  * Stöd för körning på Windows och Mac via virtuella maskiner som körs av
+    podman machine.
+ .
+ Podman är ett alternativ till Docker som inte kräver någon demon.</seg>
+      </tuv>
+    </tu>
     <tu tuid="02ef0bdc234f1d8e497d94f5cc96edb3a326c8f7df391915b181e4b689f21789">
       <prop type="x-ddtp-package">polybar</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -2781,6 +2897,27 @@
  innehåll från World Wide Web i din Qt-applikation.
  .
  Detta paket innehåller binärerna i Qt 6 WebEngine Core.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="eac9bd52d3b0cff68c128ff4ac76ce4ea33aa5ba7ad3cb68e2a4993e4ee076d4">
+      <prop type="x-ddtp-package">libqt6waylandcompositoriviapplication6</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ QtWayland is a Qt 6 module that wraps the functionality of Wayland.
+ .
+ This package contains the Qt 6 Wayland Compositor Ivi Application library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Qt är ett plattformsoberoende C++-ramverk för program. Qt:s främsta egenskap
+ är dess rika uppsättning komponenter som tillhandahåller standardfunktioner
+ för grafiska gränssnitt.
+ .
+ QtWayland är en Qt 6-modul som omsluter funktionerna i Wayland.
+ .
+ Detta paket innehåller biblioteket Qt 6 Wayland Compositor Ivi Application.</seg>
       </tuv>
     </tu>
     <tu tuid="d8feb21b30cc6513c9a0dfb3303bb5d4514bf5fdabfd164fea95db583ba667ec">
@@ -5570,6 +5707,132 @@
  C-standardbiblioteket och math-standardbiblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="459f9e81c4826dc3791cdee019d5fac94cc5656e1361cbf9358b10f4cdf3cc78">
+      <prop type="x-ddtp-package">xfce4-power-manager</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This power manager for the Xfce desktop enables laptop users to set up
+ a power profile for two different modes "on battery power" and "on ac
+ power" while still allowing desktop users to at least change the DPMS
+ settings and CPU frequency using the settings dialogue..
+ .
+ It features:
+   * battery monitoring
+   * cpu frequency settings
+   * monitor DPMS settings
+   * suspend/Hibernate
+   * LCD brightness control
+   * Lid, sleep and power switches control</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Med den här strömhanteraren för Xfce kan användare av bärbara datorer ställa
+ in separata strömprofiler för batteridrift och nätdrift. Användare av
+ stationära datorer kan åtminstone ändra DPMS-inställningar och CPU-frekvensen
+ i inställningsdialogen.
+ .
+ Funktioner:
+  * Batteriövervakning
+  * Inställningar för processorns frekvens
+  * DPMS-inställningar för bildskärmen
+  * Vänteläge och viloläge
+  * Reglering av LCD-skärmens ljusstyrka
+  * Styrning av lock-, vilo- och strömbrytare</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a7cd777b0de62679506f67eabba398ce28415d3bd9a0f782de38a980e72721a0">
+      <prop type="x-ddtp-package">tklib</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Tklib, the standard Tk library, is a collection of common utility
+ functions and widgets all written in pure Tcl/Tk.
+ .
+ Modules included:
+   autoscroll: automatically maps scrollbars when they are needed;
+   canvas: provides a canvas with map background based on square tiles;
+   chatwidget: a composite widget for chat applications;
+   controlwidget: widgets for displaying and controlling numerical values;
+   crosshair: provides commands to (de)activate and track crosshairs;
+              on canvas widgets;
+   ctext: a text widget with syntax highlighting support;
+   cursor: provides a few cursor routines;
+   datefield: an entry widget for the purpose of date entry;
+   Diagrams: helps drawing diagrams, like flowcharts;
+   getstring: a dialog which prompts for a string input;
+   history: provides a history for mechanism for entry widgets;
+   ico: provides functions for reading and writing windows icons;
+   ipentry: a widget for the entering of an IP address;
+   khim: provides key bindings for entering international
+         characters on a keyboard that does not support them;
+   map: a map widget;
+   mentry: a multi-entry widget;
+   menubar: creates and manipulates menubars;
+   notifywindow: provides unobtrusive window for alerts/notifications;
+   ntext: provides alternative bindings for the Text widget;
+   persistentSelection: makes primary selection persistent;
+   Plotchart: provides simple plotting and charting commands;
+   scrollutil: scrollable widgets and mouse wheel support;
+   shtmlview: basic HTML and Markdown viewer widget;
+   style: provides simple theming using Tk options;
+   swaplist: a dialog which allows one to move options between two lists;
+   tablelist: a multicolumn listbox widget;
+   dgw::txmixins: extensions for the text widget;
+   tkpiechart: 2D or 3D pie chart object in a canvas;
+   tooltip: provides tooltips for Tk widgets;
+   dgw::tvmixins: extensions for the ttk::treeview widget;
+   tsw: a toggleswitch megawidget;
+   wcb: widget callbacks;
+   widget: a set of megawidgets based on snit system;
+   widgetl: a widget for entry of ordered and unordered lists;
+   widgetPlus: adds features to entry, spinbox and combobox widgets;
+   widgetv: a widget validator.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Tklib, det vanliga Tk-biblioteket, är en samling vanliga verktygsfunktioner
+ och widgetar helt skrivna i Tcl/Tk.
+ .
+ Ingående moduler:
+   autoscroll: visar automatiskt rullningslister när de behövs;
+   canvas: tillhandahåller en rityta med kartbakgrund av kvadratiska rutor;
+   chatwidget: en sammansatt widget för chattprogram;
+   controlwidget: widgetar för att visa och styra numeriska värden;
+   crosshair: tillhandahåller kommandon för att aktivera och avaktivera korshår
+         samt följa dem på ritytor;
+   ctext: en textwidget med syntaxmarkering;
+   cursor: tillhandahåller några markörrutiner;
+   datefield: en inmatningswidget för datum;
+   Diagrams: hjälper till att rita diagram, till exempel flödesscheman;
+   getstring: en dialogruta som frågar efter en sträng;
+   history: tillhandahåller en historikmekanism för inmatningswidgetar;
+   ico: tillhandahåller funktioner för att läsa och skriva Windows-ikoner;
+   ipentry: en widget för inmatning av en IP-adress;
+   khim: tillhandahåller tangentbindningar för internationella tecken på
+         tangentbord som inte stöder dem;
+   map: en kartwidget;
+   mentry: en widget med flera inmatningsfält;
+   menubar: skapar och hanterar menyrader;
+   notifywindow: tillhandahåller ett diskret fönster för larm och aviseringar;
+   ntext: tillhandahåller alternativa bindningar för Text-widgeten;
+   persistentSelection: gör primärmarkeringen beständig;
+   Plotchart: tillhandahåller enkla kommandon för att rita diagram;
+   scrollutil: rullningsbara widgetar och stöd för mushjulet;
+   shtmlview: en grundläggande visningswidget för HTML och Markdown;
+   style: tillhandahåller enkel temahantering med Tk-alternativ;
+   swaplist: en dialogruta för att flytta alternativ mellan två listor;
+   tablelist: en listwidget med flera kolumner;
+   dgw::txmixins: utökningar för textwidgeten;
+   tkpiechart: ett två- eller tredimensionellt cirkeldiagramobjekt på en
+         rityta;
+   tooltip: tillhandahåller verktygstips för Tk-widgetar;
+   dgw::tvmixins: utökningar för widgeten ttk::treeview;
+   tsw: en megawidget med växlingsknapp;
+   wcb: widgetåteranrop;
+   widget: en uppsättning megawidgetar baserade på snit-systemet;
+   widgetl: en widget för inmatning av ordnade och oordnade listor;
+   widgetPlus: lägger till funktioner i inmatnings-, spinbox- och
+         combobox-widgetar;
+   widgetv: en widgetvalidator.</seg>
+      </tuv>
+    </tu>
     <tu tuid="ea40f8e3a02a9903d6bd206040cb356e9fdb0d375d0248ab3073c5d32a8ccf60">
       <prop type="x-ddtp-package">libx32ubsan1</prop>
       <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
@@ -5794,6 +6057,32 @@
  Activities.</seg>
       </tuv>
     </tu>
+    <tu tuid="96f608dc06e2fcb1fdf345d42597a01df2d6fe1b88dc53728080964c6f735aa5">
+      <prop type="x-ddtp-package">python3-whoosh</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Whoosh is a fast, pure-Python indexing and search library. Programmers
+ can use it to easily add search functionality to their applications and
+ websites. As Whoosh is pure Python, you don't have to compile or
+ install a binary support library and/or make Python work with a JVM, yet
+ indexing and searching is still very fast. Whoosh is designed to be
+ modular, so every part can be extended or replaced to meet your needs
+ exactly.
+ .
+ This package contains the python3 library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Whoosh är ett snabbt indexerings- och sökningsbibliotek i ren Python.
+ Programmerare kan enkelt lägga till dessa funktioner i sina program och
+ webbplatser. Eftersom Whoosh är skrivet i ren Python behöver du inte kompilera
+ eller installera något binärt stödbibliotek eller få Python att fungera med en
+ JVM, samtidigt som indexering och sökning fortfarande går mycket snabbt.
+ Whoosh är utformat för att vara modulärt, så att varje del kan utökas eller
+ ersättas för att exakt motsvara dina behov.
+ .
+ Detta paket innehåller biblioteket för Python 3.</seg>
+      </tuv>
+    </tu>
     <tu tuid="7e643c679f4201a83a3a90604eed68b1e980d599be436469a6e25238088eba5d">
       <prop type="x-ddtp-package">libxz-java</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -5908,6 +6197,100 @@
         <seg> dash.el är ett API-bibliotek för att hantera listor i Emacs Lisp. Biblioteket
  erbjuder funktioner som är vanliga i andra programspråk, exempelvis map,
  slice, copy, concat, replace, reduce och union, utan att kräva en ”cl”.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b6fc5a218f5a8792abeeea69291e0f176b6a9647e70123a7025f349fc1e0c2c9">
+      <prop type="x-ddtp-package">diffoscope-minimal</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> diffoscope is a visual diff tool that attempts try to get to the bottom of
+ what makes files or directories actually different.
+ .
+ It can recursively unpack archives of many kinds, transforming various binary
+ formats into more human-readable form to compare them in a human-readable way.
+ It can compare two tarballs, ISO images or PDFs just as easily. The
+ differences can be displayed on the console or in a HTML report.
+ .
+ File formats supported include: Android APK files, Android boot images, Android
+ package resource table (ARSC), Apple Xcode mobile provisioning files, ar(1)
+ archives, asar archives, ASM Function, Berkeley DB database files, bzip2
+ archives, character/block devices, ColorSync colour profiles (.icc), Coreboot
+ CBFS filesystem images, cpio archives, Dalvik .dex files, Debian .buildinfo
+ files, Debian .changes files, Debian source packages (.dsc), Device Tree
+ Compiler blob files, directories, ELF binaries, ext2/ext3/ext4/btrfs/fat
+ filesystems, eXtensible ARchive files, Filesystem image, Flattened Image Tree
+ blob files, FreeDesktop Fontconfig cache files, FreePascal files (.ppu),
+ Gettext message catalogues, GHC Haskell .hi files, GIF image files, Git
+ repositories, GNU R database files (.rdb), GNU R Rscript files (.rds), Gnumeric
+ spreadsheets, GPG keybox databases, Gzipped files, Hierarchical Data Format
+ database, HTML files (.html), ISO 9660 CD images, Java .class files, Java .jmod
+ modules, JavaScript files, JPEG images, JSON files, Linux kernel images, LLVM
+ IR bitcode files, local (UNIX domain) sockets and named pipes (FIFOs), LZ4
+ compressed files, lzip compressed files, LZMA compressed files, macOS binaries,
+ Microsoft Windows icon files, Microsoft Word .docx files, Mono 'Portable
+ Executable' files, Mozilla-optimized .ZIP archives, Multimedia metadata, nar
+ files, NuGet packages, OCaml interface files, Ogg Vorbis audio files,
+ OpenOffice .odt files, OpenSSH public keys, OpenWRT package archives (.ipk),
+ PDF documents, PE32 files, PGP signatures, PGP signed/encrypted messages, PNG
+ images, PostScript documents, Public Key Cryptography Standards (PKCS) files
+ (version #7), Python .pyc files, RPM archives, Rust object files (.deflate),
+ Sphinx inventory files, SQLite databases, SquashFS filesystems, symlinks, tape
+ archives (.tar), tcpdump capture files (.pcap), text files, TrueType font
+ files, U-Boot legacy image files, UKI image (.efi), WebAssembly binary module,
+ XML binary schemas (.xsb), XML files, XMLB files, XZ compressed files, ZIP
+ archives and Zstandard compressed files.
+ .
+ This -minimal package only recommends a partial set of the supported 3rd party
+ tools needed to produce file-format-specific comparisons, excluding those that
+ are considered too large or niche for general use.
+ .
+ diffoscope is developed as part of the Reproducible Builds project.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> diffoscope är ett visuellt jämförelseverktyg som försöker komma fram till vad
+ som faktiskt skiljer filer eller kataloger åt.
+ .
+ Det kan packa upp många slags arkiv rekursivt och omvandla olika binärformat
+ till en mer lättläst form för att jämföra dem. Det kan lika enkelt jämföra två
+ tar-arkiv, ISO-avbilder eller PDF-filer. Skillnaderna kan visas på konsolen
+ eller i en HTML-rapport.
+ .
+ Filformat som stöds omfattar: Android APK-filer, Android-startavbilder,
+ Android package resource table (ARSC), mobila provisioneringsfiler för Apple
+ Xcode, ar(1)-arkiv, asar-arkiv, ASM-funktioner, Berkeley DB-databasfiler,
+ bzip2-arkiv, tecken- och blockenheter, ColorSync-färgprofiler (.icc), Coreboot
+ CBFS-filsystemavbilder, cpio-arkiv, Dalvik .dex-filer, Debian
+ .buildinfo-filer, Debian .changes-filer, Debians källkodspaket (.dsc), filer
+ med kompilerade enhetsträd, kataloger, ELF-binärer,
+ ext2/ext3/ext4/btrfs/fat-filsystem, eXtensible ARchive-filer,
+ filsystemsavbilder, Flattened Image Tree-blobfiler, FreeDesktop
+ Fontconfig-cachefiler, FreePascal-filer (.ppu), Gettext-meddelandekataloger,
+ GHC Haskell .hi-filer, GIF-bilder, Git-arkiv, GNU R-databasfiler (.rdb), GNU R
+ Rscript-filer (.rds), Gnumeric-kalkylblad, GPG-nyckelringsdatabaser,
+ gzip-komprimerade filer, Hierarchical Data Format-databaser, HTML-filer
+ (.html), ISO 9660-cd-avbilder, Java .class-filer, Java .jmod-moduler,
+ JavaScript-filer, JPEG-bilder, JSON-filer, Linux-kärnavbilder, LLVM
+ IR-bitkodsfiler, lokala (UNIX-domän) uttag och namngivna rör (FIFO),
+ LZ4-komprimerade filer, lzip-komprimerade filer, LZMA-komprimerade filer,
+ macOS-binärer, Microsoft Windows-ikonfiler, Microsoft Word .docx-filer, Mono
+ ”Portable Executable”-filer, Mozilla-optimerade .ZIP-arkiv,
+ multimediemetadata, nar-filer, NuGet-paket, OCaml-gränssnittsfiler, Ogg
+ Vorbis-ljudfiler, OpenOffice .odt-filer, publika OpenSSH-nycklar,
+ OpenWRT-paketarkiv (.ipk), PDF-dokument, PE32-filer, PGP-signaturer,
+ PGP-signerade eller krypterade meddelanden, PNG-bilder, PostScript-dokument,
+ filer enligt Public Key Cryptography Standards (PKCS) version 7, Python
+ .pyc-filer, RPM-arkiv, Rust-objektfiler (.deflate), Sphinx-inventeringsfiler,
+ SQLite-databaser, SquashFS-filsystem, symboliska länkar, bandarkiv (.tar),
+ tcpdump-inspelningsfiler (.pcap), textfiler, TrueType-typsnittsfiler, äldre
+ U-Boot-avbildningsfiler, UKI-avbilder (.efi), WebAssembly-binärmoduler, binära
+ XML-scheman (.xsb), XML-filer, XMLB-filer, XZ-komprimerade filer, ZIP-arkiv
+ och Zstandard-komprimerade filer.
+ .
+ Detta -minimal-paket rekommenderar bara en del av de tredjepartsverktyg som
+ stöds för att göra filformatspecifika jämförelser. Verktyg som anses för stora
+ eller alltför specialiserade för allmänt bruk utesluts.
+ .
+ diffoscope utvecklas som en del av projektet Reproducible Builds.</seg>
       </tuv>
     </tu>
     <tu tuid="ad6aa61114f72328a71e2a29dd955652f45e2f39e17189e4dd06a7864f7c121b">
@@ -101852,6 +102235,16 @@ Det finns dock några nya funktioner som fortfarande saknas i
         <seg>bibliotek för tangentbordsinmatning av hangul – körningsfiler</seg>
       </tuv>
     </tu>
+    <tu tuid="178cdc42e679715c4ea1c3c92eb4d1991dd62cf2481945700885d9b8a1cb6a43">
+      <prop type="x-ddtp-package">bio-eagle</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Haplotype phasing within a genotyped cohort or using a phased reference panel</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Haplotypfasning inom en genotypad kohort eller med en fasad referenspanel</seg>
+      </tuv>
+    </tu>
     <tu tuid="1aa2b2349c6890fc298c6334647721ad3648969eb8f710acfad472472ac89f3e">
       <prop type="x-ddtp-package">python3-rfc6555</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -176807,6 +177200,16 @@ Detta paket innehåller utvecklingsfilerna.</seg>
         <seg>Perl-modul för säker och effektiv loggning av meddelanden</seg>
       </tuv>
     </tu>
+    <tu tuid="cbecb27304db1648248bf7560df5b0c94010f387a8de1f2800f702d689423d20">
+      <prop type="x-ddtp-package">libnet-ident-perl</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Perl module to lookup the username on the remote end of a TCP/IP connection</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Perl-modul för att slå upp användarnamnet i andra änden av en TCP/IP-anslutning</seg>
+      </tuv>
+    </tu>
     <tu tuid="9046dfd5d633a9f664cbea468965c1d8427a4f88df7d3fb19ec343ba68161d3b">
       <prop type="x-ddtp-package">libcarp-always-perl</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -199060,6 +199463,16 @@ Detta paket innehåller utvecklingsfilerna.</seg>
         <seg>Qt 6 Lottie QML-modul</seg>
       </tuv>
     </tu>
+    <tu tuid="fb375233bdc98a5c663d7fd090124f6524ca6462676a6361155a1d0bd4121dfc">
+      <prop type="x-ddtp-package">qml6-module-qtmultimedia</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt 6 Multimedia QML module</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Qt 6 Multimedia QML modul</seg>
+      </tuv>
+    </tu>
     <tu tuid="8b67bd637446a98e007599c8aef998317f4b63678d97b97b3cec452790784051">
       <prop type="x-ddtp-package">libqt6multimedia6</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -199738,6 +200151,16 @@ Detta paket innehåller utvecklingsfilerna.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Qt 6 QML-modul för WavefrontMesh</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d9149f446210919506f4411e5a9ea7ad7969744eae7bf4c90cbe777b18de2543">
+      <prop type="x-ddtp-package">libqt6waylandcompositoriviapplication6</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt 6 Wayland Compositor Ivi Application library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Qt 6-bibliotek för Wayland Compositor Ivi Application</seg>
       </tuv>
     </tu>
     <tu tuid="fb246a3924aa9104326c8cd8f580592ab6f76b2c044cdb7d2fc8103cc35a9ff7">
@@ -202285,6 +202708,23 @@ Detta paket innehåller utvecklingsfilerna.</seg>
  grundläggande grafisk funktionalitet.
  .
  Detta paket innehåller GStreamer-verktygen för Qt 5 Multimedia-modulen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b33c8d1c01affbf42552cae2f21b7d427c2fb1ece336e2eb4df2d74bd68ec52e">
+      <prop type="x-ddtp-package">qml6-module-qtmultimedia</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Multimedia QML module for QtDeclarative.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Qt är ett plattformsoberoende C++-programramverk. Qts primära funktion är dess
+ rika uppsättning widgetar som tillhandahåller standardfunktioner för grafiska
+ gränssnitt.
+ .
+ Detta paket innehåller Multimedia QML modulen för QtDeclarative.</seg>
       </tuv>
     </tu>
     <tu tuid="9eecb97b81892e159db22fdd898231a8ed5d5ba34df4fddf0d8f388551d3aadc">
@@ -359514,6 +359954,16 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>Förbättrad avkodare för bilagor av typen application/ms-tnef</seg>
       </tuv>
     </tu>
+    <tu tuid="657983207c1ad2399cfee201cef4628ad22d2813304e01a1d49636dcfee8ffdb">
+      <prop type="x-ddtp-package">diffoscope-minimal</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>in-depth visual diff tool for files, archives and directories (minimal package)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ingående visuell jämförelse av filer, arkiv och kataloger – minimalt paket</seg>
+      </tuv>
+    </tu>
     <tu tuid="316b161c9839b70eae82b379c23e05a3c517cc881ed603aa452b5e4397bc4269">
       <prop type="x-ddtp-package">erlang-p1-cache-tab</prop>
       <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
@@ -387978,6 +388428,16 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>Strömhanteringsverktyg för MATE-skrivbordet (gemensamma filer)</seg>
       </tuv>
     </tu>
+    <tu tuid="21602a447a95ed23f008df90d27309c8b2ca842685ee1c53c22fd19575a4be6a">
+      <prop type="x-ddtp-package">xfce4-power-manager</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>power manager for Xfce desktop</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>strömhanterare för skrivbordsmiljön Xfce</seg>
+      </tuv>
+    </tu>
     <tu tuid="79aedee1b36120870c941599a4d23913c3b55c86a5e2f871863b067a23ded03e">
       <prop type="x-ddtp-package">xfce4-power-manager-data</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -389855,6 +390315,16 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>rent Python-bibliotek för EXIF-manipulering</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b3bbff6466fd04bf77f3677da10bef520eed5e2125381c22b88765336cbabdf6">
+      <prop type="x-ddtp-package">python3-whoosh</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>pure-Python full-text indexing, search, and spell checking library (Python 3)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Python-bibliotek för fulltextsindexering, sökning och stavningskontroll</seg>
       </tuv>
     </tu>
     <tu tuid="14b40d250cafc778b3276df68a1975909f25a615a799b890f2934ab1b4bab08c">
@@ -399767,6 +400237,16 @@ Detta paket innehåller det delade biblioteket.</seg>
         <seg>Verktyg för standardbiblioteket för C</seg>
       </tuv>
     </tu>
+    <tu tuid="9ca300ae25c7ce3e820a7f3875aba8cc975fae1f87ec71b8c44ab059eca41c7b">
+      <prop type="x-ddtp-package">tklib</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>standard Tk Library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Standardbiblioteket för Tk</seg>
+      </tuv>
+    </tu>
     <tu tuid="5374839d08dcdfdd654f15d1124444a2ce3b5075cac3ce43d804f95d92d3a2bc">
       <prop type="x-ddtp-package">skkdic</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -404071,6 +404551,16 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Verktyg som förenklar skapandet av modulpaket</seg>
+      </tuv>
+    </tu>
+    <tu tuid="116bae3657ee762966aa7bdaa98b76f1a811b131bb0a03447b60440d36676d67">
+      <prop type="x-ddtp-package">podman</prop>
+      <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>tool to manage containers and pods</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>verktyg för att hantera containrar och poddar</seg>
       </tuv>
     </tu>
     <tu tuid="50b9247bb4c792874919cc0fe91a8752dcab57e936f6eea948a816e52e816853">
