@@ -54,3 +54,7 @@ python3 scripts/import_ddtp_recorded_sv.py --workspace "$workspace"
 ## Local advisory comparisons
 
 `sv-ddtp-advisory.tmx` contains source-compared drafts with hash-bound five-tool QA. These units do not establish independent approval or publication.
+
+## Local semantic comparisons
+
+`sv-ddtp-local-comparisons.tmx` contains exact signed-source drafts with recorded local semantic comparisons and five-tool QA. Publication and account approval are not asserted.

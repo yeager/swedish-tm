@@ -1,0 +1,1429 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tmx version="1.4">
+  <header creationtool="ddtp_local_comparison_tmx" creationtoolversion="1" segtype="block" adminlang="en" srclang="en" datatype="PlainText" />
+  <body>
+    <tu tuid="3792e98634a26853f644d482bfb01a6f83175b1f7024dd2fb4d3560ad7482f57">
+      <prop type="x-ddtp-package">r-cran-spdep</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-complex-corrections-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> A collection of functions to create spatial weights matrix objects from
+ polygon 'contiguities', from point patterns by distance and tessellations,
+ for summarizing these objects, and for permitting their use in spatial
+ data analysis, including regional aggregation by minimum spanning tree;
+ a collection of tests for spatial 'autocorrelation', including global
+ 'Morans I' and 'Gearys C' proposed by 'Cliff' and 'Ord' (1973, ISBN:
+ 0850860369) and (1981, ISBN: 0850860814), 'Hubert/Mantel' general cross
+ product statistic, Empirical Bayes estimates and 'Assunção/Reis' (1999)
+ &lt;doi:10.1002/(SICI)1097-0258(19990830)18:16%3C2147::AID-SIM179%3E3.0.CO;2-I&gt;
+ Index, 'Getis/Ord' G ('Getis' and 'Ord' 1992)
+ &lt;doi:10.1111/j.1538-4632.1992.tb00261.x&gt; and multicoloured join count
+ statistics, 'APLE' ('Li et al.' ) &lt;doi:10.1111/j.1538-4632.2007.00708.x&gt;,
+ local 'Moran's I', 'Gearys C' ('Anselin' 1995)
+ &lt;doi:10.1111/j.1538-4632.1995.tb00338.x&gt; and 'Getis/Ord' G ('Ord'
+ and 'Getis' 1995) &lt;doi:10.1111/j.1538-4632.1995.tb00912.x&gt;, 'saddlepoint'
+ approximations ('Tiefelsdorf' 2002) &lt;doi:10.1111/j.1538-4632.2002.tb01084.x&gt;
+ and exact tests for global and local 'Moran's I' ('Bivand et al.'
+ 2009) &lt;doi:10.1016/j.csda.2008.07.021&gt; and 'LOSH' local indicators of spatial
+ heteroscedasticity ('Ord' and 'Getis') &lt;doi:10.1007/s00168-011-0492-y&gt;. The
+ implementation of most of these measures is described in 'Bivand'
+ and 'Wong' (2018) &lt;doi:10.1007/s11749-018-0599-x&gt;, with further
+ extensions in 'Bivand' (2022) &lt;doi:10.1111/gean.12319&gt;. 'Lagrange'
+ multiplier tests for spatial dependence in linear models are provided
+ ('Anselin et al'. 1996) &lt;doi:10.1016/0166-0462(95)02111-6&gt;, as are 'Rao'
+ score tests for hypothesised spatial 'Durbin' models based on linear models
+ ('Koley' and 'Bera' 2023) &lt;doi:10.1080/17421772.2023.2256810&gt;. Additions
+ in 2024 included Local Indicators for Categorical Data based on 'Carrer
+ et al.' (2021) &lt;doi:10.1016/j.jas.2020.105306&gt; and 'Bivand et al.'
+ (2017) &lt;doi:10.1016/j.spasta.2017.03.003&gt;; also Weighted Multivariate
+ Spatial Autocorrelation Measures ('Bavaud' 2024) &lt;doi:10.1111/gean.12390&gt;.
+ &lt;doi:10.1080/17421772.2023.2256810&gt;. 'Moran' scatterplot enhancements were
+ contributed by 'René' 'Westerholt' in 1.4-3 &lt;doi:10.5281/zenodo.10897792&gt;.
+ From 'spdep' and 'spatialreg' versions &gt;= 1.2-1, the model fitting functions
+ previously present in this package are defunct in 'spdep' and may be
+ found in 'spatialreg'.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En samling funktioner för att skapa rumsliga viktmatrisobjekt från polygoners
+ ”grannskap”, från punktmönster utifrån avstånd och tesselleringar, för att
+ sammanfatta objekten och använda dem i rumslig dataanalys, inklusive regional
+ aggregering med minsta uppspännande träd. Här finns också en samling tester
+ för rumslig ”autokorrelation”, inklusive globala ”Morans I” och ”Gearys C” som
+ föreslogs av ”Cliff” och ”Ord” (1973, ISBN: 0850860369) och (1981, ISBN:
+ 0850860814), ”Hubert/Mantel” allmän korsproduktstatistik, empiriska
+ Bayes-skattningar och ”Assunção/Reis” (1999)
+ &lt;doi:10.1002/(SICI)1097-0258(19990830)18:16%3C2147::AID-SIM179%3E3.0.CO;2-I&gt;-index,
+ ”Getis/Ord” G (”Getis” och ”Ord” 1992)
+ &lt;doi:10.1111/j.1538-4632.1992.tb00261.x&gt; och flervärdiga
+ grannskapsräkningsstatistik, ”APLE” (”Li et al.”)
+ &lt;doi:10.1111/j.1538-4632.2007.00708.x&gt;, lokala ”Moran's I”, ”Gearys C”
+ (”Anselin” 1995) &lt;doi:10.1111/j.1538-4632.1995.tb00338.x&gt; och ”Getis/Ord” G
+ (”Ord” och ”Getis” 1995) &lt;doi:10.1111/j.1538-4632.1995.tb00912.x&gt;,
+ ”saddlepoint”-approximationer (”Tiefelsdorf” 2002)
+ &lt;doi:10.1111/j.1538-4632.2002.tb01084.x&gt; och exakta tester för globala och
+ lokala ”Moran's I” (”Bivand et al.” 2009) &lt;doi:10.1016/j.csda.2008.07.021&gt; och
+ ”LOSH”, lokala indikatorer på rumslig heteroskedasticitet (”Ord” och ”Getis”)
+ &lt;doi:10.1007/s00168-011-0492-y&gt;. Implementeringen av de flesta av dessa mått
+ beskrivs i ”Bivand” och ”Wong” (2018) &lt;doi:10.1007/s11749-018-0599-x&gt;, med
+ ytterligare utvidgningar i ”Bivand” (2022) &lt;doi:10.1111/gean.12319&gt;.
+ ”Lagrange”-multiplikatortester för rumsligt beroende i linjära modeller
+ tillhandahålls (”Anselin et al.” 1996) &lt;doi:10.1016/0166-0462(95)02111-6&gt;,
+ liksom ”Rao”-scoretester för hypotetiska rumsliga ”Durbin”-modeller baserade
+ på linjära modeller (”Koley” och ”Bera” 2023)
+ &lt;doi:10.1080/17421772.2023.2256810&gt;. Tillägg 2024 omfattade lokala indikatorer
+ för kategoriska data baserade på ”Carrer et al.” (2021)
+ &lt;doi:10.1016/j.jas.2020.105306&gt; och ”Bivand et al.” (2017)
+ &lt;doi:10.1016/j.spasta.2017.03.003&gt;; även viktade multivariata rumsliga
+ autokorrelationsmått (”Bavaud” 2024) &lt;doi:10.1111/gean.12390&gt;.
+ &lt;doi:10.1080/17421772.2023.2256810&gt;. Förbättringar av
+ ”Moran”-spridningsdiagram bidrogs av ”René” ”Westerholt” i 1.4-3
+ &lt;doi:10.5281/zenodo.10897792&gt;. Från versionerna &gt;= 1.2-1 av ”spdep” och
+ ”spatialreg” finns funktionerna för modellanpassning som tidigare ingick i
+ detta paket inte längre i ”spdep”, men kan hittas i ”spatialreg”.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c4e9b1377b03bf70df6e79b871d94c48d0e8e9f9f1efae6513608920dc161867">
+      <prop type="x-ddtp-package">libcpan-common-index-perl</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> CPAN::Common::Index provides a common library for working with a variety of
+ CPAN index services. It is intentionally minimalist, trying to use as few
+ non-core modules as possible.
+ .
+ CPAN::Common::Index is an abstract base class that defines a common API.
+ Individual backends deliver the API for a particular index.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> CPAN::Common::Index tillhandahåller ett gemensamt bibliotek för att arbeta med
+ en mängd olika CPAN-indextjänster. Det är avsiktligt minimalistiskt och
+ försöker använda så få moduler utanför kärnan som möjligt.
+ .
+ CPAN::Common::Index är en abstrakt basklass som definierar ett gemensamt API.
+ Enskilda bakändar tillhandahåller API:t för ett visst index.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a3d3b3f5d54bcc5cebf4d6a8952beb302f977d78585dbfb6dee4453ac9f6c1f0">
+      <prop type="x-ddtp-package">ctn</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> DICOM is the standard for image storage, annotation, and networking.
+ It is used widely for medical imaging. The Central Test Node software (CTN)
+ provides an implementation of this standard.
+ .
+ This package includes the binary and run-time configuration files for CTN.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> DICOM är standarden för lagring, märkning och nätverksöverföring av bilder.
+ Den används ofta för medicinsk avbildning. Programvaran Central Test Node
+ (CTN) implementerar denna standard.
+ .
+ Det här paketet innehåller den binära filen och konfigurationsfilerna för
+ körning av CTN.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="655130acad423e382bcc18711b9684897fa47da008d0797f0420119b514bda3d">
+      <prop type="x-ddtp-package">libdatetime-event-cron-perl</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> DateTime::Event::Cron generates DateTime events and DateTime::Set objects
+ based on crontab-style entries. The crontab formats are the extended V7
+ standard as described in crontab(5) on Linux systems and as noted in the
+ documentation for Set::Crontab.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> DateTime::Event::Cron skapar DateTime-händelser och DateTime::Set-objekt
+ utifrån poster i crontab-stil. Crontab-formaten följer den utökade
+ V7-standarden som beskrivs i crontab(5) på Linux och i dokumentationen för
+ Set::Crontab.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="97a730e85958a3ced1173653a65bb447715c510a0777d6f5b3254e8e52afcb00">
+      <prop type="x-ddtp-package">libfile-sharedir-projectdistdir-perl</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> File::ShareDir::ProjectDistDir provides a simple way to make use of a
+ 'share' directory. During development, the directory will be
+ $projectroot/share, but once installed, it will be wherever
+ File::Sharedir thinks it is. Use of a directory name other than 'share'
+ is also possible.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> File::ShareDir::ProjectDistDir ger ett enkelt sätt att använda en
+ ”share”-katalog. Under utvecklingen är katalogen $projectroot/share, men efter
+ installationen finns den där File::Sharedir anser att den finns. Det går också
+ att använda ett annat katalognamn än ”share”.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ad45f6550829ae88baa1648a22039cec0dfb94bcbd19836837814ca2152842ac">
+      <prop type="x-ddtp-package">r-cran-sem</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> GNU R package supplying functions for fitting general linear structural
+ equation models (with observed and latent variables) using the RAM
+ approach, and for fitting structural equations in observed-variable
+ models by two-stage least squares.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GNU R-paket som tillhandahåller funktioner för anpassning av allmänna linjära
+ strukturella ekvationsmodeller (med observerade och latenta variabler) med
+ RAM-metoden, och för anpassning av strukturella ekvationer i modeller med
+ observerade variabler genom minstakvadratmetoden i två steg.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="42eab17973c3598c7b3d6cb18075ea40554eda1704b2d1a99061240c9abbc093">
+      <prop type="x-ddtp-package">libgraph-easy-perl</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Graph::Easy lets you generate graphs consisting of various shaped nodes
+ connected by edges (with optional labels).
+ .
+ It can read and write graphs in a variety of formats, as well as render
+ them via its own grid-based layouter. It has export filters for Graphviz,
+ VCG (Visualizing Compiler Graphs), GDL (Graph Description Language) and
+ GraphML. Import filters are for Graphviz, VCG and GDL.
+ .
+ Since the layouter works on a grid (manhattan layout), the output is
+ most useful for flow charts, network diagrams, or hierarchy trees.
+ .
+ Graph::Easy has an easy-to-understand, compact and human readable graph
+ description language.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Graph::Easy låter dig skapa grafer med noder av olika former, sammanbundna med
+ kanter som kan ha etiketter.
+ .
+ Den kan läsa och skriva grafer i flera format och återge dem med sin egen
+ rutnätsbaserade layoutmotor. Den har exportfilter för Graphviz, VCG
+ (Visualizing Compiler Graphs), GDL (Graph Description Language) och GraphML.
+ Importfiltren gäller Graphviz, VCG och GDL.
+ .
+ Eftersom layoutmotorn arbetar på ett rutnät (Manhattan-layout) passar utdata
+ bäst för flödesscheman, nätverksdiagram och hierarkiträd.
+ .
+ Graph::Easy har ett lättbegripligt, kompakt och människoläsbart grafformat för
+ beskrivning av grafer.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3a09a8cb94b487bb38f51bfb0822a79fe70989621c16e0117c6c985862355593">
+      <prop type="x-ddtp-package">hmmer</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> HMMER is an implementation of profile hidden Markov model methods for
+ sensitive searches of biological sequence databases using multiple sequence
+ alignments as queries.
+ .
+ Given a multiple sequence alignment as input, HMMER builds a statistical
+ model called a "hidden Markov model" which can then be used as a query into
+ a sequence database to find (and/or align) additional homologues of the
+ sequence family.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> HMMER implementerar metoder med dolda Markov-modeller baserade på profiler för
+ känsliga sökningar i biologiska sekvensdatabaser med multipla
+ sekvensaligneringar som frågor.
+ .
+ Med en multipel sekvensalignering som indata bygger HMMER en statistisk modell
+ som kallas en dold Markov-modell. Den kan sedan användas som fråga i en
+ sekvensdatabas för att hitta och/eller alignera ytterligare homologer i
+ sekvensfamiljen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="32f0bc8c1ca47cd6ca2579c00bcb591725f1992f60ed2e4b6c8ea91db5c3d037">
+      <prop type="x-ddtp-package">liblsan0-ppc64-cross</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> LeakSanitizer (Lsan) is a memory leak detector which is integrated
+ into AddressSanitizer.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> LeakSanitizer (Lsan) är en minnesläckagedetektor som är integrerad i
+ AddressSanitizer.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2b7d43f4b59a0eec13ce68830641c9b733f8f9518dae9ba7dd311f67c197dd09">
+      <prop type="x-ddtp-package">libjs-modernizr</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Modernizr is a JavaScript library allowing you to use HTML5 &amp; CSS3 while
+ maintaining control over unsupported browsers.
+ .
+ Modernizr tests which native CSS3 and HTML5 features are available in
+ the current user agent and makes the results available to you in two ways,
+ as properties on a global `Modernizr` object, and as classes on the
+ `&lt;html&gt;` element. This information allows you to progressively enhance
+ your pages with a granular level of control over the experience.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Modernizr är ett JavaScript-bibliotek som låter dig använda HTML5 och CSS3 och
+ samtidigt behålla kontrollen över webbläsare utan stöd för funktionerna.
+ .
+ Modernizr testar vilka inbyggda CSS3- och HTML5-funktioner som är tillgängliga
+ i den aktuella användaragenten och gör resultaten tillgängliga på två sätt:
+ som egenskaper på ett globalt `Modernizr`-objekt och som klasser på elementet
+ `&lt;html&gt;`. Informationen låter dig stegvis förbättra dina sidor med detaljerad
+ kontroll över upplevelsen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="1df0bd64074a624194596dedd7e40852ff317954e987800afc939447e702da30">
+      <prop type="x-ddtp-package">libpath-finddev-perl</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Path::FindDev provides an easy and platform-independent way to find the
+ root of a development source tree in some parent directory, irrespective
+ of which test you put it in, and regardless of what $CWD happens to be
+ when you call it.  Path::FindDev is mostly a glue layer around
+ Path::IsDev with a few directory walking tricks.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Path::FindDev ger ett enkelt och plattformsoberoende sätt att hitta roten till
+ ett utvecklingskällkodsträd i någon överordnad katalog, oavsett vilket test du
+ placerar det i och vad $CWD är när du anropar det. Path::FindDev är främst ett
+ sammanbindande lager runt Path::IsDev med några knep för att söka genom
+ kataloger.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4eaa681e81bf5815c465682fef655c6b898cb4125ec0c15b96e96b9ed2a357d0">
+      <prop type="x-ddtp-package">proda</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> ProDA is a system for automated detection and alignment of homologous
+ regions in collections of proteins with arbitrary domain architectures.
+ Given an input set of unaligned sequences, ProDA identifies all
+ homologous regions appearing in one or more sequences, and returns a
+ collection of local multiple alignments for these regions.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> ProDA är ett system för automatisk identifiering och alignering av homologa
+ regioner i samlingar av proteiner med godtycklig domänarkitektur. Givet en
+ uppsättning oalignerade sekvenser identifierar ProDA alla homologa regioner
+ som förekommer i en eller flera sekvenser och returnerar en samling lokala
+ multipla aligneringar för dessa regioner.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="6d3b5de85a56034700cdb467a2cf393f7d6b59f91bc9bc399069a79a986a87e7">
+      <prop type="x-ddtp-package">python3-tidylib</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-decoder-corrected-drafts-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> PyTidyLib is a Python package that wraps the HTML Tidy library. This allows
+ you, from Python code, to “fix” invalid (X)HTML markup. Some of the library’s
+ many capabilities include:
+ .
+  * Clean up unclosed tags and unescaped characters such as ampersands
+  * Output HTML 4 or XHTML, strict or transitional, and add missing doctypes
+  * Convert named entities to numeric entities, which can then be used in XML
+    documents without an HTML doctype.
+  * Clean up HTML from programs such as Word (to an extent)
+  * Indent the output, including proper (i.e. no) indenting for pre elements,
+    which some (X)HTML indenting code overlooks.
+ .
+ This is the Python 3 version of the module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> PyTidyLib är ett Python-paket som omsluter HTML Tidy-biblioteket. Det gör att
+ du från Python-kod kan ”reparera” ogiltig (X)HTML-kod. Bland bibliotekets
+ många funktioner finns:
+ .
+  * Rensa upp oavslutade taggar och oescapade tecken som et-tecken
+  * Mata ut HTML 4 eller XHTML, i strikt eller övergångsvariant, och lägga till
+    saknade dokumenttyper
+  * Konvertera namngivna entiteter till numeriska entiteter, som sedan kan
+    användas i XML-dokument utan HTML-dokumenttyp
+  * Rensa upp HTML från program som Word (i viss utsträckning)
+  * Indentera utdata, inklusive korrekt (det vill säga ingen) indentering av
+    pre-element, vilket en del indenteringskod för (X)HTML förbiser.
+ .
+ Detta är Python 3-versionen av modulen.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e8065ec3c59df32cb95382e8a5b8b81b44c8caa3663e3b64187d48dbce8118e6">
+      <prop type="x-ddtp-package">r-cran-cairo</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> R graphics device using cairographics library that can be used to create
+ high-quality vector (PDF, PostScript and SVG) and bitmap output
+ (PNG,JPEG,TIFF), and high-quality rendering in displays (X11 and Win32).
+ Since it uses the same back-end for all output, copying across formats
+ is WYSIWYG. Files are created without the dependence on X11 or other external
+ programs. This device supports alpha channel (semi-transparent drawing)
+ and resulting images can contain transparent and semi-transparent regions.
+ It is ideal for use in server environments (file output) and as a replacement
+ for other devices that don't have Cairo's capabilities such as alpha support
+ or anti-aliasing. Backends are modular such that any subset of backends
+ is supported.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> R-grafikenheten använder biblioteket cairographics för att skapa
+ högkvalitativa vektorutdata (PDF, PostScript och SVG) och bitmappsutdata (PNG,
+ JPEG, TIFF) samt högkvalitativ rendering på skärmar (X11 och Win32). Eftersom
+ samma bakände används för alla utdata är kopiering mellan format WYSIWYG.
+ Filer skapas utan beroende av X11 eller andra externa program. Enheten stöder
+ alfakanaler (alpha) (halvtransparent ritning), och de resulterande bilderna kan
+ innehålla transparenta och halvtransparenta områden. Den passar för
+ servermiljöer (filutmatning) och som ersättning för andra enheter som saknar
+ Cairos funktioner, såsom alfastöd eller kantutjämning. Bakändarna är modulära,
+ så att valfri delmängd av dem stöds.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="17a7b673a2b921067249ea179fade434d4d65e900f058373bb5bff2918dfc2a3">
+      <prop type="x-ddtp-package">7kaa</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Seven Kingdoms, designed by Trevor Chan, brings a unique blend of real-time
+ strategy with the addition of trade, diplomacy, and espionage.
+ .
+ The game enables players to compete against up to six other kingdoms allowing
+ players to conquer opponents by defeating them in war (with troops or
+ machines), capturing their buildings with spies, or offering opponents money
+ for their kingdom.
+ .
+ In 2009, Enlight Software released the game under the GPL license.  7kfans
+ project is updating the game and provides a community for fans.  A free Seven
+ Kingdoms will help continue the legacy.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Seven Kingdoms, utvecklat av Trevor Chan, erbjuder en unik blandning av
+ realtidsstrategi kombinerat med handel, diplomati och spionage.
+ .
+ Spelet låter spelare tävla mot upp till sex andra kungariken, vilket gör det
+ möjligt för spelare att erövra motståndare genom att besegra dem i krig (med
+ trupper eller maskiner), inta deras byggnader med hjälp av spioner eller
+ erbjuda motståndarna pengar för deras kungarike.
+ .
+ 2009 släppte Enlight Software spelet under GPL-licensen. 7kfans-projektet
+ uppdaterar spelet och erbjuder en community för fans. En fri version av Seven
+ Kingdoms bidrar till att föra arvet vidare.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="337836b256421696357d44eae0110e797bda0c01152eb073cad2161148ab4754">
+      <prop type="x-ddtp-package">librust-either-dev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Source code for Debianized Rust crate "either"</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Källkod för det Debian-paketerade Rust-paketet ”either”</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d6a8eb35393d46b3c3df46fb241b3825d7c309c1bb89b7c6da8f0eceac4cc7bf">
+      <prop type="x-ddtp-package">librust-proc-macro2-dev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Source code for Debianized Rust crate "proc-macro2"</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Källkod för det Debian-paketerade Rust-paketet ”proc-macro2”</seg>
+      </tuv>
+    </tu>
+    <tu tuid="618c29f7b8c961e14dffd2aa7702f7906f628bc24f61e25340e72fe7cd3ce203">
+      <prop type="x-ddtp-package">librust-unicode-width-dev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Source code for Debianized Rust crate "unicode-width"</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Källkod för det Debian-paketerade Rust-paketet ”unicode-width”</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2f402f0f25ad9058764af7601aaab8c1ca0179cd349170ed08fc6bbe2eff09f1">
+      <prop type="x-ddtp-package">libgnustep-gui0.33</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> The GNUstep GUI library is a powerful library of graphical user interface
+ classes written completely in the Objective-C language; the classes are
+ based upon the OpenStep specification, and provide the user with a
+ traditional nextstep-like look and feel.  The classes include graphical
+ objects such as windows, menus, buttons, text fields, popup lists, browsers,
+ scrollviews, splitviews, fonts, colors, images, events, pasteboards...
+ You need the corresponding backend library package (gnustep-back) to use
+ this package.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GNUstep GUI-biblioteket är ett kraftfullt bibliotek med klasser för grafiska
+ användargränssnitt, helt skrivna i Objective-C. Klasserna bygger på
+ OpenStep-specifikationen och ger ett traditionellt NextStep-liknande utseende
+ och beteende. De omfattar grafiska objekt som fönster, menyer, knappar,
+ textfält, popup-listor, webbläsare, rullningsvyer, delade vyer, teckensnitt,
+ färger, bilder, händelser och urklipp. Du behöver motsvarande
+ bakändesbibliotekspaket (gnustep-back) för att använda paketet.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5a0705dadf1b8dffaa3b2df28f0297b46e21813b70a56d42181b46b1f8f8a048">
+      <prop type="x-ddtp-package">xorg</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> This metapackage provides the components for a standalone
+ workstation running the X Window System.  It provides the X libraries, an X
+ server, a set of fonts, and a group of basic X clients and utilities.
+ .
+ Higher level metapackages, such as those for desktop environments, can
+ depend on this package and simplify their dependencies.
+ .
+ It should be noted that a package providing x-window-manager should also
+ be installed to ensure a comfortable X experience.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta metapaket tillhandahåller komponenterna för en fristående arbetsstation
+ som kör X Window-systemet. Det tillhandahåller X-biblioteken, en X-server, en
+ uppsättning typsnitt, och en grupp grundläggande X-klienter och X-verktyg.
+ .
+ Metapaket på högre nivåer, såsom de för skrivbordsmiljöer, kan bero på detta
+ paket för att förenkla sina beroenden.
+ .
+ Det bör noteras att ett paket som tillhandahåller x-window-manager också bör
+ installeras för en smidig X-miljö.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0dd8eb24e61862765704e06db10fee5bd0b2d54a1095cce0a736f891391c0749">
+      <prop type="x-ddtp-package">python3-changelog</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-decoder-corrected-drafts-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> This package provides simple Sphinx markup to render changelog displays
+ (this is the Python 3 version of the extension).
+ .
+ Example:
+ .
+  ====================
+  Changelog for 1.5.6
+  ====================
+ .
+  .. changelog::
+      :version: 1.5.6
+      :released: Sun Oct 12 2008
+ .
+      .. change::
+          :tags: general
+          :tickets: 27
+ .
+        Improved the frobnozzle.
+ .
+      .. change::
+          :tags: rendering, tests
+          :pullreq: 8
+          :changeset: a9d7cc0b56c2
+ .
+        Rendering tests now correctly render.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Detta paket tillhandahåller enkel Sphinx-märkning för att visa ändringsloggar
+ (detta är Python 3-versionen av tillägget).
+ .
+ Exempel:
+ .
+  ====================
+  Ändringslogg för 1.5.6
+  ====================
+ .
+  .. changelog::
+      :version: 1.5.6
+      :released: Sun Oct 12 2008
+ .
+      .. change::
+          :tags: general
+          :tickets: 27
+ .
+        Förbättrade frobnozzle.
+ .
+      .. change::
+          :tags: rendering, tests
+          :pullreq: 8
+          :changeset: a9d7cc0b56c2
+ .
+        Renderingstester visas nu korrekt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="14f7c9a96bd0a63610973977f2d3cc37cf57b10fc38cd095f33f993dc671f15f">
+      <prop type="x-ddtp-package">tklib</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-tklib-correction-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Tklib, the standard Tk library, is a collection of common utility
+ functions and widgets all written in pure Tcl/Tk.
+ .
+ Modules included:
+   autoscroll: automatically maps scrollbars when they are needed;
+   canvas: provides a canvas with map background based on square tiles;
+   chatwidget: a composite widget for chat applications;
+   controlwidget: widgets for displaying and controlling numerical values;
+   crosshair: provides commands to (de)activate and track crosshairs;
+              on canvas widgets;
+   ctext: a text widget with syntax highlighting support;
+   cursor: provides a few cursor routines;
+   datefield: an entry widget for the purpose of date entry;
+   Diagrams: helps drawing diagrams, like flowcharts;
+   getstring: a dialog which prompts for a string input;
+   history: provides a history for mechanism for entry widgets;
+   ico: provides functions for reading and writing windows icons;
+   ipentry: a widget for the entering of an IP address;
+   khim: provides key bindings for entering international
+         characters on a keyboard that does not support them;
+   map: a map widget;
+   mentry: a multi-entry widget;
+   menubar: creates and manipulates menubars;
+   notifywindow: provides unobtrusive window for alerts/notifications;
+   ntext: provides alternative bindings for the Text widget;
+   persistentSelection: makes primary selection persistent;
+   Plotchart: provides simple plotting and charting commands;
+   scrollutil: scrollable widgets and mouse wheel support;
+   shtmlview: basic HTML and Markdown viewer widget;
+   style: provides simple theming using Tk options;
+   swaplist: a dialog which allows one to move options between two lists;
+   tablelist: a multicolumn listbox widget;
+   dgw::txmixins: extensions for the text widget;
+   tkpiechart: 2D or 3D pie chart object in a canvas;
+   tooltip: provides tooltips for Tk widgets;
+   dgw::tvmixins: extensions for the ttk::treeview widget;
+   tsw: a toggleswitch megawidget;
+   wcb: widget callbacks;
+   widget: a set of megawidgets based on snit system;
+   widgetl: a widget for entry of ordered and unordered lists;
+   widgetPlus: adds features to entry, spinbox and combobox widgets;
+   widgetv: a widget validator.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Tklib, det vanliga Tk-biblioteket, är en samling vanliga verktygsfunktioner och widgetar helt skrivna i Tcl/Tk.
+ .
+ Ingående moduler:
+   autoscroll: visar automatiskt rullningslister när de behövs;
+   canvas: tillhandahåller en rityta med kartbakgrund av kvadratiska rutor;
+   chatwidget: en sammansatt widget för chattprogram;
+   controlwidget: widgetar för att visa och styra numeriska värden;
+   crosshair: tillhandahåller kommandon för att aktivera och avaktivera korshår samt följa dem på ritytor;
+   ctext: en textwidget med syntaxmarkering;
+   cursor: tillhandahåller några markörrutiner;
+   datefield: en inmatningswidget för datum;
+   Diagrams: hjälper till att rita diagram, till exempel flödesscheman;
+   getstring: en dialogruta som frågar efter en sträng;
+   history: tillhandahåller en historikmekanism för inmatningswidgetar;
+   ico: tillhandahåller funktioner för att läsa och skriva Windows-ikoner;
+   ipentry: en widget för inmatning av en IP-adress;
+   khim: tillhandahåller tangentbindningar för internationella tecken på tangentbord som inte stöder dem;
+   map: en kartwidget;
+   mentry: en widget med flera inmatningsfält;
+   menubar: skapar och hanterar menyrader;
+   notifywindow: tillhandahåller ett diskret fönster för larm och aviseringar;
+   ntext: tillhandahåller alternativa bindningar för Text-widgeten;
+   persistentSelection: gör primärmarkeringen beständig;
+   Plotchart: tillhandahåller enkla kommandon för att rita diagram;
+   scrollutil: rullningsbara widgetar och stöd för mushjulet;
+   shtmlview: en grundläggande visningswidget för HTML och Markdown;
+   style: tillhandahåller enkel temahantering med Tk-alternativ;
+   swaplist: en dialogruta för att flytta alternativ mellan två listor;
+   tablelist: en listwidget med flera kolumner;
+   dgw::txmixins: utökningar för textwidgeten;
+   tkpiechart: ett två- eller tredimensionellt cirkeldiagramobjekt på en rityta;
+   tooltip: tillhandahåller verktygstips för Tk-widgetar;
+   dgw::tvmixins: utökningar för widgeten ttk::treeview;
+   tsw: en megawidget med växlingsknapp;
+   wcb: widgetåteranrop;
+   widget: en uppsättning megawidgetar baserade på snit-systemet;
+   widgetl: en widget för inmatning av ordnade och oordnade listor;
+   widgetPlus: lägger till funktioner i inmatnings-, spinbox- och combobox-widgetar;
+   widgetv: en widgetvalidator.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e2e47856e889700f3f27a5b3b101e455d86389f0289b45e0a1f47480d3cc3400">
+      <prop type="x-ddtp-package">python-yarl-doc</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-decoder-corrected-drafts-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> URL is constructed from `str`:
+ .
+  &gt;&gt;&gt; from yarl import URL
+  &gt;&gt;&gt; url = URL('https://www.python.org/~guido?arg=1#frag')
+  &gt;&gt;&gt; url
+  URL('https://www.python.org/~guido?arg=1#frag')
+ .
+ All URL parts: scheme, user, passsword, host, port, path, query and fragment
+ are accessible by properties:
+ .
+  &gt;&gt;&gt; url.scheme
+  'https'
+  &gt;&gt;&gt; url.host
+  'www.python.org'
+  &gt;&gt;&gt; url.path
+  '/~guido'
+  &gt;&gt;&gt; url.query_string
+  'arg=1'
+  &gt;&gt;&gt; url.query
+  &lt;MultiDictProxy('arg': '1')&gt;
+  &gt;&gt;&gt; url.fragment
+  'frag'
+ .
+ All URL manipulations produces a new URL object:
+ .
+  &gt;&gt;&gt; url.parent / 'downloads/source'
+  URL('https://www.python.org/downloads/source')
+ .
+ Strings passed to constructor and modification methods are automatically
+ encoded giving canonical representation as result::
+ .
+  &gt;&gt;&gt; url = URL('https://www.python.org/Ð¿ÑƒÑ‚ÑŒ')
+  &gt;&gt;&gt; url
+  URL('https://www.python.org/%D0%BF%D1%83%D1%82%D1%8C')
+ .
+ Regular properties are percent-decoded, use `raw_` versions for getting
+ encoded strings:
+ .
+  &gt;&gt;&gt; url.path
+  '/Ð¿ÑƒÑ‚ÑŒ'
+ .
+  &gt;&gt;&gt; url.raw_path
+  '/%D0%BF%D1%83%D1%82%D1%8C'
+ .
+ Human readable representation of URL is available as `.human_repr()`:
+ .
+  &gt;&gt;&gt; url.human_repr()
+  'https://www.python.org/Ð¿ÑƒÑ‚ÑŒ'
+ .
+ This package provides documentation for yarl</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En URL skapas från `str`:
+ .
+  &gt;&gt;&gt; from yarl import URL
+  &gt;&gt;&gt; url = URL('https://www.python.org/~guido?arg=1#frag')
+  &gt;&gt;&gt; url
+  URL('https://www.python.org/~guido?arg=1#frag')
+ .
+ Alla URL-delar, schema, användare, lösenord, värd, port, sökväg, frågesträng och fragment,
+ är åtkomliga via egenskaper:
+ .
+  &gt;&gt;&gt; url.scheme
+  'https'
+  &gt;&gt;&gt; url.host
+  'www.python.org'
+  &gt;&gt;&gt; url.path
+  '/~guido'
+  &gt;&gt;&gt; url.query_string
+  'arg=1'
+  &gt;&gt;&gt; url.query
+  &lt;MultiDictProxy('arg': '1')&gt;
+  &gt;&gt;&gt; url.fragment
+  'frag'
+ .
+ Alla ändringar av en URL skapar ett nytt URL-objekt:
+ .
+  &gt;&gt;&gt; url.parent / 'downloads/source'
+  URL('https://www.python.org/downloads/source')
+ .
+ Strängar som skickas till konstruktorn och ändringsmetoderna kodas automatiskt
+ vilket ger en kanonisk representation som resultat::
+ .
+  &gt;&gt;&gt; url = URL('https://www.python.org/Ð¿ÑƒÑ‚ÑŒ')
+  &gt;&gt;&gt; url
+  URL('https://www.python.org/%D0%BF%D1%83%D1%82%D1%8C')
+ .
+ Vanliga egenskaper är procentavkodade. Använd versionerna med `raw_` för att få
+ kodade strängar:
+ .
+  &gt;&gt;&gt; url.path
+  '/Ð¿ÑƒÑ‚ÑŒ'
+ .
+  &gt;&gt;&gt; url.raw_path
+  '/%D0%BF%D1%83%D1%82%D1%8C'
+ .
+ En läsbar representation av en URL finns via `.human_repr()`:
+ .
+  &gt;&gt;&gt; url.human_repr()
+  'https://www.python.org/Ð¿ÑƒÑ‚ÑŒ'
+ .
+ Detta paket tillhandahåller dokumentation för yarl</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3e6f61f82a793695a1d065d6679a673fce3a457443fa71bc1d624a1ed9333170">
+      <prop type="x-ddtp-package">tmispell-voikko</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Voikko is a Finnish spell-checker and hyphenator based on Malaga and
+ Suomi-Malaga.
+ .
+ Tmispell is an Ispell wrapper that provides an Ispell-like interface for other
+ programs that need spelling checker. Many programs (e.g. mail clients, text
+ editors, and word processors) use Ispell for spell-checking. This package
+ makes it possible for such programs to use Voikko for Finnish spell-checking.
+ .
+ This package will set up Tmispell so that the command "ispell" actually starts
+ "tmispell". The real Ispell will be launched only if Tmispell does not support
+ the selected language.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Voikko är ett program för finsk stavningskontroll och ordbrytning baserat på
+ Malaga och Suomi-Malaga.
+ .
+ Tmispell är ett program som tillhandahåller ett Ispell-liknande gränssnitt för
+ andra program som behöver stavningskontroll. Många program (t.ex.
+ e-postprogram, texteditorer och ordbehandlare) använder Ispell för
+ rättstavning. Detta paket gör det möjligt för sådana program att använda
+ Voikko för finsk stavningskontroll.
+ .
+ Detta paket sätter upp Tmispell så att "ispell"-kommandot egentligen startar
+ "tmispell". Det verkliga Ispell startas bara om Tmispell inte stöder det valda
+ språket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5afa84c6a8089e139678e15dee8200157c829c99c977253f4d13b19bc7677503">
+      <prop type="x-ddtp-package">zint</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Zint is a barcode encoding and image generating library. It currently
+ features support for over 50 symbologies including Australian Post
+ 4-state codes (redirect, reply-paid, routing, standard customer),
+ Aztec Code (ISO 24778), Aztec Runes, Channel code, Codabar, Code 11,
+ Code 128 (ISO 15417), Code 16k, Code 2 of 5 (Data Logic, IATA,
+ Industrial, Interleaved, Matrix), Code 32 (Italian Pharmacode), Code
+ 39 (ISO 16388), Code 39 Extended, Code 49, Code 93, Code One, Databar
+ (Expanded, Expanded Stacked, Limited, Stacked Omnidirectional), Data
+ Matrix (ISO 16022), Deutsche Post (Identicode, Leitcode), Dutch Post
+ KIX, EAN-14, European Article Number (EAN), Facing Identification
+ Mark (FIM), Flattermarken, Grid Matrix, ITF-14, International Standard
+ Book Number (ISBN), Japanese Postal Barcode, Korean Postal Barcode,
+ LOGMARS, Maxicode (ISO 16023), MicroPDF417 (ISO 24728), Micro QR
+ Code, MSI Plessey, NVE-18, PDF417 (ISO 15438), Pharmacode (2-track,
+ Zentralnummer (PZN)), PLANET, Postnet, QR Code (ISO 18004), Royal
+ Mail 4-state Barcode, Telepen, Telepen Numeric, UK Plessey, Universal
+ Product Code (UPC-A, UPC-E), USPS Intelligent Mail as well as HIBC.
+ .
+ Also included are Unicode translation for symbologies which support
+ Latin-1 and Kanji character sets, full GS1 data support including
+ verification and automated insertion of FNC1 characters and support for
+ encoding binary data including NULL (ASCII 0) characters.
+ .
+ This package contains Zint Barcode Generator (command-line utility).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Zint är ett bibliotek för att koda streckkoder och skapa bilder. Det stöder
+ för närvarande över 50 symbologier, däribland Australian Post 4-state codes
+ (redirect, reply-paid, routing, standard customer), Aztec Code (ISO 24778),
+ Aztec Runes, Channel code, Codabar, Code 11, Code 128 (ISO 15417), Code 16k,
+ Code 2 of 5 (Data Logic, IATA, Industrial, Interleaved, Matrix), Code 32
+ (Italian Pharmacode), Code 39 (ISO 16388), Code 39 Extended, Code 49, Code 93,
+ Code One, Databar (Expanded, Expanded Stacked, Limited, Stacked
+ Omnidirectional), Data Matrix (ISO 16022), Deutsche Post (Identicode,
+ Leitcode), Dutch Post KIX, EAN-14, European Article Number (EAN), Facing
+ Identification Mark (FIM), Flattermarken, Grid Matrix, ITF-14, International
+ Standard Book Number (ISBN), Japanese Postal Barcode, Korean Postal Barcode,
+ LOGMARS, Maxicode (ISO 16023), MicroPDF417 (ISO 24728), Micro QR Code, MSI
+ Plessey, NVE-18, PDF417 (ISO 15438), Pharmacode (2-track, Zentralnummer
+ (PZN)), PLANET, Postnet, QR Code (ISO 18004), Royal Mail 4-state Barcode,
+ Telepen, Telepen Numeric, UK Plessey, Universal Product Code (UPC-A, UPC-E),
+ USPS Intelligent Mail as well as HIBC.
+ .
+ Dessutom ingår Unicode-översättning för symbologier som stöder
+ teckenuppsättningarna Latin-1 och Kanji, fullständigt GS1-datastöd inklusive
+ verifiering och automatisk insättning av FNC1-tecken samt stöd för kodning av
+ binära data inklusive NULL-tecken (ASCII 0).
+ .
+ Detta paket innehåller Zint Barcode Generator (kommandoradsverktyg).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="806b0b67a22f9e30e1477eacb2c17b1d815082f138143a45fbba47710ce6a58a">
+      <prop type="x-ddtp-package">libzint-dev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Zint is a barcode encoding and image generating library. It currently
+ features support for over 50 symbologies including Australian Post
+ 4-state codes (redirect, reply-paid, routing, standard customer),
+ Aztec Code (ISO 24778), Aztec Runes, Channel code, Codabar, Code 11,
+ Code 128 (ISO 15417), Code 16k, Code 2 of 5 (Data Logic, IATA,
+ Industrial, Interleaved, Matrix), Code 32 (Italian Pharmacode), Code
+ 39 (ISO 16388), Code 39 Extended, Code 49, Code 93, Code One, Databar
+ (Expanded, Expanded Stacked, Limited, Stacked Omnidirectional), Data
+ Matrix (ISO 16022), Deutsche Post (Identicode, Leitcode), Dutch Post
+ KIX, EAN-14, European Article Number (EAN), Facing Identification
+ Mark (FIM), Flattermarken, Grid Matrix, ITF-14, International Standard
+ Book Number (ISBN), Japanese Postal Barcode, Korean Postal Barcode,
+ LOGMARS, Maxicode (ISO 16023), MicroPDF417 (ISO 24728), Micro QR
+ Code, MSI Plessey, NVE-18, PDF417 (ISO 15438), Pharmacode (2-track,
+ Zentralnummer (PZN)), PLANET, Postnet, QR Code (ISO 18004), Royal
+ Mail 4-state Barcode, Telepen, Telepen Numeric, UK Plessey, Universal
+ Product Code (UPC-A, UPC-E), USPS Intelligent Mail as well as HIBC.
+ .
+ Also included are Unicode translation for symbologies which support
+ Latin-1 and Kanji character sets, full GS1 data support including
+ verification and automated insertion of FNC1 characters and support for
+ encoding binary data including NULL (ASCII 0) characters.
+ .
+ This package contains development files for the Zint barcode encoding
+ library and for the Qt wrapper over the Zint library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Zint är ett bibliotek för att koda streckkoder och skapa bilder. Det stöder
+ för närvarande över 50 symbologier, däribland Australian Post 4-state codes
+ (redirect, reply-paid, routing, standard customer), Aztec Code (ISO 24778),
+ Aztec Runes, Channel code, Codabar, Code 11, Code 128 (ISO 15417), Code 16k,
+ Code 2 of 5 (Data Logic, IATA, Industrial, Interleaved, Matrix), Code 32
+ (Italian Pharmacode), Code 39 (ISO 16388), Code 39 Extended, Code 49, Code 93,
+ Code One, Databar (Expanded, Expanded Stacked, Limited, Stacked
+ Omnidirectional), Data Matrix (ISO 16022), Deutsche Post (Identicode,
+ Leitcode), Dutch Post KIX, EAN-14, European Article Number (EAN), Facing
+ Identification Mark (FIM), Flattermarken, Grid Matrix, ITF-14, International
+ Standard Book Number (ISBN), Japanese Postal Barcode, Korean Postal Barcode,
+ LOGMARS, Maxicode (ISO 16023), MicroPDF417 (ISO 24728), Micro QR Code, MSI
+ Plessey, NVE-18, PDF417 (ISO 15438), Pharmacode (2-track, Zentralnummer
+ (PZN)), PLANET, Postnet, QR Code (ISO 18004), Royal Mail 4-state Barcode,
+ Telepen, Telepen Numeric, UK Plessey, Universal Product Code (UPC-A, UPC-E),
+ USPS Intelligent Mail as well as HIBC.
+ .
+ Dessutom ingår Unicode-översättning för symbologier som stöder
+ teckenuppsättningarna Latin-1 och Kanji, fullständigt GS1-datastöd inklusive
+ verifiering och automatisk insättning av FNC1-tecken samt stöd för kodning av
+ binära data inklusive NULL-tecken (ASCII 0).
+ .
+ Detta paket innehåller utvecklingsfiler för Zints streckkodsbibliotek och för
+ Qt-omslaget kring Zint-biblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e3dedc4a78322593681a50626ef1472f7f783eb0092f500edba1f52d8f7081f7">
+      <prop type="x-ddtp-package">libzint2.15</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> Zint is a barcode encoding and image generating library. It currently
+ features support for over 50 symbologies including Australian Post
+ 4-state codes (redirect, reply-paid, routing, standard customer),
+ Aztec Code (ISO 24778), Aztec Runes, Channel code, Codabar, Code 11,
+ Code 128 (ISO 15417), Code 16k, Code 2 of 5 (Data Logic, IATA,
+ Industrial, Interleaved, Matrix), Code 32 (Italian Pharmacode), Code
+ 39 (ISO 16388), Code 39 Extended, Code 49, Code 93, Code One, Databar
+ (Expanded, Expanded Stacked, Limited, Stacked Omnidirectional), Data
+ Matrix (ISO 16022), Deutsche Post (Identicode, Leitcode), Dutch Post
+ KIX, EAN-14, European Article Number (EAN), Facing Identification
+ Mark (FIM), Flattermarken, Grid Matrix, ITF-14, International Standard
+ Book Number (ISBN), Japanese Postal Barcode, Korean Postal Barcode,
+ LOGMARS, Maxicode (ISO 16023), MicroPDF417 (ISO 24728), Micro QR
+ Code, MSI Plessey, NVE-18, PDF417 (ISO 15438), Pharmacode (2-track,
+ Zentralnummer (PZN)), PLANET, Postnet, QR Code (ISO 18004), Royal
+ Mail 4-state Barcode, Telepen, Telepen Numeric, UK Plessey, Universal
+ Product Code (UPC-A, UPC-E), USPS Intelligent Mail as well as HIBC.
+ .
+ Also included are Unicode translation for symbologies which support
+ Latin-1 and Kanji character sets, full GS1 data support including
+ verification and automated insertion of FNC1 characters and support for
+ encoding binary data including NULL (ASCII 0) characters.
+ .
+ This package provides barcode generator library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Zint är ett bibliotek för att koda streckkoder och skapa bilder. Det stöder
+ för närvarande över 50 symbologier, däribland Australian Post 4-state codes
+ (redirect, reply-paid, routing, standard customer), Aztec Code (ISO 24778),
+ Aztec Runes, Channel code, Codabar, Code 11, Code 128 (ISO 15417), Code 16k,
+ Code 2 of 5 (Data Logic, IATA, Industrial, Interleaved, Matrix), Code 32
+ (Italian Pharmacode), Code 39 (ISO 16388), Code 39 Extended, Code 49, Code 93,
+ Code One, Databar (Expanded, Expanded Stacked, Limited, Stacked
+ Omnidirectional), Data Matrix (ISO 16022), Deutsche Post (Identicode,
+ Leitcode), Dutch Post KIX, EAN-14, European Article Number (EAN), Facing
+ Identification Mark (FIM), Flattermarken, Grid Matrix, ITF-14, International
+ Standard Book Number (ISBN), Japanese Postal Barcode, Korean Postal Barcode,
+ LOGMARS, Maxicode (ISO 16023), MicroPDF417 (ISO 24728), Micro QR Code, MSI
+ Plessey, NVE-18, PDF417 (ISO 15438), Pharmacode (2-track, Zentralnummer
+ (PZN)), PLANET, Postnet, QR Code (ISO 18004), Royal Mail 4-state Barcode,
+ Telepen, Telepen Numeric, UK Plessey, Universal Product Code (UPC-A, UPC-E),
+ USPS Intelligent Mail as well as HIBC.
+ .
+ Dessutom ingår Unicode-översättning för symbologier som stöder
+ teckenuppsättningarna Latin-1 och Kanji, fullständigt GS1-datastöd inklusive
+ verifiering och automatisk insättning av FNC1-tecken samt stöd för kodning av
+ binära data inklusive NULL-tecken (ASCII 0).
+ .
+ Detta paket tillhandahåller streckkodsgeneratorbiblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="74a7e4c5b8c7a655568091ca44d7752e1cfe488b803f843856a03a7ba55f5bce">
+      <prop type="x-ddtp-package">anacrolix-dms</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-decoder-corrected-drafts-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> dms is a UPnP DLNA Digital Media Server. It runs from the terminal, and serves
+ content directly from the filesystem from the working directory, or the path
+ given. The SSDP component will broadcast and respond to requests on all
+ available network interfaces.
+ .
+ This package provides the executable dms binary files.
+ .
+ dms advertises and serves the raw files, in addition to alternate transcoded
+ streams when it's able, such as mpeg2 PAL-DVD and WebM for the Chromecast. It
+ will also provide thumbnails where possible.
+ .
+ dms uses ffprobe/avprobe to get media data such as bitrate
+ and duration, ffmpeg/avconv for video transoding, and
+ ffmpegthumbnailer for generating thumbnails when browsing. These
+ commands must be in the PATH given to dms or the features
+ requiring them will be disabled.
+ .
+ Known Compatible Players and Renderers
+ ======================================
+ .
+  * Probably all Panasonic Viera TVs.
+  * Android's BubbleUPnP and AirWire
+  * Chromecast
+  * VLC
+  * LG Smart TVs, with varying success.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> dms är en digital medieserver för UPnP DLNA. Den körs från terminalen och
+ tillhandahåller innehåll direkt från filsystemets arbetskatalog eller den
+ angivna sökvägen. SSDP-komponenten sänder ut och besvarar förfrågningar på
+ alla tillgängliga nätverksgränssnitt.
+ .
+ Detta paket tillhandahåller de körbara binärfilerna för dms.
+ .
+ dms annonserar och tillhandahåller originalfilerna samt alternativa
+ omkodade strömmar när det är möjligt, såsom MPEG-2 PAL-DVD och WebM för
+ Chromecast. Det tillhandahåller också miniatyrbilder när det går.
+ .
+ dms använder ffprobe/avprobe för att hämta mediedata som bithastighet och
+ längd, ffmpeg/avconv för videotranskodning och ffmpegthumbnailer för att
+ skapa miniatyrbilder vid bläddring. Dessa kommandon måste finnas i den PATH
+ som anges för dms, annars inaktiveras de funktioner som behöver dem.
+ .
+ Kända kompatibla spelare och renderare
+ ======================================
+ .
+  * Troligen alla Panasonic Viera-TV-apparater.
+  * Androids BubbleUPnP och AirWire
+  * Chromecast
+  * VLC
+  * LG Smart TV, med varierande resultat.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="eae971eb1982e73ff556cf53293764edb57ad1918efc8fe94a32933fec88e888">
+      <prop type="x-ddtp-package">imv</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-imv-corrected-v2-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> imv is a command line image viewer for X11 and Wayland aimed at users of
+ tiling window managers. It has native Wayland and X11 support and can handle
+ dozens of image formats, including: PNG, BMP, JPEG, TIFF, SVG, HEIF.
+ .
+ The package provides the imv-x11 and imv-wayland binaries. The `imv` wrapper
+ script is installed in /usr/libexec/imv/ due to a file name clash.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> imv är en kommandoradsbaserad bildvisare för X11 och Wayland, avsedd för
+ användare av fönsterhanterare som ordnar fönster i rutor. Den har inbyggt
+ stöd för Wayland och X11 och kan hantera dussintals bildformat, däribland:
+ PNG, BMP, JPEG, TIFF, SVG och HEIF.
+ .
+ Paketet tillhandahåller de körbara filerna imv-x11 och imv-wayland.
+ Omslagsskriptet `imv` installeras i /usr/libexec/imv/ på grund av en
+ filnamnskonflikt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2f1b97657e7a4c9d1f9676441b1b95d0ecc02f6b3dd4bc73dfacdd9fa2f34094">
+      <prop type="x-ddtp-package">mlterm-tools</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> mlterm is a terminal emulator for X Window System, which supports
+ various encodings, doublewidth characters, BiDi, Arabic shaping,
+ and so on.
+ .
+ This package contains configuration tools and so on for mlterm.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> mlterm är en terminalemulator för X Window-systemet, som stöder diverse
+ kodningar, dubbelbreddstecken, BiDi, kontextberoende arabisk teckenformning,
+ o.s.v.
+ .
+ Detta paket innehåller konfigurationsverktyg och mer för mlterm.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="49ede9a3c86496380a621dfcc4c377839627c49ea106164ecb2e77bce3219f8f">
+      <prop type="x-ddtp-package">python3-webview</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg> pywebview is a lightweight cross-platform wrapper around a webview component
+ that allows on to display HTML content in its own native GUI window. It gives
+ you power of web technologies in your desktop application, hiding the fact
+ that GUI is browser based. You can use pywebview either with a lightweight web
+ framework like Flask or Bottle or on its own with a two way bridge between
+ Python and DOM.
+ .
+ pywebview uses native GUI for creating a web component window: WinForms on
+ Windows, Cocoa on macOS and QT or GTK+ on Linux. If you choose to freeze your
+ application, pywebview does not bundle a heavy GUI toolkit or web renderer
+ with it keeping the executable size small.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> pywebview är ett lätt plattformsoberoende omslag kring en webbvykomponent som
+ gör det möjligt att visa HTML-innehåll i ett eget inbyggt grafiskt
+ användargränssnitt (GUI) i ett fönster. Det ger skrivbordsprogram tillgång
+ till webbteknik utan att användaren behöver märka att dess GUI bygger på en
+ webbläsare. pywebview kan användas med ett lätt webbprogramramverk som Flask
+ eller Bottle, eller fristående med en tvåvägsbrygga mellan Python och DOM.
+ .
+ pywebview använder inbyggda grafiska gränssnitt (GUI) för att skapa ett
+ webbkomponentfönster: WinForms på Windows, Cocoa på macOS och Qt eller GTK+ på
+ Linux. Om du väljer att paketera programmet som en fristående körbar fil
+ följer inget tungt grafiskt verktygspaket eller någon webbrenderare med,
+ vilket håller filstorleken nere.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5b2c5b121a5c3e376f2fa852a51ddd84999b02ed58e965d94fd1cb589e4be059">
+      <prop type="x-ddtp-package">python3-webview</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Build GUI for your Python program with JavaScript, HTML, and CSS</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Skapa grafiska användargränssnitt (GUI) för ditt Python-program med JavaScript, HTML och CSS</seg>
+      </tuv>
+    </tu>
+    <tu tuid="7fb00db57d9fc712549f14c7d8f8bca459f85254edd8b5f832791fd9a13d0df9">
+      <prop type="x-ddtp-package">ctn</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Central Test Node, a DICOM implementation for medical imaging</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Central Test Node, en DICOM-implementation för medicinsk avbildning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ddaf9c7f8ea412e738dcac5998c52dc0d0484bf37df983840a521623cfd0dcb9">
+      <prop type="x-ddtp-package">libdatetime-event-cron-perl</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>DateTime extension for generating recurrence sets from crontab lines and files</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>DateTime-tillägg för att skapa uppsättningar av återkommande händelser från crontab-rader och filer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="059afa434acf44d6441644ee7a72d93bc08bbccac1575fa44a3dc33938e6f4e6">
+      <prop type="x-ddtp-package">librust-unicode-width-dev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Determine displayed width of `char` and `str` types according to Unicode Standard Annex #11 rules - Rust source code</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bestäm visningsbredden för typerna `char` och `str` enligt reglerna i Unicode Standard Annex #11 – Rust-källkod</seg>
+      </tuv>
+    </tu>
+    <tu tuid="612afbcc5da0931a26c6d8698933b292e4173a1dc2b36ec5207cebf3a2f7a14b">
+      <prop type="x-ddtp-package">librust-either-dev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Enum `Either` with variants `Left` and `Right` is a general purpose sum type with two cases - Rust source code</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Uppräkningstypen `Either` med varianterna `Left` och `Right` är en generell sumtyp med två fall – Rust-källkod</seg>
+      </tuv>
+    </tu>
+    <tu tuid="0e63338dfdc98ce476d07327387362c79e4bcc3a88a4703c9b2da45408a33f38">
+      <prop type="x-ddtp-package">r-cran-sem</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>GNU R functions for fitting structural equation models -- sem</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNU R-funktioner för anpassning av strukturella ekvationsmodeller -- sem</seg>
+      </tuv>
+    </tu>
+    <tu tuid="1f07d9cece4e2408a7b2ac67171dc27bb55f31e50f5a40bc158b51ec106c95d8">
+      <prop type="x-ddtp-package">libgnustep-gui0.33</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>GNUstep GUI Library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>GNUstep GUI-bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="12d361ae4a2d8336412c0f5c856518e33b0e9a90e68fb1de5c401f491ef1ad8a">
+      <prop type="x-ddtp-package">anacrolix-dms</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-decoder-corrected-drafts-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Go UPnP DLNA Digital Media Server with basic video transcoding</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Digital medieserver för UPnP DLNA i Go med grundläggande videotranskodning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="be55c0e37195350ddcc12c660f4fc29abdbd5d273929792b5d385d7fc08038b3">
+      <prop type="x-ddtp-package">tmispell-voikko</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Ispell wrapper which uses Voikko for spell-checking</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ispell-kompatibelt gränssnitt som använder Voikko för stavningskontroll</seg>
+      </tuv>
+    </tu>
+    <tu tuid="57c1f7d4d6a8f40704134f72bae80a7ad2915fa43128efc734baf78cea423225">
+      <prop type="x-ddtp-package">libjs-modernizr</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>JavaScript library to detect HTML5 and CSS3 features in the user's browser</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>JavaScript-bibliotek för att upptäcka HTML5- och CSS3-funktioner i användarens webbläsare</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d1466d8decaf096528c633f132ae557426b1a02aa58e76563260812c13d028de">
+      <prop type="x-ddtp-package">liblsan0-ppc64-cross</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>LeakSanitizer -- a memory leak detector (runtime)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>LeakSanitizer – detektor för minnesläckor vid körning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5f289db0c794dabe3e3defd77fa5f23f4dda9f3499f722d2ae2a864ef2536f37">
+      <prop type="x-ddtp-package">mlterm-tools</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>MultiLingual TERMinal, additional tools</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Flerspråkig terminal – ytterligare verktyg</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e6e371d6c1daf68fb9622f8c12f26686eff4ca162d90cb9584c0849edb965d39">
+      <prop type="x-ddtp-package">libgraph-easy-perl</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Perl module to convert or render graphs (as ASCII, HTML, SVG or via Graphviz)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Perl-modul för att konvertera eller återge grafer (som ASCII, HTML, SVG eller via Graphviz)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4ca88461f5bb3ae1590f0e46c3142440f296904629aa98c6f23e341077f8a250">
+      <prop type="x-ddtp-package">libpath-finddev-perl</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Perl module to find a development source tree somewhere in an upper hierarchy</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Perl-modul för att hitta ett utvecklingskällkodsträd högre upp i kataloghierarkin</seg>
+      </tuv>
+    </tu>
+    <tu tuid="a662638cb580653357dc3eb454e2c26d7dafeada2768e98fabde96fcafa5e9ad">
+      <prop type="x-ddtp-package">python3-tidylib</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-decoder-corrected-drafts-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Python 3 wrapper for HTML Tidy (tidylib)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Python 3-gränssnitt till HTML Tidy (tidylib)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="049c76935e6eb6d77a495f5709999c18ce432f123c2cbd581139781bfe89d23a">
+      <prop type="x-ddtp-package">r-cran-cairo</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>R Graphics Device using Cairo Graphics Library for Creating High-Quality Output</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>R-grafikenhet som använder Cairo Graphics Library för högkvalitativa utdata</seg>
+      </tuv>
+    </tu>
+    <tu tuid="6984c6fc58754da87d5fe8cdeb70f200f4cebfc17c6428da0da9f3b5b3754291">
+      <prop type="x-ddtp-package">7kaa</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Seven Kingdoms: Ancient Adversaries - real-time strategy game</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Seven Kingdoms: Ancient Adversaries – ett realtidsstrategispel</seg>
+      </tuv>
+    </tu>
+    <tu tuid="161180412e594b207f9f5916dfdcb9e910f877a2a2c5af38ab31e39764831098">
+      <prop type="x-ddtp-package">r-cran-spdep</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-complex-corrections-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Spatial Dependence: Weighting Schemes, Statistics</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Rumsligt beroende: viktningsscheman och statistik</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b612adee0f47fff34633224be3dbbcfeb50e14798e3ae36e7f67ced0d6d3f6f2">
+      <prop type="x-ddtp-package">python3-changelog</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-decoder-corrected-drafts-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Sphinx extension to generate changelog files (Python 3)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Sphinx-tillägg för att generera ändringsloggsfiler (Python 3)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="48fe8cc068ce38ba875508a3c03913c9e068caebe3dc33b3476617164ad31abc">
+      <prop type="x-ddtp-package">librust-proc-macro2-dev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Substitute implementation of the compiler's `proc_macro` API to decouple token-based libraries from the procedural macro use case - Rust source code</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Alternativ implementation av kompilatorns `proc_macro`-API för att frikoppla tokenbaserade bibliotek från användning av procedurmakron – Rust-källkod</seg>
+      </tuv>
+    </tu>
+    <tu tuid="6d7e37e2721c492b45114efd4ead1521653088b3ab16df522fccf8d2085aaeba">
+      <prop type="x-ddtp-package">xorg</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>X.Org X Window System</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X Window-systemet X.Org </seg>
+      </tuv>
+    </tu>
+    <tu tuid="35d09083c0869ac6871e9056bb26f31016da4dcda62562efea0d04417f94cb86">
+      <prop type="x-ddtp-package">imv</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-imv-corrected-v2-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>X11/Wayland image viewer intended for use with tiling window managers</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bildvisare för X11/Wayland avsedd för kakelindelande fönsterhanterare</seg>
+      </tuv>
+    </tu>
+    <tu tuid="1f0c582ed028b76c76131829eed77804a935485998e86e625d8ac445bd38eda6">
+      <prop type="x-ddtp-package">libzint-dev</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>Zint development files</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utvecklingsfiler för Zint</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c7e38f7f4dede1498bc0abc7ba2c248afee21d59a453aa77339f9ecc77e2fa1d">
+      <prop type="x-ddtp-package">zint</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>command line utility to encode data in barcode symbols</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kommandoradsverktyg för att koda data i streckkodssymboler</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3ef6526d5b510e19ee52fb43900ea9654b5c069d2a4bd8cae57bc95f024e0335">
+      <prop type="x-ddtp-package">libcpan-common-index-perl</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>common library for searching CPAN modules, authors, and distributions</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Gemensamt bibliotek för sökning efter CPAN-moduler, författare och distributioner</seg>
+      </tuv>
+    </tu>
+    <tu tuid="66e8eca94b67b1516891f67d2bad58db871ce622f8504da31f7912fe75c3d8a0">
+      <prop type="x-ddtp-package">python-yarl-doc</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-decoder-corrected-drafts-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>documentation for the yarl Python library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Dokumentation för Python-biblioteket yarl</seg>
+      </tuv>
+    </tu>
+    <tu tuid="85ced8977a3db9913103d322128d1d441e34e65d5ad8761ca81cb6237532f5d2">
+      <prop type="x-ddtp-package">libzint2.15</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>library for encoding data in barcode symbols</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för kodning av data i streckkodssymboler</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d70b30607de260baaafada5780a05bc0d856cd9df73edf0f750dd9881b49bf0c">
+      <prop type="x-ddtp-package">proda</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v2-comparison.json, DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>multiple alignment of protein sequences</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Multipel sekvensalignering av proteinsekvenser</seg>
+      </tuv>
+    </tu>
+    <tu tuid="51563d8e5235e5103745b8004376dd047f1b3b762dca73fbc6fc162b8ed83291">
+      <prop type="x-ddtp-package">hmmer</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-exact-signed-reuse-corrections-002-v3-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>profile hidden Markov models for protein sequence analysis</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Dolda Markov-modeller baserade på profiler för proteinsekvensanalys</seg>
+      </tuv>
+    </tu>
+    <tu tuid="834712369b4ee5dc64aeebc4f752bc0f489b7da1c0fe96636b6c065189f00a08">
+      <prop type="x-ddtp-package">libfile-sharedir-projectdistdir-perl</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-corrected-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>simple set-and-forget use of a share directory in the project root</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Enkel användning av en delad katalog i projektroten utan löpande konfiguration</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9ca300ae25c7ce3e820a7f3875aba8cc975fae1f87ec71b8c44ab059eca41c7b">
+      <prop type="x-ddtp-package">tklib</prop>
+      <prop type="x-review-status">Local semantic comparison; approval and publication not asserted</prop>
+      <prop type="x-review-evidence">DDTP-081-tklib-correction-comparison.json</prop>
+      <tuv xml:lang="en">
+        <seg>standard Tk Library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Standardbiblioteket för Tk</seg>
+      </tuv>
+    </tu>
+  </body>
+</tmx>
