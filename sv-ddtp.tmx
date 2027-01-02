@@ -433,6 +433,31 @@
  på Debian-system. Paketet behövs för så gott som alla installationer.</seg>
       </tuv>
     </tu>
+    <tu tuid="9fc128bf9e68b181155a5fea7e83ac8b423dad220b155de6470ec93023431832">
+      <prop type="x-ddtp-package">ca-certificates</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> Contains the certificate authorities shipped with Mozilla's browser to allow
+ SSL-based applications to check for the authenticity of SSL connections.
+ .
+ Please note that Debian can neither confirm nor deny whether the
+ certificate authorities whose certificates are included in this package
+ have in any way been audited for trustworthiness or RFC 3647 compliance.
+ Full responsibility to assess them belongs to the local system
+ administrator.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Det här paketet innehåller certifikat från de certifikatutfärdare som ingår i
+  Mozillas webbläsare. SSL-baserade program kan använda dem för att kontrollera
+  att SSL-anslutningar är äkta.
+  .
+  Observera att Debian varken kan bekräfta eller förneka att
+  certifikatutfärdarna i paketet har granskats med avseende på tillförlitlighet
+  eller efterlevnad av RFC 3647. Det är den lokala systemadministratörens ansvar
+  att bedöma dem.</seg>
+      </tuv>
+    </tu>
     <tu tuid="0f25b6b572280b573bfa64e7f96b0c1165147f20268cd71516d45aa4be953e0a">
       <prop type="x-ddtp-package">libpam0g</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -1809,6 +1834,26 @@
   Det här paketet innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="2020cf5a611258c9c536f2093f005a36a7964e17fd516d2af1b25e64f028ce41">
+      <prop type="x-ddtp-package">libharfbuzz-subset0</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> HarfBuzz is an implementation of the OpenType Layout engine (aka layout
+ engine) and the script-specific logic (aka shaping engine).
+ .
+ This package contains the library for subsetting fonts. Subsetting reduces
+ codepoint coverage of font files and removes unnecessary data.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  HarfBuzz är en implementation av OpenType Layout-motorn (layoutmotorn) och den
+  skriftspecifika logiken (formningsmotorn).
+  .
+  Det här paketet innehåller biblioteket för att skapa delmängder av typsnitt.
+  Det minskar täckningen av kodpunkter i typsnittsfiler och tar bort onödiga
+  data.</seg>
+      </tuv>
+    </tu>
     <tu tuid="16814a24e3ad6c27fef2299381c058151a227ff0d52a1e1421d92eb774d1e61c">
       <prop type="x-ddtp-package">libharfbuzz0b</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -1875,6 +1920,54 @@
   behöver då bara begränsad kunskap om dessa detaljer och kan läsa
   GL-specifikationerna och skriva kod med vanliga funktionsnamn som
   glCompileShader().</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d57e2330f6fec9efa7fdbc2b63dc04d0ccb066917940644dfc4025c77b3716f3">
+      <prop type="x-ddtp-package">libsoup-3.0-0</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> It was originally part of a SOAP (Simple Object Access Protocol)
+ implementation called Soup, but the SOAP and non-SOAP parts have now been
+ split into separate packages.
+ .
+ libsoup uses the Glib main loop and is designed to work well with GTK+
+ applications.  This enables GNOME applications to access HTTP servers
+ on the network in a completely asynchronous fashion, very similar to
+ the GTK+ programming model (a synchronous operation mode is also
+ supported for those who want it).
+ .
+ Features:
+  * Both asynchronous (GMainLoop and callback-based) and synchronous APIs
+  * Automatically caches connections
+  * SSL Support using GnuTLS
+  * Proxy support, including authentication and SSL tunneling
+  * Client support for Digest, NTLM, and Basic authentication
+  * Server support for Digest and Basic authentication
+  * Basic client-side SOAP support
+ .
+ This package contains the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Det ingick ursprungligen i en SOAP-implementation (Simple Object Access
+  Protocol) kallad Soup, men SOAP-delarna och de övriga delarna har nu delats
+  upp i separata paket.
+  .
+  libsoup använder Glibs huvudslinga och är utformat för att fungera väl med
+  GTK+-program. Det gör att GNOME-program kan nå HTTP-servrar i nätverket helt
+  asynkront, på ett sätt som liknar GTK+:s programmeringsmodell. Ett synkront
+  läge stöds också för dem som vill ha det.
+  .
+  Funktioner:
+  * Både asynkrona (GMainLoop och återanrop) och synkrona API:er
+  * Automatisk cachning av anslutningar
+  * SSL-stöd med GnuTLS
+  * Proxystöd, inklusive autentisering och SSL-tunnling
+  * Klientstöd för Digest-, NTLM- och Basic-autentisering
+  * Serverstöd för Digest- och Basic-autentisering
+  * Grundläggande SOAP-stöd på klientsidan
+  .
+  Det här paketet innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
     <tu tuid="27bde698a086c526da099714ec634556081b65a919382cd29a9604560f0aada3">
@@ -2593,6 +2686,41 @@
   * inga begränsningar för INTEGER- och ENUMERATED-värden
  .
  Detta paket innehåller körtidsbiblioteken.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="09bd8f4e93e6ab2b380da9f9acaffa283afedf6c4182aec52ffae5befad0c5bb">
+      <prop type="x-ddtp-package">libbytesize1</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> Many projects need to work with sizes in bytes (be it sizes of storage
+ space, memory, ...) and all of them need to deal with the same issues
+ like:
+ .
+  * How to get a human-readable string for the given size?
+  * How to store the given size so that no significant information is lost?
+  * How to handle sizes bigger than MAXUINT64?
+  * How to interpret sizes entered by users according to their locale and
+    typing conventions?
+  * How to deal with the decimal/binary units (MB vs. MiB) ambiguity?
+ .
+ This library aims to be as much generally usable as possible, small, fast and
+ be easily interfaced from other languages.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Många projekt behöver arbeta med storlekar i byte (vare sig det gäller
+  lagringsutrymme, minne osv.) och alla behöver hantera samma problem, såsom:
+  .
+  * Hur får man en läsbar sträng för den angivna storleken?
+  * Hur lagrar man storleken utan att förlora någon betydelsefull information?
+  * Hur hanterar man storlekar större än MAXUINT64?
+  * Hur tolkar man storlekar som användarna anger enligt sina lokala
+    inställningar och skrivkonventioner?
+  * Hur hanterar man tvetydigheten mellan decimala och binära enheter (MB
+    respektive MiB)?
+  .
+  Biblioteket är tänkt att vara så allmänt användbart som möjligt, litet, snabbt
+  och lätt att använda från andra språk.</seg>
       </tuv>
     </tu>
     <tu tuid="1e3d4f92aa0da93d77b93bfe0d2b318733c6cefc77f41605576f96a948ea362d">
@@ -4205,6 +4333,71 @@
   ebtables-nft, ebtables-nft-save, ebtables-nft-restore (nft-baserad version)</seg>
       </tuv>
     </tu>
+    <tu tuid="8830c6165f82548d11ca3de576b67e6a423f11a690e1292e37080dbbb41802ed">
+      <prop type="x-ddtp-package">libblockdev-mdraid3</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> The libblockdev library plugin (and at the same time a standalone library)
+ providing the functionality related to MD RAID.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Insticksmodulen för biblioteket libblockdev är samtidigt ett fristående
+  bibliotek och tillhandahåller funktioner för MD RAID.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="591cacb8f8848bc20dbe597f5888d422a4e756afe97e53652e0f722b9c41c487">
+      <prop type="x-ddtp-package">libblockdev-nvme3</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> The libblockdev library plugin (and at the same time a standalone library)
+ providing the functionality related to NVMe.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Insticksmodulen för biblioteket libblockdev är samtidigt ett fristående
+  bibliotek och tillhandahåller funktioner för NVMe.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="813e83eec46a8947d070d0f32c16b40cfd5e334a439b98cb5c1247638c2c3803">
+      <prop type="x-ddtp-package">libblockdev-crypto3</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> The libblockdev library plugin (and at the same time a standalone library)
+ providing the functionality related to encrypted devices (LUKS).</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Insticksmodulen för biblioteket libblockdev är samtidigt ett fristående
+  bibliotek och tillhandahåller funktioner för krypterade enheter (LUKS).</seg>
+      </tuv>
+    </tu>
+    <tu tuid="9dac56e05835581c4b088c4a4afaed46116d84a8f279e0ac849653c76fea8679">
+      <prop type="x-ddtp-package">libblockdev-loop3</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> The libblockdev library plugin (and at the same time a standalone library)
+ providing the functionality related to loop devices.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Insticksmodulen för biblioteket libblockdev är samtidigt ett fristående
+  bibliotek och tillhandahåller funktioner för loopenheter.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="498526b176044a19ef65518974413fc1bb0f4e812b0d1b63421a61637a150ded">
+      <prop type="x-ddtp-package">libblockdev-fs3</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> The libblockdev library plugin (and at the same time a standalone library)
+ providing the functionality related to operations with file systems.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Insticksmodulen för biblioteket libblockdev är samtidigt ett fristående
+  bibliotek och tillhandahåller funktioner för åtgärder med filsystem.</seg>
+      </tuv>
+    </tu>
     <tu tuid="b1aba3595e6548efa7d58bb96fe546f671938a136e43548f1b7e5294785fd632">
       <prop type="x-ddtp-package">libelf1t64</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -4488,6 +4681,25 @@
   .
   Det här paketet innehåller körningsbiblioteket som behövs för att köra program
   som använder librsvg.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="4919b46a4cb8f44b619b0a213437d0c3a312255058736e08a3fc219cc18f1ccd">
+      <prop type="x-ddtp-package">librsvg2-common</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> The rsvg library is an efficient renderer for Scalable Vector Graphics
+ (SVG) pictures.
+ .
+ This package includes the gdk-pixbuf loader allowing
+ to load SVG images transparently inside GTK+ applications.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Biblioteket rsvg är en effektiv renderare för bilder i Scalable Vector
+  Graphics (SVG).
+  .
+  Det här paketet innehåller gdk-pixbuf-laddaren som gör att SVG-bilder kan
+  läsas in transparent i GTK+-program.</seg>
       </tuv>
     </tu>
     <tu tuid="7d41f501c13efa584299381da6837494474339dfb49823fe38457dff0bbb985e">
@@ -5682,6 +5894,17 @@
   bzip (.bz).</seg>
       </tuv>
     </tu>
+    <tu tuid="52b2eafde4e1d5adb89eb957cc4a91c2eb2020b9d574ed765499f98fb2b666e3">
+      <prop type="x-ddtp-package">libbytesize-common</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains localization files used by libbytesize.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Detta paket innehåller lokaliseringsfiler som används av libbytesize.</seg>
+      </tuv>
+    </tu>
     <tu tuid="66ac2294ec040ce6a5ad4a25d0c89722c50ee9c3a57b0e8cba59a1c7f36e9c60">
       <prop type="x-ddtp-package">psmisc</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -6479,6 +6702,19 @@
   * tzselect, zdump, zic: väljer, visar och kompilerar tidszoner</seg>
       </tuv>
     </tu>
+    <tu tuid="c34d6054635be236c2c27789931cce8192db44c40324e2e8dbad7699f1c88ded">
+      <prop type="x-ddtp-package">glib-networking</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains various network related extensions for the GIO
+ library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Det här paketet innehåller olika nätverksrelaterade tillägg till
+  GIO-biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="894b2f19f3871a49820b4f4132b35edf9a54868a6e55d0dd09931173286e694f">
       <prop type="x-ddtp-package">sgml-base</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -6888,6 +7124,17 @@
       <tuv xml:lang="sv">
         <seg>  Paketet innehåller de delade bibliotek som behövs för att köra program som
   använder datrie-biblioteket. Det installeras vanligtvis automatiskt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="59c668439f79123f677daa35d88b7b0b3148ff19a8317af62eb61e57dd268c58">
+      <prop type="x-ddtp-package">xserver-xorg-input-wacom</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> This package provides the X.Org driver for Wacom tablet devices.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Detta paket innehåller X.Org-drivrutinen för ritplattor från Wacom.</seg>
       </tuv>
     </tu>
     <tu tuid="da6917be0a84a5d80390ce703dd18f71789bae2807309305ef003b0e96c6bafc">
@@ -7753,6 +8000,29 @@
   .
   Det här paketet innehåller datafilerna och översättningarna som används av
   alla gvfs-komponenter.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="26328353c1f5bd82102ccbf27f0dbac2ecc845df36c81259e814d7f0d0023fc0">
+      <prop type="x-ddtp-package">ipp-usb</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> ipp-usb is a userland driver for USB devices (printers, scanners, MFC),
+ supporting the IPP over USB protocol. It enables these USB devices to
+ be seen as regular network printers.
+ .
+ It is designed to be a replacement of ippusbxd daemon, previously
+ used for this purpose. It has a greatly rethought architecture, in
+ comparison with ippusbxd, and fixes all of its major flaws and issues.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  ipp-usb är en drivrutin i användarutrymmet för USB-enheter (skrivare, skannrar
+  och multifunktionsenheter, MFC) som stöder protokollet IPP över USB. Den gör
+  att dessa USB-enheter kan visas som vanliga nätverksskrivare.
+  .
+  Den är avsedd att ersätta demonen ippusbxd, som tidigare användes för detta
+  ändamål. Jämfört med ippusbxd har den en genomgripande omarbetad arkitektur
+  och åtgärdar alla dess större brister och problem.</seg>
       </tuv>
     </tu>
     <tu tuid="3e44793951f17d7378f4377b239b5d0a04ebc5c018d66dee0486c55dfbad1113">
@@ -8710,6 +8980,25 @@
   Det här paketet tillhandahåller det delade biblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="2c3c59bc14f97c91cd7da32504ae1d040f183997d6c64995bce61c980f908864">
+      <prop type="x-ddtp-package">libmpg123-0t64</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> mpg123 is a real time MPEG 1.0/2.0/2.5 audio player/decoder for layers
+ 1, 2 and 3 (MPEG 1.0 layer 3 also known as MP3).
+ .
+ This package contains the C libraries needed to run executables that use
+ the mpg123 library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  mpg123 är en ljudspelare och avkodare i realtid för MPEG 1.0/2.0/2.5, lager 1,
+  2 och 3 (MPEG 1.0 lager 3 är även känt som MP3).
+  .
+  Det här paketet innehåller de C-bibliotek som behövs för att köra program som
+  använder mpg123-biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="94561bb65e34836d858f4d3230b182abd577dd32b1ac500d14be5126a1ba3b46">
       <prop type="x-ddtp-package">libnpth0t64</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -8769,6 +9058,25 @@
   anslutningar med låg latens som är säkra och tillförlitliga.
   .
   Det här paketet innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="fe81136b06ebf9d7428e430e6db6fe4b330d6c5f53c9181a8ea263786e615d0f">
+      <prop type="x-ddtp-package">libnss-mdns</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> nss-mdns is a plugin for the GNU Name Service Switch (NSS) functionality
+ of the GNU C Library (glibc) providing host name resolution via Multicast
+ DNS (using Zeroconf, aka Apple Bonjour / Apple Rendezvous ), effectively
+ allowing name resolution by common Unix/Linux programs in the ad-hoc mDNS
+ domain .local.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  nss-mdns är ett insticksprogram för funktionaliteten Name Service Switch (NSS)
+  i GNU C-biblioteket (glibc). Det tillhandahåller värdnamnsupplösning via
+  Multicast DNS med hjälp av Zeroconf, även känt som Apple Bonjour eller Apple
+  Rendezvous. Därmed kan vanliga Unix/Linux-program slå upp namn i den ad
+  hoc-baserade mDNS-domänen .local.</seg>
       </tuv>
     </tu>
     <tu tuid="5987141d0f724785dbeb1448608788c203521dc6611c6029f5302e1e1f325943">
@@ -9012,6 +9320,28 @@
   exempel att försätta systemet i viloläge, begränsas med PolicyKit.
   .
   Det här paketet innehåller det delade bibliotek som program kan använda.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c896c0ce3c750bf7c1771e8d54c0e95ff9b9a6258f7eda3ebd5b9ef51a0205bd">
+      <prop type="x-ddtp-package">usbmuxd</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg> usbmuxd, the USB multiplexor daemon, is in charge of coordinating
+ access to iPhone and iPod Touch services over USB. Synchronization and
+ management applications for the iPhone and iPod Touch need this daemon
+ to communicate with such devices concurrently.
+ .
+ This package includes udev rules to start the daemon when a supported
+ device is plugged in, and stop it when all devices are removed.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  usbmuxd, USB-multiplexordemonen, samordnar åtkomsten till tjänster på iPhone
+  och iPod Touch via USB. Program för synkronisering och hantering av iPhone och
+  iPod Touch behöver demonen för att kommunicera med sådana enheter samtidigt.
+  .
+  Detta paket innehåller udev-regler som startar demonen när en enhet som stöds
+  ansluts och stoppar den när alla enheter har kopplats bort.</seg>
       </tuv>
     </tu>
     <tu tuid="b5624612e0a890d3c1af972322de521a1d67fc2f08c813b0355e55d855e7e18c">
@@ -9357,6 +9687,17 @@
         <seg>C-bibliotek för kodning, avkodning och hantering av JSON-data</seg>
       </tuv>
     </tu>
+    <tu tuid="c3b80feb28a47edcd7c14675d7d64007e2fbb1481d8bb5cfd51efbd2bcbc52c5">
+      <prop type="x-ddtp-package">ca-certificates</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Common CA certificates</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Vanliga CA-certifikat</seg>
+      </tuv>
+    </tu>
     <tu tuid="7fdb6435d4ee8d36ad1ab998370a3445ff0f43051b1fd7fdb4beb8a81eaa0233">
       <prop type="x-ddtp-package">libcups2t64</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -9423,6 +9764,17 @@
         <seg>plattformsoberoende bibliotek för ljudutmatning</seg>
       </tuv>
     </tu>
+    <tu tuid="6efdebffb3dc411a19f0c73da44224f463059a51236b8cb3ec66b01f2fd83a17">
+      <prop type="x-ddtp-package">libblockdev-crypto3</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Crypto plugin for libblockdev</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Insticksmodul för kryptering för libblockdev</seg>
+      </tuv>
+    </tu>
     <tu tuid="39d088527debefb9d7783524f8eabb49dc2e0697d848f5bc332d8ec4b13c7b38">
       <prop type="x-ddtp-package">libsasl2-2</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -9465,6 +9817,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>D-Bus-tjänst för åtkomst till och hantering av lagringsenheter</seg>
+      </tuv>
+    </tu>
+    <tu tuid="8fe6bc1ba7e32111b3feacf2c335711257d51da2dc55d8b7394104812a49383e">
+      <prop type="x-ddtp-package">ipp-usb</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Daemon for IPP over USB printer support</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Demon för stöd för IPP över USB för skrivare</seg>
       </tuv>
     </tu>
     <tu tuid="e1bae862fb120c109d5f7cd4968b3f50a030c06caecc73f1b62a44462d0aa869">
@@ -10138,6 +10501,17 @@
         <seg>Avkodare och kodare för HEIF och AVIF (delat bibliotek)</seg>
       </tuv>
     </tu>
+    <tu tuid="5f75b99511088ecee623e35b6111d43e03ed9e72a81ffcef9ffd2504b0fee19c">
+      <prop type="x-ddtp-package">libsoup-3.0-0</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>HTTP library implementation in C -- Shared library</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>HTTP-bibliotek implementerat i C – delat bibliotek</seg>
+      </tuv>
+    </tu>
     <tu tuid="7cbdc34f1e6f6b9211f28ca839b45c7353cdf4780869f16e5b09edd2d4d31d63">
       <prop type="x-ddtp-package">libnghttp3-9</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -10490,6 +10864,17 @@
         <seg>Loggroteringsverktyg</seg>
       </tuv>
     </tu>
+    <tu tuid="44e107dfd87ccb3e9ad684433f9fcebe7039600dc7f017e39fbff616ea07ece6">
+      <prop type="x-ddtp-package">libblockdev-loop3</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>Loop device plugin for libblockdev</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Insticksmodul för loopenheter för libblockdev</seg>
+      </tuv>
+    </tu>
     <tu tuid="c1182e6e7b070cee9c0cb520d16beda72cc1622ce4c12ef2b979a5922ae7564c">
       <prop type="x-ddtp-package">libwebpmux3</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -10510,6 +10895,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Förlustkomprimering av digitala fotografier (delat bibliotek)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="62ca102b5f574bed683d917065389c3d70c89962649ed3ad2d0244ab7b85693b">
+      <prop type="x-ddtp-package">libblockdev-mdraid3</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>MD RAID plugin for libblockdev</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>MD RAID-modul för libblockdev</seg>
       </tuv>
     </tu>
     <tu tuid="1c937fc39c975ec0c1628d724020a256951dd9e90f65d983ce5853bd9ae12fc1">
@@ -10567,6 +10963,17 @@
         <seg>Bibliotek för MP3-kodning</seg>
       </tuv>
     </tu>
+    <tu tuid="5c669ce6217d9ed6a0dbc9a914a54ecfa54b48ee5030f5df2f693cb7df53a763">
+      <prop type="x-ddtp-package">libmpg123-0t64</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>MPEG layer 1/2/3 audio decoder (shared library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Ljudavkodare för MPEG lager 1/2/3 (delat bibliotek)</seg>
+      </tuv>
+    </tu>
     <tu tuid="c2a3d2d682d9fe369c6f6909b1bba85b3883d76c2130273d8ca9cace4b2bc32c">
       <prop type="x-ddtp-package">libtasn1-6</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -10609,6 +11016,28 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek för aritmetik med godtycklig precision</seg>
+      </tuv>
+    </tu>
+    <tu tuid="408ebace5d64151b6a1a659b3bc71db352ac614aca39a137c9fd58529870103c">
+      <prop type="x-ddtp-package">libnss-mdns</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>NSS module for Multicast DNS name resolution</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>NSS-modul för namnupplösning med Multicast DNS</seg>
+      </tuv>
+    </tu>
+    <tu tuid="00af842daad1f7d6637ecac7c06a664fd25d6e25788fc1edf1dfe0d986e44f47">
+      <prop type="x-ddtp-package">libblockdev-nvme3</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>NVMe plugin for libblockdev</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>NVMe-modul för libblockdev</seg>
       </tuv>
     </tu>
     <tu tuid="b3c03499526a8eadc55986322046a2f7b58b5e1a4b193ebfb2ab74b23d2644b5">
@@ -10752,6 +11181,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Textformningsmotor för OpenType (delat bibliotek)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3a08d9d3e01ca32c1862c811b97deb0f4af91d9b975db78d40ef32bc0c4bfdee">
+      <prop type="x-ddtp-package">libharfbuzz-subset0</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>OpenType text shaping engine (subset library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Typsnittsbibliotek för OpenType-textformning (delmängdsbibliotek)</seg>
       </tuv>
     </tu>
     <tu tuid="827eb8f0a83dc5bd29f5034813dab3912079aba171f3962cbfddcfccbf797070">
@@ -10972,6 +11412,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Programmeringsbiblioteket S-Lang (körningsversion)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2d36f2e63e1c38bbce7f2a3e841b5a586b8ed1b722376cdcefbde325b5508bc4">
+      <prop type="x-ddtp-package">librsvg2-common</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>SAX-based renderer library for SVG files (extra runtime)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>SAX-baserat renderingsbibliotek för SVG-filer (extra körningsstöd)</seg>
       </tuv>
     </tu>
     <tu tuid="1a5b2357401e41dea5b6198538dc4ed252eb1ca68451a3e1c4081b948912a5f4">
@@ -11203,6 +11654,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Trivial Database – delat bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="7717bc4dcedecf11b7a6e525ed6ef6030160d4f45987eccbae3f60e728b26a98">
+      <prop type="x-ddtp-package">usbmuxd</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>USB multiplexor daemon for iPhone and iPod Touch devices</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>USB-multiplexordemon för iPhone och iPod Touch</seg>
       </tuv>
     </tu>
     <tu tuid="fca92b5dd7ab168391aa342f921363b644dab011698fdee6e0e01574fcad2f77">
@@ -11610,6 +12072,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>stödbibliotek för X.509 och CMS</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ec17b9b689a6bf5bc2800a539c6e1dcd2d1d5403a6673804c6958e7691565e27">
+      <prop type="x-ddtp-package">xserver-xorg-input-wacom</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>X.Org X server -- Wacom input driver</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X.Org X-server -- inmatningsdrivrutin för Wacom</seg>
       </tuv>
     </tu>
     <tu tuid="27d85c25524adb320e90fc3a66b87c8d8551382050b3597c8f49c9b8342dbdbc">
@@ -12228,6 +12701,17 @@
         <seg>fdisk-bibliotek för partitionering</seg>
       </tuv>
     </tu>
+    <tu tuid="936373871aacc829cd8d9162c01c2a5fc7654c1e571fc4f7330c24eff8bb27a7">
+      <prop type="x-ddtp-package">libblockdev-fs3</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>file system plugin for libblockdev</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Filsystemsmodul för libblockdev</seg>
+      </tuv>
+    </tu>
     <tu tuid="e34dffc7e84ca0f21c4e15205609cb1e45f0f26c07c77fdf7173fc8859628460">
       <prop type="x-ddtp-package">polkitd</prop>
       <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
@@ -12490,6 +12974,28 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek för PipeWires Simple Plugin API – moduler</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ec987048de1818c28c6a76f89555a512bc5857053dd4f7b99eb212e7e03d3d7c">
+      <prop type="x-ddtp-package">libbytesize1</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>library for common operations with sizes in bytes</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för vanliga operationer med storlekar i byte</seg>
+      </tuv>
+    </tu>
+    <tu tuid="bc08a5a851e01d700eb62287c67cd4cecfefcc94baa5aa139104b5511b5650b8">
+      <prop type="x-ddtp-package">libbytesize-common</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>library for common operations with sizes in bytes - translations</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för vanliga operationer med storlekar i byte - översättningar</seg>
       </tuv>
     </tu>
     <tu tuid="eb701cfd4c3d33bd7257d7ab6eb0ebc09bf02322965922bf70ce207562da23c0">
@@ -12765,6 +13271,17 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg>Ramverk för nätverkshantering (demon och användarverktyg)</seg>
+      </tuv>
+    </tu>
+    <tu tuid="c1bcf47246df95b8bc2687c3134f3fcb1de416c4780c2037a35ae1320f2da8ea">
+      <prop type="x-ddtp-package">glib-networking</prop>
+      <prop type="x-ddtp-release-sha256">3305436cdcfbc3149affcc1c3712a06357c11a88790335e4e0fe9529539a6874</prop>
+      <prop type="x-review-status">local-model-equivalent; signed-source; five-tool-checked</prop>
+      <tuv xml:lang="en">
+        <seg>network-related giomodules for GLib</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>nätverksrelaterade GIO-moduler för GLib</seg>
       </tuv>
     </tu>
     <tu tuid="d5cbb50e138656e5a0e64b4bca15a2c1c6cca76c2e680042a1272ca6b36c24ba">
