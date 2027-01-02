@@ -42,6 +42,32 @@
  typsättning med Omega eller med CJK för LaTeX (cjk-latex).</seg>
       </tuv>
     </tu>
+    <tu tuid="0874bc36af4b5c198f414c0f81758d890261d92230e917b0a277eeb6e160712e">
+      <prop type="x-ddtp-package">ruby-ed25519</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> A Ruby binding to the Ed25519 elliptic curve public-key signature system
+ described in RFC 8032.
+ .
+ Ed25519 is a modern implementation of a Schnorr signature system using
+ elliptic curve groups.
+ .
+ Ed25519 provides a 128-bit security level, that is to say, all known attacks
+ take at least 2^128 operations, providing the same security level as AES-128,
+ NIST P-256, and RSA-3072.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En Ruby-bindning till systemet för digitala signaturer med publik nyckel
+ baserat på elliptiska kurvor, Ed25519, som beskrivs i RFC 8032.
+ .
+ Ed25519 är en modern implementation av ett Schnorr-signatursystem som använder
+ elliptiska kurvgrupper.
+ .
+ Ed25519 ger en säkerhetsnivå på 128 bitar, vilket innebär att alla kända
+ angrepp kräver minst 2^128 operationer och ger samma säkerhetsnivå som
+ AES-128, NIST P-256 och RSA-3072.</seg>
+      </tuv>
+    </tu>
     <tu tuid="0b01f028dc17e52e53cdae4892056b88d31e77f7faccdbdcdc022d7e6edaca66">
       <prop type="x-ddtp-package">r-cran-purrr</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -50,6 +76,35 @@
       </tuv>
       <tuv xml:lang="sv">
         <seg> En komplett och enhetlig verktygslåda för funktionell programmering i R.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d31d3d82bb4198ee87e99e016173c0d3c49351acb99f580d9421b35c566ca032">
+      <prop type="x-ddtp-package">r-cran-dbscan</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> A fast reimplementation of several density-based algorithms of the DBSCAN
+ family. Includes the clustering algorithms DBSCAN (density-based spatial
+ clustering of applications with noise) and HDBSCAN (hierarchical DBSCAN),
+ the ordering algorithm OPTICS (ordering points to identify the clustering
+ structure), shared nearest neighbor clustering, and the outlier detection
+ algorithms LOF (local outlier factor) and GLOSH (global-local outlier score
+ from hierarchies). The implementations use the kd-tree data structure
+ (from library ANN) for faster k-nearest neighbor search. An R interface
+ to fast kNN and fixed-radius NN search is also provided. Hahsler, Piekenbrock
+ and Doran (2019) &lt;doi:10.18637/jss.v091.i01&gt;.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> En snabb återimplementering av flera täthetsbaserade algoritmer i
+ DBSCAN-familjen. Den omfattar klustringsalgoritmerna DBSCAN (täthetsbaserad
+ rumslig klustring av tillämpningar med brus) och HDBSCAN (hierarkisk DBSCAN),
+ ordningsalgoritmen OPTICS (som ordnar punkter för att identifiera
+ klustringsstrukturen), klustring med delade närmaste grannar och
+ avvikelsedetektorerna LOF (lokal avvikelsefaktor) och GLOSH (global-lokal
+ avvikelsepoäng från hierarkier). Implementationerna använder datastrukturen
+ kd-träd från biblioteket ANN för snabbare sökning efter de k närmaste
+ grannarna. Ett R-gränssnitt för snabb kNN-sökning och NN-sökning med fast
+ radie tillhandahålls också. Hahsler, Piekenbrock och Doran (2019)
+ &lt;doi:10.18637/jss.v091.i01&gt;.</seg>
       </tuv>
     </tu>
     <tu tuid="f5f6476f378f9404b8549fe7f5bdbbdae5fe4c20414e004ca111a22a03ab6e51">
@@ -211,6 +266,24 @@
     en viss följd av steg som kan ”uppgradera” en databas till en ny version
     och valfritt ”nedgradera” den genom att utföra samma steg i omvänd ordning.
   * Låter skripten köras i en viss ordningsföljd.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ec039b5c379631e740e51e38e34467ff8005910f5ed2af263f2e394f12f8cea8">
+      <prop type="x-ddtp-package">r-cran-squarem</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Algorithms for accelerating the convergence of slow, monotone sequences
+ from smooth, contraction mappings such as the EM algorithm.
+ It can be used to accelerate any smooth, linearly convergent scheme.
+ A tutorial-style introduction is available in vignette("SQUAREM"). See also:
+ Varadhan &amp; Roland (2008) &lt;doi:10.18637/jss.v092.i07&gt;.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Algoritmer för att accelerera konvergensen hos långsamma, monotona följder
+ från släta kontraherande avbildningar såsom EM-algoritmen. Det kan användas
+ för att accelerera alla släta, linjärt konvergenta scheman. En handledning
+ finns i vignette("SQUAREM"). Se även Varadhan och Roland (2008)
+ &lt;doi:10.18637/jss.v092.i07&gt;.</seg>
       </tuv>
     </tu>
     <tu tuid="499e926a354a6b7ffdc14d6dfd62ba44f85bb642a4a8c645fb8c9ba4760585af">
@@ -1023,6 +1096,20 @@
  .
  Detta paket innehåller de delade biblioteken och bör bara installeras om andra
  paket är beroende av dem.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="3d534a6b4c6b02dbb1ea5e62ff0d761326122b72bbb4c017ad2ba2654e7a93f8">
+      <prop type="x-ddtp-package">r-cran-vipor</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Generate a violin point plot, a combination of a violin/histogram
+ plot and a scatter plot by offsetting points within a category based on their
+ density using quasirandom noise.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Skapa ett violinpunktdiagram, en kombination av ett violin- eller
+ histogramdiagram och ett spridningsdiagram, genom att förskjuta punkter inom
+ en kategori efter deras densitet med hjälp av kvasislumpmässigt brus.</seg>
       </tuv>
     </tu>
     <tu tuid="443de398e549fc6ea2a3155bb535c048f7407eaf25331c61332213e94a5aaafa">
@@ -3716,6 +3803,23 @@
  Detta paket innehåller Qt 6-biblioteket Core5Compat.</seg>
       </tuv>
     </tu>
+    <tu tuid="21f294ae1c43c389a3da09cb251bada45e1e85e499a7e32be17277b03aaac435">
+      <prop type="x-ddtp-package">qml6-module-qtgraphs</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Qt 6 Graphs QML module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Qt är ett plattformsoberoende C++-ramverk för programutveckling. Qt:s främsta
+ egenskap är dess rika uppsättning grafiska komponenter som tillhandahåller
+ standardfunktioner för grafiska gränssnitt.
+ .
+ Detta paket innehåller Qt 6 Graphs QML-modulen.</seg>
+      </tuv>
+    </tu>
     <tu tuid="db5bc04fdaa3eb3bcadbcbe2121aeee6bed3eb0c5ae5c023aa3da7e59d158bfe">
       <prop type="x-ddtp-package">qml6-module-qt5compat-graphicaleffects</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -3965,6 +4069,24 @@
  6 Declarative.</seg>
       </tuv>
     </tu>
+    <tu tuid="8dd1fdb079d8d21628a61bc63ddabce8cabbd3ed6ae9b0ca7af1747e8108e031">
+      <prop type="x-ddtp-package">qt6-tools-dev</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the header development files used for building Qt 6
+ applications.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Qt är ett plattformsoberoende C++-ramverk för programutveckling. Qt:s främsta
+ egenskap är dess rika uppsättning grafiska komponenter som tillhandahåller
+ standardfunktioner för grafiska gränssnitt.
+ .
+ Detta paket innehåller headerfiler för att bygga Qt 6-program.</seg>
+      </tuv>
+    </tu>
     <tu tuid="6d095c04fd78f42895751128d06d14665065984c52af3965aa3eda269371ec08">
       <prop type="x-ddtp-package">libqt6serialport6</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -4033,6 +4155,35 @@
  standardfunktioner för grafiska gränssnitt.
  .
  Paketet tillhandahåller olika dialogrutor som kan användas i Qt Quick.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e8065ec3c59df32cb95382e8a5b8b81b44c8caa3663e3b64187d48dbce8118e6">
+      <prop type="x-ddtp-package">r-cran-cairo</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> R graphics device using cairographics library that can be used to create
+ high-quality vector (PDF, PostScript and SVG) and bitmap output
+ (PNG,JPEG,TIFF), and high-quality rendering in displays (X11 and Win32).
+ Since it uses the same back-end for all output, copying across formats
+ is WYSIWYG. Files are created without the dependence on X11 or other external
+ programs. This device supports alpha channel (semi-transparent drawing)
+ and resulting images can contain transparent and semi-transparent regions.
+ It is ideal for use in server environments (file output) and as a replacement
+ for other devices that don't have Cairo's capabilities such as alpha support
+ or anti-aliasing. Backends are modular such that any subset of backends
+ is supported.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> R-grafikenheten använder biblioteket cairographics för att skapa
+ högkvalitativa vektorutdata (PDF, PostScript och SVG) och bitmappsutdata (PNG,
+ JPEG, TIFF) samt högkvalitativ rendering på skärmar (X11 och Win32). Eftersom
+ samma bakände används för alla utdata är kopiering mellan format WYSIWYG.
+ Filer skapas utan beroende av X11 eller andra externa program. Enheten stöder
+ alfakanaler (alpha) (halvtransparent ritning), och de resulterande bilderna kan
+ innehålla transparenta och halvtransparenta områden. Den passar för
+ servermiljöer (filutmatning) och som ersättning för andra enheter som saknar
+ Cairos funktioner, såsom alfastöd eller kantutjämning. Bakändarna är modulära,
+ så att valfri delmängd av dem stöds.</seg>
       </tuv>
     </tu>
     <tu tuid="612081939468dec1b50f96144e2e5fe5b4c99e581cd8e9a728e1dab33dffdf50">
@@ -6011,6 +6162,26 @@
    widgetv: en widgetvalidator.</seg>
       </tuv>
     </tu>
+    <tu tuid="5a2fe8571fece220786669d21ef3e38aa5206d8803ee5af4ef9c47f08f23240c">
+      <prop type="x-ddtp-package">python3-truststore</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> Truststore is a library which exposes native system certificate stores (ie
+ "trust stores") through an `ssl.SSLContext`-like API. This means that Python
+ applications no longer need to rely on certifi as a root certificate store.
+ .
+ Long-term the hope is to make truststore the default way to verify HTTPS
+ certificates in pip and to add this functionality into Python itself.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Truststore exponerar systemets egna certifikatlager (”trust stores”) genom ett
+ API som liknar ssl.SSLContext. Python-program behöver därmed inte längre
+ förlita sig på certifi som rotcertifikatlager.
+ .
+ På sikt hoppas man kunna göra truststore till standardmetod för att verifiera
+ HTTPS-certifikat i pip och lägga till funktionaliteten i Python självt.</seg>
+      </tuv>
+    </tu>
     <tu tuid="ea40f8e3a02a9903d6bd206040cb356e9fdb0d375d0248ab3073c5d32a8ccf60">
       <prop type="x-ddtp-package">libx32ubsan1</prop>
       <prop type="x-review-status">local_model_separate_source_comparisons; publication-not-asserted</prop>
@@ -7046,6 +7217,24 @@
         <seg> wmenu är en effektiv dynamisk meny för Sway och wlroots-baserade kompositorer.
  Det tillhandahåller en Wayland-baserad ersättning för dmenu som behåller dess
  utseende och känsla.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="cc546a11be90cb53daa115987a0cce3179144c6013fd454587ef5a28892b495f">
+      <prop type="x-ddtp-package">xcape</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> xcape allows you to use a modifier key as another key when pressed and
+ released on its own.  Note that it is slightly slower than pressing the
+ original key, because the pressed event does not occur until the key is
+ released.  The default behaviour is to generate the Escape key when Left
+ Control is pressed and released on its own.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> xcape låter dig använda en modifierartangent som en annan tangent när den
+ trycks ned och släpps ensam. Det går något långsammare än att trycka på den
+ ursprungliga tangenten, eftersom nedtryckningshändelsen inte inträffar förrän
+ tangenten släpps. Som standard genereras ett tryck på Escape när vänster
+ Control trycks ned och släpps ensam.</seg>
       </tuv>
     </tu>
     <tu tuid="ce3e0b0a92eca34d89135e61e4e9c70dad29f02cb4800df6261d0c1ec145b696">
@@ -48088,6 +48277,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
         <seg>Konfigurationsverktyg för Logitech-möss och tangentbord</seg>
       </tuv>
     </tu>
+    <tu tuid="451b7b59f28ce5de1eceed629532d270743d8838dc70fd712477a8bd979de205">
+      <prop type="x-ddtp-package">xcape</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Configure modifier keys to act as other keys when pressed and released</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Låt modifierartangenter fungera som andra tangenter när de trycks ned och släpps</seg>
+      </tuv>
+    </tu>
     <tu tuid="165a78445124b62c24cda6ff339de31626e7ee3a29d31a9c334874c4c1ac0e10">
       <prop type="x-ddtp-package">mate-tweak</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -56948,6 +57147,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
  Gompertz, Skellam, slash, triangulär, trunkerad binomial, trunkerad normal,
  trunkerad Poisson, Tukey lambda, Wald, nollinflaterad binomial, nollinflaterad
  negativ binomial och nollinflaterad Poisson.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="090c9b56f7b7e081ad647884254ab1e5d27220dd98a8d3f55b3601c84dc1e029">
+      <prop type="x-ddtp-package">r-cran-dbscan</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Density-Based Spatial Clustering of Applications with Noise (DBSCAN) and Related Algorithms</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Täthetsbaserad rumslig klustring med brus (DBSCAN) och relaterade algoritmer</seg>
       </tuv>
     </tu>
     <tu tuid="51e91d4a8afc956744cbafa686566161c7f5a5199fb4cd9f1e215590fd632a69">
@@ -88788,6 +88997,16 @@ Detta paket innehåller insticksmodulerna för Audacious.
       </tuv>
       <tuv xml:lang="sv">
         <seg>GNU R-permutationer av multisets i Cool-Lex-ordning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f9bcb14499c0ba647af3d618ec2c4cac781eb4a0bcfaa7d65fed7c2e4d5862db">
+      <prop type="x-ddtp-package">r-cran-vipor</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU R plot categorical data using quasirandom noise and density estimates</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Violinpunktdiagram för kategoriska data i GNU R</seg>
       </tuv>
     </tu>
     <tu tuid="54c9ed2bda405f8c8b56f8adb499fb9ca146e1e2ae1d4f881ad2f5b1ded636f3">
@@ -192733,6 +192952,16 @@ Detta paket innehåller utvecklingsfilerna.</seg>
         <seg>Python-bibliotek för enkel YAML-konfiguration</seg>
       </tuv>
     </tu>
+    <tu tuid="8e839ab28c466b77d2d6444a4edb093d02cfd4fe40c983466d84d63ad0a12aaf">
+      <prop type="x-ddtp-package">python3-truststore</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Python Library to verify certificates using native system trust stores</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Python-bibliotek för verifiering med systemets certifikatlager</seg>
+      </tuv>
+    </tu>
     <tu tuid="87d192f0a17679e1fdebef50536da3ee9dfa080c18760adf1457665bfd20568e">
       <prop type="x-ddtp-package">python3-musicpd</prop>
       <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
@@ -199671,6 +199900,16 @@ Detta paket innehåller utvecklingsfilerna.</seg>
         <seg>Qt 6-modul för grafiska gränssnitt</seg>
       </tuv>
     </tu>
+    <tu tuid="31a73e27fffeea95226cbb8ce6c7ff022b2915a6d0d05adf554bbd43f86f5eec">
+      <prop type="x-ddtp-package">qml6-module-qtgraphs</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt 6 Graphs QML module</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Qt 6 QML-modul för Graphs</seg>
+      </tuv>
+    </tu>
     <tu tuid="0a2cb17032baa0fa424f9b39a249ce509464f130f2496a39f177786a9c7157f6">
       <prop type="x-ddtp-package">libqt6httpserver6</prop>
       <prop type="x-review-status">separate_source_comparison; publication-not-asserted</prop>
@@ -200379,6 +200618,16 @@ Detta paket innehåller utvecklingsfilerna.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Tillståndsmaskinbibliotek för Qt 6</seg>
+      </tuv>
+    </tu>
+    <tu tuid="acf94f885967cec5ece93bbe19f9156866428245646d6e4e1cc6ce3866bfc9a2">
+      <prop type="x-ddtp-package">qt6-tools-dev</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt 6 Tools - development files</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Utvecklingsfiler för Qt 6 Tools</seg>
       </tuv>
     </tu>
     <tu tuid="70bd72d8d6d8390856fddc5d70f6b9a19b781446dbd4925531acb6b3d3056094">
@@ -205344,6 +205593,16 @@ Detta paket innehåller utvecklingsfilerna.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>citera text i Emacs med en halv inramning</seg>
+      </tuv>
+    </tu>
+    <tu tuid="049c76935e6eb6d77a495f5709999c18ce432f123c2cbd581139781bfe89d23a">
+      <prop type="x-ddtp-package">r-cran-cairo</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>R Graphics Device using Cairo Graphics Library for Creating High-Quality Output</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>R-grafikenhet som använder Cairo Graphics Library för högkvalitativa utdata</seg>
       </tuv>
     </tu>
     <tu tuid="79b7238665729392a544a7414871beb9de4f5274c5585785f0c55774150a1858">
@@ -227195,6 +227454,16 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Spyder-tillägg för Python Language Server</seg>
+      </tuv>
+    </tu>
+    <tu tuid="2f0ae10ebb7426dddee2ddfdfea016b2caa20e07404b84b9787477cb478df3c5">
+      <prop type="x-ddtp-package">r-cran-squarem</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Squared Extrapolation Methods for Accelerating EM-Like Monotone Algorithms</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Kvadrerad extrapolation för att accelerera monotona EM-liknande algoritmer</seg>
       </tuv>
     </tu>
     <tu tuid="79de4f5240e6266f4c03dda0c99803d40355f8b18ec6ddd35d1806181e4dc16d">
@@ -350352,6 +350621,16 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>effektiv korsplattforms serialiseringsbibliotek - Pythonbindningar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="df5d6d6c564bebc644f2e039aad850cc54efcc651f1c553dde77835fc3f2e992">
+      <prop type="x-ddtp-package">ruby-ed25519</prop>
+      <prop type="x-review-status">local_assistant_source_comparison; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>efficient digital signature library providing the Ed25519 algorithm</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Effektivt bibliotek för digitala signaturer med Ed25519</seg>
       </tuv>
     </tu>
     <tu tuid="a2eaf649741ec48fd8af47ae1f7e0d65fd5925572fe7a58577725f438dea8da9">

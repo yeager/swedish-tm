@@ -1393,6 +1393,39 @@
  Paketet innehåller det delade biblioteket.</seg>
       </tuv>
     </tu>
+    <tu tuid="7bf8c294e8051b8ea9430e650aeed85940ff0a6b4d935bf95b1df3afdb4fd041">
+      <prop type="x-ddtp-package">libspa-0.2-modules</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This package contains core support modules used in the Simple Plugin API,
+ together with test and utility modules that do not introduce additional
+ dependencies. It should not normally be depended on directly: PipeWire
+ clients should depend on the pipewire package instead.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  PipeWire är en server och ett API i användarutrymmet för att hantera
+  multimedieflöden. Det omfattar:
+  .
+  * Göra ljud- och videokällor tillgängliga, till exempel från
+    inspelningsenheter eller programmens strömmar, och multiplexera dem med
+    klienter.
+  * Ge åtkomst till ljud- och videokällor för användning.
+  * Skapa grafer för ljud- och videobearbetning.
+  .
+  Det här paketet innehåller centrala stödmoduler som används i API:t för
+  enkla insticksmoduler (SPA) samt test- och verktygsmoduler som inte medför
+  ytterligare beroenden. Andra paket bör normalt inte bero direkt på detta
+  paket: PipeWire-klienter bör i stället bero på paketet pipewire.</seg>
+      </tuv>
+    </tu>
     <tu tuid="c11abf62fb09dccd3a76f9c41ccdbd573f1489c5126e19b6ec29b038d27efafa">
       <prop type="x-ddtp-package">podman</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -3089,6 +3122,78 @@
   tillgänglighetsstöd.</seg>
       </tuv>
     </tu>
+    <tu tuid="d88cc0a87e3346f76e67e4ea93886800a0d155959f6150d55c10195771c42bd8">
+      <prop type="x-ddtp-package">libxcb-render0-dev</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the header and library files needed to build software
+ using libxcb-render, the render extension for the X C Binding.
+ .
+ The XCB library provides an interface to the X Window System protocol,
+ designed to replace the Xlib interface.  XCB provides several advantages over
+ Xlib:
+ .
+  * Size: small library and lower memory footprint
+  * Latency hiding: batch several requests and wait for the replies later
+  * Direct protocol access: one-to-one mapping between interface and protocol
+  * Thread support: access XCB from multiple threads, with no explicit locking
+  * Easy creation of new extensions: automatically generates interface from
+    machine-parsable protocol descriptions</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Paketet innehåller headerfiler och biblioteksfiler som behövs för att
+  bygga program som använder tillägget libxcb-render för X C Binding.
+  .
+  XCB-biblioteket tillhandahåller ett gränssnitt till X Window
+  System-protokollet och är utformat för att ersätta Xlib-gränssnittet.
+  XCB har flera fördelar jämfört med Xlib:
+  .
+  * Storlek: litet bibliotek och lägre minnesåtgång
+  * Döljer latens: flera förfrågningar skickas i omgångar och svaren inväntas
+    senare
+  * Direkt protokollåtkomst: ett-till-ett-mappning mellan gränssnitt och
+    protokoll
+  * Trådstöd: åtkomst till XCB från flera trådar utan uttrycklig låsning
+  * Enkelt att skapa nya tillägg: gränssnitt genereras automatiskt från
+    maskinläsbara protokollbeskrivningar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="40e3dc9404544fbb99bc556277e0272fbadf68384853d7ad3896ee3664559225">
+      <prop type="x-ddtp-package">libxcb-shm0-dev</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the header and library files needed to build software
+ using libxcb-shm, the shm extension for the X C Binding.
+ .
+ The XCB library provides an interface to the X Window System protocol,
+ designed to replace the Xlib interface.  XCB provides several advantages over
+ Xlib:
+ .
+  * Size: small library and lower memory footprint
+  * Latency hiding: batch several requests and wait for the replies later
+  * Direct protocol access: one-to-one mapping between interface and protocol
+  * Thread support: access XCB from multiple threads, with no explicit locking
+  * Easy creation of new extensions: automatically generates interface from
+    machine-parsable protocol descriptions</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Paketet innehåller headerfiler och biblioteksfiler som behövs för att bygga
+  program som använder tillägget libxcb-shm för X C Binding.
+  .
+  XCB-biblioteket tillhandahåller ett gränssnitt till X Window
+  System-protokollet och är utformat för att ersätta Xlib-gränssnittet.
+  XCB har flera fördelar jämfört med Xlib:
+  .
+  * Storlek: litet bibliotek och lägre minnesåtgång
+  * Döljer latens: flera förfrågningar skickas i omgångar och svaren inväntas
+    senare
+  * Direkt protokollåtkomst: ett-till-ett-mappning mellan gränssnitt och
+    protokoll
+  * Trådstöd: åtkomst till XCB från flera trådar utan uttrycklig låsning
+  * Enkelt att skapa nya tillägg: gränssnitt genereras automatiskt från
+    maskinläsbara protokollbeskrivningar</seg>
+      </tuv>
+    </tu>
     <tu tuid="35c11ce0ba893a708a05f0796e4dbc83c4b3c235f76302d958560dc61a1fac60">
       <prop type="x-ddtp-package">libxcb-glx0</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -3194,6 +3299,42 @@
     protokoll
   - Trådstöd: åtkomst till XCB från flera trådar utan uttrycklig låsning
   - Enkelt att skapa nya tillägg: genererar automatiskt gränssnitt från
+    maskinläsbara protokollbeskrivningar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="512e3c4d1563674de47678c24d43c999588267c3b4dd2d45d32e7be6f2a7f7cf">
+      <prop type="x-ddtp-package">libxcb-xtest0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg> This package contains the library files needed to run software using
+ libxcb-xtest, the xtest extension for the X C Binding.
+ .
+ The XCB library provides an interface to the X Window System protocol,
+ designed to replace the Xlib interface.  XCB provides several advantages over
+ Xlib:
+ .
+  * Size: small library and lower memory footprint
+  * Latency hiding: batch several requests and wait for the replies later
+  * Direct protocol access: one-to-one mapping between interface and protocol
+  * Thread support: access XCB from multiple threads, with no explicit locking
+  * Easy creation of new extensions: automatically generates interface from
+    machine-parsable protocol descriptions</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>  Paketet innehåller biblioteksfilerna som behövs för att köra program
+  som använder tillägget libxcb-xtest för X C Binding.
+  .
+  XCB-biblioteket tillhandahåller ett gränssnitt till X Window
+  System-protokollet och är utformat för att ersätta Xlib-gränssnittet. XCB har
+  flera fördelar jämfört med Xlib:
+  .
+  * Storlek: litet bibliotek och lägre minnesåtgång
+  * Döljer latens: flera förfrågningar skickas i omgångar och svaren inväntas
+    senare
+  * Direkt protokollåtkomst: ett-till-ett-mappning mellan gränssnitt och
+    protokoll
+  * Trådstöd: åtkomst till XCB från flera trådar utan uttrycklig låsning
+  * Enkelt att skapa nya tillägg: gränssnitt genereras automatiskt från
     maskinläsbara protokollbeskrivningar</seg>
       </tuv>
     </tu>
@@ -7678,6 +7819,20 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
  Se Class::Load i paketet libclass-load-perl för information om API:et.</seg>
       </tuv>
     </tu>
+    <tu tuid="05d0ca36b2149ca4e2997e0bf0fc242f092dd9801df9accf30db67d2e4902625">
+      <prop type="x-ddtp-package">libclass-mix-perl</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Class::Mix dynamically generates `anonymous' classes with specified
+ inheritance. This is useful where an incomplete class requires use
+ of a mixin in order to become instantiable.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Class::Mix genererar dynamiskt ”anonyma” klasser med angivet arv. Det är
+ användbart när en ofullständig klass behöver använda en mixin för att kunna
+ instansieras.</seg>
+      </tuv>
+    </tu>
     <tu tuid="818fcae5462fe038a1a707bdcd15729659bd8149928dbfd6356b8fc244dec6e6">
       <prop type="x-ddtp-package">claws-mail</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -9059,6 +9214,16 @@ utan läser data direkt från XML- eller DEP-11 YAML-filerna.</seg>
         <seg>funktion för djup sammanslagning för Python (Python 3-version)</seg>
       </tuv>
     </tu>
+    <tu tuid="546265df387f4e64d0dc04f8e2230147aaa370c6d5d6209476d25a4ab272bcf3">
+      <prop type="x-ddtp-package">voikko-fi</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Description of Finnish morphology written for libvoikko</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>beskrivning av finsk morfologi för libvoikko</seg>
+      </tuv>
+    </tu>
     <tu tuid="5016da60cca47fd5578fd55fd97fb5a7b1c269765a7c117dc9ab6d3d0d67a175">
       <prop type="x-ddtp-package">libdevel-overloadinfo-perl</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -10431,6 +10596,36 @@ efter nya rader i både den gamla och den nya filen.</seg>
  .
  Detta paket tillhandahåller det GLib-baserade D-Bus-klientbiblioteket för
  fcitx5.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="f9b885ec68d04231b3d083604132b854814161f8788904bb778f9f882f18cad3">
+      <prop type="x-ddtp-package">libfcitx5-qt1</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Fcitx5 is the next generation of fcitx input method framework. It
+ provides pleasant and modern input experience with intuitive graphical
+ configuration tools. The framework is highly extensible with support
+ for GTK+ and Qt toolkits, DBus interfaces, a large variety of desktop
+ environments and a developer-friendly API.
+ .
+ Some of its new features include support of both Wayland and Xorg
+ and the ability to mimic IBus Input Method Framework in order to
+ provide better compatibility across different Linux distributions
+ and desktop environments.
+ .
+ This package provides the Qt5 support for fcitx5.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Fcitx5 är nästa generation av inmatningsramverket fcitx. Det ger en behaglig
+ och modern inmatningsupplevelse med intuitiva grafiska konfigurationsverktyg.
+ Ramverket är mycket utbyggbart och stöder verktygslådorna GTK+ och Qt,
+ DBus-gränssnitt, många olika skrivbordsmiljöer och ett utvecklarvänligt API.
+ .
+ Bland de nya funktionerna finns stöd för både Wayland och Xorg samt
+ möjligheten att efterlikna inmatningsramverket IBus för bättre kompatibilitet
+ mellan olika Linux-distributioner och skrivbordsmiljöer.
+ .
+ Detta paket tillhandahåller Qt5-stöd för fcitx5.</seg>
       </tuv>
     </tu>
     <tu tuid="d426ffcf04181246c253679c3ed770e97926c2ee1d35380481a473d1847374bf">
@@ -12045,6 +12240,24 @@ annan fil.</seg>
  * Stöd för SSL3 och TLS.</seg>
       </tuv>
     </tu>
+    <tu tuid="6dc505378d9f5cdc908fe08ab764948aa63d5615d0c61121dda6dbe74fcf23a5">
+      <prop type="x-ddtp-package">libsigsegv2</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GNU libsigsegv is a library that allows handling page faults in a
+ portable way. It is used e.g. for generational garbage collectors
+ and stack overflow handlers.
+ .
+ This package contains the shared library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GNU libsigsegv är ett bibliotek som gör det möjligt att hantera sidfel på ett
+ plattformsoberoende sätt. Det används exempelvis för generationsbaserad
+ skräpsamling och hantering av stacköverskridanden.
+ .
+ Detta paket innehåller det delade biblioteket.</seg>
+      </tuv>
+    </tu>
     <tu tuid="55a9a390310de10294cd24f094af954f64c1cbd53a3fafb41bd7330965581b05">
       <prop type="x-ddtp-package">scdaemon</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -12434,6 +12647,44 @@ annan fil.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>GSettings-modul för ljudservern PulseAudio</seg>
+      </tuv>
+    </tu>
+    <tu tuid="5987929f156e305430e07bcd8872560fac5d93c4795885d75243d6065d698fd4">
+      <prop type="x-ddtp-package">gsmartcontrol</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>GSmartControl is a graphical user interface for smartctl, which is a tool for
+ querying and controlling SMART (Self-Monitoring, Analysis, and Reporting
+ Technology) data on modern hard disk drives. It allows you to inspect the
+ drive's SMART data to determine its health, as well as run various tests on it.
+ .
+ Features:
+ .
+  * automatically reports and highlights any anomalies;
+  * allows enabling/disabling Automatic Offline Data Collection;
+  * allows enabling/disabling SMART itself;
+  * supports configuration of global and per-drive options for smartctl;
+  * performs SMART self-tests;
+  * displays drive IDs, capabilities, attributes, and self-test/error logs;
+  * can read in smartctl data from a saved file, interpreting it as a read-only
+    virtual device.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> GSmartControl är ett grafiskt gränssnitt för smartctl, ett verktyg för att
+ fråga efter och styra SMART-data (Self-Monitoring, Analysis, and Reporting
+ Technology) på moderna hårddiskar. Det låter dig undersöka diskens SMART-data
+ för att avgöra dess hälsotillstånd och även köra olika tester.
+ .
+ Funktioner:
+ .
+ * rapporterar och markerar automatiskt avvikelser,
+ * låter dig aktivera eller avaktivera automatisk offlineinsamling av data,
+ * låter dig aktivera eller avaktivera själva SMART,
+ * stöder konfiguration av globala och diskspecifika alternativ för smartctl,
+ * utför SMART-självtester,
+ * visar disk-ID, funktioner, attribut och loggar för självtester och fel,
+ * kan läsa smartctl-data från en sparad fil och tolka den som en virtuell
+   enhet med enbart läsåtkomst.</seg>
       </tuv>
     </tu>
     <tu tuid="28003fdb9103b5e9500b1db9fb09936cc8f70f509254664fd5527ecb345a9774">
@@ -12900,6 +13151,16 @@ annan fil.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Generiskt grafikbibliotek – gemensamma filer</seg>
+      </tuv>
+    </tu>
+    <tu tuid="801fa4017a6b5d13a169b6a506c82672b244c969041b5a35f740b12571ec86bc">
+      <prop type="x-ddtp-package">libimetable0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Generic Input Method Implementation (table library)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>generisk implementation av inmatningsmetoder (tabellbibliotek)</seg>
       </tuv>
     </tu>
     <tu tuid="945944f04adbdf08a796d7e3277cdc85da021c27b94d89aaa8747110e94599e7">
@@ -17154,6 +17415,22 @@ kedjan.</seg>
  Detta paket tillhandahåller datafilerna för libtextcat.</seg>
       </tuv>
     </tu>
+    <tu tuid="be3d6c949ba1fda76d72a767b1fa01045131ab8d72ae1043b8343c22cfbcde30">
+      <prop type="x-ddtp-package">libimetable0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Libime is a generic input method implementation library. It is mainly
+ used by fcitx5, the next generation of fcitx input method framework.
+ .
+ This package provides its table library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Libime är ett generiskt bibliotek för implementation av inmatningsmetoder. Det
+ används främst av fcitx5, nästa generation av inmatningsramverket fcitx.
+ .
+ Detta paket tillhandahåller dess tabellbibliotek.</seg>
+      </tuv>
+    </tu>
     <tu tuid="024909a7037ce056014498fd44a3b139263c0f17248f1ab23cc5bca63e6de18d">
       <prop type="x-ddtp-package">libkdcrawqt6-5</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -17347,6 +17624,16 @@ kedjan.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>bibliotek för kryptografisk hashning och meddelandeautentisering</seg>
+      </tuv>
+    </tu>
+    <tu tuid="e5840190ef8d9a7e9732afc472ac47bce30d95a11cffac8cbb09a6537390447b">
+      <prop type="x-ddtp-package">libsigsegv2</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Library for handling page faults in a portable way</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Bibliotek för plattformsoberoende hantering av sidfel</seg>
       </tuv>
     </tu>
     <tu tuid="391a2212a717fc95026afa567b233aed9c66dc92eb1f49f774542917a6c98204">
@@ -18306,6 +18593,16 @@ kedjan.</seg>
  tificc och transicc).</seg>
       </tuv>
     </tu>
+    <tu tuid="2e4b1735d948ebf9424c9ac95c6f45f2eeab1d9a52cae7542cf6c1c672d1caef">
+      <prop type="x-ddtp-package">node-lodash-packages</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Lo-dash is a Node.js utility library (per method packages)</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Lodash är ett verktygsbibliotek för Node.js – separata metodpaket</seg>
+      </tuv>
+    </tu>
     <tu tuid="83de5b4b307f25d8aaeffa2d93355a10361649c6596024fea4a6db0cb47feb12">
       <prop type="x-ddtp-package">ruby-locale</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -18314,6 +18611,33 @@ kedjan.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Bibliotek för lokalanpassning i Ruby</seg>
+      </tuv>
+    </tu>
+    <tu tuid="07e1edb044846d3876bcdad085a3b92e723a899a29285ce722d68138e86349e6">
+      <prop type="x-ddtp-package">node-lodash-packages</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Lodash makes JavaScript easier by taking the hassle out of working with arrays
+ , numbers, objects, strings, etc. Lodash’s modular methods are great for:
+  * Iterating arrays, objects, &amp; strings
+  * Manipulating &amp; testing values
+  * Creating composite functions
+ .
+ This package provides lodash methods exported as separate modules.
+ .
+ Node.js is an event-based server-side JavaScript engine.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Lodash förenklar JavaScript genom att underlätta arbete med arrayer, tal,
+ objekt, strängar med mera. Lodashs modulära metoder lämpar sig väl för att:
+ * iterera över arrayer, objekt och strängar
+ * bearbeta och testa värden
+ * skapa sammansatta funktioner
+ .
+ Detta paket tillhandahåller lodash-metoder som exporteras som separata
+ moduler.
+ .
+ Node.js är en händelsebaserad JavaScript-motor på serversidan.</seg>
       </tuv>
     </tu>
     <tu tuid="b77e1ff137a3ba61e10ca39a39a487c65289818460cc5f60831106db77229fcb">
@@ -22089,6 +22413,16 @@ kedjan.</seg>
         <seg>Perl-modul för hantering av konfigurationsfiler och kommandoradsargument</seg>
       </tuv>
     </tu>
+    <tu tuid="a67f2ec8d4b3592d7a052d8abc7b1fcfc7472e7061bde2aff6d3ff7da290fb66">
+      <prop type="x-ddtp-package">libclass-mix-perl</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Perl module for dynamic class mixing</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Perl-modul för dynamisk klassammansättning</seg>
+      </tuv>
+    </tu>
     <tu tuid="bfc1103aa056cc4a12ca2caee01cd67301796004dc774275c8810a80899dabf4">
       <prop type="x-ddtp-package">libconvert-asn1-perl</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -23271,6 +23605,21 @@ kedjan.</seg>
  .
  Det här paketet innehåller anslutningsprogrammet som kommunicerar med
  webbläsartillägget.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b62657a039e3631cfae5df13b64b5abbf49a7ff2b460dfa4310ef065694764fc">
+      <prop type="x-ddtp-package">libqt5pas1</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Provides interface for Pascal applications
+ to the Qt5 C++ libraries.
+ This binding does not cover the whole Qt5 framework, it
+ just contains all classes needed to use Qt as a widgetset.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Tillhandahåller ett gränssnitt från Pascal-program till Qt5:s C++-bibliotek.
+ Bindningen täcker inte hela Qt5-ramverket utan innehåller bara de klasser som
+ behövs för att använda Qt som komponentuppsättning.</seg>
       </tuv>
     </tu>
     <tu tuid="82c882bcf4132134c799e367f8314e30adbda5179d1c484742a73f568a499372">
@@ -25501,6 +25850,16 @@ kedjan.</seg>
         <seg>Modul för Qt Positioning</seg>
       </tuv>
     </tu>
+    <tu tuid="93d495b56e93180618b49aa2e701d9d3deeb4cea02e4ddfe5cc104adceb71165">
+      <prop type="x-ddtp-package">libqt5positioningquick5</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt Positioning module - Qt Quick module</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Qt Positioning – Qt Quick-modul</seg>
+      </tuv>
+    </tu>
     <tu tuid="34a1a8592c58d93938044c93811b214dba2fe75bb78212501301b02267faf7be">
       <prop type="x-ddtp-package">qml-module-org-kde-qqc2desktopstyle</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -25887,6 +26246,23 @@ Detta paket innehåller modulerna QtSvg och QtSvgWidgets i PyQt6.</seg>
  .obj-fil.</seg>
       </tuv>
     </tu>
+    <tu tuid="66707a31d653b48022289070b26e4b892d6e6ee88803c9bc74c00942a4f16e11">
+      <prop type="x-ddtp-package">libqt5positioningquick5</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contain the Qt Quick interface for the Qt Positioning module.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Qt är ett plattformsoberoende ramverk för C++-program. En av dess främsta
+ egenskaper är det rika utbudet av grafiska komponenter som ger
+ standardfunktioner för grafiska gränssnitt (GUI).
+ .
+ Detta paket innehåller Qt Quick-gränssnittet för Qt Positioning-modulen.</seg>
+      </tuv>
+    </tu>
     <tu tuid="3e5ec8d69ca08362b32a93fbc2a36779a4ec794b710432e46ac1c41df4b1dec7">
       <prop type="x-ddtp-package">qdoc-qt5</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -26063,6 +26439,16 @@ Detta paket innehåller modulerna QtSvg och QtSvgWidgets i PyQt6.</seg>
  qdbus är ett verktyg för att lista D-Bus tjänster och dess egenskaper.</seg>
       </tuv>
     </tu>
+    <tu tuid="ddfbdad56104d25495692d17fde88235093a1598d19c321632c827b1a0d10448">
+      <prop type="x-ddtp-package">libfcitx5-qt1</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt library and IM module for fcitx5</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Qt-bibliotek och inmatningsmodul för fcitx5</seg>
+      </tuv>
+    </tu>
     <tu tuid="2936c7b972a042a93315f8d3428c979144b9e26b12c368dac6a1556badeb993c">
       <prop type="x-ddtp-package">libkf5attica5</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -26155,6 +26541,16 @@ Detta paket innehåller modulerna QtSvg och QtSvgWidgets i PyQt6.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Qt-baserad dialog för inmatning av PIN-kod eller lösenfras för GnuPG</seg>
+      </tuv>
+    </tu>
+    <tu tuid="d05327e4e3a0b960b19c4fffb4b5ac0e02ecf21cbc5bf91812e5382b9263822e">
+      <prop type="x-ddtp-package">libqt5pas1</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Qt5 interface bindings for Pascal</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Qt5-gränssnittsbindningar för Pascal</seg>
       </tuv>
     </tu>
     <tu tuid="976f4f7c1ad8a3a168c7cb929eed43729e82c39ce12c578d12e5ade76efeddbc">
@@ -28947,6 +29343,21 @@ Detta paket innehåller det delade biblioteket.</seg>
       </tuv>
       <tuv xml:lang="sv">
         <seg>Sudokospel för GNOME</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ad5563225a504865e4193b9aa3374bd24fd7812583840fe7ea26acca2d6c722d">
+      <prop type="x-ddtp-package">supermin</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Supermin appliances are tiny appliances, similar to virtual machine
+ images, usually around 100KB in size, which get fully instantiated
+ on-the-fly in a fraction of a second to a filesystem image when they
+ are booted.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Supermin-apparater är mycket små apparater, ungefär som virtuella
+ maskinavbilder och vanligen omkring 100 KB stora, som när de startas byggs upp
+ vid behov till en filsystemsavbild på en bråkdel av en sekund.</seg>
       </tuv>
     </tu>
     <tu tuid="c95f979e50333442189357608475438dc3b13d29eb997e1bf4dfdf4011013e99">
@@ -35495,42 +35906,6 @@ Detta paket innehåller det delade biblioteket.</seg>
  freedesktop.org XSETTINGS.</seg>
       </tuv>
     </tu>
-    <tu tuid="2958bc69dfbdc23e1ad88acea962d0ec907a0d3917766e8fbe717a13b4e06298">
-      <prop type="x-ddtp-package">libxcb-shm0-dev</prop>
-      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
-      <tuv xml:lang="en">
-        <seg>This package contains the header and library files needed to build software
- using libxcb-shm, the shm extension for the X C Binding.
- .
- The XCB library provides an interface to the X Window System protocol,
- designed to replace the Xlib interface.  XCB provides several advantages over
- Xlib:
- .
-  * Size: small library and lower memory footprint
-  * Latency hiding: batch several requests and wait for the replies later
-  * Direct protocol access: one-to-one mapping between interface and protocol
-  * Thread support: access XCB from multiple threads, with no explicit locking
-  * Easy creation of new extensions: automatically generates interface from
-    machine-parsable protocol descriptions</seg>
-      </tuv>
-      <tuv xml:lang="sv">
-        <seg>Detta paket innehåller de header- och biblioteksfiler som behövs för att
-bygga program med libxcb-shm, shm-tillägget för X C Binding.
- .
-XCB-biblioteket tillhandahåller ett gränssnitt till X Window System-
-protokollet och är utformat för att ersätta Xlib-gränssnittet. XCB har flera
-fördelar jämfört med Xlib.
- .
-  * Storlek: litet bibliotek och lägre minnesförbrukning
-  * Dold fördröjning: flera begäranden kan skickas samtidigt och svaren
-    inväntas senare
-  * Direkt protokollåtkomst: en-till-en-mappning mellan gränssnitt och
-    protokoll
-  * Trådstöd: åtkomst till XCB från flera trådar utan uttrycklig låsning
-  * Enkel utökning: gränssnitt genereras automatiskt från
-    maskintolkningsbara protokollbeskrivningar</seg>
-      </tuv>
-    </tu>
     <tu tuid="b88783db3d6cb729dccf4204de7c56846d6bcbe4b0a2a675edea41674c9c075b">
       <prop type="x-ddtp-package">libexpat1-dev</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -38426,6 +38801,28 @@ fördelar jämfört med Xlib.
         <seg>VisualOn AMR-WB-kodarbibliotek</seg>
       </tuv>
     </tu>
+    <tu tuid="6047195da9342be54af9ffb80765e0f827ace67af22ffde13e81432d1e6a6920">
+      <prop type="x-ddtp-package">voikko-fi</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>Voikko-fi (previously known as suomi-malaga) is a description of Finnish
+ morphology written for libvoikko.
+ .
+ This package contains a compiled version of Voikko-fi using the new
+ unweighted VFST dictionary format. It is suitable for use in spell checking,
+ grammar checking and hyphenation system Voikko, provided by the libvoikko
+ library.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg> Voikko-fi, tidigare känt som suomi-malaga, är en beskrivning av finsk
+ morfologi skriven för libvoikko.
+ .
+ Detta paket innehåller en kompilerad version av Voikko-fi i det nya oviktade
+ VFST-ordlisteformatet. Den kan användas för stavningskontroll,
+ grammatikkontroll och avstavning i systemet Voikko som tillhandahålls av
+ biblioteket libvoikko.</seg>
+      </tuv>
+    </tu>
     <tu tuid="aeb45d6a876b8411ab00c26ed4ced496927be234e6889daecaed8ee6d3f10a8d">
       <prop type="x-ddtp-package">ruby-webrick</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -39124,6 +39521,16 @@ fördelar jämfört med Xlib.
         <seg>X C Binding, tillägget för rendering</seg>
       </tuv>
     </tu>
+    <tu tuid="8b825fbb6de740044cdf0a6c028df4396855666fb98b0f0ec70d8fc77cac3c98">
+      <prop type="x-ddtp-package">libxcb-render0-dev</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>X C Binding, render extension, development files</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X C Binding, render-tillägg – utvecklingsfiler</seg>
+      </tuv>
+    </tu>
     <tu tuid="32a2f4ac8ce7a57785145b3877fc1aefeb4d85a4d58f3c755a7830cd4488605a">
       <prop type="x-ddtp-package">libxcb-shm0-dev</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -39142,6 +39549,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>X C Binding, xinput-tillägg</seg>
+      </tuv>
+    </tu>
+    <tu tuid="60d76f708f2037f2b1fa17a328dcec44c8539489654282d00986a5d918a48544">
+      <prop type="x-ddtp-package">libxcb-xtest0</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>X C Binding, xtest extension</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>X C Binding, XTEST-tillägg</seg>
       </tuv>
     </tu>
     <tu tuid="8d34f46df7133b02bbf5097c5ea277a74c825f708a2711793efb2a6d035a5297">
@@ -42706,6 +43123,16 @@ fördelar jämfört med Xlib.
         <seg>verktyg för GNOME Shell-tillägg – övergångspaket</seg>
       </tuv>
     </tu>
+    <tu tuid="95a546a7a74706e99b72b05fefc63e3e4872754d2ab97d06343d092e215f3df8">
+      <prop type="x-ddtp-package">gsmartcontrol</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>graphical user interface for smartctl</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Grafiskt gränssnitt för smartctl</seg>
+      </tuv>
+    </tu>
     <tu tuid="9a6800e77c3326e34288ff38837821ea99f0966be722aa5a1ebba3ae8b9652c5">
       <prop type="x-ddtp-package">gufw</prop>
       <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
@@ -45041,6 +45468,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>bibliotek för Nemo-komponenter – gir-bindningar</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b0a2f0ddac7785d96dbcba944d5d1c1a8fe1f31b159f884b68737108998b9fde">
+      <prop type="x-ddtp-package">libspa-0.2-modules</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>libraries for the PipeWire multimedia server Simple Plugin API - modules</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>Modulbibliotek för PipeWires multimedieservers enkla insticksmoduls-API (SPA)</seg>
       </tuv>
     </tu>
     <tu tuid="9d5d6241832eafc32f02aa6ccf5734fedefdec637d1bc7e371616b7b349f9f92">
@@ -49703,6 +50140,16 @@ fördelar jämfört med Xlib.
       </tuv>
       <tuv xml:lang="sv">
         <seg>verktyg för att lägga till platser i användarens PATH – Python 3-bibliotek</seg>
+      </tuv>
+    </tu>
+    <tu tuid="b84283c05d32100b80f86fee811d2a75f2c236b59f4417e4b22800728d1f618f">
+      <prop type="x-ddtp-package">supermin</prop>
+      <prop type="x-review-status">separate Malin review; publication-not-asserted</prop>
+      <tuv xml:lang="en">
+        <seg>tool for building supermin appliances.</seg>
+      </tuv>
+      <tuv xml:lang="sv">
+        <seg>verktyg för att bygga supermin-apparater</seg>
       </tuv>
     </tu>
     <tu tuid="b5960ce8291f9264d7ef5399e10a925a71c9fd1a33273f00924e751cbd075534">
